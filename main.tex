@@ -36,7 +36,7 @@
  abnt-doi=doi,
  abnt-url-package=none,
  abnt-verbatim-entry=no]{abntex2cite}
-\bibliographystyle{classe/abntex2-alf-USPSC}
+\bibliographystyle{abntex2-alf}
 \renewcommand{\ABNTEXfontereduzida}{\fontsize{10}{12}\selectfont}
 % Blocos de citação direta: fonte menor, espaço simples e recuo padronizado.
 \setlength{\ABNTEXcitacaorecuo}{4cm}
@@ -66,6 +66,7 @@
  bookmarksdepth=4}
 \setlength{\parindent}{1.25cm}
 \makeindex
+\usepackage{amssymb}
 \begin{document}
 \selectlanguage{brazil}
 \frenchspacing
@@ -80,7 +81,6 @@
 % Não se redefine seu desenho ou espaçamento em main.tex.
 \imprimircapa
 \imprimirfolhaderosto*
-\input{PreTextual/pendencias_revisao}
 % Elementos reabertos como páginas de revisão, com avisos visíveis.
 \input{PreTextual/folhadeaprovacao}
 \input{PreTextual/dedicatoria}

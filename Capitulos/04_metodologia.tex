@@ -42,7 +42,7 @@ Esses recursos foram empregados de forma complementar em atividades de pesquisa,
 A concepção, as decisões técnicas, a condução dos trabalhos e a avaliação dos resultados são de responsabilidade dos autores.
 \subsection{Identificação das versões}
 Além da versão legível, registra-se, quando disponível, um resumo criptográfico (\emph{hash}), como SHA-256: uma sequência calculada a partir do conteúdo do arquivo.
-Sua comparação ajuda a identificar se dois arquivos têm o mesmo conteúdo ou se houve alteração. O SHA-256 é definido pelo National Institute of Standards and Technology \citeyearpar{NIST_SHA}.
+Sua comparação ajuda a identificar se dois arquivos têm o mesmo conteúdo ou se houve alteração. O SHA-256 é definido pelo National Institute of Standards and Technology \cite{NIST_SHA}.
 Um hash não é senha, criptografia do arquivo ou assinatura de autoria; a verificação de autenticidade de uma atualização exige também um mecanismo de confiança, como assinatura digital.
 Por exemplo, calcular o SHA-256 antes de enviar uma atualização e recalculá-lo após o recebimento permite verificar se os conteúdos conferem.
 O valor precisa ser obtido de uma referência confiável; um atacante que substitua o arquivo e o resumo não é impedido por essa comparação isolada.
@@ -56,7 +56,7 @@ Os critérios quantitativos e a matriz de correspondência são apresentados jun
 \subsection{Unidade de estudo, delimitação e aspectos éticos}\label{sec:unidade_estudo}
 A avaliação do DoseCerta foi delimitada ao ambiente de bancada, tendo como objeto de estudo o protótipo físico e seus respectivos módulos de hardware e software. Os ensaios foram conduzidos em condições controladas, utilizando unidades físicas de teste e cenários computacionais simulados, conforme a natureza de cada componente avaliado.
 Não foram realizados estudos com participantes humanos, recrutamento de voluntários, aplicação de questionários, avaliação clínica ou coleta de dados de pacientes. Dessa forma, não se aplica a definição de população e amostra de participantes para a avaliação apresentada nesta etapa do desenvolvimento. A validação multiusuário, a avaliação de usabilidade com idosos e cuidadores e os estudos de eficácia clínica não integram o escopo deste trabalho, sendo considerados possibilidades para etapas futuras, mediante as autorizações institucionais e éticas pertinentes.
-As demonstrações do aplicativo utilizam dados fictícios. A Lei n.º 13.709 \citeyearpar{LGPD}, denominada Lei Geral de Proteção de Dados Pessoais (LGPD), classifica como sensíveis os dados referentes à saúde quando vinculados a uma pessoa natural. Finalidade, controle de acesso e retenção precisam ser definidos antes de qualquer uso com informações pessoais.
+As demonstrações do aplicativo utilizam dados fictícios. Dados referentes à saúde, quando vinculados a uma pessoa natural, são dados pessoais sensíveis segundo a LGPD. Finalidade, controle de acesso e retenção precisam ser definidos antes de qualquer uso com informações pessoais \cite{LGPD}.
 
 \subsection{Registro e análise dos ensaios}
 Cada tentativa foi identificada por operação, condição inicial, versões, entrada, resposta do sistema e observação humana, quando disponível.

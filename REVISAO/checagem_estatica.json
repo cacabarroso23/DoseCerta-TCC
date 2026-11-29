@@ -1,6 +1,6 @@
 {
   "checagem": "estatica_apenas",
-  "arquivos_tex_ativos": 48,
+  "arquivos_tex_ativos": 47,
   "rotulos": 138,
   "chamadas_de_referencia": 135,
   "figuras_incluidas": 65,
@@ -148,7 +148,6 @@
     "FEI-pre-textual.tex",
     "pendencias_dosecerta.tex",
     "dosecerta_estrutura_capitulos.tex",
-    "PreTextual/pendencias_revisao.tex",
     "PreTextual/folhadeaprovacao.tex",
     "PreTextual/dedicatoria.tex",
     "PreTextual/agradecimentos.tex",
