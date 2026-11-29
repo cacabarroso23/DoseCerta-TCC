@@ -4,8 +4,7 @@ O reconhecimento considera o objeto entre os dedos, a mão próxima à boca, a a
 A integração compartilha a câmera com outros serviços e delimita aquisição, processamento e publicação do resultado. A observação verifica o processo visível de ingestão, mas não confirma diretamente deglutição, identidade química ou efeito terapêutico. As próximas subseções descrevem o método implementado, seus parâmetros, a integração e a avaliação necessária.
 
 \subsection{Aquisição e arquitetura}
-O método utiliza Python, OpenCV, MediaPipe e NumPy.
-\cite{MEDIAPIPE_FACE,MEDIAPIPE_HAND} O desenvolvimento inicial foi realizado com webcam em computador e posteriormente adaptado à Raspberry Pi Zero 2 W.
+O método utiliza Python, OpenCV, MediaPipe e NumPy. As interfaces de detecção de pontos de referência são descritas na documentação do Google \cite{MEDIAPIPE_FACE,MEDIAPIPE_HAND}. O desenvolvimento inicial foi realizado com webcam em computador e posteriormente adaptado à Raspberry Pi Zero 2 W.
 A configuração prevê Camera Module 3, captura de $320\times240$ pixels a 5 quadros/s, limite de processamento de 4 quadros/s e redimensionamento para largura de 640 pixels, preservando a proporção.
 São parâmetros configurados, não desempenho medido na central.
 O processamento ocorre localmente; o resultado é trocado em JSON com o restante do sistema durante uma janela padrão de 30 s.
@@ -89,3 +88,12 @@ O resultado de desenvolvimento é a implementação da cadeia de pontos de refer
 Não foi consolidada uma avaliação quantitativa da versão visual final com referência independente. Assim, não são atribuídas taxas de acerto, sensibilidade ou confirmação de ingestão a essa configuração.
 A confirmação de objeto e a evidência de desaparecimento podem ocorrer com um único quadro processado, tornando-as sensíveis a variações momentâneas. A ausência temporária de pontos faciais pode ser interpretada como ausência de abertura da boca e favorecer transições incorretas. Oclusões pelos dedos, contornos de outros objetos e perda de quadros também podem comprometer a sequência. Esses são riscos identificados na implementação, cujo impacto ainda precisa ser medido.
 Como continuidade, propõem-se limiares proporcionais às dimensões corporais, confirmação em múltiplos quadros, tratamento explícito da perda de pontos e melhoria da seleção de objetos. Tais melhorias não são descritas como já implantadas. O módulo reconhece o processo visual, mas não identifica composição, dose química, deglutição ou resposta terapêutica.
+
+% Aviso editorial da cópia de revisão; não integra a prosa acadêmica.
+\pendencia{VIS02}{Acrescentar capturas reais da versão final mostrando aquisição, pontos de referência, ROI, segmentação e interface, caso existam e possam ser divulgadas. Não substituir essas evidências por imagens geradas ou fotografias das soluções comerciais.}
+
+% Aviso editorial da cópia de revisão; não integra a prosa acadêmica.
+\pendencia{VIS01}{Conferir o identificador do código e a implantação de vision-v3 3.0.0 no aparelho, com dependências e registros de câmera, cancelamento e falhas. Os parâmetros do anexo já foram integrados e não precisam ser preenchidos novamente.}
+
+% Aviso editorial da cópia de revisão; não integra a prosa acadêmica.
+\pendencia{VIS05}{Localizar eventual avaliação independente da versão final, com sequências rotuladas, condições, matriz de confusão, inconclusivos, falhas técnicas, latência e frequência efetiva. Se não foi realizada, manter a declaração atual de ausência de métricas e o protocolo como continuidade; não inventar resultados nem confundir com versões anteriores.}

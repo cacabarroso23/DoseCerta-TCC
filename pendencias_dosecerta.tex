@@ -1,4 +1,9 @@
-% Nenhum marcador editorial é ocultado por este arquivo.
-% As pendências originais foram registradas em REVISAO/pendencias_originais.json.
-% Os limites científicos pertinentes permanecem descritos nos capítulos.
-\newcommand{\pendencia}[2]{\PackageError{dosecerta}{Pendencia editorial ativa: #1}{Revise o texto; nao suprima informacao nao verificada.}}
+% Cópia de revisão: avisos visíveis para os autores, não lacunas na narrativa.
+% Não confundir avisos editoriais com referências cruzadas não resolvidas.
+% Remover cada chamada apenas após atender a ação ou registrar a decisão de escopo.
+\newcommand{\pendencia}[2]{%
+  \par\addvspace{\baselineskip}%
+  \begingroup\color{DCPendente}\small
+  \noindent\textbf{PENDÊNCIA DE REVISÃO [#1]: }#2\par
+  \endgroup\addvspace{\baselineskip}%
+}

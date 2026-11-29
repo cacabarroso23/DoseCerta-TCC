@@ -1,6 +1,6 @@
 {
   "checagem": "estatica_apenas",
-  "arquivos_tex_ativos": 44,
+  "arquivos_tex_ativos": 47,
   "rotulos": 138,
   "chamadas_de_referencia": 135,
   "figuras_incluidas": 65,
@@ -10,6 +10,134 @@
   "erros": [],
   "compilacao_executada": false,
   "revisao_visual_do_pdf": false,
+  "copia_de_revisao": true,
+  "quantidade_avisos_revisao": 31,
+  "avisos_revisao": [
+    {
+      "arquivo": "PreTextual/folhadeaprovacao.tex",
+      "id": "PRE-APROV"
+    },
+    {
+      "arquivo": "PreTextual/agradecimentos.tex",
+      "id": "PRE-AGR"
+    },
+    {
+      "arquivo": "PreTextual/epigrafe.tex",
+      "id": "PRE-EPI"
+    },
+    {
+      "arquivo": "Capitulos/03_estado_da_arte.tex",
+      "id": "IMG-FONTES"
+    },
+    {
+      "arquivo": "Capitulos/04_metodologia.tex",
+      "id": "MET01-ACEITE"
+    },
+    {
+      "arquivo": "Capitulos/04_metodologia.tex",
+      "id": "MET02-VERSOES"
+    },
+    {
+      "arquivo": "Capitulos/04_metodologia.tex",
+      "id": "MET03-IA"
+    },
+    {
+      "arquivo": "Capitulos/05_requisitos.tex",
+      "id": "REQ02"
+    },
+    {
+      "arquivo": "Capitulos/06_arquitetura.tex",
+      "id": "ARQ01"
+    },
+    {
+      "arquivo": "Capitulos/07_projeto_mecanico.tex",
+      "id": "MEC03"
+    },
+    {
+      "arquivo": "Capitulos/07_projeto_mecanico.tex",
+      "id": "MEC04"
+    },
+    {
+      "arquivo": "Capitulos/08_projeto_eletronico.tex",
+      "id": "ELE02"
+    },
+    {
+      "arquivo": "Capitulos/08_projeto_eletronico.tex",
+      "id": "ELE01"
+    },
+    {
+      "arquivo": "Capitulos/09_embarcados.tex",
+      "id": "EMB01"
+    },
+    {
+      "arquivo": "Capitulos/10_backend.tex",
+      "id": "BE02-AGENDA"
+    },
+    {
+      "arquivo": "Capitulos/10_backend.tex",
+      "id": "BE05-IMPLANTACAO"
+    },
+    {
+      "arquivo": "Capitulos/10b_dados_rastreabilidade.tex",
+      "id": "BE03-SEGURANCA"
+    },
+    {
+      "arquivo": "Capitulos/11_aplicativo.tex",
+      "id": "APP01"
+    },
+    {
+      "arquivo": "Capitulos/11_aplicativo.tex",
+      "id": "APP04"
+    },
+    {
+      "arquivo": "Capitulos/12_visao_computacional.tex",
+      "id": "VIS02"
+    },
+    {
+      "arquivo": "Capitulos/12_visao_computacional.tex",
+      "id": "VIS01"
+    },
+    {
+      "arquivo": "Capitulos/12_visao_computacional.tex",
+      "id": "VIS05"
+    },
+    {
+      "arquivo": "Capitulos/13_agente_ia.tex",
+      "id": "AG01"
+    },
+    {
+      "arquivo": "Capitulos/13_agente_ia.tex",
+      "id": "AG03"
+    },
+    {
+      "arquivo": "Capitulos/14_testes.tex",
+      "id": "TST01"
+    },
+    {
+      "arquivo": "Capitulos/15_resultados.tex",
+      "id": "RES01"
+    },
+    {
+      "arquivo": "Capitulos/16_discussao.tex",
+      "id": "DIS01"
+    },
+    {
+      "arquivo": "Capitulos/17_conclusao.tex",
+      "id": "CON01"
+    },
+    {
+      "arquivo": "PosTextual/apendices.tex",
+      "id": "TST05"
+    },
+    {
+      "arquivo": "PosTextual/eletrica_detalhada.tex",
+      "id": "BOM01"
+    },
+    {
+      "arquivo": "PosTextual/desenhos_v75.tex",
+      "id": "AP-V75"
+    }
+  ],
   "limitacoes": [
     "A checagem não executa pdfLaTeX/BibTeX.",
     "A existência de rótulos e chaves não substitui a compilação e suas passagens auxiliares.",
@@ -20,7 +148,10 @@
     "FEI-pre-textual.tex",
     "pendencias_dosecerta.tex",
     "dosecerta_estrutura_capitulos.tex",
+    "PreTextual/folhadeaprovacao.tex",
     "PreTextual/dedicatoria.tex",
+    "PreTextual/agradecimentos.tex",
+    "PreTextual/epigrafe.tex",
     "PreTextual/resumo.tex",
     "PreTextual/abstract.tex",
     "PreTextual/abreviaturas_siglas.tex",

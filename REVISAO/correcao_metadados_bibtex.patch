@@ -1,0 +1,1197 @@
+--- antes/referencias.bib
++++ depois/referencias.bib
+@@ -1,569 +1,638 @@
++% Bibliografia autor-data do modelo FEI (abnTeX2).
++% Campos ausentes não foram substituídos por dados inventados.
++% [s. d.] identifica data de publicação não identificada; não confundir com acesso.
++
+ @article{MASNOON2017,
+-author = {Masnoon, Nashwa and Shakib, Sepehr and Kalisch-Ellett, Lisa and Caughey, Gillian E.},
+-title = {What is polypharmacy?
++  author={Masnoon, Nashwa and Shakib, Sepehr and Kalisch-Ellett, Lisa and Caughey, Gillian E.},
++  title={What is polypharmacy?
+ A systematic review of definitions},
+-journal = {BMC Geriatrics},
+-volume = {17},
+-pages = {230},
+-year = {2017},
+-doi = {10.1186/s12877-017-0621-2},
+-url = {https://link.springer.com/article/10.1186/s12877-017-0621-2},
+-urlaccessdate = {29 nov. 2026}
+-}
++  journal={BMC Geriatrics},
++  volume={17},
++  pages={230},
++  year={2017},
++  doi={10.1186/s12877-017-0621-2},
++  url={https://link.springer.com/article/10.1186/s12877-017-0621-2},
++  urlaccessdate={29 nov. 2026}
++}
++
+ @article{SALMENSUU2025,
+-author = {Salmensuu, Olli and Hyttinen-Huotari, Virva and Isotalo, Jenni and Rijken, Mieke and Linnosmaa, Ismo and Kaarakainen, Minna},
+-title = {Systematic Review of Effects of Medication Dispenser Use by Home-Dwelling Older Adults},
+-journal = {Nursing Research},
+-volume = {74},
+-number = {4},
+-pages = {305--312},
+-year = {2025},
+-doi = {10.1097/NNR.0000000000000824},
+-url = {https://pubmed.ncbi.nlm.nih.gov/40203839/},
+-urlaccessdate = {29 nov. 2026}
+-}
++  author={Salmensuu, Olli and Hyttinen-Huotari, Virva and Isotalo, Jenni and Rijken, Mieke and Linnosmaa, Ismo and Kaarakainen, Minna},
++  title={Systematic Review of Effects of Medication Dispenser Use by Home-Dwelling Older Adults},
++  journal={Nursing Research},
++  volume={74},
++  number={4},
++  pages={305--312},
++  year={2025},
++  doi={10.1097/NNR.0000000000000824},
++  url={https://pubmed.ncbi.nlm.nih.gov/40203839/},
++  urlaccessdate={29 nov. 2026}
++}
++
+ @manual{WCAG22,
+-organization = {World Wide Web Consortium},
+-title = {Web Content Accessibility Guidelines ({WCAG}) 2.2},
+-year = {2024},
+-note = {W3C Recommendation, 12 December 2024.},
+-url = {https://www.w3.org/TR/WCAG22/},
+-urlaccessdate = {29 nov. 2026}
+-}
++  organization={World Wide Web Consortium},
++  org-short={World Wide Web Consortium},
++  title={Web Content Accessibility Guidelines ({WCAG}) 2.2},
++  year={2024},
++  url={https://www.w3.org/TR/WCAG22/},
++  urlaccessdate={29 nov. 2026},
++  note={W3C Recommendation, 12 December 2024.}
++}
++
+ @manual{NXP_I2C,
+-organization = {{NXP Semiconductors}},
+-title = {I2C-bus specification and user manual: UM10204},
+-year = {2021},
+-note = {Rev.
+-7.0, 1 October 2021.},
+-url = {https://www.nxp.com/docs/en/user-guide/UM10204.pdf},
+-urlaccessdate = {29 nov. 2026}
+-}
++  organization={{NXP Semiconductors}},
++  title={I2C-bus specification and user manual},
++  subtitle={UM10204},
++  year={2021},
++  url={https://www.nxp.com/docs/en/user-guide/UM10204.pdf},
++  urlaccessdate={29 nov. 2026},
++  note={Rev.
++7.0, 1 October 2021.}
++}
++
+ @manual{VISHAY_TCRT,
+-organization = {{Vishay Semiconductors}},
+-title = {TCRT5000, TCRT5000L: reflective optical sensor with transistor output},
+-year = {2009},
+-note = {Document 83760, rev.
+-1.7, 17 August 2009.},
+-url = {https://www.vishay.com/docs/83760/tcrt5000.pdf},
+-urlaccessdate = {29 nov. 2026}
+-}
++  organization={{Vishay Semiconductors}},
++  title={TCRT5000, TCRT5000L},
++  subtitle={reflective optical sensor with transistor output},
++  year={2009},
++  url={https://www.vishay.com/docs/83760/tcrt5000.pdf},
++  urlaccessdate={29 nov. 2026},
++  note={Document 83760, rev.
++1.7, 17 August 2009.}
++}
++
+ @manual{ADI_DS3231M,
+-organization = {Analog Devices},
+-title = {DS3231M: I2C real-time clock},
+-year = {[s.d.]},
+-note = {Folha de dados do fabricante.},
+-url = {https://www.analog.com/media/en/technical-documentation/data-sheets/ds3231m.pdf},
+-urlaccessdate = {29 nov. 2026}
+-}
++  organization={Analog Devices},
++  title={DS3231M},
++  subtitle={I2C real-time clock},
++  year={[s.d.]},
++  url={https://www.analog.com/media/en/technical-documentation/data-sheets/ds3231m.pdf},
++  urlaccessdate={29 nov. 2026},
++  note={Folha de dados do fabricante.}
++}
++
+ @manual{MEDIAPIPE_FACE,
+-organization = {Google},
+-title = {Face landmark detection guide for Python},
+-year = {[s.d.]},
+-url = {https://ai.google.dev/edge/mediapipe/solutions/vision/face_landmarker/python},
+-urlaccessdate = {29 nov. 2026}
+-}
++  organization={Google},
++  org-short={Google},
++  title={Face landmark detection guide for Python},
++  year={[s.d.]},
++  url={https://ai.google.dev/edge/mediapipe/solutions/vision/face_landmarker/python},
++  urlaccessdate={29 nov. 2026}
++}
++
+ @manual{MEDIAPIPE_HAND,
+-organization = {Google},
+-title = {Hand landmarks detection guide for Python},
+-year = {[s.d.]},
+-url = {https://ai.google.dev/edge/mediapipe/solutions/vision/hand_landmarker/python},
+-urlaccessdate = {29 nov. 2026}
+-}
++  organization={Google},
++  org-short={Google},
++  title={Hand landmarks detection guide for Python},
++  year={[s.d.]},
++  url={https://ai.google.dev/edge/mediapipe/solutions/vision/hand_landmarker/python},
++  urlaccessdate={29 nov. 2026}
++}
++
+ @manual{SQLITE_PRAGMA,
+-organization = {SQLite},
+-title = {PRAGMA statements: synchronous},
+-year = {[s.d.]},
+-url = {https://www.sqlite.org/pragma.html},
+-urlaccessdate = {29 nov. 2026}
+-}
++  organization={SQLite},
++  title={PRAGMA statements},
++  subtitle={synchronous},
++  year={[s.d.]},
++  url={https://www.sqlite.org/pragma.html},
++  urlaccessdate={29 nov. 2026}
++}
++
+ @manual{TI_ULN2003,
+-organization = {{Texas Instruments}},
+-title = {ULN200x, ULQ200x High-Voltage, High-Current Darlington Transistor Arrays},
+-year = {2025},
+-url = {https://www.ti.com/lit/gpn/ULN2003A},
+-urlaccessdate = {29 nov. 2026}
+-}
++  organization={{Texas Instruments}},
++  title={ULN200x, ULQ200x High-Voltage, High-Current Darlington Transistor Arrays},
++  year={2025},
++  url={https://www.ti.com/lit/gpn/ULN2003A},
++  urlaccessdate={29 nov. 2026}
++}
++
+ @manual{MCP_SPEC,
+-organization = {Model Context Protocol},
+-title = {Tools: server features},
+-year = {2025},
+-url = {https://modelcontextprotocol.io/specification/2025-06-18/server/tools},
+-urlaccessdate = {29 nov. 2026}
+-}
++  organization={Model Context Protocol},
++  title={Tools},
++  subtitle={server features},
++  year={2025},
++  url={https://modelcontextprotocol.io/specification/2025-06-18/server/tools},
++  urlaccessdate={29 nov. 2026}
++}
++
+ @article{LARANJO2018,
+-author = {Laranjo, Liliana and Dunn, Adam G.
++  author={Laranjo, Liliana and Dunn, Adam G.
+ and Tong, Huong Ly and Kocaballi, Ahmet Baki and Chen, Jessica and Bashir, Rabia and Surian, Didi and Gallego, Blanca and Magrabi, Farah and Lau, Annie Y.
+ S.
+ and Coiera, Enrico},
+-title = {Conversational agents in healthcare: a systematic review},
+-journal = {Journal of the American Medical Informatics Association},
+-volume = {25}, number = {9}, pages = {1248--1258}, year = {2018},
+-doi = {10.1093/jamia/ocy072},
+-url = {https://pmc.ncbi.nlm.nih.gov/articles/PMC6118869/},
+-urlaccessdate = {29 nov. 2026}
+-}
++  title={Conversational agents in healthcare},
++  subtitle={a systematic review},
++  journal={Journal of the American Medical Informatics Association},
++  volume={25},
++  number={9},
++  pages={1248--1258},
++  year={2018},
++  doi={10.1093/jamia/ocy072},
++  url={https://pmc.ncbi.nlm.nih.gov/articles/PMC6118869/},
++  urlaccessdate={29 nov. 2026}
++}
++
+ @manual{NIST_SHA,
+-organization = {National Institute of Standards and Technology},
+-title = {Secure Hash Standard ({SHS}): {FIPS PUB} 180-4},
+-year = {2015},
+-url = {https://nvlpubs.nist.gov/nistpubs/fips/nist.fips.180-4.pdf},
+-urlaccessdate = {29 nov. 2026}
+-}
++  organization={National Institute of Standards and Technology},
++  org-short={National Institute of Standards and Technology},
++  title={Secure Hash Standard ({SHS})},
++  subtitle={{FIPS PUB} 180-4},
++  year={2015},
++  url={https://nvlpubs.nist.gov/nistpubs/fips/nist.fips.180-4.pdf},
++  urlaccessdate={29 nov. 2026}
++}
++
+ @article{WILSON1927,
+-author = {Wilson, Edwin B.},
+-title = {Probable Inference, the Law of Succession, and Statistical Inference},
+-journal = {Journal of the American Statistical Association},
+-volume = {22}, number = {158}, pages = {209--212}, year = {1927},
+-doi = {10.1080/01621459.1927.10502953},
+-url = {https://www.tandfonline.com/doi/abs/10.1080/01621459.1927.10502953},
+-urlaccessdate = {29 nov. 2026}
+-}
++  author={Wilson, Edwin B.},
++  title={Probable Inference, the Law of Succession, and Statistical Inference},
++  journal={Journal of the American Statistical Association},
++  volume={22},
++  number={158},
++  pages={209--212},
++  year={1927},
++  doi={10.1080/01621459.1927.10502953},
++  url={https://www.tandfonline.com/doi/abs/10.1080/01621459.1927.10502953},
++  urlaccessdate={29 nov. 2026}
++}
++
+ @manual{LGPD,
+-organization = {Brasil},
+-title = {Lei n.
+-13.709, de 14 de agosto de 2018: Lei Geral de Proteção de Dados Pessoais ({LGPD})},
+-year = {2018},
+-url = {https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm},
+-urlaccessdate = {29 nov. 2026}
++  organization={Brasil},
++  org-short={Brasil},
++  title={Lei n.º 13.709, de 14 de agosto de 2018},
++  subtitle={Lei Geral de Proteção de Dados Pessoais (LGPD)},
++  address={Brasília, DF},
++  year={2018},
++  url={https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm},
++  urlaccessdate={29 nov. 2026}
+ }
+ 
+ @manual{IBGE2023,
+-  organization = {{Instituto Brasileiro de Geografia e Estatística}},
+-  title = {Censo Demográfico 2022: população por idade e sexo: pessoas de 60 anos ou mais de idade: resultados do universo},
+-  address = {Rio de Janeiro},
+-  year = {2023},
+-  url = {https://biblioteca.ibge.gov.br/visualizacao/livros/liv102038.pdf},
+-  urlaccessdate = {29 nov. 2026}
++  organization={{Instituto Brasileiro de Geografia e Estatística}},
++  org-short={IBGE},
++  title={Censo Demográfico 2022},
++  subtitle={população por idade e sexo: pessoas de 60 anos ou mais de idade: resultados do universo: Brasil, Grandes Regiões e Unidades da Federação},
++  pages={9},
++  address={Rio de Janeiro},
++  year={2023},
++  url={https://biblioteca.ibge.gov.br/visualizacao/livros/liv102038.pdf},
++  urlaccessdate={29 nov. 2026}
+ }
+ 
+ @article{RAMOS2016,
+-  author = {Ramos, L. R. and others},
+-  title = {Polifarmácia e polimorbidade em idosos no Brasil: um desafio em saúde pública},
+-  journal = {Revista de Saúde Pública},
+-  volume = {50},
+-  number = {supl. 2},
+-  pages = {9s},
+-  year = {2016},
+-  doi = {10.1590/S1518-8787.2016050006145},
+-  url = {https://www.scielosp.org/article/rsp/2016.v50suppl2/9s/pt/},
+-  urlaccessdate = {29 nov. 2026}
++  author={Ramos, Luiz Roberto and Tavares, Noemia Urruth Leão and Bertoldi, Andréa Dâmaso and Farias, Mareni Rocha and Oliveira, Maria Auxiliadora and Luiza, Vera Lucia and Pizzol, Tatiane da Silva Dal and Arrais, Paulo Sérgio Dourado and Mengue, Sotero Serrate},
++  title={Polifarmácia e polimorbidade em idosos no Brasil},
++  subtitle={um desafio em saúde pública},
++  journal={Revista de Saúde Pública},
++  volume={50},
++  number={supl. 2},
++  pages={9s},
++  year={2016},
++  doi={10.1590/S1518-8787.2016050006145},
++  url={https://www.scielosp.org/article/rsp/2016.v50suppl2/9s/pt/},
++  urlaccessdate={29 nov. 2026}
+ }
+ 
+ @book{WHO2003,
+-  organization = {{World Health Organization}},
+-  title = {Adherence to long-term therapies: evidence for action},
+-  editor = {Sabaté, Eduardo},
+-  publisher = {World Health Organization},
+-  address = {Geneva},
+-  year = {2003},
+-  url = {https://www.who.int/publications/i/item/9241545992},
+-  urlaccessdate = {29 nov. 2026}
++  organization={World Health Organization},
++  org-short={World Health Organization},
++  title={Adherence to long-term therapies},
++  subtitle={evidence for action},
++  furtherresp={Editado por Eduardo Sabaté},
++  address={Geneva},
++  publisher={World Health Organization},
++  year={2003},
++  url={https://www.who.int/publications/i/item/9241545992},
++  urlaccessdate={29 nov. 2026}
+ }
+ 
+ @manual{WHO2019POLY,
+-  organization = {{World Health Organization}},
+-  title = {Medication safety in polypharmacy: technical report},
+-  year = {2019},
+-  address = {Geneva},
+-  url = {https://www.who.int/publications/i/item/WHO-UHC-SDS-2019.11},
+-  urlaccessdate = {29 nov. 2026}
++  organization={{World Health Organization}},
++  org-short={World Health Organization},
++  title={Medication safety in polypharmacy},
++  subtitle={technical report},
++  address={Geneva},
++  year={2019},
++  url={https://www.who.int/publications/i/item/WHO-UHC-SDS-2019.11},
++  urlaccessdate={29 nov. 2026}
+ }
+ 
+ @article{PEREIRA2017,
+-  author = {Pereira, Karine Gonçalves and Peres, Marco Aurélio and Iop, Débora and Boing, Alexandra Crispim and Boing, Antonio Fernando and Aziz, Marina and d'Orsi, Eleonora},
+-  title = {Polifarmácia em idosos: um estudo de base populacional},
+-  journal = {Revista Brasileira de Epidemiologia},
+-  volume = {20},
+-  number = {2},
+-  pages = {335--344},
+-  year = {2017},
+-  doi = {10.1590/1980-5497201700020013},
+-  url = {https://www.scielosp.org/article/rbepid/2017.v20n2/335-344/pt/},
+-  urlaccessdate = {29 nov. 2026}
++  author={Pereira, Karine Gonçalves and Peres, Marco Aurélio and Iop, Débora and Boing, Alexandra Crispim and Boing, Antonio Fernando and Aziz, Marina and d'Orsi, Eleonora},
++  title={Polifarmácia em idosos},
++  subtitle={um estudo de base populacional},
++  journal={Revista Brasileira de Epidemiologia},
++  volume={20},
++  number={2},
++  pages={335--344},
++  year={2017},
++  doi={10.1590/1980-5497201700020013},
++  url={https://www.scielosp.org/article/rbepid/2017.v20n2/335-344/pt/},
++  urlaccessdate={29 nov. 2026}
+ }
+ 
+ @article{TAVARES2013,
+-  author = {Tavares, Noemia Urruth Leão and Bertoldi, Andréa Dâmaso and Thumé, Elaine and Facchini, Luiz Augusto and França, Giovanny Vinícius Araújo de and Mengue, Sotero Serrate},
+-  title = {Fatores associados à baixa adesão ao tratamento medicamentoso em idosos},
+-  journal = {Revista de Saúde Pública},
+-  volume = {47},
+-  number = {6},
+-  pages = {1092--1101},
+-  year = {2013},
+-  doi = {10.1590/S0034-8910.2013047004834},
+-  url = {https://rsp.fsp.usp.br/pt-br/article/fatores-associados-a-baixa-adesao-ao-tratamento-medicamentoso-em-idosos/},
+-  urlaccessdate = {29 nov. 2026}
++  author={Tavares, Noemia Urruth Leão and Bertoldi, Andréa Dâmaso and Thumé, Elaine and Facchini, Luiz Augusto and França, Giovanny Vinícius Araújo de and Mengue, Sotero Serrate},
++  title={Fatores associados à baixa adesão ao tratamento medicamentoso em idosos},
++  journal={Revista de Saúde Pública},
++  volume={47},
++  number={6},
++  pages={1092--1101},
++  year={2013},
++  doi={10.1590/S0034-8910.2013047004834},
++  url={https://rsp.fsp.usp.br/pt-br/article/fatores-associados-a-baixa-adesao-ao-tratamento-medicamentoso-em-idosos/},
++  urlaccessdate={29 nov. 2026}
+ }
+ 
+ @article{MIRA2015,
+-  author = {Mira, José Joaquín and Lorenzo, Susana and Guilabert, Mercedes and Navarro, Isabel and Pérez-Jover, Virtudes},
+-  title = {A systematic review of patient medication error on self-administering medication at home},
+-  journal = {Expert Opinion on Drug Safety},
+-  volume = {14},
+-  number = {6},
+-  pages = {815--838},
+-  year = {2015},
+-  doi = {10.1517/14740338.2015.1026326},
+-  url = {https://pubmed.ncbi.nlm.nih.gov/25774444/},
+-  urlaccessdate = {29 nov. 2026}
++  author={Mira, José Joaquín and Lorenzo, Susana and Guilabert, Mercedes and Navarro, Isabel and Pérez-Jover, Virtudes},
++  title={A systematic review of patient medication error on self-administering medication at home},
++  journal={Expert Opinion on Drug Safety},
++  volume={14},
++  number={6},
++  pages={815--838},
++  year={2015},
++  doi={10.1517/14740338.2015.1026326},
++  url={https://pubmed.ncbi.nlm.nih.gov/25774444/},
++  urlaccessdate={29 nov. 2026}
+ }
+ 
+ @article{MAREK2013,
+-  author = {Marek, Karen Dorman and Stetzer, Frank and Ryan, Polly A. and others},
+-  title = {Nurse care coordination and technology effects on health status of frail older adults via enhanced self-management of medication: randomized clinical trial to test efficacy},
+-  journal = {Nursing Research},
+-  volume = {62},
+-  number = {4},
+-  pages = {269--278},
+-  year = {2013},
+-  doi = {10.1097/NNR.0b013e318298aa55},
+-  url = {https://pubmed.ncbi.nlm.nih.gov/23817284/},
+-  urlaccessdate = {29 nov. 2026}
++  author={Marek, Karen Dorman and Stetzer, Frank and Ryan, Polly A. and others},
++  title={Nurse care coordination and technology effects on health status of frail older adults via enhanced self-management of medication},
++  subtitle={randomized clinical trial to test efficacy},
++  journal={Nursing Research},
++  volume={62},
++  number={4},
++  pages={269--278},
++  year={2013},
++  doi={10.1097/NNR.0b013e318298aa55},
++  url={https://pubmed.ncbi.nlm.nih.gov/23817284/},
++  urlaccessdate={29 nov. 2026}
+ }
+ 
+ @article{HOFFMANN2018,
+-  author = {Hoffmann, Charles and Schweighardt, Anne and Conn, Kelly M. and Nelson, Dallas and Barbano, Richard and Marshall, Frederick and Brown, Jack},
+-  title = {Enhanced adherence in patients using an automated home medication dispenser},
+-  journal = {Journal for Healthcare Quality},
+-  volume = {40},
+-  number = {4},
+-  pages = {194--200},
+-  year = {2018},
+-  doi = {10.1097/JHQ.0000000000000097},
+-  url = {https://pubmed.ncbi.nlm.nih.gov/28749791/},
+-  urlaccessdate = {29 nov. 2026}
++  author={Hoffmann, Charles and Schweighardt, Anne and Conn, Kelly M. and Nelson, Dallas and Barbano, Richard and Marshall, Frederick and Brown, Jack},
++  title={Enhanced adherence in patients using an automated home medication dispenser},
++  journal={Journal for Healthcare Quality},
++  volume={40},
++  number={4},
++  pages={194--200},
++  year={2018},
++  doi={10.1097/JHQ.0000000000000097},
++  url={https://pubmed.ncbi.nlm.nih.gov/28749791/},
++  urlaccessdate={29 nov. 2026}
+ }
+ 
+ @article{PATEL2020,
+-  author = {Patel, Tejal and Ivo, J. and Faisal, S. and McDougall, A. and Carducci, J. and Pritchard, S. and Chang, F.},
+-  title = {A prospective study of usability and workload of electronic medication adherence products by older adults, caregivers, and health care providers},
+-  journal = {Journal of Medical Internet Research},
+-  volume = {22},
+-  number = {6},
+-  pages = {e18073},
+-  year = {2020},
+-  doi = {10.2196/18073},
+-  url = {https://www.jmir.org/2020/6/e18073/},
+-  urlaccessdate = {29 nov. 2026}
++  author={Patel, Tejal and Ivo, J. and Faisal, S. and McDougall, A. and Carducci, J. and Pritchard, S. and Chang, F.},
++  title={A prospective study of usability and workload of electronic medication adherence products by older adults, caregivers, and health care providers},
++  journal={Journal of Medical Internet Research},
++  volume={22},
++  number={6},
++  pages={e18073},
++  year={2020},
++  doi={10.2196/18073},
++  url={https://www.jmir.org/2020/6/e18073/},
++  urlaccessdate={29 nov. 2026}
+ }
+ 
+ @book{CZAJA2019,
+-  author = {Czaja, Sara J. and Boot, Walter R. and Charness, Neil and Rogers, Wendy A.},
+-  title = {Designing for older adults: principles and creative human factors approaches},
+-  edition = {3},
+-  publisher = {CRC Press},
+-  year = {2019}
++  author={Czaja, Sara J. and Boot, Walter R. and Charness, Neil and Rogers, Wendy A.},
++  title={Designing for older adults},
++  subtitle={principles and creative human factors approaches},
++  edition={3},
++  publisher={CRC Press},
++  year={2019}
+ }
+ 
+ @misc{INFANT2017,
+-  author = {{Infant Robot}},
+-  title = {Automated Pill Dispenser},
+-  year = {2017},
+-  note = {Relato técnico de projeto, publicado em 8 set. 2017.},
+-  url = {https://infantrobot.com/2017/09/08/automated-pill-dispenser/},
+-  urlaccessdate = {29 nov. 2026}
+-}
+-
+-@misc{VIDEO_DISP,
+-  title = {Pill Dispenser Demonstration},
+-  year = {[s.d.]},
+-  note = {Vídeo indicado pela equipe; vinculado ao relato técnico de Infant Robot (2017). Metadados de autoria e data do vídeo não confirmados independentemente.},
+-  url = {https://youtu.be/9C1krDt9QQU?si=pdaC7tpCHOwe7k7I},
+-  urlaccessdate = {29 nov. 2026}
++  organization={Infant Robot},
++  title={Automated Pill Dispenser},
++  year={2017},
++  url={https://infantrobot.com/2017/09/08/automated-pill-dispenser/},
++  urlaccessdate={29 nov. 2026},
++  note={Relato técnico de projeto, publicado em 8 set. 2017.}
+ }
+ 
+ @misc{SMIT2005,
+-  author = {Smit, Gerard},
+-  title = {Coffee dosing apparatus},
+-  year = {2005},
+-  note = {Pedido de patente US20050028677A1, publicado em 10 fev. 2005.},
+-  url = {https://patents.google.com/patent/US20050028677A1/en},
+-  urlaccessdate = {29 nov. 2026}
++  author={Smit, Gerard},
++  title={Coffee dosing apparatus},
++  year={2005},
++  url={https://patents.google.com/patent/US20050028677A1/en},
++  urlaccessdate={29 nov. 2026},
++  note={Pedido de patente US20050028677A1, publicado em 10 fev. 2005.}
+ }
+ 
+ @book{SHIGLEY2020,
+-  author = {Budynas, Richard G. and Nisbett, J. Keith},
+-  title = {Shigley's mechanical engineering design},
+-  edition = {11},
+-  address = {New York},
+-  publisher = {McGraw-Hill Education},
+-  year = {2020}
++  author={Budynas, Richard G. and Nisbett, J. Keith},
++  title={Shigley's mechanical engineering design},
++  edition={11},
++  address={New York},
++  publisher={McGraw-Hill Education},
++  year={2020}
+ }
+ 
+ @manual{ESPRESSIF_ESP32,
+-  organization = {{Espressif Systems}},
+-  title = {ESP32 Series Datasheet},
+-  year = {[s.d.]},
+-  note = {Versão 5.3; distinguir circuito integrado, módulo e placa.},
+-  url = {https://www.espressif.com/sites/default/files/documentation/esp32_datasheet_en.pdf},
+-  urlaccessdate = {29 nov. 2026}
++  organization={{Espressif Systems}},
++  title={ESP32 Series Datasheet},
++  year={[s.d.]},
++  url={https://www.espressif.com/sites/default/files/documentation/esp32_datasheet_en.pdf},
++  urlaccessdate={29 nov. 2026},
++  note={Versão 5.3; distinguir circuito integrado, módulo e placa.}
+ }
+ 
+ @manual{RPI_ZERO2,
+-  organization = {{Raspberry Pi}},
+-  title = {Raspberry Pi Zero 2 W},
+-  year = {[s.d.]},
+-  url = {https://www.raspberrypi.com/products/raspberry-pi-zero-2-w/},
+-  urlaccessdate = {29 nov. 2026}
++  organization={{Raspberry Pi}},
++  title={Raspberry Pi Zero 2 W},
++  year={[s.d.]},
++  url={https://www.raspberrypi.com/products/raspberry-pi-zero-2-w/},
++  urlaccessdate={29 nov. 2026}
+ }
+ 
+ @manual{FASTAPI_DOC,
+-  author = {Ramírez, Sebastián},
+-  title = {FastAPI: documentação oficial},
+-  year = {[s.d.]},
+-  url = {https://fastapi.tiangolo.com/},
+-  urlaccessdate = {29 nov. 2026}
++  author={Ramírez, Sebastián},
++  title={FastAPI},
++  subtitle={documentação oficial},
++  year={[s.d.]},
++  url={https://fastapi.tiangolo.com/},
++  urlaccessdate={29 nov. 2026}
+ }
+ 
+ @manual{REACT_DOC,
+-  organization = {{React}},
+-  title = {Quick Start},
+-  year = {[s.d.]},
+-  url = {https://react.dev/learn},
+-  urlaccessdate = {29 nov. 2026}
++  organization={{React}},
++  title={Quick Start},
++  year={[s.d.]},
++  url={https://react.dev/learn},
++  urlaccessdate={29 nov. 2026}
+ }
+ 
+ @manual{OPENCV_THRESHOLD,
+-  organization = {{OpenCV}},
+-  title = {Image Thresholding},
+-  year = {[s.d.]},
+-  url = {https://docs.opencv.org/4.x/d7/d4d/tutorial_py_thresholding.html},
+-  urlaccessdate = {29 nov. 2026}
++  organization={{OpenCV}},
++  title={Image Thresholding},
++  year={[s.d.]},
++  url={https://docs.opencv.org/4.x/d7/d4d/tutorial_py_thresholding.html},
++  urlaccessdate={29 nov. 2026}
+ }
+ 
+ @manual{OPENCV_MORPH,
+-  organization = {{OpenCV}},
+-  title = {Morphological Transformations},
+-  year = {[s.d.]},
+-  url = {https://docs.opencv.org/4.x/d9/d61/tutorial_py_morphological_ops.html},
+-  urlaccessdate = {29 nov. 2026}
++  organization={{OpenCV}},
++  title={Morphological Transformations},
++  year={[s.d.]},
++  url={https://docs.opencv.org/4.x/d9/d61/tutorial_py_morphological_ops.html},
++  urlaccessdate={29 nov. 2026}
+ }
+ 
+ @article{MEDIAPIPE2020,
+-  author = {Zhang, Fan and Bazarevsky, Valentin and Vakunov, Andrey and Tkachenka, Andrei and Sung, George and Chang, Chuo-Ling and Grundmann, Matthias},
+-  title = {MediaPipe Hands: On-device Real-time Hand Tracking},
+-  journal = {arXiv},
+-  year = {2020},
+-  note = {arXiv:2006.10214},
+-  url = {https://arxiv.org/abs/2006.10214},
+-  urlaccessdate = {29 nov. 2026}
++  author={Zhang, Fan and Bazarevsky, Valentin and Vakunov, Andrey and Tkachenka, Andrei and Sung, George and Chang, Chuo-Ling and Grundmann, Matthias},
++  title={MediaPipe Hands},
++  subtitle={On-device Real-time Hand Tracking},
++  journal={arXiv},
++  year={2020},
++  url={https://arxiv.org/abs/2006.10214},
++  urlaccessdate={29 nov. 2026},
++  note={arXiv:2006.10214}
+ }
+ 
+ @inproceedings{YOLO2016,
+-  author = {Redmon, Joseph and Divvala, Santosh and Girshick, Ross and Farhadi, Ali},
+-  title = {You Only Look Once: Unified, Real-Time Object Detection},
+-  booktitle = {Proceedings of the IEEE Conference on Computer Vision and Pattern Recognition},
+-  pages = {779--788},
+-  year = {2016},
+-  url = {https://arxiv.org/abs/1506.02640},
+-  urlaccessdate = {29 nov. 2026}
++  author={Redmon, Joseph and Divvala, Santosh and Girshick, Ross and Farhadi, Ali},
++  title={You Only Look Once},
++  subtitle={Unified, Real-Time Object Detection},
++  booktitle={Proceedings of the IEEE Conference on Computer Vision and Pattern Recognition},
++  pages={779--788},
++  year={2016},
++  url={https://arxiv.org/abs/1506.02640},
++  urlaccessdate={29 nov. 2026}
+ }
+ 
+ @article{CODD1970,
+-  author = {Codd, E. F.},
+-  title = {A relational model of data for large shared data banks},
+-  journal = {Communications of the ACM},
+-  volume = {13},
+-  number = {6},
+-  pages = {377--387},
+-  year = {1970},
+-  doi = {10.1145/362384.362685}
++  author={Codd, E. F.},
++  title={A relational model of data for large shared data banks},
++  journal={Communications of the ACM},
++  volume={13},
++  number={6},
++  pages={377--387},
++  year={1970},
++  doi={10.1145/362384.362685}
+ }
+ 
+ @manual{SQLITE,
+-  organization = {{SQLite}},
+-  title = {SQLite documentation},
+-  year = {[s.d.]},
+-  url = {https://www.sqlite.org/docs.html},
+-  urlaccessdate = {29 nov. 2026}
++  organization={{SQLite}},
++  title={SQLite documentation},
++  year={[s.d.]},
++  url={https://www.sqlite.org/docs.html},
++  urlaccessdate={29 nov. 2026}
+ }
+ 
+ @manual{POSTGRES_TX,
+-  organization = {{PostgreSQL Global Development Group}},
+-  title = {Transaction Isolation},
+-  year = {[s.d.]},
+-  note = {PostgreSQL documentation, seção 13.2.},
+-  url = {https://www.postgresql.org/docs/current/transaction-iso.html},
+-  urlaccessdate = {29 nov. 2026}
++  organization={{PostgreSQL Global Development Group}},
++  title={Transaction Isolation},
++  year={[s.d.]},
++  url={https://www.postgresql.org/docs/current/transaction-iso.html},
++  urlaccessdate={29 nov. 2026},
++  note={PostgreSQL documentation, seção 13.2.}
+ }
+ 
+ @manual{RFC9110,
+-  author = {Fielding, Roy T. and Nottingham, Mark and Reschke, Julian},
+-  title = {HTTP Semantics},
+-  year = {2022},
+-  note = {RFC 9110},
+-  url = {https://www.rfc-editor.org/rfc/rfc9110},
+-  urlaccessdate = {29 nov. 2026}
++  author={Fielding, Roy T. and Nottingham, Mark and Reschke, Julian},
++  title={HTTP Semantics},
++  year={2022},
++  url={https://www.rfc-editor.org/rfc/rfc9110},
++  urlaccessdate={29 nov. 2026},
++  note={RFC 9110}
+ }
+ 
+ @manual{NIST_GENAI,
+-  organization = {{National Institute of Standards and Technology}},
+-  title = {Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile},
+-  year = {2024},
+-  note = {NIST AI 600-1},
+-  url = {https://doi.org/10.6028/NIST.AI.600-1},
+-  urlaccessdate = {29 nov. 2026}
++  organization={{National Institute of Standards and Technology}},
++  org-short={National Institute of Standards and Technology},
++  title={Artificial Intelligence Risk Management Framework},
++  subtitle={Generative Artificial Intelligence Profile},
++  year={2024},
++  url={https://doi.org/10.6028/NIST.AI.600-1},
++  urlaccessdate={29 nov. 2026},
++  note={NIST AI 600-1}
+ }
+ 
+ @manual{DOSECERTA_ATUALIZACAO_20261128,
+-  organization = {Projeto DoseCerta},
+-  key = {DoseCerta},
+-  title = {Mudanças da demonstração e do MCP (28/11/2026)},
+-  year = {2026},
+-  month = {nov},
+-  note = {Documentação técnica interna fornecida pela equipe. Arquivo 18-mudancas-da-demo-2026-11-28.md, no pacote documentação.zip; versão cumulativa com atualização das 19h17. Resultados relatados pelo responsável, não reexecutados na revisão da monografia.}
+-}
++  organization={Projeto DoseCerta},
++  title={Mudanças da demonstração e do MCP (28/11/2026)},
++  year={2026},
++  note={Documentação técnica interna fornecida pela equipe. Arquivo 18-mudancas-da-demo-2026-11-28.md, no pacote documentação.zip; versão cumulativa com atualização das 19h17. Resultados relatados pelo responsável, não reexecutados na revisão da monografia.},
++  key={DoseCerta},
++  month={nov}
++}
++
+ @manual{DOSECERTA_RELAY_20261128,
+-  organization = {Projeto DoseCerta},
+-  key = {DoseCerta},
+-  title = {Instruções para quem cuida do app e do relay de voz da demonstração},
+-  year = {2026},
+-  month = {nov},
+-  note = {Documento técnico interno fornecido pela equipe, arquivo INSTRUCOES\_RELAY\_DEMO.md. Configuração oficial conferida em 28/11/2026; descrição da demonstração baseada em artefatos anteriores, sem inspeção do contêiner publicado. Onde houver conflito sobre arquivamento e reset, prevalece a nota cumulativa de 28/11, atualizada às 19h17.}
+-}
++  organization={Projeto DoseCerta},
++  title={Instruções para quem cuida do app e do relay de voz da demonstração},
++  year={2026},
++  note={Documento técnico interno fornecido pela equipe, arquivo INSTRUCOES\_RELAY\_DEMO.md. Configuração oficial conferida em 28/11/2026; descrição da demonstração baseada em artefatos anteriores, sem inspeção do contêiner publicado. Onde houver conflito sobre arquivamento e reset, prevalece a nota cumulativa de 28/11, atualizada às 19h17.},
++  key={DoseCerta},
++  month={nov}
++}
++
+ @manual{DOSECERTA_TESTES_20261126,
+-  organization = {Projeto DoseCerta},
+-  key = {DoseCerta},
+-  title = {Testes e validação do agente e do MCP},
+-  year = {2026},
+-  month = {nov},
+-  note = {Documentação técnica interna fornecida pela equipe, arquivo 17-testes-e-validacao.md, verificação de 26/11/2026. Protocolo e resultados históricos da avaliação textual da v28; não representa a configuração de 28/11.}
++  organization={Projeto DoseCerta},
++  title={Testes e validação do agente e do MCP},
++  year={2026},
++  note={Documentação técnica interna fornecida pela equipe, arquivo 17-testes-e-validacao.md, verificação de 26/11/2026. Protocolo e resultados históricos da avaliação textual da v28; não representa a configuração de 28/11.},
++  key={DoseCerta},
++  month={nov}
+ }
+ 
+ @misc{PIVOTELL_ADVANCE,
+-  author={{Pivotell}},
++  organization={Pivotell},
+   title={Pivotell Advance Dispenser},
++  year={s.d.},
+   url={https://www.pivotell.co.uk/Pivotell+Advance+Dispenser/0_CAAA001/PRAA001.htm},
+-  urlaccessdate={29 nov. 2026},
+-  year={s.d.}
++  urlaccessdate={29 nov. 2026}
+ }
+ 
+ @misc{HERO_CAPACIDADE,
+-  author={{Hero Health}},
++  organization={Hero Health},
+   title={How many medications can Hero dispense?},
++  year={2025},
+   url={https://support.herohealth.com/en/articles/8020007-how-many-medications-can-hero-dispense},
+-  urlaccessdate={29 nov. 2026},
+-  year={2025}
++  urlaccessdate={29 nov. 2026}
+ }
+ 
+ @misc{HERO_MECANISMO,
+-  author={{Hero Health}},
++  organization={Hero Health},
+   title={How does the Hero dispense medications?},
++  year={2026},
+   url={https://support.herohealth.com/en/articles/8058271-how-does-the-hero-dispense-medications},
+-  urlaccessdate={29 nov. 2026},
+-  year={2026}
++  urlaccessdate={29 nov. 2026}
+ }
+ 
+ @misc{HERO_PRODUTO,
+-  author={{Hero Health}},
++  organization={Hero Health},
+   title={Smart Pill Dispenser and Medication Management Service},
++  year={2025},
+   url={https://herohealth.com/our-product/},
+-  urlaccessdate={29 nov. 2026},
+-  year={2025}
++  urlaccessdate={29 nov. 2026}
+ }
+ 
+ @misc{HERO_RESTRICOES,
+-  author={{Hero Health}},
+-  title={Hero: Smart Medication Dispenser with Reminders for Daily Care of Older Adults},
++  organization={Hero Health},
++  title={Hero},
++  subtitle={Smart Medication Dispenser with Reminders for Daily Care of Older Adults},
++  year={s.d.},
+   url={https://herohealth.com/manage-my-meds-3/},
+-  urlaccessdate={29 nov. 2026},
+-  year={s.d.}
++  urlaccessdate={29 nov. 2026}
+ }
+ 
+ @misc{MEDACUBE_FAQ,
+-  author={{PharmAdva}},
+-  title={MedaCube: FAQ},
++  organization={PharmAdva},
++  title={MedaCube},
++  subtitle={FAQ},
++  year={s.d.},
+   url={https://www.medacube.com/pages/faq},
+-  urlaccessdate={29 nov. 2026},
+-  year={s.d.}
++  urlaccessdate={29 nov. 2026}
+ }
+ 
+ @misc{MEDACUBE_USO,
+-  author={{PharmAdva}},
+-  title={MedaCube: Usage},
++  organization={PharmAdva},
++  title={MedaCube},
++  subtitle={Usage},
++  year={s.d.},
+   url={https://www.medacube.com/pages/usage},
+-  urlaccessdate={29 nov. 2026},
+-  year={s.d.}
++  urlaccessdate={29 nov. 2026}
+ }
+ 
+ @article{LITWIN2020,
+   author={Litwin, Alain H. and Shafner, Laura and Norton, Brianna and Akiyama, Matthew J. and Agyemang, Linda and Guzman, Mercedes and Vera, Tatiana and Heo, Moonseong},
+-  title={Artificial Intelligence Platform Demonstrates High Adherence in Patients Receiving Fixed-Dose Ledipasvir and Sofosbuvir: A Pilot Study},
++  title={Artificial Intelligence Platform Demonstrates High Adherence in Patients Receiving Fixed-Dose Ledipasvir and Sofosbuvir},
++  subtitle={A Pilot Study},
+   journal={Open Forum Infectious Diseases},
+-  year={2020},
+   volume={7},
+   number={8},
+   pages={ofaa290},
++  year={2020},
+   doi={10.1093/ofid/ofaa290},
+   url={https://pmc.ncbi.nlm.nih.gov/articles/PMC7423287/},
+   urlaccessdate={29 nov. 2026}
+ }
+ 
+ @misc{ANVISA_RDC80,
+-  author={{Brasil. Agência Nacional de Vigilância Sanitária}},
+-  title={Resolução RDC n. 80, de 11 de maio de 2006: fracionamento de medicamentos},
++  organization={Brasil. Agência Nacional de Vigilância Sanitária},
++  org-short={Brasil},
++  title={Resolução da Diretoria Colegiada -- RDC n.º 80, de 11 de maio de 2006},
++  subtitle={dispõe sobre o fracionamento de medicamentos em farmácias e drogarias},
++  address={Brasília, DF},
++  year={2006},
+   url={https://bvsms.saude.gov.br/bvs/saudelegis/anvisa/2006/rdc0080_11_05_2006.html},
+-  urlaccessdate={29 nov. 2026},
+-  year={2006}
++  urlaccessdate={29 nov. 2026}
+ }
+ 
+ @misc{ANVISA_RDC67,
+-  author={{Brasil. Agência Nacional de Vigilância Sanitária}},
+-  title={Resolução RDC n. 67, de 8 de outubro de 2007: Boas Práticas de Manipulação de Preparações Magistrais e Oficinais para Uso Humano em farmácias},
++  organization={Brasil. Agência Nacional de Vigilância Sanitária},
++  org-short={Brasil},
++  title={Resolução da Diretoria Colegiada -- RDC n.º 67, de 8 de outubro de 2007},
++  subtitle={dispõe sobre Boas Práticas de Manipulação de Preparações Magistrais e Oficinais para Uso Humano em farmácias},
++  address={Brasília, DF},
++  year={2007},
+   url={https://bvsms.saude.gov.br/bvs/saudelegis/anvisa/2007/rdc0067_08_10_2007.html},
+   urlaccessdate={29 nov. 2026},
+-  year={2007}
++  note={Anexo VI: Boas Práticas para Preparação de Dose Unitária e Unitarização de Doses de Medicamento em Serviços de Saúde}
+ }
+ 
+ @misc{ANVISA_RDC318,
+-  author={{Brasil. Agência Nacional de Vigilância Sanitária}},
+-  title={Resolução RDC n. 318, de 6 de novembro de 2019: critérios para a realização de estudos de estabilidade},
++  organization={Brasil. Agência Nacional de Vigilância Sanitária},
++  org-short={Brasil},
++  title={Resolução da Diretoria Colegiada -- RDC n.º 318, de 6 de novembro de 2019},
++  subtitle={estabelece os critérios para a realização de estudos de estabilidade de insumos farmacêuticos ativos e medicamentos, exceto biológicos, e dá outras providências},
++  address={Brasília, DF},
++  year={2019},
+   url={https://bvsms.saude.gov.br/bvs/saudelegis/anvisa/2019/rdc0318_06_11_2019.pdf},
+-  urlaccessdate={29 nov. 2026},
+-  year={2019}
++  urlaccessdate={29 nov. 2026}
+ }
+ 
+ @misc{ANVISA_RDC751,
+-  author={{Brasil. Agência Nacional de Vigilância Sanitária}},
+-  title={Resolução RDC n. 751, de 15 de setembro de 2022: classificação de risco e regimes de notificação e registro de dispositivos médicos},
++  organization={Brasil. Agência Nacional de Vigilância Sanitária},
++  org-short={Brasil},
++  title={Resolução da Diretoria Colegiada -- RDC n.º 751, de 15 de setembro de 2022},
++  subtitle={dispõe sobre a classificação de risco, os regimes de notificação e de registro e os requisitos de rotulagem e instruções de uso de dispositivos médicos},
++  address={Brasília, DF},
++  year={2022},
+   url={https://antigo.anvisa.gov.br/documents/10181/6632262/RDC_751_2022_.pdf/107bb9d2-811e-455e-b5f1-d3929c1e39e8},
+-  urlaccessdate={29 nov. 2026},
+-  year={2022}
++  urlaccessdate={29 nov. 2026}
+ }
+ 
+ @misc{SPS_MCA,
+-  author={{NHS. Specialist Pharmacy Service}},
++  organization={NHS. Specialist Pharmacy Service},
++  org-short={Specialist Pharmacy Service},
+   title={Using the Medicines Compliance Aid Stability Tool},
++  year={2026},
+   url={https://www.sps.nhs.uk/articles/using-the-medicines-compliance-aid-stability-tool/},
+-  urlaccessdate={29 nov. 2026},
+-  year={s.d.}
++  urlaccessdate={29 nov. 2026}
+ }
+ 
+ @misc{FDA2020,
+-  author={{United States. Food and Drug Administration}},
+-  title={Expiration Dating of Unit-Dose Repackaged Solid Oral Dosage Form Drug Products: Guidance for Industry},
++  organization={United States. Food and Drug Administration},
++  title={Expiration Dating of Unit-Dose Repackaged Solid Oral Dosage Form Drug Products},
++  subtitle={Guidance for Industry},
++  year={2020},
+   url={https://www.fda.gov/media/70985/download},
+-  urlaccessdate={29 nov. 2026},
+-  year={2020}
++  urlaccessdate={29 nov. 2026}
+ }
+ 
+ @misc{MEDSAFE2014,
+-  author={{New Zealand. Medicines and Medical Devices Safety Authority}},
+-  title={Medicine Storage: An Uncontained Issue?},
++  organization={New Zealand. Medicines and Medical Devices Safety Authority},
++  org-short={Medsafe},
++  title={Medicine Storage},
++  subtitle={An Uncontained Issue?},
++  year={2014},
+   url={https://www.medsafe.govt.nz/profs/PUArticles/September2014MedicineStorage.htm},
+-  urlaccessdate={29 nov. 2026},
+-  year={2014}
++  urlaccessdate={29 nov. 2026}
+ }
+ 
+ @article{TAN2016,
+   author={Tan, Joyce Zhen Yin and Kwan, Yu Heng},
+-  title={Stability of chronic medicines in dosage administration aids: How much have been done?},
++  title={Stability of chronic medicines in dosage administration aids},
++  subtitle={How much have been done?},
+   journal={Saudi Pharmaceutical Journal},
+-  year={2016},
+   volume={24},
+   number={1},
+   pages={21--28},
++  year={2016},
+   doi={10.1016/j.jsps.2014.02.002},
+   url={https://www.sciencedirect.com/science/article/pii/S1319016414000155},
+   urlaccessdate={29 nov. 2026}
+@@ -573,10 +642,10 @@
+   author={Raimi-Abraham, Bahijja Tolulope and Garcia del Valle, Alba and Varon Galcera, Carlota and Barker, Susan Anne and Orlu, Mine},
+   title={Investigating the physical stability of repackaged medicines stored into commercially available multicompartment compliance aids (MCAs)},
+   journal={Journal of Pharmaceutical Health Services Research},
+-  year={2017},
+   volume={8},
+   number={2},
+   pages={81--89},
++  year={2017},
+   doi={10.1111/jphs.12176},
+   url={https://discovery.ucl.ac.uk/id/eprint/1546487/},
+   urlaccessdate={29 nov. 2026}
+@@ -586,10 +655,10 @@
+   author={Llewelyn, Victoria K. and Mangan, Martina F. and Glass, Beverley D.},
+   title={Stability of sodium valproate tablets repackaged into dose administration aids},
+   journal={Journal of Pharmacy and Pharmacology},
+-  year={2010},
+   volume={62},
+   number={7},
+   pages={838--843},
++  year={2010},
+   doi={10.1211/jpp.62.07.0004},
+   url={https://pubmed.ncbi.nlm.nih.gov/20636871/},
+   urlaccessdate={29 nov. 2026}
+@@ -597,11 +666,12 @@
+ 
+ @article{REDMAYNE2015,
+   author={Redmayne, Nichola and Robertson, Sherryl G. and Kockler, Jutta and Llewelyn, Victoria K. and Haywood, Alison and Glass, Beverley Dawn},
+-  title={Repackaged sodium valproate tablets: Meeting quality and adherence to ensure seizure control},
++  title={Repackaged sodium valproate tablets},
++  subtitle={Meeting quality and adherence to ensure seizure control},
+   journal={Seizure},
+-  year={2015},
+   volume={31},
+   pages={108--111},
++  year={2015},
+   doi={10.1016/j.seizure.2015.07.007},
+   url={https://pubmed.ncbi.nlm.nih.gov/26362386/},
+   urlaccessdate={29 nov. 2026}
+@@ -609,68 +679,99 @@
+ 
+ @article{LIM2022,
+   author={Lim, Chiao Xin and Aliakbari, Mozghan and Gokulanathan, Vithiya R. and Noah, Sadeem and Taskin, Rabia and Stupans, Ieva and Allahham, Ayman},
+-  title={Stability implications of repackaged medications in dose administration aids: a systematic review},
++  title={Stability implications of repackaged medications in dose administration aids},
++  subtitle={a systematic review},
+   journal={International Journal of Pharmacy Practice},
+   volume={30},
+   number={2},
+   pages={93--107},
++  year={2022},
+   doi={10.1093/ijpp/riac001},
+-  year={2022},
+   url={https://pubmed.ncbi.nlm.nih.gov/35435960/},
+   urlaccessdate={29 nov. 2026}
+ }
+ 
+ @misc{RPS2013,
+- author={{Royal Pharmaceutical Society}},
+- title={Improving patient outcomes: the better use of multi-compartment compliance aids},
+- year={2013},
+- url={http://www.nhsborders.scot.nhs.uk/wp-content/uploads/media/243080/rps_mca_july_2013.pdf},
+- urlaccessdate={29 nov. 2026}
++  organization={Royal Pharmaceutical Society},
++  title={Improving patient outcomes},
++  subtitle={the better use of multi-compartment compliance aids},
++  year={2013},
++  url={http://www.nhsborders.scot.nhs.uk/wp-content/uploads/media/243080/rps_mca_july_2013.pdf},
++  urlaccessdate={29 nov. 2026}
+ }
+ 
+ @article{CHURCH2006,
+- author={Church, Claire and Smith, Jane},
+- title={How stable are medicines moved from original packs into compliance aids?},
+- journal={The Pharmaceutical Journal},volume={276},pages={75--81},year={2006},
+- url={https://www.ub.edu/farmaciaclinica/projectes/webquest/WQ0/docs/church.pdf},
+- urlaccessdate={29 nov. 2026}
++  author={Church, Claire and Smith, Jane},
++  title={How stable are medicines moved from original packs into compliance aids?},
++  journal={The Pharmaceutical Journal},
++  volume={276},
++  pages={75--81},
++  year={2006},
++  url={https://www.ub.edu/farmaciaclinica/projectes/webquest/WQ0/docs/church.pdf},
++  urlaccessdate={29 nov. 2026}
+ }
+ 
+ @misc{CFF2023,
+- author={{Conselho Federal de Farmácia}},
+- title={Cuidado com o uso de organizadores de medicamentos},year={2023},
+- url={https://site.cff.org.br/noticia/Noticias-gerais/18/07/2023/cuidado-com-o-uso-de-organizadores-de-medicamentos},
+- urlaccessdate={29 nov. 2026}
++  author={Palhano, Tarcísio José and Hoefler, Rogério and Leite, Letícia Nogueira and {GT sobre Farmácia Clínica}},
++  organization={Conselho Federal de Farmácia},
++  title={Cuidado com o uso de organizadores de medicamentos},
++  address={Brasília, DF},
++  year={2023},
++  url={https://site.cff.org.br/noticia/Noticias-gerais/18/07/2023/cuidado-com-o-uso-de-organizadores-de-medicamentos},
++  urlaccessdate={29 nov. 2026}
+ }
+ 
+ @misc{ANVISA_RDC44,
+- author={{Brasil. Agência Nacional de Vigilância Sanitária}},
+- title={Resolução RDC n. 44, de 17 de agosto de 2009: boas práticas farmacêuticas para o controle sanitário do funcionamento, da dispensação e da comercialização de produtos e da prestação de serviços farmacêuticos em farmácias e drogarias},year={2009},
+- url={https://bvsms.saude.gov.br/bvs/saudelegis/anvisa/2009/rdc0044_17_08_2009.pdf},
+- urlaccessdate={29 nov. 2026}
++  organization={Brasil. Agência Nacional de Vigilância Sanitária},
++  org-short={Brasil},
++  title={Resolução da Diretoria Colegiada -- RDC n.º 44, de 17 de agosto de 2009},
++  subtitle={dispõe sobre Boas Práticas Farmacêuticas para o controle sanitário do funcionamento, da dispensação e da comercialização de produtos e da prestação de serviços farmacêuticos em farmácias e drogarias},
++  address={Brasília, DF},
++  year={2009},
++  url={https://bvsms.saude.gov.br/bvs/saudelegis/anvisa/2009/rdc0044_17_08_2009.pdf},
++  urlaccessdate={29 nov. 2026}
+ }
+ 
+ @article{ALBERT2017,
+- author={Albert, Valerie and Lanz, Michael and Imanidis, Georgios and Hersberger, Kurt E. and Arnet, Isabelle},
+- title={Stability of medicines after repackaging into multicompartment compliance aids: eight criteria for detection of visual alteration},
+- journal={Drugs \& Therapy Perspectives},volume={33},number={10},pages={487--496},year={2017},
+- doi={10.1007/s40267-017-0431-9},
+- url={https://pmc.ncbi.nlm.nih.gov/articles/PMC5610216/},urlaccessdate={29 nov. 2026}
++  author={Albert, Valerie and Lanz, Michael and Imanidis, Georgios and Hersberger, Kurt E. and Arnet, Isabelle},
++  title={Stability of medicines after repackaging into multicompartment compliance aids},
++  subtitle={eight criteria for detection of visual alteration},
++  journal={Drugs \& Therapy Perspectives},
++  volume={33},
++  number={10},
++  pages={487--496},
++  year={2017},
++  doi={10.1007/s40267-017-0431-9},
++  url={https://pmc.ncbi.nlm.nih.gov/articles/PMC5610216/},
++  urlaccessdate={29 nov. 2026}
+ }
+ 
+ @article{SILVA2024_ESTABILIDADE,
+- author={Silva, Lucas Caike Oliveira and Andrade, Gracielle Ferreira and Oliveira, Marcelo Antonio de},
+- title={Estabilidade de fármacos e medicamentos: uma análise histórica das estratégias para a determinação do prazo de validade},
+- journal={Health and Biosciences},volume={5},number={3},year={2024},
+- url={https://periodicos.ufes.br/healthandbiosciences/en/article/download/46290/32823},
+- urlaccessdate={29 nov. 2026}
++  author={Silva, Lucas Caike Oliveira and Andrade, Gracielle Ferreira and Oliveira, Marcelo Antonio de},
++  title={Estabilidade de fármacos e medicamentos},
++  subtitle={uma análise histórica das estratégias para a determinação do prazo de validade},
++  journal={Health and Biosciences},
++  volume={5},
++  number={3},
++  year={2024},
++  url={https://periodicos.ufes.br/healthandbiosciences/en/article/download/46290/32823},
++  urlaccessdate={29 nov. 2026}
+ }
+ 
+ @misc{USP_HISTORICO,
+- author={{Medscape}},
+- title={Revised USP Standards for Product Dating, Packaging, and Temperature Monitoring},
+- year={s.d.},
+- url={https://www.medscape.com/viewarticle/406903_3},
+- urlaccessdate={29 nov. 2026},
+- note={Fonte secundária para o contexto histórico da USP24/NF19; não utilizada como norma vigente para o protótipo}
+-}
++  organization={Medscape},
++  title={Revised USP Standards for Product Dating, Packaging, and Temperature Monitoring},
++  year={s.d.},
++  url={https://www.medscape.com/viewarticle/406903_3},
++  urlaccessdate={29 nov. 2026},
++  note={Fonte secundária para o contexto histórico da USP24/NF19; não utilizada como norma vigente para o protótipo}
++}
++
++@misc{AICURE_IMAGEM,
++  organization={AiCure},
++  title={[Imagem de divulgação do uso da plataforma por câmera de dispositivo móvel]},
++  year={[s. d.]},
++  howpublished={1 imagem digital, formato PNG},
++  note={Arquivo fornecido para a revisão da monografia. Título atribuído para identificação do material; página original de publicação não confirmada}
++}
++

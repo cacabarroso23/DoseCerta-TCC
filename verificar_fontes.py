@@ -33,8 +33,7 @@ def visit(name,stack=()):
   if c=='}':level-=1
   if level<0:errors.append('Chave fechada sem abertura: '+rel);break
  if level:errors.append('Grupos desequilibrados: '+rel+' ('+str(level)+')')
- # O único comando de pendência permitido é a definição que falha explicitamente.
- if rel!='pendencias_dosecerta.tex' and re.search(r'\\pendencia\s*\{',s):errors.append('Marcador de pendência ativo: '+rel)
+ # Avisos de revisão são intencionais e são inventariados separadamente.
  if '??' in s:errors.append('Interrogação dupla literal: '+rel)
  if re.search(r'\b(?:INSERIR|TODO|FIXME)\b',s):errors.append('Instrução editorial ativa: '+rel)
  if '\ufffd' in s:errors.append('Caractere de substituição UTF-8: '+rel)
@@ -129,7 +128,22 @@ for name,t in texts:
   if re.search(r'(?i)\b\d{1,2} de (?:janeiro|fevereiro|março|abril|maio|junho|julho|agosto|setembro|outubro|novembro|dezembro)\b',t):errors.append('Calendário de desenvolvimento remanescente: '+name)
   if re.search(r'&\s*&',t):errors.append('Célula vazia a revisar: '+name)
 
-report={'checagem':'estatica_apenas','arquivos_tex_ativos':len(seen),'rotulos':len(labels),'chamadas_de_referencia':len(refs),'figuras_incluidas':len(graphics),'pdfs_incluidos':len(pdfs),'chaves_citadas':len(set(cites)),'entradas_bibtex':len(keys),'erros':errors,'compilacao_executada':False,'revisao_visual_do_pdf':False,'limitacoes':['A checagem não executa pdfLaTeX/BibTeX.','A existência de rótulos e chaves não substitui a compilação e suas passagens auxiliares.','Não valida medidas, resultados experimentais ou fiação física.'],'arquivos_ativos':seen}
+# A cópia de revisão admite avisos explícitos, nunca referências literais quebradas.
+review_notes=[]
+for rel,t in texts:
+ if rel!='pendencias_dosecerta.tex':
+  review_notes += [{'arquivo':rel,'id':key} for key in re.findall(r'\\pendencia\s*\{([^}]+)\}',t)]
+for key,n in Counter(v['id'] for v in review_notes).items():
+ if n>1:errors.append('Identificador de aviso de revisão duplicado: '+key)
+notes_manifest=ROOT/'REVISAO/avisos_revisao_restaurados.json'
+if notes_manifest.is_file():
+ expected=json.loads(notes_manifest.read_text())['avisos']
+ if {(v['arquivo'],v['id']) for v in expected}!={(v['arquivo'],v['id']) for v in review_notes}:errors.append('Inventário de avisos difere das chamadas ativas')
+if review_notes:
+ if r'\definecolor{DCPendente}{RGB}{180,0,0}' not in main:errors.append('Cor vermelha dos avisos de revisão ausente')
+ if r'\PackageError' in clean((ROOT/'pendencias_dosecerta.tex').read_text()):errors.append('Avisos intencionais ainda interrompem a compilação')
+
+report={'checagem':'estatica_apenas','arquivos_tex_ativos':len(seen),'rotulos':len(labels),'chamadas_de_referencia':len(refs),'figuras_incluidas':len(graphics),'pdfs_incluidos':len(pdfs),'chaves_citadas':len(set(cites)),'entradas_bibtex':len(keys),'erros':errors,'compilacao_executada':False,'revisao_visual_do_pdf':False,'copia_de_revisao':True,'quantidade_avisos_revisao':len(review_notes),'avisos_revisao':review_notes,'limitacoes':['A checagem não executa pdfLaTeX/BibTeX.','A existência de rótulos e chaves não substitui a compilação e suas passagens auxiliares.','Não valida medidas, resultados experimentais ou fiação física.'],'arquivos_ativos':seen}
 (ROOT/'REVISAO').mkdir(exist_ok=True)
 (ROOT/'REVISAO/checagem_estatica.json').write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n')
 print(json.dumps({k:v for k,v in report.items() if k!='arquivos_ativos'},ensure_ascii=False,indent=2))

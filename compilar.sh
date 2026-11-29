@@ -2,6 +2,7 @@
 set -eu
 cd "$(dirname "$0")"
 python3 verificar_fontes.py
+python3 auditar_citacoes.py
 if command -v latexmk >/dev/null 2>&1; then
   latexmk -pdf -interaction=nonstopmode -halt-on-error -file-line-error main.tex
 else

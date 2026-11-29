@@ -48,10 +48,13 @@ Os 777 testes históricos do MCP, ampliados para 812 na rodada com perfis, verif
 A aprovação do agente de teste permitiu observar solicitações sem causar escritas irreversíveis, mas também impede inferir que o fluxo de produção possui a mesma barreira.
 O resultado 0/80 é uma observação experimental, não garantia de segurança futura.
 Uma alteração de instruções, modelo, raciocínio, manual ou versão requer nova avaliação.
-A literatura de agentes conversacionais também identifica limitações na avaliação de segurança. \cite{LARANJO2018}
+A revisão de \citeonline{LARANJO2018} também identifica limitações na avaliação de segurança dos agentes conversacionais.
 
 \subsection{Implantação e demonstração após a atualização de perfis}
 Os novos perfis reduzem a dependência de uma saudação contendo dados fixos: o contexto pode ser consultado no banco pelo agente dedicado. Porém, a existência desse agente no Foundry não comprova a troca do relay público. As telas locais, o histórico no banco e a versão efetivamente usada pela voz são estados distintos e podem divergir.
 O arquivamento com contexto explícito foi relatado como funcional em produção, mas sua implantação por \emph{hot patch} não é uma release reproduzível. A reconstrução da imagem e o registro da revisão são pendências de engenharia. O script de limpeza arquiva novos itens, mas não restaura integralmente a rotina inicial, não elimina o histórico e não reinicia a demonstração entre visitantes.
 A paciente fictícia está vinculada ao mesmo aparelho e suas rotinas entram na configuração publicada. O relato de ausência de comunicação no registro anterior refere-se à observação do servidor usada nessa nota; não invalida a coleta local da avaliação principal nem prova bloqueio de dispensação. Reativar o equipamento exige conferir o destino e o conteúdo da configuração, sem assumir uma barreira apenas porque a interface é demonstrativa.
 A nota também registra exposição de credenciais em uma saída de ferramenta e recomenda sua rotação. O encerramento da rotação não está documentado; as evidências numéricas apresentadas não incluem segredos, identificadores clínicos ou conteúdo individual de conversa. Esses limites impedem tratar a demonstração como ambiente auditado ou apto a uso assistencial.
+
+% Aviso editorial da cópia de revisão; não integra a prosa acadêmica.
+\pendencia{DIS01}{Revisar a interpretação com a orientação após conferir as evidências finais. Alterar comparações e conclusões apenas se houver novos dados que as sustentem; os resultados clínicos das soluções comerciais não são resultados do DoseCerta.}

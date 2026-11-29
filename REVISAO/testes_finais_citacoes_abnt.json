@@ -1,0 +1,110 @@
+{
+  "testes": {
+    "projeto_sem_falhas": "aprovado",
+    "chave_inexistente": "rejeitada como esperado",
+    "citacao_soltagem_apos_ponto": "rejeitada como esperado",
+    "ano_ausente": "rejeitado como esperado",
+    "chave_duplicada": "rejeitada como esperado",
+    "IBGE_nome_correto_por_extenso_e_chamada_parentetica": "aprovado em duas ocorrências",
+    "siglas_e_autorias_institucionais": "aprovado",
+    "formato_do_ambiente_de_citacao_direta_longa": "recuo 4 cm, fonte 10 pt, espaço simples; sem avaliação de PDF"
+  },
+  "trechos_entre_aspas_revistos": [
+    {
+      "arquivo": "Capitulos/02c_diretrizes.tex",
+      "linha": 8,
+      "texto": "tomou",
+      "classificacao": "termo informal contrastado com os eventos técnicos"
+    },
+    {
+      "arquivo": "Capitulos/06_arquitetura.tex",
+      "linha": 69,
+      "texto": "Simulado",
+      "classificacao": "identificação de perfil técnico"
+    },
+    {
+      "arquivo": "Capitulos/09_embarcados.tex",
+      "linha": 104,
+      "texto": "Quantos caíram?",
+      "classificacao": "pergunta da interface de teste manual"
+    },
+    {
+      "arquivo": "Capitulos/10_backend.tex",
+      "linha": 102,
+      "texto": "Não vi",
+      "classificacao": "resposta da interface de teste manual"
+    },
+    {
+      "arquivo": "Capitulos/11_aplicativo.tex",
+      "linha": 64,
+      "texto": "Seu dia",
+      "classificacao": "rótulo da interface Care"
+    },
+    {
+      "arquivo": "Capitulos/12_visao_computacional.tex",
+      "linha": 46,
+      "texto": "ingestão provável",
+      "classificacao": "rótulo interno da implementação"
+    },
+    {
+      "arquivo": "Capitulos/14_testes.tex",
+      "linha": 10,
+      "texto": "Unidade de teste",
+      "classificacao": "delimitação terminológica do protocolo do projeto"
+    },
+    {
+      "arquivo": "Capitulos/14_testes.tex",
+      "linha": 77,
+      "texto": "Sim.",
+      "classificacao": "resposta prevista no cenário de teste"
+    },
+    {
+      "arquivo": "Capitulos/15_resultados.tex",
+      "linha": 21,
+      "texto": "ocupado até 1.139 nas três calibrações",
+      "classificacao": "síntese numérica explicitamente rejeitada na análise"
+    },
+    {
+      "arquivo": "Capitulos/15_resultados.tex",
+      "linha": 82,
+      "texto": "não observado",
+      "classificacao": "categoria de resposta no ensaio"
+    },
+    {
+      "arquivo": "Capitulos/15_resultados.tex",
+      "linha": 86,
+      "texto": "estoque correto em 8/8",
+      "classificacao": "síntese numérica explicitamente rejeitada na análise"
+    },
+    {
+      "arquivo": "Capitulos/15_resultados.tex",
+      "linha": 144,
+      "texto": "nenhuma falha nova",
+      "classificacao": "expressão discutida na interpretação dos próprios testes"
+    },
+    {
+      "arquivo": "Capitulos/15_resultados.tex",
+      "linha": 196,
+      "texto": "Quais remédios eu tomo hoje?",
+      "classificacao": "entrada de cenário de teste do agente"
+    },
+    {
+      "arquivo": "Capitulos/16_discussao.tex",
+      "linha": 16,
+      "texto": "estoque físico correto em 8/8",
+      "classificacao": "síntese numérica explicitamente rejeitada na discussão"
+    },
+    {
+      "arquivo": "PosTextual/apendices.tex",
+      "linha": 4,
+      "texto": "Parcial",
+      "classificacao": "categoria da matriz de requisitos do projeto"
+    }
+  ],
+  "transcricoes_bibliograficas_literais_identificadas": 0,
+  "blocos_literais_encontrados": [],
+  "decisao_editorial": "Paráfrases mantidas como indiretas; aspas de interface, dados e termos não foram tratadas como transcrições bibliográficas. Nenhuma citação direta nem página inventada.",
+  "fotos_com_hash_original": 8,
+  "compilacao_executada": false,
+  "revisao_visual_pdf": false
+}

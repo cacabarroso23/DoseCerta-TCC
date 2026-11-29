@@ -72,10 +72,12 @@ A avaliação diferencia comandos manuais, simulação e execução autônoma da
 \subsection{Alternativa de comunicação e serialização do movimento}
 A UART sugerida na qualificação foi avaliada como alternativa de ligação ponto a ponto.
 Para os encaixes intercambiáveis, uma implantação multiponto exigiria multiplexação ou transceptores e um protocolo de endereçamento adicional.
-Manteve-se o I²C de duas linhas compartilhadas, mas a decisão não elimina seus limites de capacitância, distância e integridade elétrica.
+Manteve-se o I²C de duas linhas compartilhadas, cuja especificação é apresentada pela \citeonline{NXP_I2C}; a decisão não elimina seus limites de capacitância, distância e integridade elétrica.
 A frequência nominal do barramento não substitui medição na montagem.
-\cite{NXP_I2C}
 O controlador escreve um comando DC1 e consulta o resultado enquanto a ESP32 gera o movimento localmente.
 Assim, não mantém o barramento reservado durante todo o giro.
 A serialização de um único giro por vez é uma política do runtime, que também reduz a sobreposição de picos de corrente e mantém a rastreabilidade; não é uma impossibilidade elétrica de um barramento atender mais de um endereço.
 A expansão para vários submódulos permanece sem aceite físico.
+
+% Aviso editorial da cópia de revisão; não integra a prosa acadêmica.
+\pendencia{ARQ01}{Conferir os diagramas com a montagem e a configuração que serão apresentadas, preservando a identificação dos diagramas históricos. Registrar mudanças de módulos, interfaces e ambientes somente quando documentadas.}

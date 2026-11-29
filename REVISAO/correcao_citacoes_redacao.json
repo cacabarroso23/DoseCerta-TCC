@@ -1,0 +1,323 @@
+{
+  "alteracoes": [
+    {
+      "arquivo": "Capitulos/02a_problematica.tex",
+      "tipo": "citação integrada à narrativa",
+      "chaves": "IBGE2023"
+    },
+    {
+      "arquivo": "Capitulos/02a_problematica.tex",
+      "tipo": "citação integrada à narrativa",
+      "chaves": "MASNOON2017"
+    },
+    {
+      "arquivo": "Capitulos/02a_problematica.tex",
+      "tipo": "citação integrada à narrativa",
+      "chaves": "RAMOS2016"
+    },
+    {
+      "arquivo": "Capitulos/02a_problematica.tex",
+      "tipo": "citação integrada à narrativa",
+      "chaves": "PEREIRA2017"
+    },
+    {
+      "arquivo": "Capitulos/02a_problematica.tex",
+      "tipo": "citação integrada à narrativa",
+      "chaves": "WHO2003"
+    },
+    {
+      "arquivo": "Capitulos/02a_problematica.tex",
+      "tipo": "citação integrada à narrativa",
+      "chaves": "TAVARES2013"
+    },
+    {
+      "arquivo": "Capitulos/02a_problematica.tex",
+      "tipo": "citação integrada à narrativa",
+      "chaves": "MIRA2015"
+    },
+    {
+      "arquivo": "Capitulos/02a_problematica.tex",
+      "tipo": "citação integrada à narrativa",
+      "chaves": "WHO2019POLY"
+    },
+    {
+      "arquivo": "Capitulos/02a_problematica.tex",
+      "tipo": "citação integrada à narrativa",
+      "chaves": "LITWIN2020"
+    },
+    {
+      "arquivo": "Capitulos/02a_problematica.tex",
+      "tipo": "citação integrada à narrativa",
+      "chaves": "CZAJA2019"
+    },
+    {
+      "arquivo": "Capitulos/02a_problematica.tex",
+      "tipo": "citação integrada à narrativa",
+      "chaves": "PATEL2020"
+    },
+    {
+      "arquivo": "Capitulos/02a_problematica.tex",
+      "tipo": "citação integrada à narrativa",
+      "chaves": "WCAG22"
+    },
+    {
+      "arquivo": "Capitulos/02d_armazenamento.tex",
+      "tipo": "citação integrada à narrativa",
+      "chaves": "MEDSAFE2014,TAN2016,RAIMI2017"
+    },
+    {
+      "arquivo": "Capitulos/02d_armazenamento.tex",
+      "tipo": "citação integrada à narrativa",
+      "chaves": "SILVA2024_ESTABILIDADE"
+    },
+    {
+      "arquivo": "Capitulos/02d_armazenamento.tex",
+      "tipo": "citação integrada à narrativa",
+      "chaves": "ANVISA_RDC44,CFF2023"
+    },
+    {
+      "arquivo": "Capitulos/02d_armazenamento.tex",
+      "tipo": "citação integrada à narrativa",
+      "chaves": "ANVISA_RDC80"
+    },
+    {
+      "arquivo": "Capitulos/02d_armazenamento.tex",
+      "tipo": "citação integrada à narrativa",
+      "chaves": "ANVISA_RDC67"
+    },
+    {
+      "arquivo": "Capitulos/02d_armazenamento.tex",
+      "tipo": "citação integrada à narrativa",
+      "chaves": "ANVISA_RDC318,ANVISA_RDC751"
+    },
+    {
+      "arquivo": "Capitulos/02d_armazenamento.tex",
+      "tipo": "citação integrada à narrativa",
+      "chaves": "RPS2013"
+    },
+    {
+      "arquivo": "Capitulos/02d_armazenamento.tex",
+      "tipo": "citação integrada à narrativa",
+      "chaves": "CHURCH2006"
+    },
+    {
+      "arquivo": "Capitulos/02d_armazenamento.tex",
+      "tipo": "citação integrada à narrativa",
+      "chaves": "FDA2020"
+    },
+    {
+      "arquivo": "Capitulos/02d_armazenamento.tex",
+      "tipo": "citação integrada à narrativa",
+      "chaves": "MEDSAFE2014"
+    },
+    {
+      "arquivo": "Capitulos/02d_armazenamento.tex",
+      "tipo": "citação integrada à narrativa",
+      "chaves": "ALBERT2017"
+    },
+    {
+      "arquivo": "Capitulos/02d_armazenamento.tex",
+      "tipo": "citação integrada à narrativa",
+      "chaves": "TAN2016,LIM2022"
+    },
+    {
+      "arquivo": "Capitulos/02d_armazenamento.tex",
+      "tipo": "citação integrada à narrativa",
+      "chaves": "RAIMI2017"
+    },
+    {
+      "arquivo": "Capitulos/02d_armazenamento.tex",
+      "tipo": "citação integrada à narrativa",
+      "chaves": "LLEWELYN2010,REDMAYNE2015"
+    },
+    {
+      "arquivo": "Capitulos/03_estado_da_arte.tex",
+      "tipo": "citação integrada à narrativa",
+      "chaves": "PIVOTELL_ADVANCE"
+    },
+    {
+      "arquivo": "Capitulos/03_estado_da_arte.tex",
+      "tipo": "citação integrada à narrativa",
+      "chaves": "HERO_CAPACIDADE,HERO_MECANISMO"
+    },
+    {
+      "arquivo": "Capitulos/03_estado_da_arte.tex",
+      "tipo": "citação integrada à narrativa",
+      "chaves": "MEDACUBE_FAQ,MEDACUBE_USO"
+    },
+    {
+      "arquivo": "Capitulos/03_estado_da_arte.tex",
+      "tipo": "citação integrada à narrativa",
+      "chaves": "HOFFMANN2018"
+    },
+    {
+      "arquivo": "Capitulos/03_estado_da_arte.tex",
+      "tipo": "citação integrada à narrativa",
+      "chaves": "LITWIN2020"
+    },
+    {
+      "arquivo": "Capitulos/03_estado_da_arte.tex",
+      "tipo": "citação integrada à narrativa",
+      "chaves": "INFANT2017,VIDEO_DISP"
+    },
+    {
+      "arquivo": "Capitulos/03_estado_da_arte.tex",
+      "tipo": "citação integrada à narrativa",
+      "chaves": "SMIT2005"
+    },
+    {
+      "arquivo": "Capitulos/03_estado_da_arte.tex",
+      "tipo": "citação integrada à narrativa",
+      "chaves": "MAREK2013,SALMENSUU2025"
+    },
+    {
+      "arquivo": "Capitulos/02_fundamentacao.tex",
+      "tipo": "citação integrada à narrativa",
+      "chaves": "INFANT2017"
+    },
+    {
+      "arquivo": "Capitulos/02_fundamentacao.tex",
+      "tipo": "citação integrada à narrativa",
+      "chaves": "SHIGLEY2020"
+    },
+    {
+      "arquivo": "Capitulos/02_fundamentacao.tex",
+      "tipo": "citação integrada à narrativa",
+      "chaves": "TI_ULN2003"
+    },
+    {
+      "arquivo": "Capitulos/02_fundamentacao.tex",
+      "tipo": "citação integrada à narrativa",
+      "chaves": "VISHAY_TCRT"
+    },
+    {
+      "arquivo": "Capitulos/02_fundamentacao.tex",
+      "tipo": "citação integrada à narrativa",
+      "chaves": "ESPRESSIF_ESP32,RPI_ZERO2"
+    },
+    {
+      "arquivo": "Capitulos/02_fundamentacao.tex",
+      "tipo": "citação integrada à narrativa",
+      "chaves": "NXP_I2C"
+    },
+    {
+      "arquivo": "Capitulos/02_fundamentacao.tex",
+      "tipo": "citação integrada à narrativa",
+      "chaves": "RFC9110"
+    },
+    {
+      "arquivo": "Capitulos/02_fundamentacao.tex",
+      "tipo": "citação integrada à narrativa",
+      "chaves": "FASTAPI_DOC"
+    },
+    {
+      "arquivo": "Capitulos/02_fundamentacao.tex",
+      "tipo": "citação integrada à narrativa",
+      "chaves": "CODD1970,SQLITE,POSTGRES_TX"
+    },
+    {
+      "arquivo": "Capitulos/02_fundamentacao.tex",
+      "tipo": "citação integrada à narrativa",
+      "chaves": "NIST_SHA"
+    },
+    {
+      "arquivo": "Capitulos/02_fundamentacao.tex",
+      "tipo": "citação integrada à narrativa",
+      "chaves": "REACT_DOC"
+    },
+    {
+      "arquivo": "Capitulos/02_fundamentacao.tex",
+      "tipo": "citação integrada à narrativa",
+      "chaves": "LITWIN2020"
+    },
+    {
+      "arquivo": "Capitulos/02_fundamentacao.tex",
+      "tipo": "citação integrada à narrativa",
+      "chaves": "OPENCV_THRESHOLD"
+    },
+    {
+      "arquivo": "Capitulos/02_fundamentacao.tex",
+      "tipo": "citação integrada à narrativa",
+      "chaves": "OPENCV_MORPH"
+    },
+    {
+      "arquivo": "Capitulos/02_fundamentacao.tex",
+      "tipo": "citação integrada à narrativa",
+      "chaves": "MEDIAPIPE2020,MEDIAPIPE_HAND,MEDIAPIPE_FACE"
+    },
+    {
+      "arquivo": "Capitulos/02_fundamentacao.tex",
+      "tipo": "citação integrada à narrativa",
+      "chaves": "NIST_GENAI"
+    },
+    {
+      "arquivo": "Capitulos/02_fundamentacao.tex",
+      "tipo": "citação integrada à narrativa",
+      "chaves": "MCP_SPEC"
+    },
+    {
+      "arquivo": "Capitulos/02_fundamentacao.tex",
+      "tipo": "citação integrada à narrativa",
+      "chaves": "LGPD"
+    },
+    {
+      "arquivo": "Capitulos/02_fundamentacao.tex",
+      "tipo": "pontuação das chamadas parentéticas",
+      "quantidade": 2
+    },
+    {
+      "arquivo": "Capitulos/03_estado_da_arte.tex",
+      "tipo": "pontuação das chamadas parentéticas",
+      "quantidade": 8
+    },
+    {
+      "arquivo": "Capitulos/04_metodologia.tex",
+      "tipo": "pontuação das chamadas parentéticas",
+      "quantidade": 1
+    },
+    {
+      "arquivo": "Capitulos/02c_diretrizes.tex",
+      "tipo": "pontuação das chamadas parentéticas",
+      "quantidade": 4
+    },
+    {
+      "arquivo": "Capitulos/02d_armazenamento.tex",
+      "tipo": "pontuação das chamadas parentéticas",
+      "quantidade": 4
+    },
+    {
+      "arquivo": "Capitulos/07a_proposta_armazenamento.tex",
+      "tipo": "pontuação das chamadas parentéticas",
+      "quantidade": 3
+    },
+    {
+      "arquivo": "Capitulos/17a_validacao_armazenamento.tex",
+      "tipo": "pontuação das chamadas parentéticas",
+      "quantidade": 2
+    },
+    {
+      "arquivo": "PosTextual/anexos.tex",
+      "tipo": "pontuação das chamadas parentéticas",
+      "quantidade": 5
+    }
+  ],
+  "arquivos": [
+    "Capitulos/02a_problematica.tex",
+    "Capitulos/01_introducao.tex",
+    "Capitulos/02d_armazenamento.tex",
+    "Capitulos/03_estado_da_arte.tex",
+    "Capitulos/02_fundamentacao.tex",
+    "Capitulos/04_metodologia.tex",
+    "Capitulos/14_testes.tex",
+    "Capitulos/12_visao_computacional.tex",
+    "Capitulos/11_aplicativo.tex",
+    "Capitulos/13_agente_ia.tex",
+    "Capitulos/06_arquitetura.tex",
+    "Capitulos/16_discussao.tex",
+    "Capitulos/07a_proposta_armazenamento.tex",
+    "Capitulos/02c_diretrizes.tex",
+    "Capitulos/17a_validacao_armazenamento.tex",
+    "PosTextual/anexos.tex"
+  ],
+  "compilacao_executada": false
+}

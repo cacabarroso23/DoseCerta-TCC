@@ -1,0 +1,11 @@
+{
+  "prosa_capitulos_preservada": 29,
+  "dedicatoria_resumos_bibliografia_preservados": true,
+  "imagens_preservadas": 8,
+  "avisos_visiveis_intencionais": 31,
+  "checagem_estatica_sem_erros": true,
+  "teste_referencia_sem_destino": "rejeitado como esperado",
+  "teste_aviso_ausente_ou_trocado": "rejeitado como esperado",
+  "compilacao_executada": false,
+  "revisao_visual_pdf": false
+}

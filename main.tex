@@ -23,6 +23,7 @@
 \captionsetup[figure]{justification=raggedright,singlelinecheck=false,width=\textwidth}
 % Carregamento explícito ANTES de ABNT6023-10520: este pacote define
 % addtociteoptionlist, citeonline e os comandos de expressões latinas.
+% NBR 10520:2023: autor-data em caixa normal definido no BST institucional.
 \usepackage[alf,
  abnt-emphasize=bf,
  abnt-thesis-year=both,
@@ -37,6 +38,8 @@
  abnt-verbatim-entry=no]{abntex2cite}
 \bibliographystyle{classe/abntex2-alf-USPSC}
 \renewcommand{\ABNTEXfontereduzida}{\fontsize{10}{12}\selectfont}
+% Blocos de citação direta: fonte menor, espaço simples e recuo padronizado.
+\setlength{\ABNTEXcitacaorecuo}{4cm}
 \renewcommand{\ABNTEXchapterfont}{\rmfamily}
 \newcommand{\citefonte}[1]{\fontsize{10}{12}\selectfont\citeauthor{#1}, \citeyear{#1}}
 \usepackage{multicol}
@@ -50,7 +53,7 @@
 \usepackage{amsmath}
 \usepackage{classe/ABNT6023-10520}
 \input{FEI-pre-textual}
-\definecolor{DCPendente}{RGB}{105,55,20}
+\definecolor{DCPendente}{RGB}{180,0,0}
 \providecommand{\chamadafigura}[1]{#1\par}
 \input{pendencias_dosecerta}
 \input{dosecerta_estrutura_capitulos}
@@ -77,8 +80,11 @@
 % Não se redefine seu desenho ou espaçamento em main.tex.
 \imprimircapa
 \imprimirfolhaderosto*
+% Elementos reabertos como páginas de revisão, com avisos visíveis.
+\input{PreTextual/folhadeaprovacao}
 \input{PreTextual/dedicatoria}
-% Dados formais de aprovação não foram presumidos; conferir o formulário institucional antes do depósito.
+\input{PreTextual/agradecimentos}
+\input{PreTextual/epigrafe}
 \input{PreTextual/resumo}
 \input{PreTextual/abstract}
 \pdfbookmark[0]{Lista de figuras}{lof}\listoffigures*\cleardoublepage

@@ -1,0 +1,163 @@
+{
+  "tipo": "copia_de_revisao_com_avisos_visiveis",
+  "cor": "vermelho RGB 180,0,0",
+  "compilacao_executada": false,
+  "criterio": "Avisos separados da prosa; dados não disponíveis não foram inventados; limitações científicas mantidas. Não se exige realizar estudos futuros fora do escopo para preencher o texto.",
+  "avisos": [
+    {
+      "arquivo": "PreTextual/folhadeaprovacao.tex",
+      "id": "PRE-APROV",
+      "acao": "Incluir documento institucional com dados oficiais."
+    },
+    {
+      "arquivo": "PreTextual/agradecimentos.tex",
+      "id": "PRE-AGR",
+      "acao": "Inserir agradecimentos aprovados."
+    },
+    {
+      "arquivo": "PreTextual/epigrafe.tex",
+      "id": "PRE-EPI",
+      "acao": "Decidir inclusão do elemento opcional."
+    },
+    {
+      "arquivo": "Capitulos/03_estado_da_arte.tex",
+      "id": "IMG-FONTES",
+      "acao": "Conferir a página de origem e as condições de reprodução das oito imagens fornecidas para revisão, especialmente a correspondência da imagem AiCure com a fonte indicada. As imagens, suas chamadas e legendas já estão inseridas; não é necessário solicitá-las novamente."
+    },
+    {
+      "arquivo": "Capitulos/04_metodologia.tex",
+      "id": "MET01-ACEITE",
+      "acao": "Consolidar, a partir dos registros disponíveis, instrumentos, condições e responsáveis pela execução e conferência dos ensaios. Anexar a identificação às fichas técnicas sem atribuir etapas individuais na narrativa coletiva. O que não puder ser recuperado deve permanecer indicado como limitação."
+    },
+    {
+      "arquivo": "Capitulos/04_metodologia.tex",
+      "id": "MET02-VERSOES",
+      "acao": "Conferir as versões efetivamente utilizadas e reunir um manifesto sanitizado da configuração apresentada: CAD, fabricação, bibliotecas, firmware, central, API e Care. Não substituir lacunas por versões presumidas nem reunir ambientes distintos como se fossem um só."
+    },
+    {
+      "arquivo": "Capitulos/04_metodologia.tex",
+      "id": "MET03-IA",
+      "acao": "Conferir com a equipe a declaração de uso de ferramentas de inteligência artificial, as tarefas apoiadas e a revisão humana. Complementar produtos, modelos e versões apenas quando confirmados, sem atribuir uso a integrantes por suposição."
+    },
+    {
+      "arquivo": "Capitulos/05_requisitos.tex",
+      "id": "REQ02",
+      "acao": "Revisar com a orientação os limites quantitativos de aceitação e as amostragens propostas. Distinguir metas de engenharia, parâmetros implementados e desempenho medido; critérios sem aprovação não devem aparecer como aceite concluído."
+    },
+    {
+      "arquivo": "Capitulos/06_arquitetura.tex",
+      "id": "ARQ01",
+      "acao": "Conferir os diagramas com a montagem e a configuração que serão apresentadas, preservando a identificação dos diagramas históricos. Registrar mudanças de módulos, interfaces e ambientes somente quando documentadas."
+    },
+    {
+      "arquivo": "Capitulos/07_projeto_mecanico.tex",
+      "id": "MEC03",
+      "acao": "Completar a inspeção dimensional das peças fabricadas, se realizada, com instrumento, revisão e condição de medição. Na ausência desses registros, conservar as cotas V75 como nominais e a inspeção física como não realizada."
+    },
+    {
+      "arquivo": "Capitulos/07_projeto_mecanico.tex",
+      "id": "MEC04",
+      "acao": "Conferir material, lote, impressora, fatiador e parâmetros efetivamente empregados por peça; completar os fixadores e o inventário instalado. Confirmar também a função física da peça C e dos itens auxiliares do pogo, sem presumir sua fabricação."
+    },
+    {
+      "arquivo": "Capitulos/08_projeto_eletronico.tex",
+      "id": "ELE02",
+      "acao": "Conferir a montagem pós-reparos: ordem e orientação das vias pogo, continuidade ponto a ponto, bitolas e proteções. Vincular esquema e fotografias à configuração conferida; os diagramas funcionais existentes não substituem essa verificação."
+    },
+    {
+      "arquivo": "Capitulos/08_projeto_eletronico.tex",
+      "id": "ELE01",
+      "acao": "Complementar, quando houver registros de bancada, a identificação da fonte instalada, tensão nos pontos de carga, corrente em atuação, aquecimento e comportamento do barramento com o motor. Sem essas medições, manter os limites declarados e não afirmar validação elétrica integral."
+    },
+    {
+      "arquivo": "Capitulos/09_embarcados.tex",
+      "id": "EMB01",
+      "acao": "Reunir os manifestos e os registros de gravação das placas que serão apresentadas. Para ensaios adicionais de posição, energia, comunicação ou atualização, registrar a versão e a observação física; não transformar testes simulados em recuperação física comprovada."
+    },
+    {
+      "arquivo": "Capitulos/10_backend.tex",
+      "id": "BE02-AGENDA",
+      "acao": "Conferir RTC, bateria compatível, referência temporal e comissionamento da agenda na configuração apresentada. Se não houver ensaio documentado sem rede e após reinício, manter a operação autônoma como não demonstrada."
+    },
+    {
+      "arquivo": "Capitulos/10_backend.tex",
+      "id": "BE05-IMPLANTACAO",
+      "acao": "Confirmar se a correção de arquivamento aplicada por hot patch foi incorporada a uma imagem versionada e a um commit. Atualizar o texto apenas com evidência de implantação reproduzível; esta revisão não alterou serviços externos."
+    },
+    {
+      "arquivo": "Capitulos/10b_dados_rastreabilidade.tex",
+      "id": "BE03-SEGURANCA",
+      "acao": "Confirmar a rotação das credenciais cuja exposição foi registrada e documentar, sem revelar segredos, retenção, exclusão, restauração e permissões. A rotação não está comprovada nos materiais disponíveis; esta revisão não a executou."
+    },
+    {
+      "arquivo": "Capitulos/11_aplicativo.tex",
+      "id": "APP01",
+      "acao": "Identificar a revisão publicada do Care e a API correspondente e conferir os fluxos autenticados de sessão, expiração e acesso negado. As telas demonstrativas já incluídas não comprovam esses caminhos."
+    },
+    {
+      "arquivo": "Capitulos/11_aplicativo.tex",
+      "id": "APP04",
+      "acao": "Localizar relatórios finais das falhas e dos casos ignorados do aplicativo e da API. Se não houver correção e reteste documentados, preservar as contagens e as falhas abertas; não somar rodadas sobrepostas."
+    },
+    {
+      "arquivo": "Capitulos/12_visao_computacional.tex",
+      "id": "VIS02",
+      "acao": "Acrescentar capturas reais da versão final mostrando aquisição, pontos de referência, ROI, segmentação e interface, caso existam e possam ser divulgadas. Não substituir essas evidências por imagens geradas ou fotografias das soluções comerciais."
+    },
+    {
+      "arquivo": "Capitulos/12_visao_computacional.tex",
+      "id": "VIS01",
+      "acao": "Conferir o identificador do código e a implantação de vision-v3 3.0.0 no aparelho, com dependências e registros de câmera, cancelamento e falhas. Os parâmetros do anexo já foram integrados e não precisam ser preenchidos novamente."
+    },
+    {
+      "arquivo": "Capitulos/12_visao_computacional.tex",
+      "id": "VIS05",
+      "acao": "Localizar eventual avaliação independente da versão final, com sequências rotuladas, condições, matriz de confusão, inconclusivos, falhas técnicas, latência e frequência efetiva. Se não foi realizada, manter a declaração atual de ausência de métricas e o protocolo como continuidade; não inventar resultados nem confundir com versões anteriores."
+    },
+    {
+      "arquivo": "Capitulos/13_agente_ia.tex",
+      "id": "AG01",
+      "acao": "Confirmar a versão efetivamente chamada pelo Care, o relay publicado, o perfil MCP e o contexto de paciente. Conferir também a aplicação da correção de horário no caminho real e seu reteste; a existência da v31 no serviço não comprova sua utilização pelo aplicativo."
+    },
+    {
+      "arquivo": "Capitulos/13_agente_ia.tex",
+      "id": "AG03",
+      "acao": "Conferir a compatibilidade do manual indexado com o aparelho apresentado e localizar evidências de voz ponta a ponta e de limpeza dos dados de teste. Na ausência de novos ensaios, conservar o alcance textual e as limitações já declaradas."
+    },
+    {
+      "arquivo": "Capitulos/14_testes.tex",
+      "id": "TST01",
+      "acao": "Submeter à orientação o protocolo final, instrumentos, repetições, critérios e condições de parada. Se houver campanha adicional, preencher as fichas e preservar falhas e interrupções. Caso contrário, manter a distinção atual entre ensaios exploratórios realizados e campanha proposta."
+    },
+    {
+      "arquivo": "Capitulos/15_resultados.tex",
+      "id": "RES01",
+      "acao": "Conferir os resultados com os arquivos de evidência e a configuração apresentada. Incluir novos ensaios somente se executados e documentados; manter denominadores, revisões e a separação entre teste computacional e saída física."
+    },
+    {
+      "arquivo": "Capitulos/16_discussao.tex",
+      "id": "DIS01",
+      "acao": "Revisar a interpretação com a orientação após conferir as evidências finais. Alterar comparações e conclusões apenas se houver novos dados que as sustentem; os resultados clínicos das soluções comerciais não são resultados do DoseCerta."
+    },
+    {
+      "arquivo": "Capitulos/17_conclusao.tex",
+      "id": "CON01",
+      "acao": "Após a conferência final dos resultados, verificar a correspondência entre objetivos, resumo, abstract e conclusão. O texto dessas partes já está redigido; este aviso solicita conferência de coerência, não seu preenchimento do zero."
+    },
+    {
+      "arquivo": "PosTextual/apendices.tex",
+      "id": "TST05",
+      "acao": "Conferir a matriz requisito--teste--evidência e aprovar ou revisar os critérios propostos. Completar fichas apenas com registros reais; itens não executados devem continuar identificados como não avaliados, sem transformar a matriz em aceite integral."
+    },
+    {
+      "arquivo": "PosTextual/eletrica_detalhada.tex",
+      "id": "BOM01",
+      "acao": "Conferir fisicamente a lista instalada e completar identificações e quantidades ainda desconhecidas. Conciliar compras, doações e fretes se houver apuração de custo realizado; não substituir gasto efetivo por orçamento."
+    },
+    {
+      "arquivo": "PosTextual/desenhos_v75.tex",
+      "id": "AP-V75",
+      "acao": "Conferir material, tolerâncias e condições de fabricação nas pranchas finais. Se não confirmados, conservar a qualificação de modelo nominal e não apresentar os desenhos como inspeção das peças fabricadas."
+    }
+  ]
+}

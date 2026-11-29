@@ -1,4 +1,4 @@
-DOSECERTA — REVISÃO EDITORIAL E TÉCNICA
+DOSECERTA — CÓPIA DE REVISÃO COM AVISOS EM VERMELHO
 
 ENTRADA DO PROJETO
 Abra main.tex no Overleaf e selecione pdfLaTeX. O arquivo .latexmkrc
@@ -10,7 +10,9 @@ O conteúdo-fonte foi revisado. A checagem estática não identificou erros
 nas inclusões, figuras, rótulos, referências cruzadas ou chaves bibliográficas.
 NÃO foi compilado nem gerado PDF nesta rodada, conforme solicitado.
 Paginação, quebras e diagramação visual ainda dependem da compilação.
-A ausência de marcadores no fonte não substitui sua conferência no PDF.
+Os avisos de revisão permanecem intencionalmente visíveis em vermelho.
+Não são erros de referência nem devem ser confundidos com aceite final.
+Referências sem destino e chaves bibliográficas ausentes continuam sendo erros.
 
 ALTERAÇÕES PRINCIPAIS
 - Dedicatória com o texto fornecido.
@@ -39,6 +41,7 @@ ALTERAÇÕES PRINCIPAIS
 
 CONFERÊNCIA
 python3 verificar_fontes.py
+python3 auditar_citacoes.py
 python3 verificar_compilacao.py  # somente após gerar main.pdf e main.log
 O segundo verificador identifica erros e marcadores no PDF, mas não
 substitui inspeção visual das páginas, tabelas, figuras e folha de rosto.
@@ -63,3 +66,63 @@ ATUALIZAÇÃO FINAL — SOLUÇÕES, ARMAZENAMENTO E VISÃO
 - Conferência visual das oito imagens realizada separadamente.
 - Sem compilação e sem inspeção visual de PDF final.
 - Consulte REVISAO/conferencia_final_sem_compilar.txt para os limites.
+
+CORREÇÃO DE INTERPRETAÇÃO — AVISOS PRESERVADOS
+- As pendências de revisão não foram consideradas resolvidas por remoção.
+- Folha de aprovação, agradecimentos e decisão sobre epígrafe reaparecem
+  como elementos com aviso visível. Nenhum conteúdo autoral foi inventado.
+- Avisos técnicos ainda pertinentes foram restaurados junto às seções.
+- A narrativa já redigida foi preservada, sem lacunas de frases.
+- Dedicatória, resumos, imagens e parâmetros já integrados não voltaram
+  a ser tratados como itens ausentes.
+- Estudos futuros não se tornam obrigatoriamente ensaios desta entrega:
+  sem dados novos, mantém-se a limitação e o recorte de escopo explícitos.
+- O verificador informa erros técnicos e avisos editoriais separadamente.
+- Inventário: REVISAO/avisos_revisao_restaurados.json.
+- Não foi executada compilação; não se certifica a ausência de referências
+  indefinidas ou a diagramação no PDF sem suas passagens auxiliares.
+
+CORREÇÃO FINAL — CITAÇÕES E REFERÊNCIAS ABNT
+- O trecho da imagem foi reescrito com atribuição na própria frase:
+  Segundo o Instituto Brasileiro de Geografia e Estatística (IBGE, 2023),
+  o Censo Demográfico registrou...
+- Chamadas narrativas em autor (ano), usando citeonline; chamadas
+  parentéticas mantidas quando cabíveis, antes do ponto final.
+- Estilo autor-data do BST institucional FEI, com a configuração
+  NBR 10520:2023 do arquivo abntex2-alf-USPSC.bst.
+- Bibliografia centralizada em FEI-bib/dosecerta-referencias.bib,
+  vinculada às citações; metadados e campos bibliográficos revisados.
+- Referências sem data identificada explicitam essa ausência; nenhuma
+  data de publicação foi substituída arbitrariamente pela data de acesso.
+- Auditoria estática: 73 entradas, 67 chaves citadas, 57 chamadas
+  narrativas e 56 parentéticas; zero erros detectados nos testes.
+- Todas as imagens e os 31 avisos de revisão foram preservados.
+- Relatórios: REVISAO/auditoria_citacoes_abnt.json e
+  REVISAO/testes_finais_citacoes_abnt.json.
+- Os arquivos históricos em REVISAO documentam etapas anteriores; os
+  relatórios de auditoria e o manifesto atual refletem esta entrega.
+- NÃO houve compilação LaTeX/BibTeX nem revisão visual de PDF nesta
+  rodada. A verificação estática não certifica o resultado renderizado
+  nem equivale à validação independente integral de todas as fontes.
+
+AJUSTE DESTA ENTREGA — ENTIDADES, INDIRETAS E DIRETAS
+- Nome correto por extenso: Instituto Brasileiro de Geografia e Estatística.
+- No texto, a forma adotada é nome por extenso seguido da chamada
+  parentética: Instituto Brasileiro de Geografia e Estatística (IBGE, 2023).
+- OMS, W3C, NIST, FDA, RPS e SPS também têm suas siglas vinculadas às
+  entidades na bibliografia e na lista de siglas.
+- Chamadas de legislação foram reescritas para eliminar construções
+  inadequadas como RDC ..., de Brasil (ano).
+- Nas citações indiretas, o conteúdo permanece em redação própria,
+  sem aspas artificiais e com atribuição da fonte. Autor (ano) também
+  é uma forma permitida de chamada; não é exclusiva de citação direta.
+- Os 15 trechos entre aspas foram revistos: rótulos, mensagens, termos
+  e exemplos do próprio projeto, não transcrições bibliográficas.
+- Não foram identificadas transcrições bibliográficas literais no texto
+  atual. Nenhuma foi criada para aparentar conformidade, nem foram
+  atribuídas páginas não verificadas.
+- O ambiente para eventuais citações diretas longas mantém fonte 10 pt,
+  espaço simples e recuo explícito de 4 cm. Não há blocos ativos desse tipo.
+- Critérios e fontes normativas: REVISAO/criterios_citacoes.txt.
+- Revisão das aspas e testes atuais: REVISAO/testes_finais_citacoes_abnt.json.
+- Projeto completo, avisos e imagens preservados. Sem compilação.

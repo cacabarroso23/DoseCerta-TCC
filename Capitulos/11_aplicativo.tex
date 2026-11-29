@@ -188,9 +188,8 @@ No perfil simulado, uma área de testes reúne ainda o teste das ligações (LED
 A interface distingue carregamento, conclusão, recusa e resultado desconhecido.
 Uma consulta vazia não é tratada como estoque zero, e uma resposta do assistente não é tratada como alteração gravada.
 Mensagens de erro da API e do aparelho são traduzidas para frases curtas, com orientação sobre o que fazer; por exemplo, a perda de comunicação com o submódulo durante um giro gera a orientação de verificar energia e contatos.
-A interface adota as WCAG 2.2 como referência: controles identificados por texto e por rótulo acessível, estados comunicados por texto além da cor, contraste elevado nos elementos principais e áreas de toque amplas.
+A interface adota as WCAG 2.2 do World Wide Web Consortium \cite{WCAG22} como referência: controles identificados por texto e por rótulo acessível, estados comunicados por texto além da cor, contraste elevado nos elementos principais e áreas de toque amplas.
 A conformidade com as diretrizes depende de avaliação específica, ainda não realizada.
-\cite{WCAG22}
 \begin{figure}[H]
 \centering
 \caption{Painel em tela larga, com a navegação reorganizada em barra horizontal}\label{fig:app_desktop}
@@ -204,3 +203,9 @@ Os resultados das rodadas identificadas são apresentados na Seção~\ref{cap:re
 
 \subsection{Limites da evidência disponível}
 As telas e cenários documentados não constituem avaliação de usabilidade com idosos ou cuidadores nem certificam conformidade de acessibilidade. As referências a perfis descrevem o produto; não representam validação multiusuário em ambiente real.
+
+% Aviso editorial da cópia de revisão; não integra a prosa acadêmica.
+\pendencia{APP01}{Identificar a revisão publicada do Care e a API correspondente e conferir os fluxos autenticados de sessão, expiração e acesso negado. As telas demonstrativas já incluídas não comprovam esses caminhos.}
+
+% Aviso editorial da cópia de revisão; não integra a prosa acadêmica.
+\pendencia{APP04}{Localizar relatórios finais das falhas e dos casos ignorados do aplicativo e da API. Se não houver correção e reteste documentados, preservar as contagens e as falhas abertas; não somar rodadas sobrepostas.}

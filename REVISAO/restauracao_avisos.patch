@@ -1,0 +1,515 @@
+--- antes/pendencias_dosecerta.tex
++++ depois/pendencias_dosecerta.tex
+@@ -1,4 +1,9 @@
+-% Nenhum marcador editorial é ocultado por este arquivo.
+-% As pendências originais foram registradas em REVISAO/pendencias_originais.json.
+-% Os limites científicos pertinentes permanecem descritos nos capítulos.
+-\newcommand{\pendencia}[2]{\PackageError{dosecerta}{Pendencia editorial ativa: #1}{Revise o texto; nao suprima informacao nao verificada.}}
++% Cópia de revisão: avisos visíveis para os autores, não lacunas na narrativa.
++% Não confundir avisos editoriais com referências cruzadas não resolvidas.
++% Remover cada chamada apenas após atender a ação ou registrar a decisão de escopo.
++\newcommand{\pendencia}[2]{%
++  \par\addvspace{\baselineskip}%
++  \begingroup\color{DCPendente}\small
++  \noindent\textbf{PENDÊNCIA DE REVISÃO [#1]: }#2\par
++  \endgroup\addvspace{\baselineskip}%
++}
+--- antes/main.tex
++++ depois/main.tex
+@@ -50,7 +50,7 @@
+ \usepackage{amsmath}
+ \usepackage{classe/ABNT6023-10520}
+ \input{FEI-pre-textual}
+-\definecolor{DCPendente}{RGB}{105,55,20}
++\definecolor{DCPendente}{RGB}{180,0,0}
+ \providecommand{\chamadafigura}[1]{#1\par}
+ \input{pendencias_dosecerta}
+ \input{dosecerta_estrutura_capitulos}
+@@ -77,8 +77,11 @@
+ % Não se redefine seu desenho ou espaçamento em main.tex.
+ \imprimircapa
+ \imprimirfolhaderosto*
++% Elementos reabertos como páginas de revisão, com avisos visíveis.
++\input{PreTextual/folhadeaprovacao}
+ \input{PreTextual/dedicatoria}
+-% Dados formais de aprovação não foram presumidos; conferir o formulário institucional antes do depósito.
++\input{PreTextual/agradecimentos}
++\input{PreTextual/epigrafe}
+ \input{PreTextual/resumo}
+ \input{PreTextual/abstract}
+ \pdfbookmark[0]{Lista de figuras}{lof}\listoffigures*\cleardoublepage
+--- antes/PreTextual/folhadeaprovacao.tex
++++ depois/PreTextual/folhadeaprovacao.tex
+@@ -1,2 +1,3 @@
+-% Não incluída na cópia de leitura: dados de defesa, banca e assinaturas não confirmados.
+-% Inserir o formulário institucional validado antes do depósito definitivo.
++% Esta página é apenas um aviso na cópia de revisão; não presume aprovação.
++\chapter*{Folha de aprovação}
++\pendencia{PRE-APROV}{Incluir o formulário institucional da FEI com os dados oficiais da defesa, composição da banca e formalização exigida para o depósito, quando disponíveis. Esta página é um lembrete da cópia de revisão e deve ser substituída pelo documento adequado; não representa aprovação do trabalho.}
+--- antes/PreTextual/agradecimentos.tex
++++ depois/PreTextual/agradecimentos.tex
+@@ -1 +1,3 @@
+-% Elemento opcional não incluído: nenhum texto autoral aprovado foi fornecido.
++\begin{agradecimentos}
++\pendencia{PRE-AGR}{Redigir e inserir os agradecimentos aprovados pela equipe. Este aviso permanece visível para indicar a ação ainda necessária; não é o texto dos agradecimentos.}
++\end{agradecimentos}
+--- antes/PreTextual/epigrafe.tex
++++ depois/PreTextual/epigrafe.tex
+@@ -1 +1,3 @@
+-% Elemento opcional não incluído: nenhum texto autoral aprovado foi fornecido.
++% Elemento opcional: a decisão de não usar também encerra este aviso.
++\chapter*{Epígrafe}
++\pendencia{PRE-EPI}{Decidir se a equipe deseja incluir uma epígrafe. Se a opção for incluir, fornecer o texto, a autoria e a fonte; se não, retirar este elemento opcional e seu aviso.}
+--- antes/Capitulos/03_estado_da_arte.tex
++++ depois/Capitulos/03_estado_da_arte.tex
+@@ -107,3 +107,6 @@
+ \subsection{Síntese e posicionamento do DoseCerta}
+ As soluções analisadas combinam recursos distintos: controle de acesso, separação a granel, imagens da dose e observação da administração. A contribuição do DoseCerta está em integrar reservatórios modulares e dosagem por disco a uma câmera que reconhece o processo de tomada no próprio dispositivo, com registro vinculado à rotina e acompanhamento pelo Care.
+ Os resultados clínicos de dispensadores não são uniformes. Em um ensaio randomizado com três grupos, a inclusão do MD.2 na coordenação do cuidado por enfermagem não melhorou os desfechos de saúde em relação à coordenação associada a um organizador. A revisão sobre dispensadores domiciliares também identifica efeitos diferentes conforme o domínio avaliado. Isso orienta a separar desempenho mecânico, reconhecimento visual, adesão e saúde na avaliação da solução integrada. \cite{MAREK2013,SALMENSUU2025}
++
++% Aviso editorial da cópia de revisão; não integra a prosa acadêmica.
++\pendencia{IMG-FONTES}{Conferir a página de origem e as condições de reprodução das oito imagens fornecidas para revisão, especialmente a correspondência da imagem AiCure com a fonte indicada. As imagens, suas chamadas e legendas já estão inseridas; não é necessário solicitá-las novamente.}
+--- antes/Capitulos/04_metodologia.tex
++++ depois/Capitulos/04_metodologia.tex
+@@ -72,3 +72,12 @@
+ 
+ \subsection{Limites da evidência disponível}
+ A documentação consultada não permite consolidar um manifesto único de versões, instrumentos e executores para todos os ensaios. A ausência de ensaios com participantes já está delimitada na introdução.
++
++% Aviso editorial da cópia de revisão; não integra a prosa acadêmica.
++\pendencia{MET01-ACEITE}{Consolidar, a partir dos registros disponíveis, instrumentos, condições e responsáveis pela execução e conferência dos ensaios. Anexar a identificação às fichas técnicas sem atribuir etapas individuais na narrativa coletiva. O que não puder ser recuperado deve permanecer indicado como limitação.}
++
++% Aviso editorial da cópia de revisão; não integra a prosa acadêmica.
++\pendencia{MET02-VERSOES}{Conferir as versões efetivamente utilizadas e reunir um manifesto sanitizado da configuração apresentada: CAD, fabricação, bibliotecas, firmware, central, API e Care. Não substituir lacunas por versões presumidas nem reunir ambientes distintos como se fossem um só.}
++
++% Aviso editorial da cópia de revisão; não integra a prosa acadêmica.
++\pendencia{MET03-IA}{Conferir com a equipe a declaração de uso de ferramentas de inteligência artificial, as tarefas apoiadas e a revisão humana. Complementar produtos, modelos e versões apenas quando confirmados, sem atribuir uso a integrantes por suposição.}
+--- antes/Capitulos/05_requisitos.tex
++++ depois/Capitulos/05_requisitos.tex
+@@ -86,3 +86,6 @@
+ As exigências de operação local e modularidade também dependem de condições explícitas.
+ A continuidade sem rede requer tempo confiável, agenda válida e hardware pronto; a remoção energizada requer integridade elétrica e de comunicação.
+ Essas condições orientam a arquitetura da Seção~\ref{cap:arquitetura} e os ensaios da Seção~\ref{cap:testes}.
++
++% Aviso editorial da cópia de revisão; não integra a prosa acadêmica.
++\pendencia{REQ02}{Revisar com a orientação os limites quantitativos de aceitação e as amostragens propostas. Distinguir metas de engenharia, parâmetros implementados e desempenho medido; critérios sem aprovação não devem aparecer como aceite concluído.}
+--- antes/Capitulos/06_arquitetura.tex
++++ depois/Capitulos/06_arquitetura.tex
+@@ -79,3 +79,6 @@
+ Assim, não mantém o barramento reservado durante todo o giro.
+ A serialização de um único giro por vez é uma política do runtime, que também reduz a sobreposição de picos de corrente e mantém a rastreabilidade; não é uma impossibilidade elétrica de um barramento atender mais de um endereço.
+ A expansão para vários submódulos permanece sem aceite físico.
++
++% Aviso editorial da cópia de revisão; não integra a prosa acadêmica.
++\pendencia{ARQ01}{Conferir os diagramas com a montagem e a configuração que serão apresentadas, preservando a identificação dos diagramas históricos. Registrar mudanças de módulos, interfaces e ambientes somente quando documentadas.}
+--- antes/Capitulos/07_projeto_mecanico.tex
++++ depois/Capitulos/07_projeto_mecanico.tex
+@@ -124,3 +124,9 @@
+ \input{Capitulos/07a_proposta_armazenamento}
+ \subsection{Limites da evidência disponível}
+ As dimensões V75 apresentadas são nominais da geometria digital. Não foram substituídas por supostas medições das peças impressas. A identificação final do polímero, as tolerâncias de fabricação e a compatibilidade de contato com medicamentos não foram comprovadas no material disponível.
++
++% Aviso editorial da cópia de revisão; não integra a prosa acadêmica.
++\pendencia{MEC03}{Completar a inspeção dimensional das peças fabricadas, se realizada, com instrumento, revisão e condição de medição. Na ausência desses registros, conservar as cotas V75 como nominais e a inspeção física como não realizada.}
++
++% Aviso editorial da cópia de revisão; não integra a prosa acadêmica.
++\pendencia{MEC04}{Conferir material, lote, impressora, fatiador e parâmetros efetivamente empregados por peça; completar os fixadores e o inventário instalado. Confirmar também a função física da peça C e dos itens auxiliares do pogo, sem presumir sua fabricação.}
+--- antes/Capitulos/08_projeto_eletronico.tex
++++ depois/Capitulos/08_projeto_eletronico.tex
+@@ -5,3 +5,9 @@
+ O intermediário utiliza canais luminosos para associar a sinalização às posições físicas previstas. A associação entre módulo e encaixe não decorre apenas do endereço do barramento e deve permanecer coerente com o cadastro e a confirmação de montagem.
+ O buzzer complementa a sinalização visual. Alimentação, acionamento e comando são funções distintas: uma indicação de software não demonstra que o som ou a luz tenham sido percebidos pelo usuário. A comunicação pela interface modular também não valida, por si só, a estabilidade dos contatos durante encaixe e remoção.
+ O Apêndice~\ref{ap:eletrico} reúne o esquema documental, os pinos registrados, as fotografias e o inventário técnico; o Anexo~\ref{an:fabricantes} reúne as especificações externas necessárias. Não há atribuição de continuidade, segurança de inserção energizada ou fiação final validada sem ensaio. A documentação disponível não contém uma netlist conferida ponto a ponto na montagem.
++
++% Aviso editorial da cópia de revisão; não integra a prosa acadêmica.
++\pendencia{ELE02}{Conferir a montagem pós-reparos: ordem e orientação das vias pogo, continuidade ponto a ponto, bitolas e proteções. Vincular esquema e fotografias à configuração conferida; os diagramas funcionais existentes não substituem essa verificação.}
++
++% Aviso editorial da cópia de revisão; não integra a prosa acadêmica.
++\pendencia{ELE01}{Complementar, quando houver registros de bancada, a identificação da fonte instalada, tensão nos pontos de carga, corrente em atuação, aquecimento e comportamento do barramento com o motor. Sem essas medições, manter os limites declarados e não afirmar validação elétrica integral.}
+--- antes/Capitulos/09_embarcados.tex
++++ depois/Capitulos/09_embarcados.tex
+@@ -111,3 +111,6 @@
+ 
+ \subsection{Limites da evidência disponível}
+ A aprovação de comandos e os testes de software não demonstram, isoladamente, a saída física da quantidade solicitada. A validação da configuração final requer vincular firmware, estado inicial e observação independente do coletor, inclusive em falhas de energia e comunicação.
++
++% Aviso editorial da cópia de revisão; não integra a prosa acadêmica.
++\pendencia{EMB01}{Reunir os manifestos e os registros de gravação das placas que serão apresentadas. Para ensaios adicionais de posição, energia, comunicação ou atualização, registrar a versão e a observação física; não transformar testes simulados em recuperação física comprovada.}
+--- antes/Capitulos/10_backend.tex
++++ depois/Capitulos/10_backend.tex
+@@ -114,3 +114,9 @@
+ 
+ \subsection{Limites da evidência disponível}
+ A documentação demonstra a organização dos serviços e registros, mas não substitui uma campanha ponta a ponta da configuração final. Continuidade sem rede depende também do comissionamento temporal e da agenda; a permanência da dispensação agendada desligada é preservada nos resultados.
++
++% Aviso editorial da cópia de revisão; não integra a prosa acadêmica.
++\pendencia{BE02-AGENDA}{Conferir RTC, bateria compatível, referência temporal e comissionamento da agenda na configuração apresentada. Se não houver ensaio documentado sem rede e após reinício, manter a operação autônoma como não demonstrada.}
++
++% Aviso editorial da cópia de revisão; não integra a prosa acadêmica.
++\pendencia{BE05-IMPLANTACAO}{Confirmar se a correção de arquivamento aplicada por hot patch foi incorporada a uma imagem versionada e a um commit. Atualizar o texto apenas com evidência de implantação reproduzível; esta revisão não alterou serviços externos.}
+--- antes/Capitulos/10b_dados_rastreabilidade.tex
++++ depois/Capitulos/10b_dados_rastreabilidade.tex
+@@ -69,3 +69,6 @@
+ Retenção, exclusão, restauração, acesso a observações reservadas e tratamento de dados no serviço externo dependem de política e comprovação específicas.
+ Não se afirma conformidade legal, anonimização integral ou proteção contra toda repetição de movimento.
+ A idempotência dos registros e a contagem física do coletor permanecem avaliações diferentes.
++
++% Aviso editorial da cópia de revisão; não integra a prosa acadêmica.
++\pendencia{BE03-SEGURANCA}{Confirmar a rotação das credenciais cuja exposição foi registrada e documentar, sem revelar segredos, retenção, exclusão, restauração e permissões. A rotação não está comprovada nos materiais disponíveis; esta revisão não a executou.}
+--- antes/Capitulos/11_aplicativo.tex
++++ depois/Capitulos/11_aplicativo.tex
+@@ -204,3 +204,9 @@
+ 
+ \subsection{Limites da evidência disponível}
+ As telas e cenários documentados não constituem avaliação de usabilidade com idosos ou cuidadores nem certificam conformidade de acessibilidade. As referências a perfis descrevem o produto; não representam validação multiusuário em ambiente real.
++
++% Aviso editorial da cópia de revisão; não integra a prosa acadêmica.
++\pendencia{APP01}{Identificar a revisão publicada do Care e a API correspondente e conferir os fluxos autenticados de sessão, expiração e acesso negado. As telas demonstrativas já incluídas não comprovam esses caminhos.}
++
++% Aviso editorial da cópia de revisão; não integra a prosa acadêmica.
++\pendencia{APP04}{Localizar relatórios finais das falhas e dos casos ignorados do aplicativo e da API. Se não houver correção e reteste documentados, preservar as contagens e as falhas abertas; não somar rodadas sobrepostas.}
+--- antes/Capitulos/12_visao_computacional.tex
++++ depois/Capitulos/12_visao_computacional.tex
+@@ -89,3 +89,12 @@
+ Não foi consolidada uma avaliação quantitativa da versão visual final com referência independente. Assim, não são atribuídas taxas de acerto, sensibilidade ou confirmação de ingestão a essa configuração.
+ A confirmação de objeto e a evidência de desaparecimento podem ocorrer com um único quadro processado, tornando-as sensíveis a variações momentâneas. A ausência temporária de pontos faciais pode ser interpretada como ausência de abertura da boca e favorecer transições incorretas. Oclusões pelos dedos, contornos de outros objetos e perda de quadros também podem comprometer a sequência. Esses são riscos identificados na implementação, cujo impacto ainda precisa ser medido.
+ Como continuidade, propõem-se limiares proporcionais às dimensões corporais, confirmação em múltiplos quadros, tratamento explícito da perda de pontos e melhoria da seleção de objetos. Tais melhorias não são descritas como já implantadas. O módulo reconhece o processo visual, mas não identifica composição, dose química, deglutição ou resposta terapêutica.
++
++% Aviso editorial da cópia de revisão; não integra a prosa acadêmica.
++\pendencia{VIS02}{Acrescentar capturas reais da versão final mostrando aquisição, pontos de referência, ROI, segmentação e interface, caso existam e possam ser divulgadas. Não substituir essas evidências por imagens geradas ou fotografias das soluções comerciais.}
++
++% Aviso editorial da cópia de revisão; não integra a prosa acadêmica.
++\pendencia{VIS01}{Conferir o identificador do código e a implantação de vision-v3 3.0.0 no aparelho, com dependências e registros de câmera, cancelamento e falhas. Os parâmetros do anexo já foram integrados e não precisam ser preenchidos novamente.}
++
++% Aviso editorial da cópia de revisão; não integra a prosa acadêmica.
++\pendencia{VIS05}{Localizar eventual avaliação independente da versão final, com sequências rotuladas, condições, matriz de confusão, inconclusivos, falhas técnicas, latência e frequência efetiva. Se não foi realizada, manter a declaração atual de ausência de métricas e o protocolo como continuidade; não inventar resultados nem confundir com versões anteriores.}
+--- antes/Capitulos/13_agente_ia.tex
++++ depois/Capitulos/13_agente_ia.tex
+@@ -95,3 +95,9 @@
+ 
+ \subsection{Limites da evidência disponível}
+ A avaliação textual está vinculada à configuração e ao caminho de ferramentas descritos nos resultados. Não valida automaticamente voz, versões posteriores, integração completa com o Care ou isolamento multipaciente.
++
++% Aviso editorial da cópia de revisão; não integra a prosa acadêmica.
++\pendencia{AG01}{Confirmar a versão efetivamente chamada pelo Care, o relay publicado, o perfil MCP e o contexto de paciente. Conferir também a aplicação da correção de horário no caminho real e seu reteste; a existência da v31 no serviço não comprova sua utilização pelo aplicativo.}
++
++% Aviso editorial da cópia de revisão; não integra a prosa acadêmica.
++\pendencia{AG03}{Conferir a compatibilidade do manual indexado com o aparelho apresentado e localizar evidências de voz ponta a ponta e de limpeza dos dados de teste. Na ausência de novos ensaios, conservar o alcance textual e as limitações já declaradas.}
+--- antes/Capitulos/14_testes.tex
++++ depois/Capitulos/14_testes.tex
+@@ -95,3 +95,6 @@
+ 
+ \subsection{Limites da evidência disponível}
+ Os procedimentos descritos que ainda não possuem uma campanha executada são protocolos de verificação, não resultados realizados. Repetições e tolerâncias sem registro não foram preenchidas por estimativa; as lacunas de aceite constam da matriz do Apêndice~\ref{ap:ensaios}.
++
++% Aviso editorial da cópia de revisão; não integra a prosa acadêmica.
++\pendencia{TST01}{Submeter à orientação o protocolo final, instrumentos, repetições, critérios e condições de parada. Se houver campanha adicional, preencher as fichas e preservar falhas e interrupções. Caso contrário, manter a distinção atual entre ensaios exploratórios realizados e campanha proposta.}
+--- antes/Capitulos/15_resultados.tex
++++ depois/Capitulos/15_resultados.tex
+@@ -258,3 +258,6 @@
+ 
+ \subsection{Limites da evidência disponível}
+ Permanecem ausentes medições físicas e campanhas independentes necessárias para estimar a exatidão da dose e o desempenho da versão visual final. Não houve avaliação clínica, estudo com participantes ou validação de usabilidade. As contagens de software, comunicação e cenários conservam seus próprios denominadores e não foram convertidas em taxa de adesão.
++
++% Aviso editorial da cópia de revisão; não integra a prosa acadêmica.
++\pendencia{RES01}{Conferir os resultados com os arquivos de evidência e a configuração apresentada. Incluir novos ensaios somente se executados e documentados; manter denominadores, revisões e a separação entre teste computacional e saída física.}
+--- antes/Capitulos/16_discussao.tex
++++ depois/Capitulos/16_discussao.tex
+@@ -55,3 +55,6 @@
+ O arquivamento com contexto explícito foi relatado como funcional em produção, mas sua implantação por \emph{hot patch} não é uma release reproduzível. A reconstrução da imagem e o registro da revisão são pendências de engenharia. O script de limpeza arquiva novos itens, mas não restaura integralmente a rotina inicial, não elimina o histórico e não reinicia a demonstração entre visitantes.
+ A paciente fictícia está vinculada ao mesmo aparelho e suas rotinas entram na configuração publicada. O relato de ausência de comunicação no registro anterior refere-se à observação do servidor usada nessa nota; não invalida a coleta local da avaliação principal nem prova bloqueio de dispensação. Reativar o equipamento exige conferir o destino e o conteúdo da configuração, sem assumir uma barreira apenas porque a interface é demonstrativa.
+ A nota também registra exposição de credenciais em uma saída de ferramenta e recomenda sua rotação. O encerramento da rotação não está documentado; as evidências numéricas apresentadas não incluem segredos, identificadores clínicos ou conteúdo individual de conversa. Esses limites impedem tratar a demonstração como ambiente auditado ou apto a uso assistencial.
++
++% Aviso editorial da cópia de revisão; não integra a prosa acadêmica.
++\pendencia{DIS01}{Revisar a interpretação com a orientação após conferir as evidências finais. Alterar comparações e conclusões apenas se houver novos dados que as sustentem; os resultados clínicos das soluções comerciais não são resultados do DoseCerta.}
+--- antes/Capitulos/17_conclusao.tex
++++ depois/Capitulos/17_conclusao.tex
+@@ -12,3 +12,6 @@
+ Antes de ampliar o uso, é necessário incorporar a correção de arquivamento à imagem versionada, verificar a correspondência entre paciente selecionado e perfil do agente, concluir a segregação da demonstração e repetir os testes comportamentais e de voz nas versões efetivamente publicadas. Uma etapa posterior pode investigar acessibilidade, usabilidade, isolamento multipaciente e desfechos de cuidado. Estudos com pessoas devem ser planejados sob o enquadramento institucional e ético pertinente antes de qualquer recrutamento ou coleta. Essas etapas constituem continuidade possível, não resultados deste trabalho.
+ 
+ \input{Capitulos/17a_validacao_armazenamento}
++
++% Aviso editorial da cópia de revisão; não integra a prosa acadêmica.
++\pendencia{CON01}{Após a conferência final dos resultados, verificar a correspondência entre objetivos, resumo, abstract e conclusão. O texto dessas partes já está redigido; este aviso solicita conferência de coerência, não seu preenchimento do zero.}
+--- antes/PosTextual/apendices.tex
++++ depois/PosTextual/apendices.tex
+@@ -81,4 +81,5 @@
+ RF06 e RF13-APP requerem também registros de origem, autenticação e acompanhamento.
+ Os demais requisitos da matriz permanecem sujeitos a ensaios específicos; a campanha não encerra automaticamente todos os 25 requisitos.
+ 
+-
++% Aviso editorial da cópia de revisão; não integra a prosa acadêmica.
++\pendencia{TST05}{Conferir a matriz requisito--teste--evidência e aprovar ou revisar os critérios propostos. Completar fichas apenas com registros reais; itens não executados devem continuar identificados como não avaliados, sem transformar a matriz em aceite integral.}
+--- antes/PosTextual/eletrica_detalhada.tex
++++ depois/PosTextual/eletrica_detalhada.tex
+@@ -155,3 +155,6 @@
+ 
+ \subsection{Limites da evidência disponível}
+ As ligações funcionais e os GPIO descritos são um registro documental do projeto, não uma netlist conferida ponto a ponto na montagem. A posição física das vias pogo, a variante de cada placa e as medidas sob carga não foram presumidas. O Apêndice~\ref{ap:eletrico} reúne o esquema documental e distingue informação registrada de conferência física ainda necessária.
++
++% Aviso editorial da cópia de revisão; não integra a prosa acadêmica.
++\pendencia{BOM01}{Conferir fisicamente a lista instalada e completar identificações e quantidades ainda desconhecidas. Conciliar compras, doações e fretes se houver apuração de custo realizado; não substituir gasto efetivo por orçamento.}
+--- antes/PosTextual/desenhos_v75.tex
++++ depois/PosTextual/desenhos_v75.tex
+@@ -1,3 +1,6 @@
+ \chapter{Desenhos técnicos do modelo V75}\label{ap:desenhos}
+ Os desenhos a seguir são documentação autoral do modelo digital. As cotas são nominais e não representam medições das peças fabricadas. Material, tolerâncias e condições de fabricação não confirmados não foram convertidos em características comprovadas.
+ \includepdf[pages=-,fitpaper=false,pagecommand={\thispagestyle{plain}}]{Documentacao/DC-V75_desenhos.pdf}
++
++% Aviso editorial da cópia de revisão; não integra a prosa acadêmica.
++\pendencia{AP-V75}{Conferir material, tolerâncias e condições de fabricação nas pranchas finais. Se não confirmados, conservar a qualificação de modelo nominal e não apresentar os desenhos como inspeção das peças fabricadas.}
+--- antes/verificar_fontes.py
++++ depois/verificar_fontes.py
+@@ -33,8 +33,7 @@
+   if c=='}':level-=1
+   if level<0:errors.append('Chave fechada sem abertura: '+rel);break
+  if level:errors.append('Grupos desequilibrados: '+rel+' ('+str(level)+')')
+- # O único comando de pendência permitido é a definição que falha explicitamente.
+- if rel!='pendencias_dosecerta.tex' and re.search(r'\\pendencia\s*\{',s):errors.append('Marcador de pendência ativo: '+rel)
++ # Avisos de revisão são intencionais e são inventariados separadamente.
+  if '??' in s:errors.append('Interrogação dupla literal: '+rel)
+  if re.search(r'\b(?:INSERIR|TODO|FIXME)\b',s):errors.append('Instrução editorial ativa: '+rel)
+  if '\ufffd' in s:errors.append('Caractere de substituição UTF-8: '+rel)
+@@ -129,7 +128,22 @@
+   if re.search(r'(?i)\b\d{1,2} de (?:janeiro|fevereiro|março|abril|maio|junho|julho|agosto|setembro|outubro|novembro|dezembro)\b',t):errors.append('Calendário de desenvolvimento remanescente: '+name)
+   if re.search(r'&\s*&',t):errors.append('Célula vazia a revisar: '+name)
+ 
+-report={'checagem':'estatica_apenas','arquivos_tex_ativos':len(seen),'rotulos':len(labels),'chamadas_de_referencia':len(refs),'figuras_incluidas':len(graphics),'pdfs_incluidos':len(pdfs),'chaves_citadas':len(set(cites)),'entradas_bibtex':len(keys),'erros':errors,'compilacao_executada':False,'revisao_visual_do_pdf':False,'limitacoes':['A checagem não executa pdfLaTeX/BibTeX.','A existência de rótulos e chaves não substitui a compilação e suas passagens auxiliares.','Não valida medidas, resultados experimentais ou fiação física.'],'arquivos_ativos':seen}
++# A cópia de revisão admite avisos explícitos, nunca referências literais quebradas.
++review_notes=[]
++for rel,t in texts:
++ if rel!='pendencias_dosecerta.tex':
++  review_notes += [{'arquivo':rel,'id':key} for key in re.findall(r'\\pendencia\s*\{([^}]+)\}',t)]
++for key,n in Counter(v['id'] for v in review_notes).items():
++ if n>1:errors.append('Identificador de aviso de revisão duplicado: '+key)
++notes_manifest=ROOT/'REVISAO/avisos_revisao_restaurados.json'
++if notes_manifest.is_file():
++ expected=json.loads(notes_manifest.read_text())['avisos']
++ if {(v['arquivo'],v['id']) for v in expected}!={(v['arquivo'],v['id']) for v in review_notes}:errors.append('Inventário de avisos difere das chamadas ativas')
++if review_notes:
++ if r'\definecolor{DCPendente}{RGB}{180,0,0}' not in main:errors.append('Cor vermelha dos avisos de revisão ausente')
++ if r'\PackageError' in clean((ROOT/'pendencias_dosecerta.tex').read_text()):errors.append('Avisos intencionais ainda interrompem a compilação')
++
++report={'checagem':'estatica_apenas','arquivos_tex_ativos':len(seen),'rotulos':len(labels),'chamadas_de_referencia':len(refs),'figuras_incluidas':len(graphics),'pdfs_incluidos':len(pdfs),'chaves_citadas':len(set(cites)),'entradas_bibtex':len(keys),'erros':errors,'compilacao_executada':False,'revisao_visual_do_pdf':False,'copia_de_revisao':True,'quantidade_avisos_revisao':len(review_notes),'avisos_revisao':review_notes,'limitacoes':['A checagem não executa pdfLaTeX/BibTeX.','A existência de rótulos e chaves não substitui a compilação e suas passagens auxiliares.','Não valida medidas, resultados experimentais ou fiação física.'],'arquivos_ativos':seen}
+ (ROOT/'REVISAO').mkdir(exist_ok=True)
+ (ROOT/'REVISAO/checagem_estatica.json').write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n')
+ print(json.dumps({k:v for k,v in report.items() if k!='arquivos_ativos'},ensure_ascii=False,indent=2))
+--- antes/REVISAO/avisos_revisao_restaurados.json
++++ depois/REVISAO/avisos_revisao_restaurados.json
+@@ -0,0 +1,163 @@
++{
++  "tipo": "copia_de_revisao_com_avisos_visiveis",
++  "cor": "vermelho RGB 180,0,0",
++  "compilacao_executada": false,
++  "criterio": "Avisos separados da prosa; dados não disponíveis não foram inventados; limitações científicas mantidas. Não se exige realizar estudos futuros fora do escopo para preencher o texto.",
++  "avisos": [
++    {
++      "arquivo": "PreTextual/folhadeaprovacao.tex",
++      "id": "PRE-APROV",
++      "acao": "Incluir documento institucional com dados oficiais."
++    },
++    {
++      "arquivo": "PreTextual/agradecimentos.tex",
++      "id": "PRE-AGR",
++      "acao": "Inserir agradecimentos aprovados."
++    },
++    {
++      "arquivo": "PreTextual/epigrafe.tex",
++      "id": "PRE-EPI",
++      "acao": "Decidir inclusão do elemento opcional."
++    },
++    {
++      "arquivo": "Capitulos/03_estado_da_arte.tex",
++      "id": "IMG-FONTES",
++      "acao": "Conferir a página de origem e as condições de reprodução das oito imagens fornecidas para revisão, especialmente a correspondência da imagem AiCure com a fonte indicada. As imagens, suas chamadas e legendas já estão inseridas; não é necessário solicitá-las novamente."
++    },
++    {
++      "arquivo": "Capitulos/04_metodologia.tex",
++      "id": "MET01-ACEITE",
++      "acao": "Consolidar, a partir dos registros disponíveis, instrumentos, condições e responsáveis pela execução e conferência dos ensaios. Anexar a identificação às fichas técnicas sem atribuir etapas individuais na narrativa coletiva. O que não puder ser recuperado deve permanecer indicado como limitação."
++    },
++    {
++      "arquivo": "Capitulos/04_metodologia.tex",
++      "id": "MET02-VERSOES",
++      "acao": "Conferir as versões efetivamente utilizadas e reunir um manifesto sanitizado da configuração apresentada: CAD, fabricação, bibliotecas, firmware, central, API e Care. Não substituir lacunas por versões presumidas nem reunir ambientes distintos como se fossem um só."
++    },
++    {
++      "arquivo": "Capitulos/04_metodologia.tex",
++      "id": "MET03-IA",
++      "acao": "Conferir com a equipe a declaração de uso de ferramentas de inteligência artificial, as tarefas apoiadas e a revisão humana. Complementar produtos, modelos e versões apenas quando confirmados, sem atribuir uso a integrantes por suposição."
++    },
++    {
++      "arquivo": "Capitulos/05_requisitos.tex",
++      "id": "REQ02",
++      "acao": "Revisar com a orientação os limites quantitativos de aceitação e as amostragens propostas. Distinguir metas de engenharia, parâmetros implementados e desempenho medido; critérios sem aprovação não devem aparecer como aceite concluído."
++    },
++    {
++      "arquivo": "Capitulos/06_arquitetura.tex",
++      "id": "ARQ01",
++      "acao": "Conferir os diagramas com a montagem e a configuração que serão apresentadas, preservando a identificação dos diagramas históricos. Registrar mudanças de módulos, interfaces e ambientes somente quando documentadas."
++    },
++    {
++      "arquivo": "Capitulos/07_projeto_mecanico.tex",
++      "id": "MEC03",
++      "acao": "Completar a inspeção dimensional das peças fabricadas, se realizada, com instrumento, revisão e condição de medição. Na ausência desses registros, conservar as cotas V75 como nominais e a inspeção física como não realizada."
++    },
++    {
++      "arquivo": "Capitulos/07_projeto_mecanico.tex",
++      "id": "MEC04",
++      "acao": "Conferir material, lote, impressora, fatiador e parâmetros efetivamente empregados por peça; completar os fixadores e o inventário instalado. Confirmar também a função física da peça C e dos itens auxiliares do pogo, sem presumir sua fabricação."
++    },
++    {
++      "arquivo": "Capitulos/08_projeto_eletronico.tex",
++      "id": "ELE02",
++      "acao": "Conferir a montagem pós-reparos: ordem e orientação das vias pogo, continuidade ponto a ponto, bitolas e proteções. Vincular esquema e fotografias à configuração conferida; os diagramas funcionais existentes não substituem essa verificação."
++    },
++    {
++      "arquivo": "Capitulos/08_projeto_eletronico.tex",
++      "id": "ELE01",
++      "acao": "Complementar, quando houver registros de bancada, a identificação da fonte instalada, tensão nos pontos de carga, corrente em atuação, aquecimento e comportamento do barramento com o motor. Sem essas medições, manter os limites declarados e não afirmar validação elétrica integral."
++    },
++    {
++      "arquivo": "Capitulos/09_embarcados.tex",
++      "id": "EMB01",
++      "acao": "Reunir os manifestos e os registros de gravação das placas que serão apresentadas. Para ensaios adicionais de posição, energia, comunicação ou atualização, registrar a versão e a observação física; não transformar testes simulados em recuperação física comprovada."
++    },
++    {
++      "arquivo": "Capitulos/10_backend.tex",
++      "id": "BE02-AGENDA",
++      "acao": "Conferir RTC, bateria compatível, referência temporal e comissionamento da agenda na configuração apresentada. Se não houver ensaio documentado sem rede e após reinício, manter a operação autônoma como não demonstrada."
++    },
++    {
++      "arquivo": "Capitulos/10_backend.tex",
++      "id": "BE05-IMPLANTACAO",
++      "acao": "Confirmar se a correção de arquivamento aplicada por hot patch foi incorporada a uma imagem versionada e a um commit. Atualizar o texto apenas com evidência de implantação reproduzível; esta revisão não alterou serviços externos."
++    },
++    {
++      "arquivo": "Capitulos/10b_dados_rastreabilidade.tex",
++      "id": "BE03-SEGURANCA",
++      "acao": "Confirmar a rotação das credenciais cuja exposição foi registrada e documentar, sem revelar segredos, retenção, exclusão, restauração e permissões. A rotação não está comprovada nos materiais disponíveis; esta revisão não a executou."
++    },
++    {
++      "arquivo": "Capitulos/11_aplicativo.tex",
++      "id": "APP01",
++      "acao": "Identificar a revisão publicada do Care e a API correspondente e conferir os fluxos autenticados de sessão, expiração e acesso negado. As telas demonstrativas já incluídas não comprovam esses caminhos."
++    },
++    {
++      "arquivo": "Capitulos/11_aplicativo.tex",
++      "id": "APP04",
++      "acao": "Localizar relatórios finais das falhas e dos casos ignorados do aplicativo e da API. Se não houver correção e reteste documentados, preservar as contagens e as falhas abertas; não somar rodadas sobrepostas."
++    },
++    {
++      "arquivo": "Capitulos/12_visao_computacional.tex",
++      "id": "VIS02",
++      "acao": "Acrescentar capturas reais da versão final mostrando aquisição, pontos de referência, ROI, segmentação e interface, caso existam e possam ser divulgadas. Não substituir essas evidências por imagens geradas ou fotografias das soluções comerciais."
++    },
++    {
++      "arquivo": "Capitulos/12_visao_computacional.tex",
++      "id": "VIS01",
++      "acao": "Conferir o identificador do código e a implantação de vision-v3 3.0.0 no aparelho, com dependências e registros de câmera, cancelamento e falhas. Os parâmetros do anexo já foram integrados e não precisam ser preenchidos novamente."
++    },
++    {
++      "arquivo": "Capitulos/12_visao_computacional.tex",
++      "id": "VIS05",
++      "acao": "Localizar eventual avaliação independente da versão final, com sequências rotuladas, condições, matriz de confusão, inconclusivos, falhas técnicas, latência e frequência efetiva. Se não foi realizada, manter a declaração atual de ausência de métricas e o protocolo como continuidade; não inventar resultados nem confundir com versões anteriores."
++    },
++    {
++      "arquivo": "Capitulos/13_agente_ia.tex",
++      "id": "AG01",
++      "acao": "Confirmar a versão efetivamente chamada pelo Care, o relay publicado, o perfil MCP e o contexto de paciente. Conferir também a aplicação da correção de horário no caminho real e seu reteste; a existência da v31 no serviço não comprova sua utilização pelo aplicativo."
++    },
++    {
++      "arquivo": "Capitulos/13_agente_ia.tex",
++      "id": "AG03",
++      "acao": "Conferir a compatibilidade do manual indexado com o aparelho apresentado e localizar evidências de voz ponta a ponta e de limpeza dos dados de teste. Na ausência de novos ensaios, conservar o alcance textual e as limitações já declaradas."
++    },
++    {
++      "arquivo": "Capitulos/14_testes.tex",
++      "id": "TST01",
++      "acao": "Submeter à orientação o protocolo final, instrumentos, repetições, critérios e condições de parada. Se houver campanha adicional, preencher as fichas e preservar falhas e interrupções. Caso contrário, manter a distinção atual entre ensaios exploratórios realizados e campanha proposta."
++    },
++    {
++      "arquivo": "Capitulos/15_resultados.tex",
++      "id": "RES01",
++      "acao": "Conferir os resultados com os arquivos de evidência e a configuração apresentada. Incluir novos ensaios somente se executados e documentados; manter denominadores, revisões e a separação entre teste computacional e saída física."
++    },
++    {
++      "arquivo": "Capitulos/16_discussao.tex",
++      "id": "DIS01",
++      "acao": "Revisar a interpretação com a orientação após conferir as evidências finais. Alterar comparações e conclusões apenas se houver novos dados que as sustentem; os resultados clínicos das soluções comerciais não são resultados do DoseCerta."
++    },
++    {
++      "arquivo": "Capitulos/17_conclusao.tex",
++      "id": "CON01",
++      "acao": "Após a conferência final dos resultados, verificar a correspondência entre objetivos, resumo, abstract e conclusão. O texto dessas partes já está redigido; este aviso solicita conferência de coerência, não seu preenchimento do zero."
++    },
++    {
++      "arquivo": "PosTextual/apendices.tex",
++      "id": "TST05",
++      "acao": "Conferir a matriz requisito--teste--evidência e aprovar ou revisar os critérios propostos. Completar fichas apenas com registros reais; itens não executados devem continuar identificados como não avaliados, sem transformar a matriz em aceite integral."
++    },
++    {
++      "arquivo": "PosTextual/eletrica_detalhada.tex",
++      "id": "BOM01",
++      "acao": "Conferir fisicamente a lista instalada e completar identificações e quantidades ainda desconhecidas. Conciliar compras, doações e fretes se houver apuração de custo realizado; não substituir gasto efetivo por orçamento."
++    },
++    {
++      "arquivo": "PosTextual/desenhos_v75.tex",
++      "id": "AP-V75",
++      "acao": "Conferir material, tolerâncias e condições de fabricação nas pranchas finais. Se não confirmados, conservar a qualificação de modelo nominal e não apresentar os desenhos como inspeção das peças fabricadas."
++    }
++  ]
++}
+--- antes/00_LEIA_PRIMEIRO.txt
++++ depois/00_LEIA_PRIMEIRO.txt
+@@ -1,4 +1,4 @@
+-DOSECERTA — REVISÃO EDITORIAL E TÉCNICA
++DOSECERTA — CÓPIA DE REVISÃO COM AVISOS EM VERMELHO
+ 
+ ENTRADA DO PROJETO
+ Abra main.tex no Overleaf e selecione pdfLaTeX. O arquivo .latexmkrc
+@@ -10,7 +10,9 @@
+ nas inclusões, figuras, rótulos, referências cruzadas ou chaves bibliográficas.
+ NÃO foi compilado nem gerado PDF nesta rodada, conforme solicitado.
+ Paginação, quebras e diagramação visual ainda dependem da compilação.
+-A ausência de marcadores no fonte não substitui sua conferência no PDF.
++Os avisos de revisão permanecem intencionalmente visíveis em vermelho.
++Não são erros de referência nem devem ser confundidos com aceite final.
++Referências sem destino e chaves bibliográficas ausentes continuam sendo erros.
+ 
+ ALTERAÇÕES PRINCIPAIS
+ - Dedicatória com o texto fornecido.
+@@ -63,3 +65,18 @@
+ - Conferência visual das oito imagens realizada separadamente.
+ - Sem compilação e sem inspeção visual de PDF final.
+ - Consulte REVISAO/conferencia_final_sem_compilar.txt para os limites.
++
++CORREÇÃO DE INTERPRETAÇÃO — AVISOS PRESERVADOS
++- As pendências de revisão não foram consideradas resolvidas por remoção.
++- Folha de aprovação, agradecimentos e decisão sobre epígrafe reaparecem
++  como elementos com aviso visível. Nenhum conteúdo autoral foi inventado.
++- Avisos técnicos ainda pertinentes foram restaurados junto às seções.
++- A narrativa já redigida foi preservada, sem lacunas de frases.
++- Dedicatória, resumos, imagens e parâmetros já integrados não voltaram
++  a ser tratados como itens ausentes.
++- Estudos futuros não se tornam obrigatoriamente ensaios desta entrega:
++  sem dados novos, mantém-se a limitação e o recorte de escopo explícitos.
++- O verificador informa erros técnicos e avisos editoriais separadamente.
++- Inventário: REVISAO/avisos_revisao_restaurados.json.
++- Não foi executada compilação; não se certifica a ausência de referências
++  indefinidas ou a diagramação no PDF sem suas passagens auxiliares.
+--- antes/REVISAO/conferencia_final_sem_compilar.txt
++++ depois/REVISAO/conferencia_final_sem_compilar.txt
+@@ -1,3 +1,12 @@
++ESTADO ATUAL — CÓPIA DE REVISÃO COM AVISOS EM VERMELHO
++A interpretação anterior foi corrigida: os avisos de ações ainda abertas
++foram restaurados, separadamente do texto acadêmico. Folha de aprovação,
++agradecimentos e decisão sobre epígrafe permanecem visíveis para a equipe.
++A ausência de erros estruturais não significa ausência de pendências.
++Consulte avisos_revisao_restaurados.json e checagem_estatica.json.
++Nenhum ensaio, serviço externo ou compilação foi executado nesta correção.
++Os itens abaixo registram as integrações anteriores, não aceite definitivo.
++
+ DOSECERTA — CONFERÊNCIA FINAL DOS FONTES, SEM COMPILAR
+ 
+ ESCOPO CONCLUÍDO

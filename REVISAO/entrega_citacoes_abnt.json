@@ -1,0 +1,22 @@
+{
+  "entrega": "Projeto DoseCerta completo com correções de redação, citações autor-data e bibliografia ABNT",
+  "arquivo_principal": "main.tex",
+  "bibliografia": "FEI-bib/dosecerta-referencias.bib",
+  "estilo_bibliografico": "classe/abntex2-alf-USPSC.bst",
+  "trecho_da_imagem": "Segundo o Instituto Brasileiro de Geografia e Estatística \\cite{IBGE2023}, o Censo Demográfico registrou...",
+  "entradas_bibtex": 73,
+  "chaves_citadas": 67,
+  "chamadas_narrativas": 57,
+  "chamadas_parenteticas": 56,
+  "erros_estaticos": [],
+  "avisos_editoriais_preservados": 31,
+  "arquivos_dados_documentacao_figuras_preservados_por_hash": 102,
+  "compilacao_executada": false,
+  "revisao_visual_pdf": false,
+  "limites": "A checagem estática não certifica a renderização do PDF nem equivale à validação independente integral de todas as fontes.",
+  "exemplo_de_leitura": "Segundo o Instituto Brasileiro de Geografia e Estatística (IBGE, 2023), o Censo Demográfico registrou...",
+  "transcricoes_bibliograficas_literais_identificadas": 0,
+  "trechos_entre_aspas_revistos": 15,
+  "tratamento_das_diretas": "Nenhuma transcrição bibliográfica literal identificada no texto atual; nenhuma citação direta ou página criada.",
+  "padronizacao_institucional": "Nome por extenso seguido da chamada parentética com sigla e ano; bibliografia e lista de siglas atualizadas."
+}

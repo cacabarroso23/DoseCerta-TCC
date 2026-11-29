@@ -51,8 +51,7 @@ A validação do paciente pelo relay não equivale à propagação desse context
 \subsection{Ferramentas e operações}
 O servidor MCP define duas ferramentas de leitura e seis de escrita, apresentadas na Tabela~\ref{tab:13-1}.
 As ferramentas mantêm a separação entre interpretar a solicitação e executar regras de negócio; o modelo não deve alterar o banco fora desse caminho.
-O uso de um servidor de ferramentas segue o princípio de exposição de operações e esquemas ao cliente MCP.
-\cite{MCP_SPEC}
+O uso de um servidor de ferramentas segue a especificação do \citeonline{MCP_SPEC}, que descreve a exposição de operações e esquemas ao cliente.
 {\small\setlength{\tabcolsep}{3pt}\begin{longtable}{p{\dimexpr0.44\linewidth-2\tabcolsep\relax}p{\dimexpr0.12\linewidth-2\tabcolsep\relax}p{\dimexpr0.32\linewidth-2\tabcolsep\relax}}\caption{Ferramentas do servidor MCP do agente}\label{tab:13-1}\\
 \hline
 \textbf{Ferramenta} & \textbf{Tipo} & \textbf{Papel}\\\hline
@@ -95,3 +94,9 @@ As operações de cuidado continuam disponíveis pelas telas do aplicativo, perm
 
 \subsection{Limites da evidência disponível}
 A avaliação textual está vinculada à configuração e ao caminho de ferramentas descritos nos resultados. Não valida automaticamente voz, versões posteriores, integração completa com o Care ou isolamento multipaciente.
+
+% Aviso editorial da cópia de revisão; não integra a prosa acadêmica.
+\pendencia{AG01}{Confirmar a versão efetivamente chamada pelo Care, o relay publicado, o perfil MCP e o contexto de paciente. Conferir também a aplicação da correção de horário no caminho real e seu reteste; a existência da v31 no serviço não comprova sua utilização pelo aplicativo.}
+
+% Aviso editorial da cópia de revisão; não integra a prosa acadêmica.
+\pendencia{AG03}{Conferir a compatibilidade do manual indexado com o aparelho apresentado e localizar evidências de voz ponta a ponta e de limpeza dos dados de teste. Na ausência de novos ensaios, conservar o alcance textual e as limitações já declaradas.}

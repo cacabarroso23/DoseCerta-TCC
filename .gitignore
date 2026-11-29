@@ -9,4 +9,5 @@
 *.out
 *.toc
 *.synctex.gz
+main.pdf
 __pycache__/

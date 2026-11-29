@@ -1,0 +1,284 @@
+--- antes/main.tex
++++ depois/main.tex
+@@ -38,6 +38,8 @@
+  abnt-verbatim-entry=no]{abntex2cite}
+ \bibliographystyle{classe/abntex2-alf-USPSC}
+ \renewcommand{\ABNTEXfontereduzida}{\fontsize{10}{12}\selectfont}
++% Blocos de citação direta: fonte menor, espaço simples e recuo padronizado.
++\setlength{\ABNTEXcitacaorecuo}{4cm}
+ \renewcommand{\ABNTEXchapterfont}{\rmfamily}
+ \newcommand{\citefonte}[1]{\fontsize{10}{12}\selectfont\citeauthor{#1}, \citeyear{#1}}
+ \usepackage{multicol}
+--- antes/Capitulos/01_introducao.tex
++++ depois/Capitulos/01_introducao.tex
+@@ -1,6 +1,6 @@
+ \chapter{Introdução}\label{cap:introducao}
+ \section{Contextualização e problema}
+-O envelhecimento populacional e a convivência com doenças crônicas ampliam a necessidade de apoio à administração de medicamentos. Segundo o \citeonline{IBGE2023}, o Censo Demográfico registrou 32,1 milhões de pessoas com 60 anos ou mais no Brasil, equivalentes a 15,8\% da população. Na análise nacional da Pesquisa Nacional sobre Acesso, Utilização e Promoção do Uso Racional de Medicamentos (PNAUM), \citeonline{RAMOS2016} identificaram polifarmácia em 18,0\% dos idosos com pelo menos uma das oito doenças crônicas investigadas, considerando o uso de cinco ou mais medicamentos para essas condições.
++O envelhecimento populacional e a convivência com doenças crônicas ampliam a necessidade de apoio à administração de medicamentos. Segundo o Instituto Brasileiro de Geografia e Estatística \cite{IBGE2023}, o Censo Demográfico registrou 32,1 milhões de pessoas com 60 anos ou mais no Brasil, equivalentes a 15,8\% da população. Na análise nacional da Pesquisa Nacional sobre Acesso, Utilização e Promoção do Uso Racional de Medicamentos (PNAUM), \citeonline{RAMOS2016} identificaram polifarmácia em 18,0\% dos idosos com pelo menos uma das oito doenças crônicas investigadas, considerando o uso de cinco ou mais medicamentos para essas condições.
+ 
+ Administrar diferentes medicamentos exige organizar horários, quantidades, disponibilidade e identificação correta das doses. Esquecimentos, trocas e erros de quantidade estão entre os problemas da autoadministração domiciliar. A revisão de \citeonline{MIRA2015} encontrou frequências de erros entre 19\% e 59\% nos estudos incluídos, com diferenças de população e de método. Esses problemas motivam recursos que auxiliem tanto a organização quanto o acompanhamento da tomada.
+ 
+--- antes/Capitulos/02_fundamentacao.tex
++++ depois/Capitulos/02_fundamentacao.tex
+@@ -31,7 +31,7 @@
+ 
+ Para rastrear um evento, são necessários identidade da operação, origem, instante, versão/configuração pertinente e estado observado. O mesmo identificador pode vincular pedido, execução e confirmação, sem apagar a diferença entre essas etapas. Ausência de resposta não deve ser convertida em certeza de ausência de movimento.
+ 
+-Atualização de software também exige distinguir integridade e autenticidade. O SHA-256, especificado pelo \citeonline{NIST_SHA}, ajuda a detectar mudança do conteúdo; sozinho, não prova autoria nem impede substituição do arquivo e do próprio resumo. A origem confiável e o mecanismo de verificação precisam ser considerados separadamente.
++Atualização de software também exige distinguir integridade e autenticidade. O SHA-256, especificado pelo National Institute of Standards and Technology \cite{NIST_SHA}, ajuda a detectar mudança do conteúdo; sozinho, não prova autoria nem impede substituição do arquivo e do próprio resumo. A origem confiável e o mecanismo de verificação precisam ser considerados separadamente.
+ \subsection{Aplicativo Care e interação humano--computador}\label{sec:teoria_app}
+ A interface transforma os estados do sistema em ações compreensíveis: cadastrar a rotina, consultar eventos e diferenciar falha, espera e conclusão. A documentação do \citeonline{REACT_DOC} organiza a construção de interfaces por componentes, propriedades e estado; esses conceitos sustentam reutilização e atualização de tela, sem transformar uma mudança visual em evidência de ação no aparelho.
+ 
+@@ -72,7 +72,7 @@
+ A avaliação compara sequências anotadas por referência independente e contabiliza verdadeiros e falsos positivos e negativos. Precisão, sensibilidade e acurácia descrevem aspectos diferentes do reconhecimento; proporção de inconclusivos, falhas operacionais, latência e frequência efetiva de quadros também são necessárias. A avaliação proposta usa a sequência visual simulada como referência, não um desfecho clínico. A implementação, seus parâmetros e os critérios de análise são apresentados na Seção~\ref{cap:visao}.
+ 
+ \subsection{Agente de IA, voz e uso de ferramentas}\label{sec:teoria_ia}
+-Modelos de linguagem produzem respostas a partir do contexto e não são uma fonte autônoma de verdade sobre o tratamento. O perfil de IA generativa do \citeonline{NIST_GENAI} discute riscos de confabulação, privacidade e integridade da informação. Por isso, respostas fluentes não devem ser equiparadas a orientação clínica validada.
++Modelos de linguagem produzem respostas a partir do contexto e não são uma fonte autônoma de verdade sobre o tratamento. O perfil de IA generativa do National Institute of Standards and Technology \cite{NIST_GENAI} discute riscos de confabulação, privacidade e integridade da informação. Por isso, respostas fluentes não devem ser equiparadas a orientação clínica validada.
+ 
+ Um agente com ferramentas separa a formulação da intenção da execução de operações. A especificação do \citeonline{MCP_SPEC} padroniza a exposição de ferramentas e suas entradas e saídas; não concede automaticamente permissão para alterar dados. Validação de parâmetros, controle de acesso e confirmação de ações sensíveis devem permanecer nos componentes responsáveis pela execução.
+ 
+--- antes/Capitulos/04_metodologia.tex
++++ depois/Capitulos/04_metodologia.tex
+@@ -42,7 +42,7 @@
+ A concepção, as decisões técnicas, a condução dos trabalhos e a avaliação dos resultados são de responsabilidade dos autores.
+ \subsection{Identificação das versões}
+ Além da versão legível, registra-se, quando disponível, um resumo criptográfico (\emph{hash}), como SHA-256: uma sequência calculada a partir do conteúdo do arquivo.
+-Sua comparação ajuda a identificar se dois arquivos têm o mesmo conteúdo ou se houve alteração. O SHA-256 é definido pelo \citeonline{NIST_SHA}.
++Sua comparação ajuda a identificar se dois arquivos têm o mesmo conteúdo ou se houve alteração. O SHA-256 é definido pelo National Institute of Standards and Technology \cite{NIST_SHA}.
+ Um hash não é senha, criptografia do arquivo ou assinatura de autoria; a verificação de autenticidade de uma atualização exige também um mecanismo de confiança, como assinatura digital.
+ Por exemplo, calcular o SHA-256 antes de enviar uma atualização e recalculá-lo após o recebimento permite verificar se os conteúdos conferem.
+ O valor precisa ser obtido de uma referência confiável; um atacante que substitua o arquivo e o resumo não é impedido por essa comparação isolada.
+--- antes/Capitulos/11_aplicativo.tex
++++ depois/Capitulos/11_aplicativo.tex
+@@ -188,7 +188,7 @@
+ A interface distingue carregamento, conclusão, recusa e resultado desconhecido.
+ Uma consulta vazia não é tratada como estoque zero, e uma resposta do assistente não é tratada como alteração gravada.
+ Mensagens de erro da API e do aparelho são traduzidas para frases curtas, com orientação sobre o que fazer; por exemplo, a perda de comunicação com o submódulo durante um giro gera a orientação de verificar energia e contatos.
+-A interface adota as WCAG 2.2 do \citeonline{WCAG22} como referência: controles identificados por texto e por rótulo acessível, estados comunicados por texto além da cor, contraste elevado nos elementos principais e áreas de toque amplas.
++A interface adota as WCAG 2.2 do World Wide Web Consortium \cite{WCAG22} como referência: controles identificados por texto e por rótulo acessível, estados comunicados por texto além da cor, contraste elevado nos elementos principais e áreas de toque amplas.
+ A conformidade com as diretrizes depende de avaliação específica, ainda não realizada.
+ \begin{figure}[H]
+ \centering
+--- antes/Capitulos/02a_problematica.tex
++++ depois/Capitulos/02a_problematica.tex
+@@ -1,6 +1,6 @@
+ \section{Problemática e conceitos do domínio}\label{sec:problematica}
+ \subsection{Envelhecimento e polifarmácia}
+-Segundo o \citeonline{IBGE2023}, o Censo Demográfico registrou 32.113.490 pessoas com 60 anos ou mais no Brasil, equivalentes a 15,8\% da população. O crescimento dessa população amplia a relevância de recursos que apoiem a organização e o acompanhamento do tratamento.
++Segundo o Instituto Brasileiro de Geografia e Estatística \cite{IBGE2023}, o Censo Demográfico registrou 32.113.490 pessoas com 60 anos ou mais no Brasil, equivalentes a 15,8\% da população. O crescimento dessa população amplia a relevância de recursos que apoiem a organização e o acompanhamento do tratamento.
+ 
+ Conforme a revisão de \citeonline{MASNOON2017}, polifarmácia designa o uso concomitante de múltiplos medicamentos. O limiar de cinco ou mais é frequente na literatura, mas coexistem definições distintas, e a quantidade, por si só, não identifica prescrição inadequada.
+ 
+@@ -8,13 +8,13 @@
+ 
+ Em Florianópolis, \citeonline{PEREIRA2017} encontraram, em estudo transversal de base populacional, prevalência de 32,0\% para uso de cinco ou mais medicamentos. As diferenças de local, população, período e definição impedem interpretar 18,0\% e 32,0\% como uma série temporal ou como medidas diretamente equivalentes.
+ \subsection{Adesão, complexidade e erros domiciliares}
+-A adesão envolve a correspondência entre o comportamento da pessoa e as recomendações acordadas com o profissional de saúde; não se resume ao acionamento de um aparelho. O relatório da Organização Mundial da Saúde (OMS), publicado por \citeonline{WHO2003}, estimou adesão média próxima de 50\% em tratamentos de longo prazo em países desenvolvidos. A estimativa é histórica e não representa uma taxa atual específica do Brasil ou dos usuários do DoseCerta.
++A adesão envolve a correspondência entre o comportamento da pessoa e as recomendações acordadas com o profissional de saúde; não se resume ao acionamento de um aparelho. O relatório da Organização Mundial da Saúde \cite{WHO2003} estimou adesão média próxima de 50\% em tratamentos de longo prazo em países desenvolvidos. A estimativa é histórica e não representa uma taxa atual específica do Brasil ou dos usuários do DoseCerta.
+ 
+ Em estudo com idosos de Bagé, \citeonline{TAVARES2013} observaram que o uso de três ou mais medicamentos esteve associado à baixa adesão. Por se tratar de associação observacional, esse resultado não demonstra que o número de medicamentos, isoladamente, cause a não adesão.
+ 
+ A revisão de \citeonline{MIRA2015} encontrou frequências de erros cometidos pelos pacientes no domicílio entre 19\% e 59\% nos estudos incluídos. Dose incorreta, esquecimento e troca de medicamentos estiveram entre os erros relatados. As diferenças de população e método explicam a amplitude dos resultados.
+ 
+-Segundo a \citeonline{WHO2019POLY}, a segurança na polifarmácia exige também revisão do tratamento, comunicação e participação do paciente e da equipe de saúde. Automatizar uma prescrição incorreta não a torna correta. Assim, o DoseCerta é tratado como apoio técnico à rotina prescrita, não como instrumento de prescrição ou decisão clínica.
++Segundo a Organização Mundial da Saúde \cite{WHO2019POLY}, a segurança na polifarmácia exige também revisão do tratamento, comunicação e participação do paciente e da equipe de saúde. Automatizar uma prescrição incorreta não a torna correta. Assim, o DoseCerta é tratado como apoio técnico à rotina prescrita, não como instrumento de prescrição ou decisão clínica.
+ \subsection{Dispensação e verificação visual da tomada}
+ No DoseCerta, o registro automático de tomada tem origem na visão computacional. A câmera integrada ao dispositivo captura as imagens, e o algoritmo reconhece o processo de ingestão pela sequência formada por objeto entre os dedos, deslocamento da mão até a boca, abertura e fechamento da boca e desaparecimento aparente do objeto. O resultado é associado à rotina e disponibilizado para acompanhamento no Care. Essa análise acrescenta informação sobre o uso após a liberação do medicamento, função que não é atendida apenas pelo sensor do disco ou pela retirada do recipiente.
+ 
+@@ -27,4 +27,4 @@
+ 
+ Na avaliação comparativa de \citeonline{PATEL2020}, idosos, cuidadores e profissionais avaliaram 21 produtos eletrônicos de adesão. O uso apropriado exigiu em média 12,7 passos; a conclusão de todos os passos sem ajuda ocorreu em 55,3\% dos testes. Esses resultados fundamentam a busca por fluxos simples e pela redução das etapas de configuração.
+ 
+-As WCAG 2.2, publicadas pelo \citeonline{WCAG22}, orientam o contraste, a identificação textual dos estados, o foco, o tamanho de alvos e as alternativas à comunicação apenas por cor na interface digital. A adoção dessas diretrizes é uma orientação de projeto, não uma certificação automática de conformidade.
++As WCAG 2.2, publicadas pelo World Wide Web Consortium \cite{WCAG22}, orientam o contraste, a identificação textual dos estados, o foco, o tamanho de alvos e as alternativas à comunicação apenas por cor na interface digital. A adoção dessas diretrizes é uma orientação de projeto, não uma certificação automática de conformidade.
+--- antes/Capitulos/02d_armazenamento.tex
++++ depois/Capitulos/02d_armazenamento.tex
+@@ -1,30 +1,30 @@
+ \section{Armazenamento de medicamentos fora da embalagem original}\label{sec:armazenamento-teoria}
+ \subsection{Embalagem, estabilidade e proteção}
+-Segundo \citeonline{MEDSAFE2014} e \citeonline{TAN2016}, a embalagem primária integra a proteção do medicamento contra umidade, luz, oxigênio e contaminação. Retirar uma unidade de seu blister ou frasco altera o sistema no qual sua estabilidade foi estabelecida. Por isso, o prazo de validade do fabricante não pode ser transferido automaticamente para um reservatório de dispensação. A estabilidade depende da formulação, do revestimento, da embalagem, da temperatura, da umidade relativa e do tempo de exposição.
++Segundo a Medicines and Medical Devices Safety Authority \cite{MEDSAFE2014} e a revisão de \citeonline{TAN2016}, a embalagem primária integra a proteção do medicamento contra umidade, luz, oxigênio e contaminação. Retirar uma unidade de seu blister ou frasco altera o sistema no qual sua estabilidade foi estabelecida. Por isso, o prazo de validade do fabricante não pode ser transferido automaticamente para um reservatório de dispensação. A estabilidade depende da formulação, do revestimento, da embalagem, da temperatura, da umidade relativa e do tempo de exposição.
+ 
+ Conforme \citeonline{SILVA2024_ESTABILIDADE}, a conservação requer distinguir estabilidade química, física, microbiológica, terapêutica e toxicológica. A manutenção do teor não garante desintegração, dissolução ou integridade mecânica adequadas, e ausência de alteração visual não exclui degradação. A literatura brasileira de estabilidade relaciona esses atributos à formulação, aos fatores ambientais e ao sistema de embalagem, reforçando que o prazo de validade resulta de estudos em condições definidas.
+ 
+ A aplicação ao DoseCerta exige distinguir capacidade de armazenamento e tempo admissível de permanência. Um reservatório fisicamente capaz de comportar várias semanas não comprova conservação durante esse intervalo. Da mesma forma, barreira de luz e dessecante são recursos de projeto cuja eficácia precisa ser medida no conjunto montado.
+ \subsection{Enquadramento brasileiro}
+-No âmbito das farmácias e drogarias, a RDC n.º 44, de \citeonline{ANVISA_RDC44}, contempla condições de conservação e organização dos produtos. Esse escopo não corresponde à validação de um reservatório doméstico. A orientação de \citeonline{CFF2023}, publicada pelo Conselho Federal de Farmácia, destaca os riscos da retirada da embalagem e a importância da orientação farmacêutica. Trata-se de recomendação de cuidado, não de uma autorização genérica de permanência no silo.
++No âmbito das farmácias e drogarias, a RDC n.º 44, da Agência Nacional de Vigilância Sanitária (Anvisa), contempla condições de conservação e organização dos produtos \cite{ANVISA_RDC44}. Esse escopo não corresponde à validação de um reservatório doméstico. A orientação de \citeonline{CFF2023}, publicada pelo Conselho Federal de Farmácia, destaca os riscos da retirada da embalagem e a importância da orientação farmacêutica. Trata-se de recomendação de cuidado, não de uma autorização genérica de permanência no silo.
+ 
+-A RDC n.º 80, de \citeonline{ANVISA_RDC80}, estabelece o fracionamento a partir de embalagens especialmente desenvolvidas para essa finalidade, sem exposição do medicamento ao meio externo. Transferir comprimidos soltos para um silo não equivale a preservar a embalagem primária fracionável. Essa distinção delimita o uso da norma como referência, sem enquadrar o protótipo automaticamente como estabelecimento autorizado a fracionar medicamentos.
++A RDC n.º 80 estabelece o fracionamento a partir de embalagens especialmente desenvolvidas para essa finalidade, sem exposição do medicamento ao meio externo \cite{ANVISA_RDC80}. Transferir comprimidos soltos para um silo não equivale a preservar a embalagem primária fracionável. Essa distinção delimita o uso da norma como referência, sem enquadrar o protótipo automaticamente como estabelecimento autorizado a fracionar medicamentos.
+ 
+-O Anexo VI da RDC n.º 67, de \citeonline{ANVISA_RDC67}, trata do preparo de dose unitária e da unitarização em serviços de saúde. Nas situações específicas previstas no item 3.9, a norma diferencia a preservação da embalagem primária da remoção ou substituição e utiliza o limite de 25\% do prazo remanescente quando não houver recomendação específica. As disposições de conservação e rastreabilidade pertencem ao contexto regulado de farmácias e serviços de saúde; não autorizam atribuir o mesmo prazo a um silo doméstico sem evidência.
++O Anexo VI da RDC n.º 67 trata do preparo de dose unitária e da unitarização em serviços de saúde \cite{ANVISA_RDC67}. Nas situações específicas previstas no item 3.9, a norma diferencia a preservação da embalagem primária da remoção ou substituição e utiliza o limite de 25\% do prazo remanescente quando não houver recomendação específica. As disposições de conservação e rastreabilidade pertencem ao contexto regulado de farmácias e serviços de saúde; não autorizam atribuir o mesmo prazo a um silo doméstico sem evidência.
+ 
+-A RDC n.º 318, de \citeonline{ANVISA_RDC318}, estabelece critérios de estudos de estabilidade de insumos farmacêuticos ativos e medicamentos. Condições de longa duração, como $30\,^{\circ}\mathrm{C}$ e 75\% de umidade relativa nos casos aplicáveis, servem de referência para discutir o ambiente quente e úmido; não constituem um ensaio realizado com o DoseCerta. O enquadramento sanitário do equipamento também requer análise de finalidade e risco, considerando a RDC n.º 751 \cite{ANVISA_RDC751}.
++A RDC n.º 318 estabelece critérios de estudos de estabilidade de insumos farmacêuticos ativos e medicamentos \cite{ANVISA_RDC318}. Condições de longa duração, como $30\,^{\circ}\mathrm{C}$ e 75\% de umidade relativa nos casos aplicáveis, servem de referência para discutir o ambiente quente e úmido; não constituem um ensaio realizado com o DoseCerta. O enquadramento sanitário do equipamento também requer análise de finalidade e risco, considerando a RDC n.º 751 \cite{ANVISA_RDC751}.
+ \subsection{Prazos e critérios utilizados fora do Brasil}
+-As referências internacionais adotam escopos e condições diferentes. A \citeonline{RPS2013} recomenda avaliar a necessidade do organizador e a capacidade do paciente, sem presumir que toda apresentação seja adequada ao reacondicionamento. O documento considera a prática usual de fornecimento para quatro semanas, correspondente a 28 dias, mas não estabelece esse intervalo como estabilidade universal das formulações.
++As referências internacionais adotam escopos e condições diferentes. A Royal Pharmaceutical Society \cite{RPS2013} recomenda avaliar a necessidade do organizador e a capacidade do paciente, sem presumir que toda apresentação seja adequada ao reacondicionamento. O documento considera a prática usual de fornecimento para quatro semanas, correspondente a 28 dias, mas não estabelece esse intervalo como estabilidade universal das formulações.
+ 
+-A orientação do \citeonline{SPS_MCA} recomenda manter medicamentos em organizadores pelo menor tempo necessário, em geral até cinco semanas, e admite considerar até oito semanas quando o sistema é hermético e selado. O documento ressalta que os dados de estabilidade são limitados e que a decisão depende do medicamento e da avaliação profissional. Esses intervalos não constituem prazo garantido para qualquer apresentação nem descrevem um reservatório aberto periodicamente por disco dosador.
++A orientação do Specialist Pharmacy Service do National Health Service \cite{SPS_MCA} recomenda manter medicamentos em organizadores pelo menor tempo necessário, em geral até cinco semanas, e admite considerar até oito semanas quando o sistema é hermético e selado. O documento ressalta que os dados de estabilidade são limitados e que a decisão depende do medicamento e da avaliação profissional. Esses intervalos não constituem prazo garantido para qualquer apresentação nem descrevem um reservatório aberto periodicamente por disco dosador.
+ 
+ Na revisão de \citeonline{CHURCH2006}, a recomendação histórica de uso por até sete dias em dispositivos não selados contrasta com referências de até oito semanas em sistemas selados, quando compatíveis com o produto. Esses intervalos são apresentados em seu contexto histórico e técnico; a diferença de vedação é central, e não apenas a duração.
+ 
+ As referências à USP também exigem separar categorias de embalagem e edições. Uma síntese histórica da USP24/NF19 descreve até 60 dias para embalagens personalizadas de medicamentos de um paciente, limitado pelo menor prazo aplicável entre os produtos e suas condições. Esse registro é histórico, obtido de fonte secundária, e não é utilizado para atribuir validade atual ao DoseCerta. A regra de fração do prazo remanescente discutida no contexto de reembalagem unitária não deve ser fundida a esse critério como se pertencessem ao mesmo sistema de acondicionamento \cite{USP_HISTORICO,FDA2020}.
+ 
+-Nos Estados Unidos, a orientação da \citeonline{FDA2020} para reembaladores comerciais de formas sólidas orais em dose unitária admite, sob condições específicas, prazo que não exceda seis meses ou 25\% do tempo remanescente da embalagem original, prevalecendo o menor. A orientação exige características de barreira da embalagem, proteção da luz quando aplicável, condições ambientais compatíveis e ausência de proibição de reembalagem na rotulagem. Seu escopo não corresponde ao abastecimento doméstico de um reservatório aberto periodicamente.
++Nos Estados Unidos, a orientação da Food and Drug Administration \cite{FDA2020} para reembaladores comerciais de formas sólidas orais em dose unitária admite, sob condições específicas, prazo que não exceda seis meses ou 25\% do tempo remanescente da embalagem original, prevalecendo o menor. A orientação exige características de barreira da embalagem, proteção da luz quando aplicável, condições ambientais compatíveis e ausência de proibição de reembalagem na rotulagem. Seu escopo não corresponde ao abastecimento doméstico de um reservatório aberto periodicamente.
+ 
+-Na Nova Zelândia, a \citeonline{MEDSAFE2014} destaca que alguns medicamentos devem permanecer no recipiente original até a administração. A escolha de um prazo depende, portanto, da apresentação e de sua proteção, e não apenas do número de dias entre reabastecimentos.
++Na Nova Zelândia, a Medicines and Medical Devices Safety Authority \cite{MEDSAFE2014} destaca que alguns medicamentos devem permanecer no recipiente original até a administração. A escolha de um prazo depende, portanto, da apresentação e de sua proteção, e não apenas do número de dias entre reabastecimentos.
+ 
+ Para o projeto, sete dias, 28 dias e oito semanas constituem horizontes de investigação com exigências progressivas, não prazos de validade já demonstrados. O primeiro permite iniciar uma campanha de curta duração; os demais dependem de barreira e resultados de estabilidade específicos.
+ \subsection{Resultados de estudos de estabilidade}
+@@ -49,7 +49,7 @@
+ Formulações de nifedipina e valproato de sódio & Proteção da luz e/ou umidade conforme a apresentação; conservar a barreira indicada na bula.\\\hline
+ Efervescentes, dispersíveis e determinadas formas orodispersíveis, bucais e sublinguais & Sensibilidade à umidade; manter embalagem protetora até o momento apropriado de administração.\\\hline
+ Cabergolina com dessecante e cápsulas de ciclosporina & Preservar, respectivamente, o controle de umidade do recipiente e a barreira que evita perda de componente volátil.\\\hline
+-\end{longtable}\noindent Fonte: elaboração própria, com base em \citeonline{MEDSAFE2014}.\par}
++\end{longtable}\noindent Fonte: elaboração própria, com base em Medicines and Medical Devices Safety Authority \cite{MEDSAFE2014}.\par}
+ Há ainda risco de manipulação: preparações citotóxicas sólidas e unidades quebradas de finasterida, por exemplo, requerem precauções que ultrapassam o controle de umidade. Assim, compatibilidade geométrica com o disco não é critério suficiente de elegibilidade para o reservatório \cite{MEDSAFE2014}.
+ 
+ O reservatório convencional não é proposto para medicamentos cuja bula determine permanência na embalagem original até a tomada. Nesses casos, o acompanhamento pode ser mantido no aplicativo sem dispensação a granel, ou uma futura solução mecânica deve preservar a embalagem primária. A escolha final depende de análise farmacêutica da apresentação específica.
+--- antes/Capitulos/07a_proposta_armazenamento.tex
++++ depois/Capitulos/07a_proposta_armazenamento.tex
+@@ -28,6 +28,6 @@
+ 28 dias & Horizonte intermediário associado à rotina de quatro semanas dos organizadores. É proposto para versão com barreira melhorada, não transferido como estabilidade demonstrada \cite{RPS2013,SPS_MCA}. & Demonstrar desempenho das juntas, da saída e do dessecante e estabilidade das apresentações selecionadas.\\\hline
+ 8 semanas & Horizonte exploratório associado a referências para organizadores selados, inclusive a possibilidade considerada pelo SPS. Não equivale à autonomia já autorizada do silo \cite{CHURCH2006,SPS_MCA}. & Ensaios físicos e químicos no reservatório final; não extrapolar a classificação de organizadores selados para o disco rotativo.\\\hline
+ \end{longtable}\noindent Fonte: elaboração própria; bases conceituais na Seção~\ref{sec:armazenamento-teoria}.\par}
+-A orientação do \citeonline{SPS_MCA} distingue o intervalo geral de até cinco semanas da possibilidade de considerar até oito semanas para organizadores herméticos e selados. Nenhum desses intervalos se transfere automaticamente ao silo rotativo do DoseCerta. A duração pretendida e o prazo de validade farmacêutica são grandezas distintas; a escolha de 7, 28 e 56 dias organiza a progressão dos ensaios, sem dispensar verificação de cada apresentação e da embalagem efetiva.
++A orientação do Specialist Pharmacy Service do National Health Service \cite{SPS_MCA} distingue o intervalo geral de até cinco semanas da possibilidade de considerar até oito semanas para organizadores herméticos e selados. Nenhum desses intervalos se transfere automaticamente ao silo rotativo do DoseCerta. A duração pretendida e o prazo de validade farmacêutica são grandezas distintas; a escolha de 7, 28 e 56 dias organiza a progressão dos ensaios, sem dispensar verificação de cada apresentação e da embalagem efetiva.
+ 
+ A evolução proposta parte da caracterização do reservatório e só amplia a permanência se os resultados sustentarem a mudança. Os recursos ainda não implementados e o programa de verificação são tratados como trabalhos futuros na Seção~\ref{sec:validacao-armazenamento}.
+--- antes/PreTextual/abreviaturas_siglas.tex
++++ depois/PreTextual/abreviaturas_siglas.tex
+@@ -1,6 +1,7 @@
+ \begin{siglas}
+ \item[ADC] Conversor analógico-digital
+ \item[AHMD] Automated Home Medication Dispenser
++\item[Anvisa] Agência Nacional de Vigilância Sanitária
+ \item[API] Interface de programação de aplicações
+ \item[ARM] Família de arquitetura de processadores Arm
+ \item[BCM] Convenção de identificação de GPIO Broadcom na Raspberry Pi
+@@ -11,12 +12,13 @@
+ \item[CI] Circuito integrado
+ \item[CLI] Interface de linha de comando
+ \item[CPU] Unidade central de processamento
+-\item[CSP] Content Security Policy, política de segurança de conteúdo
+ \item[CRC] Verificação cíclica de redundância
+ \item[CSI] Camera Serial Interface
++\item[CSP] Content Security Policy, política de segurança de conteúdo
+ \item[CSV] Valores separados por vírgula
+ \item[DC1] Identificação do protocolo de comunicação do DoseCerta
+ \item[DCNT] Doenças crônicas não transmissíveis
++\item[FDA] Food and Drug Administration
+ \item[FPS] Quadros por segundo
+ \item[GPIO] Entrada/saída de uso geral
+ \item[HTTP] Hypertext Transfer Protocol
+@@ -37,6 +39,8 @@
+ \item[MD.2] Identificação do dispensador examinado por Marek e colaboradores
+ \item[MOSFET] Transistor de efeito de campo metal--óxido--semicondutor
+ \item[NASA-TLX] NASA Task Load Index
++\item[NHS] National Health Service
++\item[NIST] National Institute of Standards and Technology
+ \item[NTP] Network Time Protocol
+ \item[NVS] Armazenamento não volátil
+ \item[OMS] Organização Mundial da Saúde
+@@ -51,11 +55,13 @@
+ \item[RLS] Row-Level Security
+ \item[RNF] Requisito não funcional
+ \item[ROI] Região de interesse
++\item[RPS] Royal Pharmaceutical Society
+ \item[RTC] Relógio de tempo real
+ \item[SCL] Serial Clock, linha de relógio do I²C
+ \item[SDA] Serial Data, linha de dados do I²C
+ \item[SHA] Secure Hash Algorithm
+ \item[SoC] Sistema em um circuito integrado
++\item[SPS] Specialist Pharmacy Service
+ \item[SQL] Structured Query Language
+ \item[STL] Formato de malha triangular para modelos tridimensionais
+ \item[STT] Conversão de fala em texto
+@@ -74,6 +80,7 @@
+ \item[UX] Experiência do usuário
+ \item[V75] Identificação da revisão geométrica do modelo mecânico
+ \item[VPS] Servidor privado virtual
++\item[W3C] World Wide Web Consortium
+ \item[WAL] Write-Ahead Logging, registro prévio de escrita
+ \item[WCAG] Web Content Accessibility Guidelines
+ \item[WHO] World Health Organization
+--- antes/FEI-bib/dosecerta-referencias.bib
++++ depois/FEI-bib/dosecerta-referencias.bib
+@@ -30,7 +30,7 @@
+ 
+ @manual{WCAG22,
+   organization={World Wide Web Consortium},
+-  org-short={World Wide Web Consortium},
++  org-short={W3C},
+   title={Web Content Accessibility Guidelines ({WCAG}) 2.2},
+   year={2024},
+   url={https://www.w3.org/TR/WCAG22/},
+@@ -133,7 +133,7 @@
+ 
+ @manual{NIST_SHA,
+   organization={National Institute of Standards and Technology},
+-  org-short={National Institute of Standards and Technology},
++  org-short={NIST},
+   title={Secure Hash Standard ({SHS})},
+   subtitle={{FIPS PUB} 180-4},
+   year={2015},
+@@ -193,7 +193,7 @@
+ 
+ @book{WHO2003,
+   organization={World Health Organization},
+-  org-short={World Health Organization},
++  org-short={OMS},
+   title={Adherence to long-term therapies},
+   subtitle={evidence for action},
+   furtherresp={Editado por Eduardo Sabaté},
+@@ -206,7 +206,7 @@
+ 
+ @manual{WHO2019POLY,
+   organization={{World Health Organization}},
+-  org-short={World Health Organization},
++  org-short={OMS},
+   title={Medication safety in polypharmacy},
+   subtitle={technical report},
+   address={Geneva},
+@@ -442,7 +442,7 @@
+ 
+ @manual{NIST_GENAI,
+   organization={{National Institute of Standards and Technology}},
+-  org-short={National Institute of Standards and Technology},
++  org-short={NIST},
+   title={Artificial Intelligence Risk Management Framework},
+   subtitle={Generative Artificial Intelligence Profile},
+   year={2024},
+@@ -598,7 +598,7 @@
+ 
+ @misc{SPS_MCA,
+   organization={NHS. Specialist Pharmacy Service},
+-  org-short={Specialist Pharmacy Service},
++  org-short={SPS},
+   title={Using the Medicines Compliance Aid Stability Tool},
+   year={2026},
+   url={https://www.sps.nhs.uk/articles/using-the-medicines-compliance-aid-stability-tool/},
+@@ -606,6 +606,7 @@
+ }
+ 
+ @misc{FDA2020,
++  org-short={FDA},
+   organization={United States. Food and Drug Administration},
+   title={Expiration Dating of Unit-Dose Repackaged Solid Oral Dosage Form Drug Products},
+   subtitle={Guidance for Industry},
+@@ -692,6 +693,7 @@
+ }
+ 
+ @misc{RPS2013,
++  org-short={RPS},
+   organization={Royal Pharmaceutical Society},
+   title={Improving patient outcomes},
+   subtitle={the better use of multi-compartment compliance aids},

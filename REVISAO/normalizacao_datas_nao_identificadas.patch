@@ -1,0 +1,155 @@
+--- antes/referencias.bib
++++ depois/referencias.bib
+@@ -64,7 +64,7 @@
+   organization={Analog Devices},
+   title={DS3231M},
+   subtitle={I2C real-time clock},
+-  year={[s.d.]},
++  year={[s. d.]},
+   url={https://www.analog.com/media/en/technical-documentation/data-sheets/ds3231m.pdf},
+   urlaccessdate={29 nov. 2026},
+   note={Folha de dados do fabricante.}
+@@ -74,7 +74,7 @@
+   organization={Google},
+   org-short={Google},
+   title={Face landmark detection guide for Python},
+-  year={[s.d.]},
++  year={[s. d.]},
+   url={https://ai.google.dev/edge/mediapipe/solutions/vision/face_landmarker/python},
+   urlaccessdate={29 nov. 2026}
+ }
+@@ -83,7 +83,7 @@
+   organization={Google},
+   org-short={Google},
+   title={Hand landmarks detection guide for Python},
+-  year={[s.d.]},
++  year={[s. d.]},
+   url={https://ai.google.dev/edge/mediapipe/solutions/vision/hand_landmarker/python},
+   urlaccessdate={29 nov. 2026}
+ }
+@@ -92,7 +92,7 @@
+   organization={SQLite},
+   title={PRAGMA statements},
+   subtitle={synchronous},
+-  year={[s.d.]},
++  year={[s. d.]},
+   url={https://www.sqlite.org/pragma.html},
+   urlaccessdate={29 nov. 2026}
+ }
+@@ -334,7 +334,7 @@
+ @manual{ESPRESSIF_ESP32,
+   organization={{Espressif Systems}},
+   title={ESP32 Series Datasheet},
+-  year={[s.d.]},
++  year={[s. d.]},
+   url={https://www.espressif.com/sites/default/files/documentation/esp32_datasheet_en.pdf},
+   urlaccessdate={29 nov. 2026},
+   note={Versão 5.3; distinguir circuito integrado, módulo e placa.}
+@@ -343,7 +343,7 @@
+ @manual{RPI_ZERO2,
+   organization={{Raspberry Pi}},
+   title={Raspberry Pi Zero 2 W},
+-  year={[s.d.]},
++  year={[s. d.]},
+   url={https://www.raspberrypi.com/products/raspberry-pi-zero-2-w/},
+   urlaccessdate={29 nov. 2026}
+ }
+@@ -352,7 +352,7 @@
+   author={Ramírez, Sebastián},
+   title={FastAPI},
+   subtitle={documentação oficial},
+-  year={[s.d.]},
++  year={[s. d.]},
+   url={https://fastapi.tiangolo.com/},
+   urlaccessdate={29 nov. 2026}
+ }
+@@ -360,7 +360,7 @@
+ @manual{REACT_DOC,
+   organization={{React}},
+   title={Quick Start},
+-  year={[s.d.]},
++  year={[s. d.]},
+   url={https://react.dev/learn},
+   urlaccessdate={29 nov. 2026}
+ }
+@@ -368,7 +368,7 @@
+ @manual{OPENCV_THRESHOLD,
+   organization={{OpenCV}},
+   title={Image Thresholding},
+-  year={[s.d.]},
++  year={[s. d.]},
+   url={https://docs.opencv.org/4.x/d7/d4d/tutorial_py_thresholding.html},
+   urlaccessdate={29 nov. 2026}
+ }
+@@ -376,7 +376,7 @@
+ @manual{OPENCV_MORPH,
+   organization={{OpenCV}},
+   title={Morphological Transformations},
+-  year={[s.d.]},
++  year={[s. d.]},
+   url={https://docs.opencv.org/4.x/d9/d61/tutorial_py_morphological_ops.html},
+   urlaccessdate={29 nov. 2026}
+ }
+@@ -417,7 +417,7 @@
+ @manual{SQLITE,
+   organization={{SQLite}},
+   title={SQLite documentation},
+-  year={[s.d.]},
++  year={[s. d.]},
+   url={https://www.sqlite.org/docs.html},
+   urlaccessdate={29 nov. 2026}
+ }
+@@ -425,7 +425,7 @@
+ @manual{POSTGRES_TX,
+   organization={{PostgreSQL Global Development Group}},
+   title={Transaction Isolation},
+-  year={[s.d.]},
++  year={[s. d.]},
+   url={https://www.postgresql.org/docs/current/transaction-iso.html},
+   urlaccessdate={29 nov. 2026},
+   note={PostgreSQL documentation, seção 13.2.}
+@@ -481,7 +481,7 @@
+ @misc{PIVOTELL_ADVANCE,
+   organization={Pivotell},
+   title={Pivotell Advance Dispenser},
+-  year={s.d.},
++  year={[s. d.]},
+   url={https://www.pivotell.co.uk/Pivotell+Advance+Dispenser/0_CAAA001/PRAA001.htm},
+   urlaccessdate={29 nov. 2026}
+ }
+@@ -514,7 +514,7 @@
+   organization={Hero Health},
+   title={Hero},
+   subtitle={Smart Medication Dispenser with Reminders for Daily Care of Older Adults},
+-  year={s.d.},
++  year={[s. d.]},
+   url={https://herohealth.com/manage-my-meds-3/},
+   urlaccessdate={29 nov. 2026}
+ }
+@@ -523,7 +523,7 @@
+   organization={PharmAdva},
+   title={MedaCube},
+   subtitle={FAQ},
+-  year={s.d.},
++  year={[s. d.]},
+   url={https://www.medacube.com/pages/faq},
+   urlaccessdate={29 nov. 2026}
+ }
+@@ -532,7 +532,7 @@
+   organization={PharmAdva},
+   title={MedaCube},
+   subtitle={Usage},
+-  year={s.d.},
++  year={[s. d.]},
+   url={https://www.medacube.com/pages/usage},
+   urlaccessdate={29 nov. 2026}
+ }
+@@ -761,7 +761,7 @@
+ @misc{USP_HISTORICO,
+   organization={Medscape},
+   title={Revised USP Standards for Product Dating, Packaging, and Temperature Monitoring},
+-  year={s.d.},
++  year={[s. d.]},
+   url={https://www.medscape.com/viewarticle/406903_3},
+   urlaccessdate={29 nov. 2026},
+   note={Fonte secundária para o contexto histórico da USP24/NF19; não utilizada como norma vigente para o protótipo}

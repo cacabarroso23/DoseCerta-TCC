@@ -1,3 +1,12 @@
+ESTADO ATUAL — CÓPIA DE REVISÃO COM AVISOS EM VERMELHO
+A interpretação anterior foi corrigida: os avisos de ações ainda abertas
+foram restaurados, separadamente do texto acadêmico. Folha de aprovação,
+agradecimentos e decisão sobre epígrafe permanecem visíveis para a equipe.
+A ausência de erros estruturais não significa ausência de pendências.
+Consulte avisos_revisao_restaurados.json e checagem_estatica.json.
+Nenhum ensaio, serviço externo ou compilação foi executado nesta correção.
+Os itens abaixo registram as integrações anteriores, não aceite definitivo.
+
 DOSECERTA — CONFERÊNCIA FINAL DOS FONTES, SEM COMPILAR
 
 ESCOPO CONCLUÍDO

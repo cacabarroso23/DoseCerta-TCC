@@ -1,0 +1,135 @@
+{
+  "alteracoes": [
+    {
+      "arquivo": "Capitulos/01_introducao.tex",
+      "ocorrencias": 1,
+      "antes": "Segundo o \\citeonline{IBGE2023},",
+      "depois": "Segundo o Instituto Brasileiro de Geografia e Estatística \\cite{IBGE2023},"
+    },
+    {
+      "arquivo": "Capitulos/02a_problematica.tex",
+      "ocorrencias": 1,
+      "antes": "Segundo o \\citeonline{IBGE2023},",
+      "depois": "Segundo o Instituto Brasileiro de Geografia e Estatística \\cite{IBGE2023},"
+    },
+    {
+      "arquivo": "Capitulos/02a_problematica.tex",
+      "ocorrencias": 1,
+      "antes": "O relatório da Organização Mundial da Saúde (OMS), publicado por \\citeonline{WHO2003}, estimou",
+      "depois": "O relatório da Organização Mundial da Saúde \\cite{WHO2003} estimou"
+    },
+    {
+      "arquivo": "Capitulos/02a_problematica.tex",
+      "ocorrencias": 1,
+      "antes": "Segundo a \\citeonline{WHO2019POLY},",
+      "depois": "Segundo a Organização Mundial da Saúde \\cite{WHO2019POLY},"
+    },
+    {
+      "arquivo": "Capitulos/02_fundamentacao.tex",
+      "ocorrencias": 1,
+      "antes": "\\citeonline{NIST_SHA}",
+      "depois": "National Institute of Standards and Technology \\cite{NIST_SHA}"
+    },
+    {
+      "arquivo": "Capitulos/02_fundamentacao.tex",
+      "ocorrencias": 1,
+      "antes": "\\citeonline{NIST_GENAI}",
+      "depois": "National Institute of Standards and Technology \\cite{NIST_GENAI}"
+    },
+    {
+      "arquivo": "Capitulos/04_metodologia.tex",
+      "ocorrencias": 1,
+      "antes": "\\citeonline{NIST_SHA}",
+      "depois": "National Institute of Standards and Technology \\cite{NIST_SHA}"
+    },
+    {
+      "arquivo": "Capitulos/11_aplicativo.tex",
+      "ocorrencias": 1,
+      "antes": "\\citeonline{WCAG22}",
+      "depois": "World Wide Web Consortium \\cite{WCAG22}"
+    },
+    {
+      "arquivo": "Capitulos/02a_problematica.tex",
+      "ocorrencias": 1,
+      "antes": "\\citeonline{WCAG22}",
+      "depois": "World Wide Web Consortium \\cite{WCAG22}"
+    },
+    {
+      "arquivo": "Capitulos/02d_armazenamento.tex",
+      "ocorrencias": 1,
+      "antes": "\\citeonline{RPS2013}",
+      "depois": "Royal Pharmaceutical Society \\cite{RPS2013}"
+    },
+    {
+      "arquivo": "Capitulos/02d_armazenamento.tex",
+      "ocorrencias": 1,
+      "antes": "\\citeonline{SPS_MCA}",
+      "depois": "Specialist Pharmacy Service do National Health Service \\cite{SPS_MCA}"
+    },
+    {
+      "arquivo": "Capitulos/02d_armazenamento.tex",
+      "ocorrencias": 1,
+      "antes": "\\citeonline{FDA2020}",
+      "depois": "Food and Drug Administration \\cite{FDA2020}"
+    },
+    {
+      "arquivo": "Capitulos/02d_armazenamento.tex",
+      "ocorrencias": 3,
+      "antes": "\\citeonline{MEDSAFE2014}",
+      "depois": "Medicines and Medical Devices Safety Authority \\cite{MEDSAFE2014}"
+    },
+    {
+      "arquivo": "Capitulos/07a_proposta_armazenamento.tex",
+      "ocorrencias": 1,
+      "antes": "\\citeonline{SPS_MCA}",
+      "depois": "Specialist Pharmacy Service do National Health Service \\cite{SPS_MCA}"
+    },
+    {
+      "arquivo": "Capitulos/02d_armazenamento.tex",
+      "ocorrencias": 1,
+      "antes": "Segundo Medicines and Medical Devices Safety Authority \\cite{MEDSAFE2014} e \\citeonline{TAN2016},",
+      "depois": "Segundo a Medicines and Medical Devices Safety Authority \\cite{MEDSAFE2014} e a revisão de \\citeonline{TAN2016},"
+    },
+    {
+      "arquivo": "Capitulos/02d_armazenamento.tex",
+      "ocorrencias": 1,
+      "antes": "a RDC n.º 44, de \\citeonline{ANVISA_RDC44}, contempla condições de conservação e organização dos produtos.",
+      "depois": "a RDC n.º 44, da Agência Nacional de Vigilância Sanitária (Anvisa), contempla condições de conservação e organização dos produtos \\cite{ANVISA_RDC44}."
+    },
+    {
+      "arquivo": "Capitulos/02d_armazenamento.tex",
+      "ocorrencias": 1,
+      "antes": "A RDC n.º 80, de \\citeonline{ANVISA_RDC80}, estabelece o fracionamento a partir de embalagens especialmente desenvolvidas para essa finalidade, sem exposição do medicamento ao meio externo.",
+      "depois": "A RDC n.º 80 estabelece o fracionamento a partir de embalagens especialmente desenvolvidas para essa finalidade, sem exposição do medicamento ao meio externo \\cite{ANVISA_RDC80}."
+    },
+    {
+      "arquivo": "Capitulos/02d_armazenamento.tex",
+      "ocorrencias": 1,
+      "antes": "O Anexo VI da RDC n.º 67, de \\citeonline{ANVISA_RDC67}, trata do preparo de dose unitária e da unitarização em serviços de saúde.",
+      "depois": "O Anexo VI da RDC n.º 67 trata do preparo de dose unitária e da unitarização em serviços de saúde \\cite{ANVISA_RDC67}."
+    },
+    {
+      "arquivo": "Capitulos/02d_armazenamento.tex",
+      "ocorrencias": 1,
+      "antes": "A RDC n.º 318, de \\citeonline{ANVISA_RDC318}, estabelece critérios de estudos de estabilidade de insumos farmacêuticos ativos e medicamentos.",
+      "depois": "A RDC n.º 318 estabelece critérios de estudos de estabilidade de insumos farmacêuticos ativos e medicamentos \\cite{ANVISA_RDC318}."
+    },
+    {
+      "arquivo": "main.tex",
+      "ocorrencias": 1,
+      "antes": "\\renewcommand{\\ABNTEXfontereduzida}{\\fontsize{10}{12}\\selectfont}",
+      "depois": "\\renewcommand{\\ABNTEXfontereduzida}{\\fontsize{10}{12}\\selectfont}\n% Blocos de citação direta: fonte menor, espaço simples e recuo padronizado.\n\\setlength{\\ABNTEXcitacaorecuo}{4cm}"
+    }
+  ],
+  "siglas_bibliograficas": {
+    "WHO2003": "OMS",
+    "WHO2019POLY": "OMS",
+    "WCAG22": "W3C",
+    "NIST_SHA": "NIST",
+    "NIST_GENAI": "NIST",
+    "SPS_MCA": "SPS",
+    "RPS2013": "RPS",
+    "FDA2020": "FDA"
+  },
+  "compilacao_executada": false
+}

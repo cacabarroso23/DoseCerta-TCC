@@ -1,0 +1,36 @@
+CRITÉRIOS DA REVISÃO — CITAÇÕES
+
+1. A diferença entre citação indireta e direta é o uso de redação própria
+   ou de transcrição literal, não a posição do autor e do ano na chamada.
+   Autor (ano) pode acompanhar citações indiretas ou diretas.
+2. Para entidades com sigla, adotou-se nesta revisão o nome por extenso
+   seguido da chamada parentética com sigla e ano. Exemplo do projeto:
+   Segundo o Instituto Brasileiro de Geografia e Estatística (IBGE, 2023),
+   o Censo Demográfico registrou...
+   A norma admite nome completo ou sigla; essa expansão é a padronização
+   editorial solicitada, e não uma alegação de ser a única forma aceita.
+3. Citação indireta: redação própria e chamada autor-data, sem aspas;
+   indicação de página ou localização é opcional.
+4. Citação direta curta: transcrição literal de até três linhas, entre
+   aspas duplas, com fonte e página/localizador quando houver.
+5. Citação direta longa: mais de três linhas, em bloco, sem aspas, fonte
+   menor e espaço simples. O projeto explicita recuo de 4 cm, valor
+   recomendado pela NBR 10520:2023, mantendo o ambiente institucional.
+6. Não se pode fabricar uma citação direta acrescentando aspas a uma
+   paráfrase, nem indicar páginas não verificadas.
+7. A revisão individual dos 15 trechos entre aspas não identificou
+   transcrições bibliográficas literais: são rótulos de interface,
+   expressões técnicas, cenários e interpretações dos próprios dados.
+   O inventário está em testes_finais_citacoes_abnt.json.
+8. Conferência estática não certifica o resultado renderizado. Não houve
+   compilação LaTeX/BibTeX nem revisão visual de PDF nesta rodada.
+
+FONTES CONSULTADAS PARA OS CRITÉRIOS (NÃO INSERIDAS COMO FONTES DOS DADOS)
+
+ABNT NBR 10520:2023 — Informação e documentação — Citações em documentos.
+Seções 3.6, 3.7, 6.1.1.2, 7.1 e 7.2. Cópia disponibilizada pela Fiocruz:
+https://coc.fiocruz.br/wp-content/uploads/2024/03/Abnt_nbr_10520_2023.pdf
+
+Universidade Estadual Paulista. Biblioteca de Botucatu. Manual ABNT 10520.
+Orientações sobre autoria institucional, citações diretas e indiretas:
+https://www.btu.unesp.br/Home/sobre/biblioteca/manual-abnt-10520.pdf
