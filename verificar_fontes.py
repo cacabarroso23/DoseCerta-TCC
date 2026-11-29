@@ -49,7 +49,7 @@ labels=[];refs=[];cites=[]
 for rel,s in texts:
  labels+=re.findall(r'\\label\{([^}]+)\}',s)
  refs+=re.findall(r'\\(?:ref|pageref|autoref|eqref)\*?\{([^}]+)\}',s)
- for c in re.findall(r'\\cite\w*(?:\[[^]]*\])?\{([^}]+)\}',s):cites+=c.split(',')
+ for c in re.findall(r'\\cite\w*(?:\[[^]]*\])?\{([^}]+)\}',s):cites += [v.strip() for v in c.split(',') if '#' not in v]
 for k,n in Counter(labels).items():
  if n>1:errors.append('Rótulo duplicado: '+k)
 for r in sorted(set(refs)-set(labels)):errors.append('Referência sem rótulo: '+r)
@@ -83,6 +83,35 @@ for f in ['PreTextual/resumo.tex','PreTextual/abstract.tex']:
  if not all(x in t for x in ['812','210','v28']):errors.append('Resumo sem versão ou contagens separadas: '+f)
 for name,t in texts:
  if re.search(r'um paciente por cadastro|cadastro único da integração|configuração mais recente verificada no Foundry',t):errors.append('Afirmação desatualizada de contexto/versão: '+name)
+
+
+# Proteções de formatação: uma checagem de rótulos NÃO detecta perda do padrão FEI.
+main=clean((ROOT/'main.tex').read_text())
+packages={}
+for match in re.finditer(r'\\usepackage(?:\[[\s\S]*?\])?\{([^}]+)\}',main):
+ for name in match.group(1).split(','):packages[name.strip()]=match.start()
+for name in ['times','indentfirst','caption','abntex2cite','classe/ABNT6023-10520']:
+ if name not in packages:errors.append('Pacote obrigatório do modelo FEI ausente: '+name)
+if 'lmodern' in packages:errors.append('Fonte lmodern substitui a família Times do modelo FEI')
+if packages.get('abntex2cite',10**9)>packages.get('classe/ABNT6023-10520',-1):errors.append('abntex2cite deve preceder a compatibilização ABNT')
+for cmd in ['imprimircapa','imprimirfolhaderosto','folhaderostocontent']:
+ if re.search(r'\\renewcommand\s*\{\\'+cmd+r'\}',main):errors.append('Desenho institucional sobrescrito no main: '+cmd)
+for required in [r'\renewcommand{\ABNTEXchapterfont}{\rmfamily}',r'\setlength{\parindent}{1.3cm}',
+ r'\renewcommand{\ABNTEXchapterfontsize}{\fontsize{12}{12}\bfseries}',
+ r'\renewcommand{\ABNTEXsectionfontsize}{\fontsize{12}{12}\normalfont}',
+ r'\renewcommand{\ABNTEXsubsectionfontsize}{\fontsize{12}{12}\bfseries}',
+ r'\renewcommand{\ABNTEXsubsubsectionfontsize}{\fontsize{12}{12}\bfseries\itshape}',
+ r'\renewcommand{\ABNTEXsubsubsubsectionfontsize}{\fontsize{12}{12}\normalfont}']:
+ if required not in main:errors.append('Configuração FEI ausente: '+required)
+for kind in ['table','figure','quadro']:
+ required=r'\captionsetup['+kind+r']{justification=raggedright,singlelinecheck=false,width=\textwidth}'
+ if required not in main:errors.append('Legenda não segue o modelo FEI: '+kind)
+styles=[]
+for _,t in texts:styles+=re.findall(r'\\bibliographystyle\{([^}]+)\}',t)
+if styles!=['classe/abntex2-alf-USPSC']:errors.append('Estilo bibliográfico FEI ausente ou duplicado')
+cls=clean((ROOT/'classe/USPSC.cls').read_text())
+for required in [r'\setlrmarginsandblock{3cm}{2cm}{*}',r'\setulmarginsandblock{3cm}{2cm}{*}',r'\OnehalfSpacing']:
+ if required not in cls:errors.append('Geometria ou espaçamento do modelo alterado: '+required)
 
 report={'checagem':'estatica_apenas','arquivos_tex_ativos':len(seen),'rotulos':len(labels),'chamadas_de_referencia':len(refs),'figuras_incluidas':len(graphics),'pdfs_incluidos':len(pdfs),'chaves_citadas':len(set(cites)),'entradas_bibtex':len(keys),'erros':errors,'compilacao_executada':False,'revisao_visual_do_pdf':False,'limitacoes':['A checagem não executa pdfLaTeX/BibTeX.','A existência de rótulos e chaves não substitui a compilação e suas passagens auxiliares.','Não valida medidas, resultados experimentais ou fiação física.'],'arquivos_ativos':seen}
 (ROOT/'REVISAO').mkdir(exist_ok=True)

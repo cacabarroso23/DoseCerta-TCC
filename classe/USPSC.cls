@@ -1482,20 +1482,20 @@
 \makeatother
 \makeatletter
 \newcommand{\imprimirfolhaderostostar}[1]{%
-	\begin{folhaderosto*}{#1}
+	\begin{folhaderosto*}[#1]
 		\folhaderostocontent
 \end{folhaderosto*}}
 
 \newcommand{\imprimirfolhaderostonostar}[1]{%
-	\begin{folhaderosto}{#1}
+	\begin{folhaderosto}[#1]
 		\folhaderostocontent
 \end{folhaderosto}}
 
 \makeatletter
 \newcommand{\imprimirfolhaderosto}[1][\folhaderostoname]{%
-	\@ifstar
-	\imprimirfolhaderostostar  
-	\imprimirfolhaderostonostar
+  \@ifstar
+    {\imprimirfolhaderostostar{#1}}%
+    {\imprimirfolhaderostonostar{#1}}%
 }
 \makeatother
 % ---

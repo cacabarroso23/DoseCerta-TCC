@@ -24,6 +24,20 @@ if boxes:print('Avisos de caixa: '+str(len(boxes)))
 try:
  import fitz
  d=fitz.open(r/'main.pdf');bad=[]
+ # Validação específica da regressão da capa; diagramas podem ter outras fontes.
+ fei_errors=[]
+ for i in range(min(2,len(d))):
+  page=d[i];text=page.get_text()
+  if re.search(r'abnt-url-package|abnt-emphasize|Folha de rosto',text,re.I):fei_errors.append('Texto de configuração ou nome do ambiente impresso na página '+str(i+1))
+  spans=[v for b in page.get_text('dict')['blocks'] if 'lines' in b for line in b['lines'] for v in line['spans'] if v['text'].strip()]
+  for v in spans:
+   if not re.search(r'Times|NimbusRom|Termes',v['font'],re.I):fei_errors.append('Fonte fora da família Times nas páginas iniciais: '+v['font'])
+  if not spans:fei_errors.append('Página inicial sem texto extraível: '+str(i+1))
+  if i==0 and any(abs(v['size']-12)>0.8 for v in spans):fei_errors.append('Tamanho de texto da capa diferente de 12 pt')
+ if len(d)<2:fei_errors.append('PDF sem capa e folha de rosto separadas')
+ if fei_errors:
+  print('PDF NÃO aprovado nas verificações FEI: '+ '; '.join(sorted(set(fei_errors))));sys.exit(1)
+ print('Capa e folha de rosto: família Times e ausência de texto de configuração verificadas no PDF.')
  for i,p in enumerate(d):
   text=p.get_text()
   if '??' in text or '\ufffd' in text:bad.append(i+1)

@@ -1,8 +1,14 @@
 {
-  "atualizacao": "2026-11-29",
-  "verificacao_estatica_exit_code": 0,
-  "tentativa_compilacao_exit_code": 2,
-  "pdf_atualizado_gerado": false,
-  "revisao_visual_pdf_realizada": false,
-  "relatorio_completo": "REVISAO/testes_atualizacao_20261128.json"
+  "rodada": "correcao_formatacao_FEI_2026-11-29",
+  "checagem_estatica": "aprovada",
+  "testes_negativos_formatacao": 8,
+  "testes_negativos_conteudo": 4,
+  "tabelas_conferidas": 8,
+  "compilacao": "bloqueada_sem_pdflatex",
+  "pdf_novo_gerado": false,
+  "revisao_visual_pdf_novo": false,
+  "relatorios": [
+    "REVISAO/testes_correcao_FEI.json",
+    "REVISAO/testes_atualizacao_20261128.json"
+  ]
 }

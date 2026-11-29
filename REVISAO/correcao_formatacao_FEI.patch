@@ -1,0 +1,430 @@
+--- anterior/00_LEIA_PRIMEIRO.txt
++++ corrigido/00_LEIA_PRIMEIRO.txt
+@@ -1,128 +1,60 @@
+-DOSECERTA — REVISÃO DOS FONTES LATEX — 29/11/2026
++DOSECERTA — RESTAURAÇÃO DA FORMATAÇÃO FEI — 29/11/2026
+ 
+-ATUALIZAÇÃO DESTA ENTREGA
+-Novidades de 28/11 incorporadas à arquitetura, API, Care, agente, resultados,
+-resumos, discussão e conclusão. Os 812 testes MCP substituem 777 como contagem
+-mais recente, mas preservam-se os resultados de 26/11 como históricos.
+-Cobertura não medida novamente; avaliação de 210 conversas é da v28, não da v31.
+-Três tabelas novas nos resultados: suítes, arquivamento e estado de implantação.
+-As tabelas de dispensação mantêm observação ausente, tardia e automática separadas.
+-Não se declara estoque físico correto em 8/8 nem se estima taxa zero de unidades extras.
+-Metadados limpos: nomes já presentes na base em ordem alfabética, um por linha;
+-removidos fragmentos de numeração [16] etc. do preâmbulo e da orientação.
+-Nenhuma API, imagem, servidor, relay ou reset_demo.py foi alterado nesta revisão.
+-O pacote contém fontes LaTeX, não um patch de backend nem um PDF compilado.
++ESTADO DESTA ENTREGA
++Fontes corrigidos. Sem PDF novo compilado ou revisão visual certificada.
++Esta entrega substitui o ZIP DoseCerta_LaTeX_atualizado_2026-11-29.zip.
++Não confundir aprovação das checagens estáticas com aprovação da diagramação.
+ 
+-O QUE ESTE PACOTE ENTREGA
+-Uma cópia editável da monografia, com reorganização e revisão textual, bibliografia
+-BibTeX, figuras necessárias, desenhos V75 e verificações estáticas. O arquivo principal
+-é main.tex. Não houve alteração no GitHub, no SharePoint ou nos sistemas do projeto.
++COMO USAR
++1. Faça uma cópia/branch do projeto atual antes de substituir arquivos.
++2. Para evitar misturar preâmbulos, importe este ZIP em um projeto novo no Overleaf.
++3. Selecione main.tex como arquivo principal e pdfLaTeX como compilador.
++4. Use Recompilar do zero. Depois confira o PDF: capa, folha de rosto, resumo,
++   listas, sumário, títulos, tabelas, figuras, referências, apêndices e anexos.
++5. Só então atualize o projeto compartilhado e o PDF de entrega.
++   Enviar o ZIP ao GitHub como arquivo não atualiza os fontes dentro dele.
++6. Para compilação local com TeX e abntex2 instalados: sh compilar.sh.
++   O script interrompe em erros e executa as passagens LaTeX/BibTeX necessárias.
+ 
+-LIMITAÇÃO IMPORTANTE
+-Não há um PDF atualizado compilado neste pacote. Este ambiente não dispõe de pdfLaTeX,
+-BibTeX ou latexmk. Foram realizadas verificações estáticas, não compilação nem inspeção
+-visual da paginação. Portanto, NÃO se afirma que o PDF final esteja sem erros ou que
+-toda a formatação institucional tenha sido certificada. Não é uma versão homologada
+-para depósito. A folha de aprovação não foi incluída na cópia de leitura: banca,
+-data e assinaturas não foram presumidas. Dedicatória, epígrafe e agradecimentos sem
+-texto aprovado também não foram inventados; os arquivos opcionais permanecem no projeto.
+-Os PDFs da pasta Documentacao são desenhos e ficha técnica do projeto, não a monografia
+-revisada compilada.
++CORREÇÕES DE FORMATAÇÃO
++- Pacote times restaurado, como no template FEI (família Times/Nimbus Roman).
++- Tamanho 12 pt e fonte romana nos títulos, com hierarquia do template.
++- Recuo de 1,3 cm e primeiro parágrafo indentado, conforme o arquivo .tex FEI.
++- Margens 3 cm (esquerda/superior), 2 cm (direita/inferior) e espaçamento 1,5
++  preservados na classe USPSC.
++- Legendas de tabelas, quadros e figuras alinhadas à esquerda, conforme o template.
++- Capa e folha de rosto voltaram às rotinas gráficas da classe FEI, sem desenho
++  autoral em main.tex. Corrigidos os argumentos dessas rotinas sem alterar o layout.
++- abntex2cite agora é carregado explicitamente antes de ABNT6023-10520.
++  A ausência desse carregamento era compatível com o texto de opção ABNT impresso
++  na capa. A dependência também foi declarada no pacote de compatibilização.
++- Estilo bibliográfico classe/abntex2-alf-USPSC restaurado, sem declaração duplicada.
++- Retiradas as sobrescritas de profundidade de títulos/sumário e demais ajustes
++  de apresentação introduzidos na entrega anterior.
+ 
+-COMO GERAR O PDF NO OVERLEAF
+-1. Crie um projeto por envio deste ZIP e selecione main.tex como documento principal.
+-2. Escolha pdfLaTeX e uma distribuição TeX Live recente; compile do zero.
+-3. Deixe concluir o processamento BibTeX e as recompilações. Se houver cache antigo,
+-   use a opção de recompilar do zero. O resultado deve ser main.pdf.
+-4. Confira capa, folha de rosto, sumário, listas, referências e quebra das tabelas.
+-   O fornecimento das chaves corretas NÃO substitui essas passagens de compilação.
++CONTEÚDO PRESERVADO
++Capítulos, pretextuais, pós-textuais, imagens, dados, bibliografia e metadados dos
++integrantes são idênticos aos do último ZIP. Não se alteraram nomes nesta correção.
++As atualizações documentadas de 28/11 continuam presentes. Testes MCP/API citados
++no texto são resultados reportados nas evidências, não executados nesta sessão.
++A ficha catalográfica e as pendências formais continuam sem solução nesta cópia.
++Não há autorização implícita para apagar pendências ou históricos do repositório.
+ 
+-COMO GERAR LOCALMENTE
+-Requer Python 3 e distribuição TeX com português/babel, memoir/abntex2, abntex2cite,
+-BibTeX, TikZ, pdfpages, longtable, tabularx e fontes Latin Modern.
+-Execute: ./compilar.sh
+-Ou: pdflatex main.tex ; bibtex main ; pdflatex main.tex ; pdflatex main.tex
+-Depois: python3 verificar_compilacao.py
+-O script compilar.sh interrompe em erros e verifica avisos de referências/citações.
+-O teste textual do PDF é adicional e usa PyMuPDF, se disponível; revisão visual continua
+-necessária, inclusive para caixas excedidas, tabelas longas e desenhos anexados.
++REFERÊNCIAS E LIMITAÇÕES
++Foi consultado o texto indexado integral de FEI-template.tex na pasta fei_latex
++indicada pela autora. Não foi possível baixar os bytes desse .tex do SharePoint
++(TRANSFORM_ERROR; acesso direto retornou 403). Não se afirma cópia byte a byte
++desse arquivo. A classe e o estilo bibliográfico foram conferidos com classe.zip,
++e a família tipográfica foi conferida no FEI-template.pdf já anexado pela autora.
++Não há pdfLaTeX/BibTeX neste ambiente; a tentativa de compilação foi interrompida.
++Portanto, esta entrega NÃO certifica conformidade visual ou aprovação FEI/ABNT.
+ 
+-CORREÇÕES PRINCIPAIS
+-- Ordem alfabética pelo primeiro nome dos integrantes; nomes e orientação preservados
+-  a partir dos metadados do repositório, sem expansão por suposição.
+-- Separação entre instituição e integrantes na capa. Retirado o argumento da rotina
+-  da classe que podia consumir o comando seguinte e imprimir o título da folha de rosto.
+-- Introdução com IBGE, PNAUM, OMS e revisão sobre erros domiciliares, delimitando
+-  população, período e desfecho; a estimativa da OMS é identificada como histórica.
+-- Os 18,0% da análise PNAUM não foram generalizados para qualquer uso de medicamentos:
+-  o texto explicita o recorte de idosos e das oito doenças crônicas investigadas.
+-- Escopo: bancada e cenários computacionais, sem participantes, avaliação clínica,
+-  estudo de usabilidade com idosos/cuidadores ou validação multiusuário real.
+-- Fundamentação: problemática, soluções existentes, frentes técnicas e diretrizes.
+-  Cobertura de mecânica, eletrônica, firmware, comunicação, backend, dados, Care,
+-  visão computacional, IA/MCP/voz, acessibilidade e proteção de dados.
+-- Vídeo indicado contextualizado pelo relato Infant Robot; dosagem de café tratada
+-  como analogia mecânica, não equivalência sanitária ou validação de dose.
+-- Estudos Marek/Hoffmann com limites metodológicos e desfechos distintos.
+-- Detalhes elétricos e pinagens autorais transferidos ao apêndice; documentação externa
+-  dos fabricantes sintetizada no anexo, sem usar valor nominal como medição realizada.
+-- Esquema documental de ligações, explicitamente distinto de fiação as-built conferida.
+-- Bibliografia gerada por BibTeX em autor-data, no lugar de lista manual e instruções
+-  de recompilação aparecendo como texto. Rótulos e chaves são verificados por script.
+-- Lista de siglas ampliada e revisão das remissões após reorganizar a hierarquia.
+-- Notas editoriais imperativas saíram da cópia de leitura. As limitações científicas
+-  permanecem no texto; as notas originais estão preservadas em REVISAO/pendencias_originais.json.
+-
+-O QUE NÃO FOI INVENTADO OU DADO COMO RESOLVIDO
+-- Não foram criados ensaios físicos, taxas de acerto, medições elétricas, avaliações
+-  clínicas ou testes de usabilidade. Os testes limitados de contexto por perfil de
+-  28/11 foram relatados, sem apresentá-los como validação multipaciente integral.
+-- Resultados históricos e suas limitações foram preservados; teste automatizado,
+-  resposta do firmware e observação humana não viraram contagem independente de dose.
+-- A agenda desligada/RTC não habilitado na configuração documentada não foi reescrita
+-  como operação offline já comprovada.
+-- Pinagem, ordem dos contatos pogo, variante das placas e fiação final não foram
+-  completadas por suposição. O esquema não deve orientar energização sem conferência.
+-- Não foram transcritas especificações de fontes de fabricante que não puderam ser
+-  recuperadas de modo utilizável (por exemplo, as tentativas relativas a DS3231M e 2N7000).
+-- A conferência de referências apoia o argumento, mas não equivale a revisão sistemática.
+-
+-RASTREABILIDADE
+-REVISAO/checagem_estatica.json: verificações executadas e limites.
+-REVISAO/pendencias_originais.json: instruções editoriais existentes, preservadas.
+-REVISAO/alteracoes_textuais.patch: histórico da revisão anterior, contra a base recuperada.
+-REVISAO/arquivos_alterados.json: histórico de arquivos e hashes da revisão anterior.
+-MANIFESTO_SHA256.json: integridade de todos os arquivos entregues, exceto o próprio manifesto.
+-
+-ESTADO DOCUMENTADO EM 28/11 (NÃO É INTERVENÇÃO REALIZADA NESTA REVISÃO)
+-- Arquivamento com patient_id: aceito nas duas rotas e reverificado em produção
+-  pelo responsável. Só hot patch; mudança ainda fora da imagem e sem commit.
+-- Foundry: agente principal v31; agente demo v1; relay oficial fixado em v28.
+-- Relay da demo: troca não comprovada; descrição vem de artefatos anteriores.
+-- reset_demo.py existe, mas só arquiva itens novos e não restaura tudo.
+-- Rotinas da paciente fictícia entram na configuração destinada ao aparelho real.
+-- A nota mais recente recomenda rotação de credenciais; não há comprovação de rotação.
+-
+-MAPA DAS TABELAS AFETADAS
+-- Capitulos/tabela_ensaios.tex: oito pedidos do Oficial e elegibilidade dos registros.
+-- Capitulos/tabela_ensaios_simulado.tex: sete pedidos do Simulado, sem somar ao Oficial.
+-- Capitulos/18_atualizacoes_demo.tex: resultados das suítes por data;
+-  evidências de arquivamento; implantação e limites da demonstração.
+-A numeração final e as páginas dependem da compilação; não são as da prévia antiga.
+-
+-RASTREABILIDADE DESTA ATUALIZAÇÃO
+-- REVISAO/fontes_atualizacao_20261128.json: fontes, precedência e hashes.
+-- REVISAO/alteracoes_atualizacao_20261128.patch: diferença para o ZIP anterior.
+-- REVISAO/testes_atualizacao_20261128.json: checagens e tentativa de compilação.
+-- REVISAO/checagem_estatica.json: resultado atualizado sobre os fontes ativos.
+-- Dados/atualizacao_20261128.csv: contagens agregadas e respectivas datas.
+-
+-CONFERÊNCIA FINAL DESTA ENTREGA
+-- Checagem estática: 40 fontes TeX ativos, sem erros detectados.
+-- Quatro testes negativos do verificador: regressões recusadas conforme esperado.
+-- Oito ambientes longtable alterados: sem divergências na contagem de colunas.
+-- Os testes negativos são da revisão LaTeX, não do MCP, API ou equipamento.
+-- Compilação tentada, mas interrompida pela ausência de pdfLaTeX.
+-- REVISAO/arquivos_atualizacao_20261128.json: alterações contra o ZIP anterior.
+-- MANIFESTO_SHA256.json: hashes atuais; substitui qualquer hash histórico.
+-- Patches são registros de revisão; para compilar use os fontes já atualizados.
++REGISTROS
++- REVISAO/correcao_formatacao_FEI.json: origem, decisões e limitações.
++- REVISAO/testes_correcao_FEI.json: testes específicos e preservação do conteúdo.
++- REVISAO/correcao_formatacao_FEI.patch: diferenças contra o último ZIP.
++- REVISAO/arquivos_correcao_FEI.json: hashes dos arquivos alterados nesta correção.
++- REVISAO/template_FEI_texto_indexado.txt: referência textual, não compilável.
++- MANIFESTO_SHA256.json: hashes atuais de todos os arquivos, exceto o próprio manifesto.
++- Demais patches, manifestos e relatórios em REVISAO são históricos de rodadas
++  anteriores; não substituem o manifesto ou o estado desta entrega.
+--- anterior/classe/ABNT6023-10520.sty
++++ corrigido/classe/ABNT6023-10520.sty
+@@ -1,4 +1,5 @@
+-\ProvidesPackage{ABNT6023-2013}
++\ProvidesPackage{ABNT6023-10520}
++\RequirePackage{abntex2cite}
+ % ----
+ % Compatibilizao com a ABNT NBR 6023:2018
+ \makeatletter
+@@ -6,7 +7,7 @@
+ \addtociteoptionlist{abnt-url-package=url}
+ \def\UrlLeft{}
+ \def\UrlRight{}
+-\urlstyle{same}}
++\urlstyle{same}}{}
+ \makeatother
+ \makeatletter
+ % ----
+--- anterior/classe/USPSC.cls
++++ corrigido/classe/USPSC.cls
+@@ -1482,20 +1482,20 @@
+ \makeatother
+ \makeatletter
+ \newcommand{\imprimirfolhaderostostar}[1]{%
+-	\begin{folhaderosto*}{#1}
++	\begin{folhaderosto*}[#1]
+ 		\folhaderostocontent
+ \end{folhaderosto*}}
+ 
+ \newcommand{\imprimirfolhaderostonostar}[1]{%
+-	\begin{folhaderosto}{#1}
++	\begin{folhaderosto}[#1]
+ 		\folhaderostocontent
+ \end{folhaderosto}}
+ 
+ \makeatletter
+ \newcommand{\imprimirfolhaderosto}[1][\folhaderostoname]{%
+-	\@ifstar
+-	\imprimirfolhaderostostar  
+-	\imprimirfolhaderostonostar
++  \@ifstar
++    {\imprimirfolhaderostostar{#1}}%
++    {\imprimirfolhaderostonostar{#1}}%
+ }
+ \makeatother
+ % ---
+--- anterior/main.tex
++++ corrigido/main.tex
+@@ -1,58 +1,82 @@
+-% Documento principal — pdfLaTeX + BibTeX (abntex2-alf).
+-\documentclass[12pt,openright,oneside,a4paper,english,brazil]{classe/USPSC}
++% DoseCerta — conteúdo atualizado, apresentação restaurada pelo modelo FEI.
++% Referência: tcc/fei_latex/FEI LATEX/FEI-template.tex (SharePoint).
++% Fonte times, títulos, recuo, legendas e estilo BibTeX conforme esse modelo.
++\documentclass[12pt,oneside,a4paper,chapter=TITLE,english,french,spanish,brazil]{classe/USPSC}
++\usepackage[T1]{fontenc}
+ \usepackage[utf8]{inputenc}
+-\usepackage[T1]{fontenc}
+-\usepackage{lmodern}
+-\usepackage{microtype}
++\usepackage{times}
++\usepackage{lastpage}
++\usepackage{indentfirst}
++\usepackage{color}
+ \usepackage{graphicx}
+ \usepackage{float}
++\usepackage{tikz}
++\usetikzlibrary{positioning,arrows.meta,calc}
++\usepackage{microtype}
++\usepackage{pdfpages}
++\usepackage{makeidx}
++\usepackage{hyphenat}
++\usepackage{setspace}
++\usepackage{caption}
++\captionsetup[table]{justification=raggedright,singlelinecheck=false,width=\textwidth}
++\captionsetup[quadro]{justification=raggedright,singlelinecheck=false,width=\textwidth}
++\captionsetup[figure]{justification=raggedright,singlelinecheck=false,width=\textwidth}
++% Carregamento explícito ANTES de ABNT6023-10520: este pacote define
++% addtociteoptionlist, citeonline e os comandos de expressões latinas.
++\usepackage[alf,
++ abnt-emphasize=bf,
++ abnt-thesis-year=both,
++ abnt-repeated-author-omit=no,
++ abnt-last-names=abnt,
++ abnt-etal-cite=3,
++ abnt-etal-list=3,
++ abnt-etal-text=it,
++ abnt-and-type=e,
++ abnt-doi=doi,
++ abnt-url-package=none,
++ abnt-verbatim-entry=no]{abntex2cite}
++\bibliographystyle{classe/abntex2-alf-USPSC}
++\renewcommand{\footnotesize}{\small}
++\renewcommand{\ABNTEXchapterfont}{\rmfamily}
++\newcommand{\citefonte}[1]{\fontsize{10}{12}\selectfont\citeauthor{#1}, \citeyear{#1}}
++\usepackage{multicol}
++\usepackage{multirow}
+ \usepackage{longtable}
++\usepackage{threeparttablex}
+ \usepackage{array}
++% Suporte ao conteúdo técnico, sem substituir a tipografia institucional.
+ \usepackage{booktabs}
+ \usepackage{tabularx}
+-\usepackage{xcolor}
+ \usepackage{amsmath}
+-\usepackage{pdfpages}
+-\usepackage{tikz}
+-\usetikzlibrary{positioning,arrows.meta,calc}
+ \usepackage{classe/ABNT6023-10520}
+ \input{FEI-pre-textual}
+ \definecolor{DCPendente}{RGB}{105,55,20}
+ \providecommand{\chamadafigura}[1]{#1\par}
+ \input{pendencias_dosecerta}
+ \input{dosecerta_estrutura_capitulos}
+-\hypersetup{hidelinks,pdftitle={DoseCerta — monografia revisada},pdfauthor={Caroline Alves Barroso; Nicolas Kuhnast; Rafael Simões Israel; Thiago Luppi Blumer; Vinicius Renan De Lima e Silva Grec}}
+-\setcounter{tocdepth}{2}
+-\setcounter{secnumdepth}{3}
+-\emergencystretch=2em
+-% Espaçamento deliberado entre instituição e integrantes. Sem rótulo "folha de rosto".
+-\renewcommand{\imprimircapa}{%
+-\begin{capa}\centering
+-{\ABNTEXchapterfont\MakeUppercase{\imprimiruniversidade}\par}
+-\vspace*{1.8cm}
+-{\ABNTEXchapterfont\MakeUppercase{\imprimirautor}\par}
+-\vspace*{3.4cm}
+-{\ABNTEXchapterfont\bfseries\MakeUppercase{\imprimirtitulo}\par}
+-\vfill\imprimirlocal\par\imprimirdata\par\vspace*{0.5cm}
+-\end{capa}}
+-% A variante da classe original consumia um argumento e podia imprimir o nome da página.
+-\renewcommand{\folhaderostocontent}{%
+-\begin{center}
+-{\ABNTEXchapterfont\MakeUppercase{\imprimirautor}\par}
+-\vspace*{2.8cm}
+-{\ABNTEXchapterfont\bfseries\MakeUppercase{\imprimirtitulo}\par}
+-\end{center}
+-\vspace*{1.4cm}
+-\noindent\hfill\begin{minipage}{0.54\textwidth}
+-\SingleSpacing\small\imprimirpreambulo\par
+-\vspace{0.6cm}\imprimirorientadorRotulo\ \imprimirorientador\par
+-\end{minipage}\par
+-\vfill\begin{center}\imprimirlocal\par\imprimirdata\end{center}}
+-\renewcommand{\imprimirfolhaderosto}{\begin{folhaderosto}\folhaderostocontent\end{folhaderosto}}
++\hypersetup{
++ pdftitle={DoseCerta: Sistema Inteligente de Dispensação e Verificação de Medicamentos para Idosos em Regime de Polifarmácia},
++ pdfauthor={Caroline Alves Barroso; Nicolas Kuhnast; Rafael Simões Israel; Thiago Luppi Blumer; Vinicius Renan De Lima e Silva Grec},
++ pdfsubject={Trabalho de Conclusão de Curso em Engenharia de Robôs},
++ pdfcreator={LaTeX with abnTeX2},
++ colorlinks=true,linkcolor=black,citecolor=black,filecolor=black,urlcolor=black,
++ bookmarksdepth=4}
++\setlength{\parindent}{1.3cm}
++\makeindex
+ \begin{document}
++\selectlanguage{brazil}
++\frenchspacing
++% Hierarquia de títulos transcrita do template FEI, sem fonte sans-serif.
++\renewcommand{\ABNTEXchapterfontsize}{\fontsize{12}{12}\bfseries}
++\renewcommand{\ABNTEXsectionfontsize}{\fontsize{12}{12}\normalfont}
++\renewcommand{\ABNTEXsubsectionfontsize}{\fontsize{12}{12}\bfseries}
++\renewcommand{\ABNTEXsubsubsectionfontsize}{\fontsize{12}{12}\bfseries\itshape}
++\renewcommand{\ABNTEXsubsubsubsectionfontsize}{\fontsize{12}{12}\normalfont}
+ \pretextual
++% Capa e folha de rosto são as rotinas do modelo classe/USPSC.cls.
++% Não se redefine seu desenho ou espaçamento em main.tex.
+ \imprimircapa
+-\imprimirfolhaderosto
++\imprimirfolhaderosto*
+ % Dados formais de aprovação não foram presumidos; conferir o formulário institucional antes do depósito.
+ \input{PreTextual/resumo}
+ \input{PreTextual/abstract}
+--- anterior/referencias.tex
++++ corrigido/referencias.tex
+@@ -1,3 +1,2 @@
+ % A lista autor-data é gerada pelo BibTeX. Não editar arquivos .bbl manualmente.
+-\bibliographystyle{abntex2-alf}
+ \bibliography{FEI-bib/dosecerta-referencias}
+--- anterior/verificar_compilacao.py
++++ corrigido/verificar_compilacao.py
+@@ -24,6 +24,20 @@
+ try:
+  import fitz
+  d=fitz.open(r/'main.pdf');bad=[]
++ # Validação específica da regressão da capa; diagramas podem ter outras fontes.
++ fei_errors=[]
++ for i in range(min(2,len(d))):
++  page=d[i];text=page.get_text()
++  if re.search(r'abnt-url-package|abnt-emphasize|Folha de rosto',text,re.I):fei_errors.append('Texto de configuração ou nome do ambiente impresso na página '+str(i+1))
++  spans=[v for b in page.get_text('dict')['blocks'] if 'lines' in b for line in b['lines'] for v in line['spans'] if v['text'].strip()]
++  for v in spans:
++   if not re.search(r'Times|NimbusRom|Termes',v['font'],re.I):fei_errors.append('Fonte fora da família Times nas páginas iniciais: '+v['font'])
++  if not spans:fei_errors.append('Página inicial sem texto extraível: '+str(i+1))
++  if i==0 and any(abs(v['size']-12)>0.8 for v in spans):fei_errors.append('Tamanho de texto da capa diferente de 12 pt')
++ if len(d)<2:fei_errors.append('PDF sem capa e folha de rosto separadas')
++ if fei_errors:
++  print('PDF NÃO aprovado nas verificações FEI: '+ '; '.join(sorted(set(fei_errors))));sys.exit(1)
++ print('Capa e folha de rosto: família Times e ausência de texto de configuração verificadas no PDF.')
+  for i,p in enumerate(d):
+   text=p.get_text()
+   if '??' in text or '\ufffd' in text:bad.append(i+1)
+--- anterior/verificar_fontes.py
++++ corrigido/verificar_fontes.py
+@@ -49,7 +49,7 @@
+ for rel,s in texts:
+  labels+=re.findall(r'\\label\{([^}]+)\}',s)
+  refs+=re.findall(r'\\(?:ref|pageref|autoref|eqref)\*?\{([^}]+)\}',s)
+- for c in re.findall(r'\\cite\w*(?:\[[^]]*\])?\{([^}]+)\}',s):cites+=c.split(',')
++ for c in re.findall(r'\\cite\w*(?:\[[^]]*\])?\{([^}]+)\}',s):cites += [v.strip() for v in c.split(',') if '#' not in v]
+ for k,n in Counter(labels).items():
+  if n>1:errors.append('Rótulo duplicado: '+k)
+ for r in sorted(set(refs)-set(labels)):errors.append('Referência sem rótulo: '+r)
+@@ -84,6 +84,35 @@
+ for name,t in texts:
+  if re.search(r'um paciente por cadastro|cadastro único da integração|configuração mais recente verificada no Foundry',t):errors.append('Afirmação desatualizada de contexto/versão: '+name)
+ 
++
++# Proteções de formatação: uma checagem de rótulos NÃO detecta perda do padrão FEI.
++main=clean((ROOT/'main.tex').read_text())
++packages={}
++for match in re.finditer(r'\\usepackage(?:\[[\s\S]*?\])?\{([^}]+)\}',main):
++ for name in match.group(1).split(','):packages[name.strip()]=match.start()
++for name in ['times','indentfirst','caption','abntex2cite','classe/ABNT6023-10520']:
++ if name not in packages:errors.append('Pacote obrigatório do modelo FEI ausente: '+name)
++if 'lmodern' in packages:errors.append('Fonte lmodern substitui a família Times do modelo FEI')
++if packages.get('abntex2cite',10**9)>packages.get('classe/ABNT6023-10520',-1):errors.append('abntex2cite deve preceder a compatibilização ABNT')
++for cmd in ['imprimircapa','imprimirfolhaderosto','folhaderostocontent']:
++ if re.search(r'\\renewcommand\s*\{\\'+cmd+r'\}',main):errors.append('Desenho institucional sobrescrito no main: '+cmd)
++for required in [r'\renewcommand{\ABNTEXchapterfont}{\rmfamily}',r'\setlength{\parindent}{1.3cm}',
++ r'\renewcommand{\ABNTEXchapterfontsize}{\fontsize{12}{12}\bfseries}',
++ r'\renewcommand{\ABNTEXsectionfontsize}{\fontsize{12}{12}\normalfont}',
++ r'\renewcommand{\ABNTEXsubsectionfontsize}{\fontsize{12}{12}\bfseries}',
++ r'\renewcommand{\ABNTEXsubsubsectionfontsize}{\fontsize{12}{12}\bfseries\itshape}',
++ r'\renewcommand{\ABNTEXsubsubsubsectionfontsize}{\fontsize{12}{12}\normalfont}']:
++ if required not in main:errors.append('Configuração FEI ausente: '+required)
++for kind in ['table','figure','quadro']:
++ required=r'\captionsetup['+kind+r']{justification=raggedright,singlelinecheck=false,width=\textwidth}'
++ if required not in main:errors.append('Legenda não segue o modelo FEI: '+kind)
++styles=[]
++for _,t in texts:styles+=re.findall(r'\\bibliographystyle\{([^}]+)\}',t)
++if styles!=['classe/abntex2-alf-USPSC']:errors.append('Estilo bibliográfico FEI ausente ou duplicado')
++cls=clean((ROOT/'classe/USPSC.cls').read_text())
++for required in [r'\setlrmarginsandblock{3cm}{2cm}{*}',r'\setulmarginsandblock{3cm}{2cm}{*}',r'\OnehalfSpacing']:
++ if required not in cls:errors.append('Geometria ou espaçamento do modelo alterado: '+required)
++
+ report={'checagem':'estatica_apenas','arquivos_tex_ativos':len(seen),'rotulos':len(labels),'chamadas_de_referencia':len(refs),'figuras_incluidas':len(graphics),'pdfs_incluidos':len(pdfs),'chaves_citadas':len(set(cites)),'entradas_bibtex':len(keys),'erros':errors,'compilacao_executada':False,'revisao_visual_do_pdf':False,'limitacoes':['A checagem não executa pdfLaTeX/BibTeX.','A existência de rótulos e chaves não substitui a compilação e suas passagens auxiliares.','Não valida medidas, resultados experimentais ou fiação física.'],'arquivos_ativos':seen}
+ (ROOT/'REVISAO').mkdir(exist_ok=True)
+ (ROOT/'REVISAO/checagem_estatica.json').write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n')

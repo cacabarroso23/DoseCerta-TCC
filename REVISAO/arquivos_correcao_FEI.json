@@ -1,0 +1,88 @@
+{
+  "base": "DoseCerta_LaTeX_atualizado_2026-11-29.zip",
+  "sha256_base": "76db5e97b22bc1449fe0dfa0d797758c81c1dabad7e52d6da953078275fe84e2",
+  "exclusoes_autorreferencia": [
+    "MANIFESTO_SHA256.json",
+    "REVISAO/arquivos_correcao_FEI.json"
+  ],
+  "arquivos": [
+    {
+      "arquivo": "00_LEIA_PRIMEIRO.txt",
+      "estado": "modificado",
+      "sha256_anterior": "e26a0ad02186571fda6cc167da09790a19440e421af2ec05f78f770bb94eddcb",
+      "sha256_corrigido": "0587baa1e4136beb3f7202093c51f169fb2b5957a761471a42c98774c1d71b1a"
+    },
+    {
+      "arquivo": "REVISAO/correcao_formatacao_FEI.json",
+      "estado": "novo",
+      "sha256_anterior": null,
+      "sha256_corrigido": "1617807d9b486765a59b21773fc86785453b7bc28efc2dad3bd403d65af0b73b"
+    },
+    {
+      "arquivo": "REVISAO/correcao_formatacao_FEI.patch",
+      "estado": "novo",
+      "sha256_anterior": null,
+      "sha256_corrigido": "c0502ec144f52420fb6be9b4b89b8cb08dcbdf4f3d2de5bfab3f9daa9dc910da"
+    },
+    {
+      "arquivo": "REVISAO/saida_compilacao_correcao_FEI.txt",
+      "estado": "novo",
+      "sha256_anterior": null,
+      "sha256_corrigido": "dbf4fb38fea3256033e16e976216681f03b6a689284f31a82b230e7ecc661f92"
+    },
+    {
+      "arquivo": "REVISAO/template_FEI_texto_indexado.txt",
+      "estado": "novo",
+      "sha256_anterior": null,
+      "sha256_corrigido": "1c1755ff221844e1ae6291ac72b286cfc9145de3e514c2614dcc053352418bf0"
+    },
+    {
+      "arquivo": "REVISAO/testes_correcao_FEI.json",
+      "estado": "novo",
+      "sha256_anterior": null,
+      "sha256_corrigido": "065c2e00f8259deb6bc81bbdcbc40e256016e63130f18abe54b6a3828c37db11"
+    },
+    {
+      "arquivo": "REVISAO/testes_executados.json",
+      "estado": "modificado",
+      "sha256_anterior": "6746a7c8d12992e407882d24da057a935ab4b15cd2e0454ba6dd6a2848917c24",
+      "sha256_corrigido": "61003ee7f72a299c67ed685fae2e54a8b6fe255fb099bd77ea30133e7aa6917a"
+    },
+    {
+      "arquivo": "classe/ABNT6023-10520.sty",
+      "estado": "modificado",
+      "sha256_anterior": "8f02b4c5198bb010c2acbe03d76c9b3ee26d35354dba61a29e8d3dd5d8fc05ec",
+      "sha256_corrigido": "3a2a920056347b2081f1816149d4a0e65d0e40fccc0d398b5d56d01905c5c2aa"
+    },
+    {
+      "arquivo": "classe/USPSC.cls",
+      "estado": "modificado",
+      "sha256_anterior": "fa8864c850fb1d7b7126b2196d3e574bc69184242d6214696619c2f10e4e20bf",
+      "sha256_corrigido": "3cc114566259a4175d3a2d8d18752641f3c6d858ccf20ab6ae37cc760c0fd559"
+    },
+    {
+      "arquivo": "main.tex",
+      "estado": "modificado",
+      "sha256_anterior": "d628428d432b250134ca4614f9c6954842e6d2686bc8c7a307b209d4938e20fe",
+      "sha256_corrigido": "4ee5c4c25c0f37ed0f00186387f26cc1da702629fd09c98115f23f95617d9a33"
+    },
+    {
+      "arquivo": "referencias.tex",
+      "estado": "modificado",
+      "sha256_anterior": "ddf759a55d2933162495b1369f88d30e4da82d2837013208e01158be004d51be",
+      "sha256_corrigido": "5e2f18e3b52c3932e349959cd57a45064b5456e5a8cb8d53e75d0031e506b714"
+    },
+    {
+      "arquivo": "verificar_compilacao.py",
+      "estado": "modificado",
+      "sha256_anterior": "4bb8d52f29171ea86c93c2a10fa69f65f20e0f419b5a5995912524f951c63492",
+      "sha256_corrigido": "f4255d0d5dba0bdccd6eea1928da7f423eaf45d216e35dfdc1f534935b620ce0"
+    },
+    {
+      "arquivo": "verificar_fontes.py",
+      "estado": "modificado",
+      "sha256_anterior": "14e11618b8c7e63eb2e747c9d0666ddf6ec6d3cd84c199ac5f833afeda5e240d",
+      "sha256_corrigido": "b0b753cc33ba9c018bf1a64f9690d79ff688532f1d06b565d916fd52b9b1d83a"
+    }
+  ]
+}

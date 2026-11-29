@@ -1,0 +1,19 @@
+{
+  "referencia_template": "https://generalmotors-my.sharepoint.com/personal/cz3l6y_nam_corp_gm_com/Documents/tcc/fei_latex/FEI%20LATEX/FEI-template.tex?web=1",
+  "acesso": "Texto indexado integral disponível. Download dos bytes originais do SharePoint falhou (TRANSFORM_ERROR; acesso direto 403). Não se afirma cópia byte a byte desse .tex.",
+  "classe_e_estilo": "Conferidos com classe.zip anexado pelo usuário. .bst idêntico ao anexo; margens, espaçamento e desenhos de capa/folha de rosto preservados.",
+  "correcoes": [
+    "Fonte times restaurada; lmodern retirado.",
+    "Fonte romana e tamanhos/hierarquia de títulos de 12 pt restaurados.",
+    "Recuo de 1,3 cm e indentação inicial restaurados, conforme o .tex da FEI.",
+    "Legendas de tabelas, quadros e figuras alinhadas à esquerda, conforme o .tex.",
+    "abntex2cite explícito antes da compatibilização ABNT; dependência e ramo vazio corrigidos.",
+    "Estilo classe/abntex2-alf-USPSC restaurado, sem declaração bibliográfica duplicada.",
+    "Removidas as redefinições autorais do desenho de capa e folha de rosto.",
+    "Corrigidos exclusivamente os argumentos do despachante e dos ambientes da folha de rosto.",
+    "Retiradas as sobrescritas openright, tocdepth, secnumdepth e emergencystretch do main anterior."
+  ],
+  "conteudo": "Corpo da monografia, resultados, números e evidências da atualização de 28/11 mantidos sem alteração.",
+  "tipografia_pdf_referencia": "FEI-template.pdf anexo usa NimbusRomNo9L-Regu/Medi (família Times do pacote times), aproximadamente 12 pt.",
+  "limitacao": "Sem compilador TeX; conformidade visual e PDF final NÃO certificados nesta entrega."
+}
