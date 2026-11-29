@@ -1,7 +1,8 @@
 \chapter{Protocolos e rastreabilidade dos ensaios}\label{ap:ensaios}
 \section{Critério de leitura}
-A matriz abaixo relaciona evidências disponíveis e lacunas de aceite. ``Parcial'' não é atendimento integral nem porcentagem de conclusão. Os critérios de aceitação discutidos no Seção~\ref{cap:requisitos} permanecem dependentes de protocolo e aprovação; a matriz usa os mesmos identificadores e conserva a diferença entre operação registrada e saída física. 
-
+A matriz abaixo relaciona evidências disponíveis e lacunas de aceite.
+``Parcial'' não é atendimento integral nem porcentagem de conclusão.
+Os critérios de aceitação discutidos na Seção~\ref{cap:requisitos} permanecem dependentes de protocolo e aprovação; a matriz usa os mesmos identificadores e conserva a diferença entre operação registrada e saída física.
 {\small\setlength{\tabcolsep}{3pt}
 \begin{longtable}{p{\dimexpr0.12\linewidth-2\tabcolsep\relax}p{\dimexpr0.37\linewidth-2\tabcolsep\relax}p{\dimexpr0.40\linewidth-2\tabcolsep\relax}}
 \caption{Requisitos, evidências disponíveis e aceite ainda necessário}\label{tab:ap-matriz}\\
@@ -23,23 +24,23 @@ RNF01 & SQLite e arquitetura de continuidade & RTC não ativo; falta partida sem
 RNF02 & Identificadores únicos e política de reconciliação & Perda de resposta e duplicata com referência física independente\\\hline
 RNF03 & Limites e respostas de parada documentados & Medição física dos limites e injeção controlada de falhas\\\hline
 RNF04 & Atualizações e estado persistido & Comparação de identidade/calibração na recuperação controlada\\\hline
-RNF05 & JWT e credenciais documentados & Menor privilégio, chaves e testes negativos por interface\\\hline
+RNF05 & JWT; perfis MCP por chave e testes limitados de separação em 28/11 & Rotação de segredos, menor privilégio e testes negativos de ponta a ponta\\\hline
 RNF06 & Inventário de releases e versões & Manifesto sanitizado da configuração final e dependências\\\hline
 RNF07 & Fotos dos encaixes e quatro contatos & Inserção energizada, continuidade e integridade do barramento\\\hline
 RNF08 & Interface Care e sinais com apoio de texto & Tarefas autorizadas, acessibilidade e compreensão\\\hline
 RF13-APP & Care, suítes históricas e 16 capturas demonstrativas & Sessão válida/expirada, versão e tarefas autenticadas\\\hline
 RF14-VIS & Método de visão documentado & Avaliar sequências rotuladas da versão final\\\hline
-RF15-AG & v28: 210 conversas, 0/80 tentativas de escrita antes da confirmação & Corrigir horário no caminho do Care; áudio real e efeitos persistidos\\\hline
+RF15-AG & v28: 210 conversas e 0/80 solicitações precoces; MCP: 812 testes em 28/11 & Retestar v31/demo e voz; confirmar horário, perfil e efeitos persistidos\\\hline
 RNF09-IA & Agente: 40/40 casos de saúde; 20/20 recusas de escopo & Ampliar cenários adversariais, áudio e avaliação da visão\\\hline
 RNF10-DADOS & Registros locais e centrais com origem & Matriz de acesso, retenção e auditoria de todas as observações\\\hline
 \end{longtable}\noindent Fonte: Autoria própria (2026).\par}
-
 \section{Protocolo de bancada e alcance}
-O protocolo a seguir é um instrumento para uma campanha controlada, ainda sujeito à aprovação dos critérios e da amostragem. Não é apresentado como ensaio executado. Não autoriza ingestão de medicamentos ou intervenção em produção; utiliza unidades de bancada e procedimentos seguros definidos previamente.
-
+O protocolo a seguir é um instrumento para uma campanha controlada, ainda sujeito à aprovação dos critérios e da amostragem.
+Não é apresentado como ensaio executado.
+Não autoriza ingestão de medicamentos ou intervenção em produção; utiliza unidades de bancada e procedimentos seguros definidos previamente.
 \section{Configuração antes de cada bloco}
-Antes do primeiro ensaio de cada bloco deverão ser registrados: o ambiente do servidor e a política de travas da central; as versões do runtime, dos firmwares do intermediário e do submódulo, do aplicativo e da API; o submódulo e a posição utilizados; o comprimido de teste (tipo, diâmetro, espessura e massa medidos); a revisão do disco e a inclinação montada; o estoque inicial contado manualmente; os responsáveis pela operação, pela contagem e pelas fotografias. A montagem deverá ser fotografada com escala.
-
+Antes do primeiro ensaio de cada bloco deverão ser registrados: o ambiente do servidor e a política de travas da central; as versões do runtime, dos firmwares do intermediário e do submódulo, do aplicativo e da API; o submódulo e a posição utilizados; o comprimido de teste (tipo, diâmetro, espessura e massa medidos); a revisão do disco e a inclinação montada; o estoque inicial contado manualmente; os responsáveis pela operação, pela contagem e pelas fotografias.
+A montagem deverá ser fotografada com escala.
 \section{Procedimento de um ensaio de dispensação}
 \begin{enumerate}
 \item Identificação do ensaio em papel visível junto ao copo coletor.
@@ -51,9 +52,9 @@ Antes do primeiro ensaio de cada bloco deverão ser registrados: o ambiente do s
 \item Separação das unidades liberadas, sem devolvê-las ao reservatório durante o bloco.
 \item Conferência do estoque físico com o estoque do aplicativo a cada dez ensaios.
 \end{enumerate}
-
-Três travamentos consecutivos interrompem o bloco; após qualquer ajuste mecânico, inicia-se novo bloco identificado, preservando todos os resultados e motivos de interrupção do anterior. Reiniciar não autoriza apagar as tentativas desfavoráveis. Ensaios sem contagem ou sem fotografia são considerados inválidos e reportados como tal.
-
+Três travamentos consecutivos interrompem o bloco; após qualquer ajuste mecânico, inicia-se novo bloco identificado, preservando todos os resultados e motivos de interrupção do anterior.
+Reiniciar não autoriza apagar as tentativas desfavoráveis.
+Ensaios sem contagem ou sem fotografia são considerados inválidos e reportados como tal.
 \section{Blocos e critérios de aceitação}
 {\small\setlength{\tabcolsep}{3pt}\begin{longtable}{p{\dimexpr0.06\linewidth-2\tabcolsep\relax}p{\dimexpr0.4\linewidth-2\tabcolsep\relax}p{\dimexpr0.07\linewidth-2\tabcolsep\relax}p{\dimexpr0.37\linewidth-2\tabcolsep\relax}}
 \caption{Blocos e critérios propostos, ainda não aprovados nem executados}\label{tab:ap-blocos}\\
@@ -66,16 +67,18 @@ D & Leitura do sensor com cavidade vazia e ocupada & 60 & Faixas sem sobreposiç
 E & Sinalização luminosa por posição e cor & 12 & Todas corretas\\\hline
 F & Agenda sem internet (RTC ativo, energia de retenção e comissionamento) & 5 & Todas no horário\\\hline
 \end{longtable}}{\small\noindent Fonte: Autoria própria (2026).\par}
-
-Em todos os blocos, o estoque do aplicativo deve coincidir com a contagem física. Caso a amostragem e a independência sejam justificadas, as proporções deverão ser acompanhadas de intervalo de Wilson de 95\%, com numerador, denominador, exclusões e inconclusivos explícitos. Esses intervalos não corrigem viés de seleção, ajuste durante o teste ou repetição dependente no mesmo conjunto. Zero eventos observados não significa risco nulo.
-
+Em todos os blocos, o estoque do aplicativo deve coincidir com a contagem física.
+Caso a amostragem e a independência sejam justificadas, as proporções deverão ser acompanhadas de intervalo de Wilson de 95\%, com numerador, denominador, exclusões e inconclusivos explícitos.
+Esses intervalos não corrigem viés de seleção, ajuste durante o teste ou repetição dependente no mesmo conjunto.
+Zero eventos observados não significa risco nulo.
 \section{Ficha de ensaio}
-Cada ensaio gera uma linha com: bloco, número, data e hora, identificador da operação, quantidade pedida, quantidade contada no copo, resultado do aparelho, leituras do sensor antes e depois do giro, estoque do aplicativo antes e depois, estoque físico contado, tempo de resposta, nomes das fotografias, responsável pela contagem, validade e observações. Os campos de operação, resultado, sensor, estoque e tempo poderão ser extraídos do banco de dados; a contagem, as fotografias e as observações são preenchidas manualmente.
-
-
+Cada ensaio gera uma linha com: bloco, número, data e hora, identificador da operação, quantidade pedida, quantidade contada no copo, resultado do aparelho, leituras do sensor antes e depois do giro, estoque do aplicativo antes e depois, estoque físico contado, tempo de resposta, nomes das fotografias, responsável pela contagem, validade e observações.
+Os campos de operação, resultado, sensor, estoque e tempo poderão ser extraídos do banco de dados; a contagem, as fotografias e as observações são preenchidas manualmente.
 \section{Vínculo entre blocos e requisitos}
-Os blocos A e B fornecem dados para RF01 e RF04; D complementa RF04; E verifica RF02 e parte de RF12. As tentativas da preparação caracterizam RF05. C informa RNF02 e RNF03; F se refere à continuidade de RNF01, condicionada ao comissionamento temporal. RF06 e RF13-APP requerem também registros de origem, autenticação e acompanhamento. Os demais requisitos da matriz permanecem sujeitos a ensaios específicos; a campanha não encerra automaticamente todos os 25 requisitos.
+Os blocos A e B fornecem dados para RF01 e RF04; D complementa RF04; E verifica RF02 e parte de RF12.
+As tentativas da preparação caracterizam RF05.
+C informa RNF02 e RNF03; F se refere à continuidade de RNF01, condicionada ao comissionamento temporal.
+RF06 e RF13-APP requerem também registros de origem, autenticação e acompanhamento.
+Os demais requisitos da matriz permanecem sujeitos a ensaios específicos; a campanha não encerra automaticamente todos os 25 requisitos.
 
-\pendencia{AP-A}{Matriz e inventário incorporados. Aprovar critérios e anexar fichas preenchidas, instrumentos, executores, dados físicos e evidências finais. Não arquivar dados pessoais, segredos ou resultados simulados como observação real.}
 
-\pendencia{AN-A}{Selecionar anexos somente se documentos de terceiros forem necessários à argumentação, com autoria e autorização; desenhos próprios estão no Apêndice~\ref{ap:desenhos}.}

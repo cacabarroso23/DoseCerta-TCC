@@ -1,0 +1,128 @@
+DOSECERTA — REVISÃO DOS FONTES LATEX — 29/11/2026
+
+ATUALIZAÇÃO DESTA ENTREGA
+Novidades de 28/11 incorporadas à arquitetura, API, Care, agente, resultados,
+resumos, discussão e conclusão. Os 812 testes MCP substituem 777 como contagem
+mais recente, mas preservam-se os resultados de 26/11 como históricos.
+Cobertura não medida novamente; avaliação de 210 conversas é da v28, não da v31.
+Três tabelas novas nos resultados: suítes, arquivamento e estado de implantação.
+As tabelas de dispensação mantêm observação ausente, tardia e automática separadas.
+Não se declara estoque físico correto em 8/8 nem se estima taxa zero de unidades extras.
+Metadados limpos: nomes já presentes na base em ordem alfabética, um por linha;
+removidos fragmentos de numeração [16] etc. do preâmbulo e da orientação.
+Nenhuma API, imagem, servidor, relay ou reset_demo.py foi alterado nesta revisão.
+O pacote contém fontes LaTeX, não um patch de backend nem um PDF compilado.
+
+O QUE ESTE PACOTE ENTREGA
+Uma cópia editável da monografia, com reorganização e revisão textual, bibliografia
+BibTeX, figuras necessárias, desenhos V75 e verificações estáticas. O arquivo principal
+é main.tex. Não houve alteração no GitHub, no SharePoint ou nos sistemas do projeto.
+
+LIMITAÇÃO IMPORTANTE
+Não há um PDF atualizado compilado neste pacote. Este ambiente não dispõe de pdfLaTeX,
+BibTeX ou latexmk. Foram realizadas verificações estáticas, não compilação nem inspeção
+visual da paginação. Portanto, NÃO se afirma que o PDF final esteja sem erros ou que
+toda a formatação institucional tenha sido certificada. Não é uma versão homologada
+para depósito. A folha de aprovação não foi incluída na cópia de leitura: banca,
+data e assinaturas não foram presumidas. Dedicatória, epígrafe e agradecimentos sem
+texto aprovado também não foram inventados; os arquivos opcionais permanecem no projeto.
+Os PDFs da pasta Documentacao são desenhos e ficha técnica do projeto, não a monografia
+revisada compilada.
+
+COMO GERAR O PDF NO OVERLEAF
+1. Crie um projeto por envio deste ZIP e selecione main.tex como documento principal.
+2. Escolha pdfLaTeX e uma distribuição TeX Live recente; compile do zero.
+3. Deixe concluir o processamento BibTeX e as recompilações. Se houver cache antigo,
+   use a opção de recompilar do zero. O resultado deve ser main.pdf.
+4. Confira capa, folha de rosto, sumário, listas, referências e quebra das tabelas.
+   O fornecimento das chaves corretas NÃO substitui essas passagens de compilação.
+
+COMO GERAR LOCALMENTE
+Requer Python 3 e distribuição TeX com português/babel, memoir/abntex2, abntex2cite,
+BibTeX, TikZ, pdfpages, longtable, tabularx e fontes Latin Modern.
+Execute: ./compilar.sh
+Ou: pdflatex main.tex ; bibtex main ; pdflatex main.tex ; pdflatex main.tex
+Depois: python3 verificar_compilacao.py
+O script compilar.sh interrompe em erros e verifica avisos de referências/citações.
+O teste textual do PDF é adicional e usa PyMuPDF, se disponível; revisão visual continua
+necessária, inclusive para caixas excedidas, tabelas longas e desenhos anexados.
+
+CORREÇÕES PRINCIPAIS
+- Ordem alfabética pelo primeiro nome dos integrantes; nomes e orientação preservados
+  a partir dos metadados do repositório, sem expansão por suposição.
+- Separação entre instituição e integrantes na capa. Retirado o argumento da rotina
+  da classe que podia consumir o comando seguinte e imprimir o título da folha de rosto.
+- Introdução com IBGE, PNAUM, OMS e revisão sobre erros domiciliares, delimitando
+  população, período e desfecho; a estimativa da OMS é identificada como histórica.
+- Os 18,0% da análise PNAUM não foram generalizados para qualquer uso de medicamentos:
+  o texto explicita o recorte de idosos e das oito doenças crônicas investigadas.
+- Escopo: bancada e cenários computacionais, sem participantes, avaliação clínica,
+  estudo de usabilidade com idosos/cuidadores ou validação multiusuário real.
+- Fundamentação: problemática, soluções existentes, frentes técnicas e diretrizes.
+  Cobertura de mecânica, eletrônica, firmware, comunicação, backend, dados, Care,
+  visão computacional, IA/MCP/voz, acessibilidade e proteção de dados.
+- Vídeo indicado contextualizado pelo relato Infant Robot; dosagem de café tratada
+  como analogia mecânica, não equivalência sanitária ou validação de dose.
+- Estudos Marek/Hoffmann com limites metodológicos e desfechos distintos.
+- Detalhes elétricos e pinagens autorais transferidos ao apêndice; documentação externa
+  dos fabricantes sintetizada no anexo, sem usar valor nominal como medição realizada.
+- Esquema documental de ligações, explicitamente distinto de fiação as-built conferida.
+- Bibliografia gerada por BibTeX em autor-data, no lugar de lista manual e instruções
+  de recompilação aparecendo como texto. Rótulos e chaves são verificados por script.
+- Lista de siglas ampliada e revisão das remissões após reorganizar a hierarquia.
+- Notas editoriais imperativas saíram da cópia de leitura. As limitações científicas
+  permanecem no texto; as notas originais estão preservadas em REVISAO/pendencias_originais.json.
+
+O QUE NÃO FOI INVENTADO OU DADO COMO RESOLVIDO
+- Não foram criados ensaios físicos, taxas de acerto, medições elétricas, avaliações
+  clínicas ou testes de usabilidade. Os testes limitados de contexto por perfil de
+  28/11 foram relatados, sem apresentá-los como validação multipaciente integral.
+- Resultados históricos e suas limitações foram preservados; teste automatizado,
+  resposta do firmware e observação humana não viraram contagem independente de dose.
+- A agenda desligada/RTC não habilitado na configuração documentada não foi reescrita
+  como operação offline já comprovada.
+- Pinagem, ordem dos contatos pogo, variante das placas e fiação final não foram
+  completadas por suposição. O esquema não deve orientar energização sem conferência.
+- Não foram transcritas especificações de fontes de fabricante que não puderam ser
+  recuperadas de modo utilizável (por exemplo, as tentativas relativas a DS3231M e 2N7000).
+- A conferência de referências apoia o argumento, mas não equivale a revisão sistemática.
+
+RASTREABILIDADE
+REVISAO/checagem_estatica.json: verificações executadas e limites.
+REVISAO/pendencias_originais.json: instruções editoriais existentes, preservadas.
+REVISAO/alteracoes_textuais.patch: histórico da revisão anterior, contra a base recuperada.
+REVISAO/arquivos_alterados.json: histórico de arquivos e hashes da revisão anterior.
+MANIFESTO_SHA256.json: integridade de todos os arquivos entregues, exceto o próprio manifesto.
+
+ESTADO DOCUMENTADO EM 28/11 (NÃO É INTERVENÇÃO REALIZADA NESTA REVISÃO)
+- Arquivamento com patient_id: aceito nas duas rotas e reverificado em produção
+  pelo responsável. Só hot patch; mudança ainda fora da imagem e sem commit.
+- Foundry: agente principal v31; agente demo v1; relay oficial fixado em v28.
+- Relay da demo: troca não comprovada; descrição vem de artefatos anteriores.
+- reset_demo.py existe, mas só arquiva itens novos e não restaura tudo.
+- Rotinas da paciente fictícia entram na configuração destinada ao aparelho real.
+- A nota mais recente recomenda rotação de credenciais; não há comprovação de rotação.
+
+MAPA DAS TABELAS AFETADAS
+- Capitulos/tabela_ensaios.tex: oito pedidos do Oficial e elegibilidade dos registros.
+- Capitulos/tabela_ensaios_simulado.tex: sete pedidos do Simulado, sem somar ao Oficial.
+- Capitulos/18_atualizacoes_demo.tex: resultados das suítes por data;
+  evidências de arquivamento; implantação e limites da demonstração.
+A numeração final e as páginas dependem da compilação; não são as da prévia antiga.
+
+RASTREABILIDADE DESTA ATUALIZAÇÃO
+- REVISAO/fontes_atualizacao_20261128.json: fontes, precedência e hashes.
+- REVISAO/alteracoes_atualizacao_20261128.patch: diferença para o ZIP anterior.
+- REVISAO/testes_atualizacao_20261128.json: checagens e tentativa de compilação.
+- REVISAO/checagem_estatica.json: resultado atualizado sobre os fontes ativos.
+- Dados/atualizacao_20261128.csv: contagens agregadas e respectivas datas.
+
+CONFERÊNCIA FINAL DESTA ENTREGA
+- Checagem estática: 40 fontes TeX ativos, sem erros detectados.
+- Quatro testes negativos do verificador: regressões recusadas conforme esperado.
+- Oito ambientes longtable alterados: sem divergências na contagem de colunas.
+- Os testes negativos são da revisão LaTeX, não do MCP, API ou equipamento.
+- Compilação tentada, mas interrompida pela ausência de pdfLaTeX.
+- REVISAO/arquivos_atualizacao_20261128.json: alterações contra o ZIP anterior.
+- MANIFESTO_SHA256.json: hashes atuais; substitui qualquer hash histórico.
+- Patches são registros de revisão; para compilar use os fontes já atualizados.

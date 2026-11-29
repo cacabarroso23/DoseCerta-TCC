@@ -1,0 +1,55 @@
+{
+  "data": "2026-11-29",
+  "escopo": "Checagens locais de fontes; sem executar sistemas, suites MCP/API ou software embarcado.",
+  "verificacao_estatica": {
+    "exit_code": 0,
+    "stdout": "{\n  \"checagem\": \"estatica_apenas\",\n  \"arquivos_tex_ativos\": 40,\n  \"rotulos\": 126,\n  \"chamadas_de_referencia\": 123,\n  \"figuras_incluidas\": 57,\n  \"pdfs_incluidos\": 1,\n  \"chaves_citadas\": 44,\n  \"entradas_bibtex\": 46,\n  \"erros\": [],\n  \"compilacao_executada\": false,\n  \"revisao_visual_do_pdf\": false,\n  \"limitacoes\": [\n    \"A checagem não executa pdfLaTeX/BibTeX.\",\n    \"A existência de rótulos e chaves não substitui a compilação e suas passagens auxiliares.\",\n    \"Não valida medidas, resultados experimentais ou fiação física.\"\n  ]\n}\n",
+    "stderr": ""
+  },
+  "sintaxe_python": {
+    "verificar_fontes.py": "ok",
+    "verificar_compilacao.py": "ok"
+  },
+  "sintaxe_shell": {
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  "compilacao": {
+    "exit_code": 2,
+    "stdout": "{\n  \"checagem\": \"estatica_apenas\",\n  \"arquivos_tex_ativos\": 40,\n  \"rotulos\": 126,\n  \"chamadas_de_referencia\": 123,\n  \"figuras_incluidas\": 57,\n  \"pdfs_incluidos\": 1,\n  \"chaves_citadas\": 44,\n  \"entradas_bibtex\": 46,\n  \"erros\": [],\n  \"compilacao_executada\": false,\n  \"revisao_visual_do_pdf\": false,\n  \"limitacoes\": [\n    \"A checagem não executa pdfLaTeX/BibTeX.\",\n    \"A existência de rótulos e chaves não substitui a compilação e suas passagens auxiliares.\",\n    \"Não valida medidas, resultados experimentais ou fiação física.\"\n  ]\n}\n",
+    "stderr": "pdfLaTeX indisponível. Use Overleaf ou instale uma distribuição TeX com abntex2.\n"
+  },
+  "pdf_atualizado_gerado": false,
+  "revisao_visual_pdf_realizada": false,
+  "testes_negativos_verificador": [
+    {
+      "caso": "Autores fora de ordem",
+      "recusou": true,
+      "exit_code": 1
+    },
+    {
+      "caso": "Contagem antiga no resumo",
+      "recusou": true,
+      "exit_code": 1
+    },
+    {
+      "caso": "Rótulo duplicado",
+      "recusou": true,
+      "exit_code": 1
+    },
+    {
+      "caso": "Arquivo de atualização ausente",
+      "recusou": true,
+      "exit_code": 1
+    }
+  ],
+  "tabelas_alteradas": {
+    "tabelas_conferidas": 8,
+    "erros_de_colunas": []
+  },
+  "documentos_pdf": {
+    "Documentacao/DC-V75_desenhos.pdf": "3c0935cdf9712bb32b8f3351a2a2af59a8be4130cc6b4f20842b505175fc8382",
+    "Documentacao/FICHA_TECNICA_V75.pdf": "47acd698076750f4327b6051e331a51cb99351d3d26967ae0723fe9e6bc3eb1d"
+  }
+}

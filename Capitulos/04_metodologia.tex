@@ -29,8 +29,6 @@ Essa organização distingue a aprovação de uma alteração em ambiente de tes
 \includegraphics[width=0.94\textwidth,height=0.58\textheight,keepaspectratio]{Figuras/SharePoint/fluxo_desenvolvimento.png}
 \fonte{Autoria própria (2026).}
 \end{figure}
-
-
 \subsection{Ferramentas e ambientes}
 A modelagem e a impressão 3D foram utilizadas na construção mecânica.
 O controle dos módulos emprega ESP32, enquanto a central executa serviços Python em Linux na Raspberry Pi Zero 2 W.
@@ -38,41 +36,39 @@ A API utiliza FastAPI, o Care utiliza React e TypeScript, e a persistência comb
 A interface percorreu etapas de prototipação no Google Stitch e no Google AI Studio antes da implementação integrada.
 No agente, a proposta inicial com Microsoft Copilot Studio evoluiu para a organização em Microsoft Foundry, com recursos de voz e uma configuração separada para ferramentas MCP.
 Essas tecnologias correspondem a etapas e papéis específicos, não a produtos intercambiáveis.
-
 \subsection{Uso de inteligência artificial}
 Durante a elaboração deste trabalho, foram consultados e utilizados diferentes recursos computacionais, incluindo ferramentas baseadas em inteligência artificial, como ChatGPT, OpenAI Codex, Claude Code, Google Gemini, Google AI Studio, GitHub Copilot e Glean.
 Esses recursos foram empregados de forma complementar em atividades de pesquisa, consulta técnica, organização de informações, documentação e desenvolvimento do projeto, conforme as necessidades identificadas ao longo de sua execução.
 A concepção, as decisões técnicas, a condução dos trabalhos e a avaliação dos resultados são de responsabilidade dos autores.
 \subsection{Identificação das versões}
-Além da versão legível, registra-se, quando disponível, um resumo criptográfico (\emph{hash}), como SHA-256: uma sequência calculada a partir do conteúdo do arquivo. Sua comparação ajuda a identificar se dois arquivos têm o mesmo conteúdo ou se houve alteração. Um hash não é senha, criptografia do arquivo ou assinatura de autoria; a verificação de autenticidade de uma atualização exige também um mecanismo de confiança, como assinatura digital. \cite{NIST_SHA} Por exemplo, calcular o SHA-256 antes de enviar uma atualização e recalculá-lo após o recebimento permite verificar se os conteúdos conferem. O valor precisa ser obtido de uma referência confiável; um atacante que substitua o arquivo e o resumo não é impedido por essa comparação isolada.
-
-
+Além da versão legível, registra-se, quando disponível, um resumo criptográfico (\emph{hash}), como SHA-256: uma sequência calculada a partir do conteúdo do arquivo.
+Sua comparação ajuda a identificar se dois arquivos têm o mesmo conteúdo ou se houve alteração.
+Um hash não é senha, criptografia do arquivo ou assinatura de autoria; a verificação de autenticidade de uma atualização exige também um mecanismo de confiança, como assinatura digital.
+\cite{NIST_SHA} Por exemplo, calcular o SHA-256 antes de enviar uma atualização e recalculá-lo após o recebimento permite verificar se os conteúdos conferem.
+O valor precisa ser obtido de uma referência confiável; um atacante que substitua o arquivo e o resumo não é impedido por essa comparação isolada.
 \subsection{Estratégia de verificação}
-A verificação foi organizada em níveis: inspeção de projeto, testes de software, execução em placa, integração física e avaliação de uso.
+A verificação foi organizada em níveis: inspeção de projeto, testes de software, execução em placa e integração física.
 Essa divisão permite escolher evidências adequadas a cada requisito.
 Um teste automatizado verifica o comportamento modelado no software; a separação de um comprimido exige observação da execução física.
 Para cada caso, o registro reúne configuração, condição inicial, entrada, comportamento esperado, comportamento observado e evidência.
 Versões de firmware, aplicativo e componentes devem acompanhar o resultado, de forma que uma alteração posterior não seja confundida com a configuração ensaiada.
 Os critérios quantitativos e a matriz de correspondência são apresentados junto aos requisitos e ao plano de testes.
-\subsection{Privacidade e aspectos éticos}
-As demonstrações do aplicativo utilizam dados fictícios.
-Credenciais, chaves e dados pessoais não integram a documentação pública do projeto.
-O tratamento de imagens e de informações de saúde exige delimitar finalidade, acesso e retenção. Dados referentes à saúde, quando vinculados a uma pessoa natural, são dados pessoais sensíveis segundo a LGPD. \cite{LGPD}
-Uma eventual avaliação com participantes deve seguir as autorizações e o enquadramento definidos pela instituição antes da coleta.
+\subsection{Unidade de estudo, delimitação e aspectos éticos}\label{sec:unidade_estudo}
+A avaliação do DoseCerta foi delimitada ao ambiente de bancada, tendo como objeto de estudo o protótipo físico e seus respectivos módulos de hardware e software. Os ensaios foram conduzidos em condições controladas, utilizando unidades físicas de teste e cenários computacionais simulados, conforme a natureza de cada componente avaliado.
+Não foram realizados estudos com participantes humanos, recrutamento de voluntários, aplicação de questionários, avaliação clínica ou coleta de dados de pacientes. Dessa forma, não se aplica a definição de população e amostra de participantes para a avaliação apresentada nesta etapa do desenvolvimento. A validação multiusuário, a avaliação de usabilidade com idosos e cuidadores e os estudos de eficácia clínica não integram o escopo deste trabalho, sendo considerados possibilidades para etapas futuras, mediante as autorizações institucionais e éticas pertinentes.
+As demonstrações do aplicativo utilizam dados fictícios. Dados referentes à saúde, quando vinculados a uma pessoa natural, são dados pessoais sensíveis segundo a LGPD. Finalidade, controle de acesso e retenção precisam ser definidos antes de qualquer uso com informações pessoais. \cite{LGPD}
+
 \subsection{Registro e análise dos ensaios}
-Cada tentativa foi identificada por operação, condição inicial, versões, entrada, resposta do sistema e observação humana, quando disponível. Registros de software, observação física e resultados de testes automatizados foram analisados separadamente. A confirmação de um comando não foi utilizada como referência da quantidade coletada.
+Cada tentativa foi identificada por operação, condição inicial, versões, entrada, resposta do sistema e observação humana, quando disponível.
+Registros de software, observação física e resultados de testes automatizados foram analisados separadamente.
+A confirmação de um comando não foi utilizada como referência da quantidade coletada.
+Os ensaios exploratórios acompanharam a evolução do protótipo.
+Por isso, revisões distintas não foram agrupadas como uma única amostra de validação.
+Contagens de testes de regressão também não foram somadas entre rodadas com casos sobrepostos.
+Para a análise da integração, foram relacionados pedido, comando, retorno do mecanismo, confirmação e persistência.
+O procedimento de avaliação física com contagem independente é apresentado na Seção~\ref{cap:testes}.
+Ele é distinguido dos ensaios exploratórios já realizados; critérios ou repetições não registrados não são apresentados como ensaio executado.
+Na telemetria, foram analisados intervalos entre mensagens, falhas de consulta e indicadores locais, sem equiparar disponibilidade de comunicação a exatidão da dose.
 
-Os ensaios exploratórios acompanharam a evolução do protótipo. Por isso, revisões distintas não foram agrupadas como uma única amostra de validação. Contagens de testes de regressão também não foram somadas entre rodadas com casos sobrepostos. Para a análise da integração, foram relacionados pedido, comando, retorno do mecanismo, confirmação e persistência.
-
-O procedimento de avaliação física com contagem independente é apresentado na Seção~\ref{cap:testes}. Ele é distinguido dos ensaios exploratórios já realizados; os critérios e as repetições ainda em definição permanecem assinalados. Na telemetria, foram analisados intervalos entre mensagens, falhas de consulta e indicadores locais, sem equiparar disponibilidade de comunicação a exatidão da dose.
-
-\subsection*{\textcolor{DCPendente}{Complementações necessárias}}
-\pendencia{MET01-ACEITE}{Identificar executores e revisores dos ensaios, instrumentos, condições e evidências por frente.}
-\pendencia{MET03-IA}{Completar a declaração por integrante: Copilot (especificar produto), Copilot Studio, OpenAI (produto/API e modelo), Claude e demais ferramentas efetivamente usadas; tarefas, datas/versões quando disponíveis, partes aproveitadas e revisão humana realizada.
-Não atribuir uso a uma pessoa sem confirmação.}
-\pendencia{MET02-VERSOES}{Informar software e revisão CAD final, impressora/fatiador, versões das bibliotecas, compiladores, dependências e releases efetivamente apresentados.
-Distinguir ambiente de desenvolvimento, teste e produção.}
-\pendencia{MET02-PROTOCOLO}{Fechar com a orientação o protocolo final, repetições, amostragem, instrumentos e critérios quantitativos.
-Não há base documental suficiente para inventar tolerâncias de taxa de erro, corrente, latência ou desempenho.}
-\pendencia{MET-ETICA}{Informar se haverá participantes, coleta de imagens ou dados pessoais; documentar autorizações, consentimento e avaliação institucional aplicáveis.
-Não inserir número de parecer ou dispensa não registrados.}
+\subsection{Limites da evidência disponível}
+A documentação consultada não permite consolidar um manifesto único de versões, instrumentos e executores para todos os ensaios. Não foram atribuídos produtos de IA a integrantes sem confirmação individual, nem inventados números de autorização ética. A ausência de ensaios com participantes já está delimitada na introdução.

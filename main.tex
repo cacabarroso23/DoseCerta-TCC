@@ -1,90 +1,80 @@
-% DoseCerta — monografia.
-% Modelo FEI; paginação digital sem versos vazios.
-% Compilar na raiz com pdfLaTeX; repetir até resolver sumário, listas e referências.
-\documentclass[12pt,openany,oneside,a4paper,chapter=TITLE,english,brazil]{classe/USPSC}
-\usepackage[T1]{fontenc}
+% Documento principal — pdfLaTeX + BibTeX (abntex2-alf).
+\documentclass[12pt,openright,oneside,a4paper,english,brazil]{classe/USPSC}
 \usepackage[utf8]{inputenc}
-\usepackage{times}
-\usepackage{indentfirst}
-\usepackage{xcolor}
-\usepackage{graphicx}
-\usepackage{pdfpages}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
 \usepackage{microtype}
-\usepackage{array,longtable}
-\usepackage{url}
-\usepackage{caption}
-\captionsetup[table]{justification=raggedright,singlelinecheck=false,width=\textwidth}
-\captionsetup[figure]{justification=raggedright,singlelinecheck=false,width=\textwidth}
-\usepackage[alf,abnt-emphasize=bf,abnt-thesis-year=both,abnt-repeated-author-omit=no,abnt-last-names=abnt,abnt-etal-cite=3,abnt-etal-list=3,abnt-etal-text=it,abnt-and-type=e,abnt-doi=doi,abnt-url-package=none,abnt-verbatim-entry=no]{abntex2cite}
+\usepackage{graphicx}
+\usepackage{float}
+\usepackage{longtable}
+\usepackage{array}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{xcolor}
+\usepackage{amsmath}
+\usepackage{pdfpages}
+\usepackage{tikz}
+\usetikzlibrary{positioning,arrows.meta,calc}
 \usepackage{classe/ABNT6023-10520}
-\usepackage{hyphenat}
+\input{FEI-pre-textual}
+\definecolor{DCPendente}{RGB}{105,55,20}
+\providecommand{\chamadafigura}[1]{#1\par}
 \input{pendencias_dosecerta}
 \input{dosecerta_estrutura_capitulos}
-\makeatletter
-\renewcommand{\imprimirfolhaderosto}[1][\folhaderostoname]{%
-\@ifstar
-{\imprimirfolhaderostostar{#1}}
-{\imprimirfolhaderostonostar{#1}}%
-}
-\makeatother
-% A edição digital não insere páginas de paridade vazias.
-\let\cleardoublepage\clearpage
-% Distribuição de figuras sem forçar uma página inteira para cada uma.
-\renewcommand{\topfraction}{0.9}
-\renewcommand{\bottomfraction}{0.8}
-\renewcommand{\textfraction}{0.08}
-\renewcommand{\floatpagefraction}{0.75}
-\setcounter{topnumber}{3}
-\setcounter{bottomnumber}{2}
-\setcounter{totalnumber}{5}
-\raggedbottom
-\renewcommand{\footnotesize}{\small}
-\renewcommand{\ABNTEXchapterfont}{\rmfamily}
-\setlength{\parindent}{1.3cm}
-\setlength{\emergencystretch}{2em}
-\hypersetup{pdftitle={DoseCerta: Sistema Inteligente de Dispensação e Verificação de Medicamentos},pdfauthor={Caroline Alves Barroso e equipe DoseCerta},pdfsubject={Trabalho de Conclusão de Curso em Engenharia de Robôs},colorlinks=true,linkcolor=black,citecolor=black,urlcolor=black,bookmarksdepth=4}
+\hypersetup{hidelinks,pdftitle={DoseCerta — monografia revisada},pdfauthor={Caroline Alves Barroso; Nicolas Kuhnast; Rafael Simões Israel; Thiago Luppi Blumer; Vinicius Renan De Lima e Silva Grec}}
+\setcounter{tocdepth}{2}
+\setcounter{secnumdepth}{3}
+\emergencystretch=2em
+% Espaçamento deliberado entre instituição e integrantes. Sem rótulo "folha de rosto".
+\renewcommand{\imprimircapa}{%
+\begin{capa}\centering
+{\ABNTEXchapterfont\MakeUppercase{\imprimiruniversidade}\par}
+\vspace*{1.8cm}
+{\ABNTEXchapterfont\MakeUppercase{\imprimirautor}\par}
+\vspace*{3.4cm}
+{\ABNTEXchapterfont\bfseries\MakeUppercase{\imprimirtitulo}\par}
+\vfill\imprimirlocal\par\imprimirdata\par\vspace*{0.5cm}
+\end{capa}}
+% A variante da classe original consumia um argumento e podia imprimir o nome da página.
+\renewcommand{\folhaderostocontent}{%
+\begin{center}
+{\ABNTEXchapterfont\MakeUppercase{\imprimirautor}\par}
+\vspace*{2.8cm}
+{\ABNTEXchapterfont\bfseries\MakeUppercase{\imprimirtitulo}\par}
+\end{center}
+\vspace*{1.4cm}
+\noindent\hfill\begin{minipage}{0.54\textwidth}
+\SingleSpacing\small\imprimirpreambulo\par
+\vspace{0.6cm}\imprimirorientadorRotulo\ \imprimirorientador\par
+\end{minipage}\par
+\vfill\begin{center}\imprimirlocal\par\imprimirdata\end{center}}
+\renewcommand{\imprimirfolhaderosto}{\begin{folhaderosto}\folhaderostocontent\end{folhaderosto}}
 \begin{document}
-\selectlanguage{brazil}
-\frenchspacing
-\renewcommand{\ABNTEXchapterfontsize}{\fontsize{12}{12}\bfseries}
-\renewcommand{\ABNTEXsectionfontsize}{\fontsize{12}{12}\normalfont}
-\renewcommand{\ABNTEXsubsectionfontsize}{\fontsize{12}{12}\bfseries}
-\renewcommand{\ABNTEXsubsubsectionfontsize}{\fontsize{12}{12}\bfseries\itshape}
 \pretextual
 \imprimircapa
-\imprimirfolhaderosto*
-% Ficha catalográfica omitida por autorização da autora nesta cópia de leitura.
-\include{PreTextual/folhadeaprovacao}
-\include{PreTextual/dedicatoria}
-\include{PreTextual/agradecimentos}
-\include{PreTextual/epigrafe}
-\include{PreTextual/resumo}
-\include{PreTextual/abstract}
-\pdfbookmark[0]{\listfigurename}{lof}
-\listoffigures*
-\cleardoublepage
-\pdfbookmark[0]{\listtablename}{lot}
-\listoftables*
-\cleardoublepage
-\include{PreTextual/abreviaturas_siglas}
-\include{PreTextual/simbolos}
-\pdfbookmark[0]{\contentsname}{toc}
-\tableofcontents*
-\cleardoublepage
+\imprimirfolhaderosto
+% Dados formais de aprovação não foram presumidos; conferir o formulário institucional antes do depósito.
+\input{PreTextual/resumo}
+\input{PreTextual/abstract}
+\pdfbookmark[0]{Lista de figuras}{lof}\listoffigures*\cleardoublepage
+\pdfbookmark[0]{Lista de tabelas}{lot}\listoftables*\cleardoublepage
+\input{PreTextual/abreviaturas_siglas}
+\input{PreTextual/simbolos}
+\pdfbookmark[0]{Sumário}{toc}\tableofcontents*\cleardoublepage
 \textual
-% Cinco capítulos. Os arquivos técnicos são lidos pelos organizadores abaixo.
-\DoseCertaArquivoIntegral{Capitulos/01_introducao}
-\include{Capitulos/02_base_teorica}
-\include{Capitulos/03_metodo_integrado}
-\include{Capitulos/04_resultados_discussao}
-\DoseCertaArquivoIntegral{Capitulos/17_conclusao}
+\input{Capitulos/01_introducao}
+\input{Capitulos/02_base_teorica}
+\input{Capitulos/03_metodo_integrado}
+\input{Capitulos/04_resultados_discussao}
+\input{Capitulos/17_conclusao}
 \postextual
 \input{referencias}
 \begin{apendicesenv}
-\DoseCertaArquivoIntegral{PosTextual/apendices}
-\DoseCertaArquivoIntegral{PosTextual/desenhos_v75}
+\input{PosTextual/apendices}
+\input{PosTextual/esquema_documental}
+\input{PosTextual/desenhos_v75}
 \end{apendicesenv}
 \begin{anexosenv}
-\DoseCertaArquivoIntegral{PosTextual/anexos}
+\input{PosTextual/anexos}
 \end{anexosenv}
 \end{document}

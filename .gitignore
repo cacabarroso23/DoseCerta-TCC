@@ -1,21 +1,13 @@
-﻿# Arquivos temporarios do LaTeX
 *.aux
 *.bbl
 *.blg
 *.fdb_latexmk
 *.fls
 *.log
-*.out
-*.toc
 *.lof
 *.lot
-*.loq
-*.idx
-*.ilg
-*.ind
+*.out
+*.toc
 *.synctex.gz
-*.synctex(busy)
-
-# Arquivos temporarios do editor
-*.bak
-*.swp
+main.pdf
+__pycache__/

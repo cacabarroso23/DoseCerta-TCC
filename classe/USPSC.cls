@@ -1303,7 +1303,7 @@
 
 % Chamanda para dados pre-textuais
 %\include{USPSC-unidades}  ,
-   \input{FEI-pre-textual} 
+% Dados são carregados explicitamente por main.tex, após a classe. 
 %
 
 % ------------------------------------------------------------------------

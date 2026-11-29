@@ -1,0 +1,2288 @@
+--- anterior/Capitulos/01_introducao.tex
++++ revisado/Capitulos/01_introducao.tex
+@@ -1,22 +1,12 @@
+ \chapter{Introdução}\label{cap:introducao}
+ \section{Contextualização e problema}
+-A organização de um tratamento medicamentoso envolve mais do que lembrar um horário.
+-É necessário identificar cada medicamento, separar a quantidade prescrita, manter o estoque disponível e acompanhar o que ocorreu em cada tomada.
+-Quando essas tarefas se repetem ao longo do dia e envolvem diferentes medicamentos, a rotina passa a exigir atenção tanto da pessoa em tratamento quanto de quem participa do cuidado.
+-No envelhecimento, a coexistência de condições de saúde pode ampliar essa complexidade.
+-A polifarmácia é frequentemente caracterizada pelo uso simultâneo de cinco ou mais medicamentos, embora não exista uma definição numérica única que represente todas as situações clínicas.
+-O número de medicamentos, portanto, ajuda a contextualizar o problema, mas não substitui a avaliação da adequação do tratamento e das necessidades de cada pessoa.
+-\cite{MASNOON2017}
+-Os dispensadores automáticos procuram apoiar essa rotina ao organizar o acesso às doses e oferecer lembretes ou registros.
+-Seus efeitos, entretanto, dependem do mecanismo adotado, da forma de utilização e do acompanhamento oferecido.
+-A revisão de \citeonline{SALMENSUU2025} mostra que os benefícios não são uniformes entre os diferentes domínios avaliados.
+-Essa heterogeneidade reforça a necessidade de delimitar a contribuição técnica de cada sistema e avaliar suas funções sem pressupor eficácia clínica.
+-Nesse contexto, foi desenvolvido o DoseCerta, um sistema modular que associa dispensação unitária, controle embarcado, acompanhamento por aplicativo, visão computacional e interação por inteligência artificial.
+-A proposta conecta o planejamento da rotina à execução no aparelho e ao registro dos eventos.
+-Para isso, diferencia o pedido de uma dose, a atuação do mecanismo, a observação da cavidade e as informações produzidas pelo usuário ou pela câmera.
+-O problema de engenharia consiste em integrar essas etapas sem depender continuamente da internet e sem transformar uma falha de comunicação em repetição indevida de movimento.
+-A solução também precisa permitir o reabastecimento dos reservatórios, a identificação dos módulos, a configuração pelo celular e a manutenção do software.
+-Assim, o foco do trabalho está na integração entre o mecanismo físico e as camadas digitais que coordenam e acompanham seu funcionamento.
++O envelhecimento populacional amplia a relevância de tecnologias de apoio ao cuidado. No Censo Demográfico 2022, o Brasil tinha 32,1 milhões de pessoas com 60 anos ou mais, equivalentes a 15,8\% da população, ante 10,8\% em 2010. Esses números caracterizam o contexto demográfico, não a demanda já comprovada por um dispositivo específico. \cite{IBGE2023}
++O uso concomitante de múltiplos medicamentos torna necessário organizar diferentes itens, horários e quantidades. Na análise da PNAUM conduzida por \citeonline{RAMOS2016}, 18,0\% dos idosos com pelo menos uma das oito doenças crônicas investigadas usavam cinco ou mais medicamentos para essas condições. O recorte e os medicamentos considerados delimitam a interpretação desse resultado.
++O relatório da Organização Mundial da Saúde de 2003 estimou adesão média em torno de 50\% para tratamentos de longo prazo em países desenvolvidos; é uma estimativa histórica, não uma medida atual do Brasil. Em uma revisão sobre erros na autoadministração domiciliar, as frequências variaram de 19\% a 59\% entre os estudos, incluindo dose incorreta, esquecimento e troca de medicamentos. A heterogeneidade impede transformar essa faixa numa prevalência única. \cite{WHO2003,MIRA2015}
++Há soluções de organização, lembrete, controle de acesso e dispensação automática, com funções e resultados diversos. A literatura não autoriza afirmar que todas se limitam a emitir alertas nem que a automação garante ingestão ou benefício clínico. A usabilidade e a integração com a rotina de cuidado também condicionam o uso. \cite{PATEL2020,SALMENSUU2025}
++Nesse contexto, o DoseCerta busca integrar a configuração do tratamento, a liberação unitária, a sinalização, a observação complementar do momento de uso e o registro acessível pelo aplicativo Care. A solução reúne mecânica, eletrônica, firmware, serviços locais e remotos, aplicativo, visão computacional e agente de inteligência artificial.
++O problema de engenharia consiste em coordenar essas frentes mantendo a origem e o estado de cada evento. Solicitar uma dose, movimentar o mecanismo, observar uma cavidade, retirar o recipiente e confirmar uma tomada não são ocorrências equivalentes. O trabalho apresenta desenvolvimento e avaliação técnica, sem atribuir ao protótipo eficácia clínica ou capacidade comprovada de verificar ingestão.
++
+ \section{Objetivo geral}
+ Desenvolver um protótipo modular de dispensação de medicamentos e acompanhamento da rotina de cuidado, integrando mecanismo dosador, controle embarcado, servidor, aplicativo, visão computacional e agente de inteligência artificial.
+ \section{Objetivos específicos}
+@@ -38,11 +28,10 @@
+ A integração final foi delimitada a um paciente por cadastro, com identidade fixa no MCP, para viabilizar os entregáveis.
+ A avaliação técnica dessas frentes é distinta de uma investigação clínica sobre adesão ou eficácia terapêutica.
+ Por essa razão, a liberação de um comprimido, a observação de um gesto e a confirmação de ingestão não são tratadas como eventos equivalentes.
++
++\section{Delimitação da avaliação}\label{sec:delimitacao}
++O desenvolvimento do DoseCerta contempla a construção e a avaliação técnica de um protótipo, abrangendo seus componentes mecânicos, eletrônicos e computacionais. A avaliação do sistema está delimitada a ensaios de bancada, realizados em condições controladas, com o objetivo de verificar o funcionamento dos módulos e sua integração. Conforme a natureza de cada frente, utilizam-se unidades físicas de teste e cenários computacionais simulados, que são apresentados separadamente.
++Não foram realizados estudos com participantes humanos, recrutamento de voluntários, aplicação de questionários, avaliação clínica ou coleta de dados de pacientes. Dessa forma, não se aplica a definição de população e amostra de participantes humanos para a avaliação apresentada. Quantidades de comandos, ciclos, testes automatizados e cenários não representam uma amostra clínica.
++Testes de usabilidade com idosos ou cuidadores, validação multiusuário em ambiente real e estudos de eficácia clínica não integram o escopo deste trabalho. São possibilidades de trabalhos futuros, condicionadas às autorizações institucionais e éticas pertinentes, não etapas previstas na monografia apresentada.
+ \section{Organização do trabalho}
+-A Seção~\ref{cap:fundamentacao} apresenta a fundamentação teórica e o estado da arte.
+-A Seção~\ref{cap:metodologia} reúne o método de desenvolvimento, os requisitos, a construção das frentes e o método de integração e testes.
+-A Seção~\ref{cap:resultados} apresenta os resultados e sua discussão, e a Seção~\ref{cap:conclusao} sintetiza as contribuições, limitações e possibilidades de continuidade.
+-Os apêndices contêm os instrumentos de ensaio e a documentação técnica produzida pelos autores.
+-\section*{\textcolor{DCPendente}{Complementações necessárias}}
+-\pendencia{EA04}{Delimitar a avaliação de bancada e suas unidades de ensaio.
+-Se houver estudo com participantes, definir população, amostra e autorizações; avaliação clínica e validação multiusuário não integram o desenvolvimento atual.}
++O Capítulo~\ref{cap:base_teorica} apresenta a problemática, as soluções existentes e os fundamentos de todas as frentes, concluindo com diretrizes de projeto. O Capítulo~\ref{cap:metodo_integrado} descreve requisitos, arquitetura, desenvolvimento e procedimentos de integração e testes. O Capítulo~\ref{cap:resultados_discussao} reúne resultados e discussão, e o Capítulo~\ref{cap:conclusao} sintetiza contribuições e limitações. Os apêndices reúnem documentação produzida pelos autores; o anexo organiza a documentação externa de fabricantes necessária à interpretação do projeto.
+--- anterior/Capitulos/02_base_teorica.tex
++++ revisado/Capitulos/02_base_teorica.tex
+@@ -1,5 +1,6 @@
+-\chapter{Fundamentao terica}\label{cap:fundamentacao}
+-Esta seo relaciona os princpios de dispensao, controle, comunicao e interao  literatura e s solues existentes.
+-A descrio do prottipo e seus procedimentos fica na metodologia; os resultados obtidos so apresentados posteriormente.
++\chapter{Fundamentação teórica}\label{cap:base_teorica}\label{cap:fundamentacao}
++A fundamentação parte do problema de organização e acompanhamento da medicação, examina soluções existentes e apresenta os conceitos que sustentam cada frente técnica. As escolhas específicas do protótipo são desenvolvidas no Capítulo~\ref{cap:metodo_integrado}; aqui, explicam-se os princípios e as limitações que orientam essas escolhas.
++\input{Capitulos/02a_problematica}
++\input{Capitulos/03_estado_da_arte}
+ \input{Capitulos/02_fundamentacao}
+-\input{Capitulos/03_estado_da_arte}
++\input{Capitulos/02c_diretrizes}
+--- anterior/Capitulos/02_fundamentacao.tex
++++ revisado/Capitulos/02_fundamentacao.tex
+@@ -1,116 +1,41 @@
+-\section{Conceitos que sustentam o projeto}\label{sec:conceitos}
+-A concepção do DoseCerta combina um mecanismo de separação de unidades com recursos de controle, comunicação e acompanhamento.
+-Esta seção apresenta os princípios necessários para compreender essas escolhas.
+-A aplicação de cada princípio ao protótipo é desenvolvida nos itens metodológicos.
+-\subsection{Polifarmácia e organização da rotina medicamentosa}
+-A polifarmácia é um conceito heterogêneo: além de critérios numéricos, sua caracterização pode considerar duração e adequação do uso dos medicamentos.
+-Essa diversidade exige cuidado ao comparar populações e interpretar resultados de intervenções.
+-Neste trabalho, o termo caracteriza o contexto que motiva o desenvolvimento, e não uma avaliação clínica da prescrição.
+-\cite{MASNOON2017}
+-A rotina medicamentosa pode ser decomposta em planejamento, disponibilização, retirada e tomada.
+-Essa separação é importante porque cada etapa produz um tipo de informação.
+-Um horário programado informa o que se pretende realizar; o acionamento de um motor informa uma ação do controlador; uma observação do cuidador registra seu relato.
+-O acompanhamento torna-se mais preciso quando essas informações conservam sua origem em vez de serem reunidas em uma confirmação genérica.
+-\subsection{Dispensação por disco de cavidades}
+-Na dispensação unitária, o reservatório armazena várias unidades de um mesmo medicamento, e o mecanismo procura selecionar a quantidade solicitada.
+-Um disco com cavidades executa essa seleção por movimento relativo ao reservatório e à abertura de saída.
+-A cavidade recebe uma unidade, transporta-a apoiada pela estrutura e alcança uma região em que ocorre a liberação.
+-O funcionamento depende da relação entre a geometria do comprimido e a do disco.
+-Cavidades excessivamente grandes favorecem capturas múltiplas; cavidades pequenas podem impedir a entrada ou reter a unidade.
+-Folgas, acabamento e alinhamento também influenciam o percurso.
+-A inclinação do conjunto auxilia o deslocamento por gravidade, mas sua contribuição precisa ser considerada em conjunto com atrito e formato das unidades.
+-A separação do medicamento e a verificação de sua saída são, portanto, problemas relacionados, mas distintos.
+-O mecanismo deve permitir observar sua condição antes e depois do movimento.
+-Essa necessidade fundamenta a associação entre disco, acionamento e sensor óptico adotada no DoseCerta.
+-\subsection{Motor de passo e interface de potência}
+-O motor de passo transforma uma sequência de excitações elétricas em deslocamentos discretos.
+-A ordem das fases determina o sentido de rotação, enquanto o intervalo entre elas influencia a velocidade.
+-No conjunto com redução mecânica, a relação entre fases comandadas e ângulo no eixo de saída também depende da transmissão e das folgas.
+-Os pinos de um microcontrolador não devem alimentar diretamente as bobinas.
+-O estágio de potência recebe os sinais de controle e chaveia a corrente fornecida ao motor.
+-No DoseCerta, essa função é atribuída à placa ULN2003 associada ao motor 28BYJ-48.
+-O ULN2003A reúne estágios Darlington e diodos de supressão para cargas indutivas.
+-\cite{TI_ULN2003} A contagem das fases representa o movimento solicitado; a confirmação da condição mecânica exige uma referência independente, obtida pelo sensor e pela inspeção do conjunto.
+-Essa característica motiva duas proteções complementares: limites locais de tempo e de fases, para restringir a atuação, e verificação do estado observado, para avaliar o resultado.
+-Um limite impede movimento indefinido, mas não demonstra que o comprimido percorreu corretamente o trajeto.
+-\subsection{Leitura óptica reflexiva}
+-O TCRT5000 reúne emissor infravermelho e fototransistor.
+-O sinal recebido varia com a reflexão do alvo e com a distância entre sensor e superfície.
+-Sua utilização requer considerar geometria, cor, acabamento e iluminação, pois esses fatores alteram a leitura elétrica.
+-\cite{VISHAY_TCRT}
+-Na configuração do projeto, o sensor observa a região do disco.
+-Com o coletor elevado a 3,3 V por resistor e o emissor ligado ao terra, o aumento da condução do fototransistor tende a reduzir a tensão lida pelo conversor analógico-digital.
+-A interpretação depende da comparação entre estados de referência da cavidade e não de um valor universal atribuído ao componente.
+-A calibração relaciona leitura e posição do disco.
+-Ao localizar as transições entre material e cavidade, o controle pode definir referências para o movimento e para a avaliação de ocupação.
+-A troca do disco ou a alteração da posição do sensor modifica essa relação, tornando necessária a validade explícita do perfil utilizado.
+-\subsection{Sistemas distribuídos e barramento I²C}
+-A distribuição do controle permite manter a geração das fases e a leitura do sensor próximas ao mecanismo, enquanto a central cuida de agenda, persistência e rede.
+-Essa organização reduz a quantidade de sinais que percorrem o conjunto, mas exige uma interface de comunicação definida entre as unidades.
+-\chamadafigura{O I²C utiliza duas linhas compartilhadas: SDA, para dados, e SCL, para relógio.
+-As linhas são liberadas para o nível alto por resistores de elevação e podem ser conduzidas ao nível baixo pelos dispositivos.
+-A Figura~\ref{fig:i2c_dreno_aberto} apresenta esse princípio.
+-O dimensionamento dos resistores e o comportamento dos contatos influenciam os tempos de subida e a integridade dos sinais.
+-\cite{NXP_I2C}}
+-\begin{figure}[H]
+-\centering
+-\caption{Princípio elétrico das linhas SDA e SCL em dreno aberto}\label{fig:i2c_dreno_aberto}
+-\includegraphics[width=0.94\textwidth,height=0.58\textheight,keepaspectratio]{Figuras/SharePoint/i2c_dreno_aberto.png}
+-\fonte{Autoria própria, com base em NXP Semiconductors (2021).}
+-\end{figure}
+-\chamadafigura{Uma transferência reúne condição de início, endereço, direção, dados e reconhecimentos.
+-Na leitura, o controlador encerra a recepção com o reconhecimento negativo final e a condição de parada.
+-A Figura~\ref{fig:i2c_temporizacao} mostra a aplicação dessas etapas a uma transferência de 32 bytes.
+-O reconhecimento elétrico indica participação na transferência; não equivale à conclusão de uma operação física.
+-\cite{NXP_I2C}}
+-\begin{figure}[H]
+-\centering
+-\caption{Escrita e leitura I²C de um quadro de 32 bytes no submódulo}\label{fig:i2c_temporizacao}
+-\includegraphics[width=0.94\textwidth,height=0.58\textheight,keepaspectratio]{Figuras/SharePoint/i2c_temporizacao.png}
+-\fonte{Autoria própria, com base em NXP Semiconductors (2021).}
+-\end{figure}
+-Acima da transferência elétrica, o protocolo da aplicação identifica comandos, versões e resultados.
+-O CRC auxilia a detecção de corrupção acidental do quadro, enquanto os identificadores permitem relacionar uma resposta à solicitação correta.
+-Nenhum desses mecanismos, isoladamente, oferece autenticação criptográfica.
+-\subsection{Persistência, idempotência e reconciliação}
+-Em uma comunicação sujeita a interrupções, a ausência de resposta pode significar tanto que o comando não chegou quanto que foi executado e sua resposta se perdeu.
+-Repetir um movimento para descobrir o resultado pode liberar uma unidade adicional.
+-Por isso, o tratamento de falhas precisa considerar o efeito físico, e não apenas a repetição da mensagem.
+-A idempotência associa as tentativas de uma mesma operação a uma identidade estável, evitando que sejam interpretadas como novos pedidos.
+-A persistência conserva essa associação durante reinícios.
+-No SQLite, o modo WAL registra alterações em um arquivo de log; a sincronização FULL acrescenta sincronização por transação, sob as condições do sistema de armazenamento.
+-\cite{SQLITE_PRAGMA} Quando o estado permanece desconhecido, a reconciliação consulta os registros e a condição do dispositivo antes de admitir uma nova atuação.
+-Na arquitetura borda--nuvem, a central conserva uma cópia operacional das configurações e uma fila dos registros a transmitir.
+-O servidor concentra o histórico compartilhado e as regras de acesso.
+-A operação local exige agenda válida, referência de tempo e condições físicas de prontidão; a presença de um banco de dados local, por si só, não satisfaz essas condições.
+-\subsection{Referência temporal e alimentação}
+-Um relógio de tempo real com alimentação de reserva mantém a contagem durante a interrupção da fonte principal.
+-A bateria do relógio não mantém o restante do aparelho em funcionamento.
+-Também é necessário identificar a variante do componente e o circuito do módulo, pois a folha de dados do DS3231M não deve ser aplicada indiscriminadamente a outras variantes.
+-\cite{ADI_DS3231M}
+-A alimentação do conjunto deve suportar correntes permanentes e transitórias dos diferentes ramais.
+-A capacidade nominal da fonte é um limite de fornecimento, não o consumo do sistema.
+-Quedas de tensão nos condutores e nos contatos podem afetar a comunicação ou reiniciar os controladores; por isso, a avaliação elétrica deve acompanhar o funcionamento dos atuadores.
+-\subsection{Interface, acessibilidade e assistência por IA}
+-A interface apresenta o planejamento e os retornos do sistema, enquanto a API concentra validações e acesso aos dados.
+-Essa separação permite tratar sessão, autorização e execução como responsabilidades próprias.
+-O usuário deve conseguir distinguir uma solicitação recebida de uma ação concluída, inclusive quando houver perda de conexão.
+-As WCAG 2.2 oferecem critérios para conteúdo perceptível, operável, compreensível e robusto.
+-Entre os pontos pertinentes ao DoseCerta estão identificação de controles, contraste, navegação por teclado e comunicação que não dependa somente de cor.
+-A adoção dessas referências orienta o projeto da interface; a conformidade depende de avaliação específica.
+-\cite{WCAG22}
+-No processamento visual, modelos pré-treinados de pontos faciais e das mãos fornecem coordenadas para critérios geométricos e temporais; não classificam clinicamente uma tomada de medicamento.
+-\cite{MEDIAPIPE_FACE,MEDIAPIPE_HAND}
+-A revisão de \citeonline{LARANJO2018} identifica aplicações de agentes conversacionais em saúde e ressalta limitações de avaliação de eficácia e segurança.
+-Esses achados justificam verificar comportamento e finalidade da interface, sem equiparar fluência textual a confiabilidade clínica.
+-O agente de IA acrescenta uma forma de interação em linguagem natural.
+-Entretanto, interpretar um pedido, consultar dados e executar uma escrita são etapas diferentes.
+-As regras de negócio permanecem na API, e ações que alteram o cuidado precisam de contexto suficiente e de confirmação.
+-De forma semelhante, a visão computacional produz observações sobre imagens, não comprovação clínica de ingestão.
+-Essas distinções orientam as interfaces apresentadas nas Seções~\ref{cap:visao} e~\ref{cap:agente}.
+-\subsection{Conservação após retirada da embalagem primária}
+-A transferência de um medicamento do blister para um reservatório modifica sua condição de acondicionamento.
+-A impressão de uma tampa não demonstra, por si só, barreira à umidade, proteção à luz ou compatibilidade do polímero com a formulação.
+-A elegibilidade de cada medicamento e o tempo fora da embalagem exigem avaliação farmacêutica e informação do fabricante; não se estabelece um prazo genérico de permanência no DoseCerta.
+-\pendencia{ARM01}{Validar com profissional farmacêutico a elegibilidade e o armazenamento; medir umidade, temperatura, barreira e estabilidade da configuração fabricada.
+-Conferir fontes primárias e enquadramento regulatório sem transpor prazos hospitalares ou estrangeiros para uso doméstico.}
++\section{Fundamentos das frentes técnicas}\label{sec:conceitos}
++As frentes abaixo são apresentadas como partes de uma solução global. A mecânica separa e transporta; a eletrônica fornece energia, leitura e atuação; o firmware coordena estados; a central e o servidor conservam registros; o aplicativo apresenta e configura; a visão produz observações; e o agente oferece interação mediada por ferramentas. Nenhuma dessas funções substitui a avaliação das interfaces entre elas.
++\subsection{Mecânica: separação, indexação e modularidade}\label{sec:teoria_mecanica}
++Um dosador por disco utiliza cavidades que passam pelas regiões de alimentação e descarga. A separação depende da relação entre cavidade, peça de apoio e unidade transportada; o simples giro não assegura preenchimento nem esvaziamento. O relato de \citeonline{INFANT2017} mostra a necessidade de discos adaptados e de ajustes geométricos para evitar sobreposição e travamento.
++A transmissão de movimento deve compatibilizar torque requerido, atrito, folgas e resistência do conjunto. Conceitos de dimensionamento e segurança mecânica permitem discutir essas relações, sem transformar cotas nominais do modelo digital em medidas da peça fabricada. \cite{SHIGLEY2020}
++No DoseCerta, a modularidade tem papel funcional: permitir reabastecimento e substituição do reservatório e do disco sem refazer todo o equipamento. A impressão 3D permite iterar geometrias, mas não comprova precisão dimensional, durabilidade ou compatibilidade de contato com medicamentos. Tais propriedades exigem identificação do material e ensaios específicos.
++\subsection{Eletrônica: energia, acionamento e sensoriamento}\label{sec:teoria_eletronica}
++A eletrônica conecta a decisão computacional ao mecanismo físico. A placa de potência comuta a corrente das bobinas do motor; as saídas do microcontrolador transportam sinais de comando, não a energia necessária ao acionamento. O ULN2003A reúne estágios Darlington e diodos de proteção associados a cargas indutivas. O limite de um canal não corresponde automaticamente à capacidade simultânea de todos os canais nem à condição térmica da placa montada. \cite{TI_ULN2003}
++Um sensor reflexivo associa emissor infravermelho e fototransistor, convertendo a luz refletida em uma grandeza elétrica. No TCRT5000, resposta e distância dependem das condições de ensaio e da superfície refletora; por isso, uma leitura precisa ser calibrada na geometria e no material efetivos. A indicação de presença numa cavidade não equivale à passagem pelo coletor. \cite{VISHAY_TCRT}
++A alimentação e os níveis lógicos devem ser tratados separadamente. Compartilhar referência de terra e assegurar compatibilidade das interfaces são condições de integração; valores de fonte, resistores, pinos e limites de fabricante são reunidos no Apêndice~\ref{ap:eletrico} e no Anexo~\ref{an:fabricantes}. Essas especificações não são apresentadas como medições realizadas.
++\subsection{Sistemas embarcados, firmware e estados}\label{sec:teoria_firmware}
++O controle distribuído atribui tarefas locais aos microcontroladores e coordenação à unidade central. A família ESP32 dispõe de recursos de processamento e periféricos de comunicação, enquanto a Raspberry Pi Zero 2 W oferece ambiente computacional para serviços e aquisição de imagens. A disponibilidade de recursos não implica que todos tenham sido utilizados ou testados na montagem. \cite{ESPRESSIF_ESP32,RPI_ZERO2}
++Uma máquina de estados representa condições como inativo, calibrando, pronto, executando e falha. As transições organizam pré-condições e impedem que o recebimento de uma mensagem seja confundido com conclusão de movimento. Identificadores de operação e estados persistidos permitem discutir recuperação após reinício e mensagens repetidas.
++O barramento I\textsuperscript{2}C utiliza SDA e SCL, com seleção por endereço e comportamento elétrico especificado para suas linhas. Essa comunicação oferece troca local entre dispositivos, mas não fornece, por si só, alimentação sem perturbação, integridade física de um conector ou segurança de movimentação. \cite{NXP_I2C}
++O relógio de tempo real e a agenda local têm funções diferentes: o primeiro conserva uma referência temporal e a segunda decide quando uma tarefa pode ser executada. Continuar sem internet exige também horário confiável, dados persistidos e condição de prontidão. A presença física de um RTC não demonstra sua habilitação no sistema operacional.
++\subsection{Central, backend e contratos de comunicação}\label{sec:teoria_backend}
++O backend recebe solicitações, valida entradas e organiza serviços e persistência. Uma API explicita operações e formatos; o HTTP define a semântica de requisições e respostas. Receber uma resposta de sucesso do servidor não significa observar sucesso mecânico. \cite{RFC9110}
++O FastAPI fornece recursos de definição de interfaces em Python, validação baseada em tipos e documentação OpenAPI. No projeto, esses recursos apoiam contratos entre Care, serviços e aparelho, mas não substituem regras de autorização e de domínio. \cite{FASTAPI_DOC}
++A unidade local mantém funções que não podem depender continuamente da rede; o servidor concentra acesso remoto e consolidação. Essa separação exige tratar reconexão, duplicação, mensagens fora de ordem e atualização de estado. Uma operação não deve ser repetida fisicamente apenas porque sua resposta anterior não chegou ao solicitante.
++\subsection{Dados, sincronização e rastreabilidade}\label{sec:teoria_dados}
++O modelo relacional organiza entidades e relações. Restrições de integridade e transações apoiam consistência de registros, mas não tornam verdadeira uma informação física incorreta inserida no banco. SQLite e PostgreSQL cumprem papéis distintos de persistência local e central na arquitetura do projeto. \cite{CODD1970,SQLITE,POSTGRES_TX}
++Para rastrear um evento, são necessários identidade da operação, origem, instante, versão/configuração pertinente e estado observado. O mesmo identificador pode vincular pedido, execução e confirmação, sem apagar a diferença entre essas etapas. Ausência de resposta não deve ser convertida em certeza de ausência de movimento.
++Atualização de software também exige distinguir integridade e autenticidade. Um resumo SHA-256 ajuda a detectar mudança do conteúdo; sozinho, não prova autoria nem impede substituição do arquivo e do próprio resumo. A origem confiável e o mecanismo de verificação precisam ser considerados separadamente. \cite{NIST_SHA}
++\subsection{Aplicativo Care e interação humano--computador}\label{sec:teoria_app}
++A interface transforma os estados do sistema em ações compreensíveis: cadastrar a rotina, consultar eventos e diferenciar falha, espera e conclusão. React organiza interfaces por componentes, propriedades e estado; esses conceitos sustentam reutilização e atualização de tela, sem transformar uma mudança visual em evidência de ação no aparelho. \cite{REACT_DOC}
++O aplicativo descrito nesta monografia utiliza React e TypeScript. React Native não é tratado como tecnologia implantada apenas por também utilizar React; framework, plataforma de execução e forma de distribuição precisam corresponder ao código efetivo da versão avaliada.
++Os perfis de paciente, cuidador e familiar representam necessidades de acesso e apresentação. Sua existência na interface não comprova isolamento de permissões no servidor nem validação multiusuário. Na versão delimitada, o desenvolvimento e a avaliação não incluem estudo de uso com esses públicos em ambiente real.
++As diretrizes de acessibilidade e a literatura de projeto para idosos orientam a apresentação de estados, prevenção de erros e redução de etapas. A validação de usabilidade requer tarefas, participantes e instrumentos próprios, não executados neste trabalho. \cite{WCAG22,CZAJA2019,PATEL2020}
++\subsection{Visão computacional: imagem, objeto e sequência}\label{sec:teoria_visao}
++Visão computacional extrai informações de imagens por etapas de aquisição, representação e interpretação. Iluminação, enquadramento, resolução e oclusão influenciam o que o algoritmo consegue observar. Limiarização pode separar regiões segundo intensidade; operações morfológicas permitem tratar regiões binárias por meio de um elemento estruturante. São fundamentos de processamento, não evidência de que uma combinação específica foi utilizada na versão final. \cite{OPENCV_THRESHOLD,OPENCV_MORPH}
++Modelos de detecção de objetos identificam instâncias e suas regiões na imagem; em arquiteturas como YOLO, a localização e a classificação são realizadas em uma abordagem unificada. Detectar um copo ou comprimido não demonstra sua trajetória posterior nem sua ingestão. \cite{YOLO2016}
++O MediaPipe Hands estima pontos de referência de mãos, permitindo construir relações espaciais e acompanhar gestos. Limiares de distância e regras temporais podem relacionar mão, objeto e região facial, mas são aproximações dependentes da configuração. Uma sequência compatível com levar algo à boca permanece uma inferência visual. \cite{MEDIAPIPE2020}
++A avaliação da frente visual deve informar referência independente e separar falsos positivos de falsos negativos, além de registrar latência e perdas de rastreamento. Vídeos de desenvolvimento e exemplos favoráveis não constituem, isoladamente, uma amostra de desempenho. O processamento efetivamente implementado e suas revisões são descritos na Seção~\ref{cap:visao}.
++\subsection{Agente de IA, voz e uso de ferramentas}\label{sec:teoria_ia}
++Modelos de linguagem produzem respostas a partir do contexto e não são uma fonte autônoma de verdade sobre o tratamento. O perfil de IA generativa do NIST discute riscos de confabulação, privacidade e integridade da informação. Por isso, respostas fluentes não devem ser equiparadas a orientação clínica validada. \cite{NIST_GENAI}
++Um agente com ferramentas separa a formulação da intenção da execução de operações. O Model Context Protocol (MCP) padroniza a exposição de ferramentas e suas entradas e saídas; não concede automaticamente permissão para alterar dados. Validação de parâmetros, controle de acesso e confirmação de ações sensíveis devem permanecer nos componentes responsáveis pela execução. \cite{MCP_SPEC}
++No DoseCerta, o agente é tratado como apoio à consulta e à interação com dados e rotinas já definidos, não como prescritor. Leitura, alteração e comando físico são ações distintas. Reconhecimento de voz (STT, de \emph{speech-to-text}), interpretação textual, decisão de ferramenta e síntese de fala (TTS, de \emph{text-to-speech}) também são etapas diferentes; um teste textual não valida a cadeia de voz.
++A identidade fixa de paciente e o escopo de cadastro único da integração delimitam as conclusões possíveis. Não se presume isolamento multipaciente nem se atribui a todas as versões do agente o desempenho de uma configuração específica. A metodologia e os resultados conservam essa identificação.
++\subsection{Segurança e proteção de dados}\label{sec:teoria_seguranca}
++A segurança depende de camadas: regras do dispositivo, autenticação e autorização, integridade de comunicação, registro e revisão humana quando necessária. Uma barreira em uma camada não compensa automaticamente a ausência de outra; por exemplo, um token válido não comprova que o paciente pretendido corresponde ao contexto exibido.
++No Brasil, dados de saúde vinculados a pessoa natural são dados pessoais sensíveis segundo a LGPD. Finalidade, necessidade e controle de acesso são pertinentes à arquitetura, mas a citação da lei não constitui certificação de conformidade do sistema. O escopo deste trabalho utiliza ensaios técnicos e dados fictícios nas demonstrações, sem coleta com participantes humanos. \cite{LGPD}
+--- anterior/Capitulos/02a_problematica.tex
++++ revisado/Capitulos/02a_problematica.tex
+@@ -0,0 +1,18 @@
++\section{Problemática e conceitos do domínio}\label{sec:problematica}
++\subsection{Envelhecimento e polifarmácia}
++O Censo Demográfico 2022 registrou 32.113.490 pessoas com 60 anos ou mais no Brasil, equivalentes a 15,8\% da população. Em 2010, esse grupo representava 10,8\%. Esses resultados descrevem a transição demográfica, mas não determinam, isoladamente, quantas pessoas necessitam de um dispensador. \cite{IBGE2023}
++Polifarmácia designa o uso concomitante de múltiplos medicamentos. O limiar de cinco ou mais é frequente na literatura, mas coexistem definições distintas, e a quantidade, por si só, não identifica prescrição inadequada. \cite{MASNOON2017}
++Na análise da PNAUM de \citeonline{RAMOS2016}, a prevalência de polifarmácia foi de 18,0\% entre idosos com pelo menos uma das oito doenças crônicas investigadas, considerando os medicamentos utilizados para essas condições. A delimitação é importante: não se trata de estimativa intercambiável com todos os medicamentos utilizados por toda a população idosa.
++Em Florianópolis, um estudo transversal de base populacional encontrou prevalência de 32,0\% para uso de cinco ou mais medicamentos. As diferenças de local, população, período e definição impedem interpretar 18,0\% e 32,0\% como uma série temporal ou como medidas diretamente equivalentes. \cite{PEREIRA2017}
++\subsection{Adesão, complexidade e erros domiciliares}
++A adesão envolve a correspondência entre o comportamento da pessoa e as recomendações acordadas com o profissional de saúde; não se resume ao acionamento de um aparelho. O relatório da Organização Mundial da Saúde publicado em 2003 estimou adesão média próxima de 50\% em tratamentos de longo prazo em países desenvolvidos. A estimativa é histórica e não representa uma taxa atual específica do Brasil ou dos usuários do DoseCerta. \cite{WHO2003}
++Em estudo com idosos de Bagé, o uso de três ou mais medicamentos esteve associado à baixa adesão. Por se tratar de associação observacional, esse resultado não demonstra que o número de medicamentos, isoladamente, cause a não adesão. \cite{TAVARES2013}
++A revisão de \citeonline{MIRA2015} encontrou frequências de erros cometidos pelos pacientes no domicílio entre 19\% e 59\% nos estudos incluídos. Dose incorreta, esquecimento e troca de medicamentos estiveram entre os erros relatados. A amplitude reflete estudos heterogêneos e não deve ser apresentada como prevalência única ou como desempenho esperado do protótipo.
++A segurança na polifarmácia exige também revisão do tratamento, comunicação e participação do paciente e da equipe de saúde. Automatizar uma prescrição incorreta não a torna correta. Assim, o DoseCerta é tratado como apoio técnico à rotina prescrita, não como instrumento de prescrição ou decisão clínica. \cite{WHO2019POLY}
++\subsection{Dispensação, retirada e observação visual}
++Neste trabalho, \emph{solicitação} é o pedido registrado; \emph{acionamento} é a execução do mecanismo; \emph{dispensação física} é a disponibilização de uma unidade no destino previsto; \emph{retirada} é a remoção pelo usuário; e \emph{registro de tomada} é uma informação cuja origem deve ser identificada. Essas definições operacionais não autorizam afirmar ingestão a partir de um comando aceito ou de um copo removido.
++Uma observação visual de mão, rosto ou objeto pode indicar um gesto compatível com o roteiro, mas não verifica, por si só, deglutição nem efeito terapêutico. Por isso, sinais do sensor, inferências de visão e declarações humanas são preservados como evidências de naturezas distintas. A literatura sobre dispensadores também distingue recursos técnicos dos desfechos de saúde avaliados. \cite{SALMENSUU2025}
++\subsection{Interação e acessibilidade}
++Produtos de apoio precisam considerar capacidades sensoriais, motoras e cognitivas diversas. A concepção para pessoas idosas não deve presumir incapacidade uniforme nem substituir avaliação com usuários por preferências dos desenvolvedores. \cite{CZAJA2019}
++No estudo de \citeonline{PATEL2020}, 21 produtos eletrônicos de adesão foram avaliados por idosos, cuidadores e profissionais. O uso apropriado exigiu em média 12,7 passos; a conclusão de todos os passos sem ajuda ocorreu em 55,3\% dos testes. Esses resultados fundamentam a busca por fluxos simples, mas não demonstram a usabilidade do Care.
++Contraste, identificação textual dos estados, foco, tamanho de alvos e alternativas à comunicação apenas por cor constituem referências para a interface digital. A adoção dessas diretrizes é uma orientação de projeto, não uma certificação automática de conformidade. \cite{WCAG22}
+--- anterior/Capitulos/02c_diretrizes.tex
++++ revisado/Capitulos/02c_diretrizes.tex
+@@ -0,0 +1,11 @@
++\section{Diretrizes que conectam o contexto ao projeto}\label{sec:diretrizes}
++A revisão não determina uma única tecnologia possível. Ela oferece critérios para justificar as escolhas e avaliar limites. Os requisitos detalhados e sua verificação ficam na Seção~\ref{cap:requisitos}; as diretrizes abaixo constituem a ponte entre fundamentação e desenvolvimento.
++\begin{enumerate}
++\item \textbf{Simplicidade de configuração e clareza de estado.} Reduzir etapas, evitar dependência de teclado ou monitor na central e apresentar retorno compreensível. A necessidade de simplificação é sustentada pelas dificuldades de uso relatadas na literatura; o atendimento pelo Care não foi avaliado com participantes. \cite{PATEL2020,CZAJA2019}
++\item \textbf{Sinalização redundante.} Combinar informação visual e sonora e não transmitir significado apenas pela cor. Trata-se de diretriz, não de confirmação de acessibilidade da montagem. \cite{WCAG22}
++\item \textbf{Continuidade local com pré-condições explícitas.} A operação prevista sem rede exige horário confiável, agenda persistida e mecanismo pronto. A implementação e o comissionamento são avaliados separadamente do requisito.
++\item \textbf{Manutenção modular.} Permitir reabastecimento e substituição dos elementos previstos, preservando a identificação de cada medicamento e a consistência de estoque. Atualizar software e substituir partes são atividades distintas, com riscos distintos.
++\item \textbf{Rastreabilidade por evento e origem.} Vincular pedido, movimento, leitura e confirmação sem os fundir numa única indicação de ``tomou''. A diferença entre função do produto e desfecho de saúde é essencial para interpretar a evidência. \cite{SALMENSUU2025}
++\item \textbf{Automação limitada e verificável.} Preservar barreiras de autorização, confirmação e parada nas ações sensíveis; não conceder ao agente autonomia clínica nem considerar a observação visual prova de ingestão. \cite{NIST_GENAI,MCP_SPEC}
++\end{enumerate}
++Essas diretrizes convergem em uma arquitetura com mecanismo modular, controle local e camadas digitais de acompanhamento. A escolha de componentes, as ligações documentadas, os procedimentos de ensaio e as restrições da configuração avaliada são apresentados a seguir, sem antecipar resultados ainda não demonstrados.
+--- anterior/Capitulos/03_estado_da_arte.tex
++++ revisado/Capitulos/03_estado_da_arte.tex
+@@ -1,51 +1,19 @@
+-\section{Estado da arte}\label{cap:estadoarte}
+-A relação entre a proposta e as soluções de apoio à medicação foi organizada em três eixos: forma de disponibilizar as doses, informação gerada sobre o uso e interação com a pessoa responsável pelo cuidado.
+-Essa organização permite discutir o que cada recurso oferece antes de reunir mecanismos diferentes sob a mesma denominação de dispensador inteligente.
+-\subsection{Organização e disponibilização das doses}
+-Os organizadores passivos distribuem previamente os medicamentos por compartimentos.
+-Seu funcionamento depende do abastecimento correto e da retirada no momento previsto.
+-A estrutura auxilia a organização, mas não controla, por si só, o horário de acesso nem produz um registro automático do que aconteceu.
+-Nos equipamentos de dose pronta, cada compartimento recebe antecipadamente a quantidade correspondente a um horário.
+-A automação atua na apresentação ou liberação desse conjunto.
+-Já na separação unitária, um reservatório mantém várias unidades do mesmo medicamento, cabendo ao mecanismo formar a quantidade solicitada.
+-Essa última alternativa reduz a necessidade de preparar cada dose individualmente, mas amplia a responsabilidade do sistema sobre captura, transporte e liberação.
+-O DoseCerta adota a separação unitária com reservatórios independentes.
+-Essa escolha direciona o desenvolvimento para a geometria das cavidades, a movimentação controlada e a verificação da condição do disco, apresentadas nas Seções~\ref{cap:mecanica} e~\ref{cap:embarcados}.
+-\subsection{Dispensadores no cuidado domiciliar}
+-A revisão de \citeonline{SALMENSUU2025} reúne estudos sobre dispensadores utilizados por pessoas idosas que vivem em casa e examina diferentes dimensões de benefício.
+-Os achados variam conforme o domínio e o contexto de uso.
+-Dessa forma, a presença de automação não permite concluir que todos os equipamentos produzam o mesmo efeito sobre saúde, experiência de uso ou custos.
+-Essa distinção é relevante para o projeto.
+-Uma solução pode facilitar o acesso às doses e, ao mesmo tempo, exigir apoio para abastecimento e configuração.
+-Também pode registrar a abertura de um compartimento sem observar a ingestão.
+-A comparação deve, portanto, considerar a tarefa realizada e a evidência produzida, não apenas a existência de alarmes ou conectividade.
+-\subsection{Monitoramento e qualidade do registro}
+-O acompanhamento digital permite reunir horários, alertas e histórico, mas a interpretação desses dados depende de sua origem.
+-Um evento gerado pelo controlador indica o que o aparelho registrou; um relato humano expressa uma observação; uma classificação visual resulta de um método de análise.
+-Conservar essas diferenças evita atribuir ao histórico uma certeza que ele não possui.
+-No DoseCerta, essa necessidade se traduz na separação entre planejamento, comando, resultado mecânico, observação e relato.
+-O aplicativo apresenta as informações, enquanto o servidor preserva os vínculos entre paciente, medicamento, agenda e evento.
+-A visão e o agente acrescentam recursos de observação e interação sem substituir esses registros por uma confirmação genérica.
+-\subsection{Interação e acessibilidade}
+-A utilização de um sistema conectado inclui tarefas de cadastro, definição de horários, reabastecimento e resposta a falhas.
+-A clareza dessas tarefas é tão importante quanto o funcionamento do mecanismo.
+-A referência às WCAG 2.2 orienta aspectos da interface web, especialmente identificação dos controles e redundância das informações visuais.
+-\cite{WCAG22}
+-A revisão de \citeonline{LARANJO2018} reforça a necessidade de avaliação da segurança e de medidas consistentes para agentes em saúde.
+-Neste trabalho, isso orienta a separação entre acerto da ferramenta, confirmação da escrita e correção do conteúdo informado.
+-A interação conversacional pode complementar os caminhos manuais, mas não deve torná-los obrigatoriamente dependentes da interpretação de um modelo.
+-Por esse motivo, o Care conserva funções de consulta e cadastro na interface.
+-O agente atua como caminho adicional, sujeito às mesmas regras de autorização e à confirmação das operações de escrita.
+-\subsection{Posicionamento do trabalho}
+-A contribuição proposta consiste na articulação entre módulos removíveis, separação unitária, operação local e acompanhamento rastreável.
+-O controle distribuído permite manter a atuação próxima ao mecanismo, enquanto aplicativo e servidor concentram as tarefas de configuração e consulta.
+-A visão e a conversação são incorporadas como interfaces complementares dessa arquitetura.
+-O levantamento adotado é narrativo e não pretende representar uma revisão sistemática.
+-A avaliação da proposta é realizada por requisitos e funções, sem transferir para o protótipo os efeitos clínicos de outras intervenções.
+-\subsection*{\textcolor{DCPendente}{Complementações necessárias}}
+-\pendencia{EA02-REV}{Completar a revisão narrativa com o registro das bases, datas, expressões de busca e critérios de seleção.
+-Acrescentar as referências da versão final.}
+-\pendencia{EA03-COMP}{Completar o quadro comparativo com modelos específicos e fontes primárias: capacidade, autonomia, dimensões, preço com data/região, reabastecimento e mecanismo.
+-Não preencher parâmetros comerciais ausentes por analogia nem afirmar vantagem sem ensaio comparável.}
+-\pendencia{EA04-COMP}{Inserir comparação empírica somente após definição de população, cenário, desfechos e dados.
+-Deixar explícitos os parâmetros ainda não medidos e as diferenças entre as soluções comparadas.}
++\section{Estudo das soluções existentes}\label{cap:estadoarte}
++Antes de detalhar o DoseCerta, convém distinguir três problemas: organizar a medicação, disponibilizar a unidade solicitada e registrar evidências sobre os eventos seguintes. Uma solução pode atender bem a uma dessas funções sem atender às demais. A comparação a seguir não pretende constituir revisão sistemática ou afirmar que todos os produtos comerciais têm as mesmas limitações.
++\subsection{Organizadores, lembretes e dispensadores automáticos}
++Organizadores compartimentados transferem parte da separação para o reabastecimento; lembretes eletrônicos apoiam o horário; dispensadores acrescentam mecanismos de acesso controlado às doses. A seleção de um recurso depende da rotina e do apoio disponível, não apenas da presença de conectividade. Os produtos avaliados por \citeonline{PATEL2020} apresentaram características e dificuldades de configuração diversas.
++A revisão de \citeonline{SALMENSUU2025} sintetiza resultados de dispensadores no cuidado domiciliar e mostra que benefícios não são uniformes entre domínios de avaliação. Não é adequado reduzir esse conjunto à afirmação de que os aparelhos ``garantem adesão'' ou de que todos ``apenas emitem alertas''.
++\subsection{Evidência clínica: benefícios e limites}
++No ensaio randomizado de \citeonline{MAREK2013}, com três grupos, acrescentar o dispensador MD.2 à coordenação do cuidado por enfermeiros não produziu melhores desfechos de saúde do que a coordenação associada ao organizador de medicamentos. Esse achado se refere à intervenção e aos desfechos estudados, não à inutilidade de toda automação.
++\citeonline{HOFFMANN2018} acompanharam 21 duplas paciente--cuidador durante seis meses. A adesão média registrada passou de 49,0\% para 96,8\%. A medida inicial utilizou contagem de comprimidos e a prospectiva utilizou registros do dispensador; além disso, não houve grupo paralelo de comparação. O resultado favorável deve ser lido com essas limitações e não pode ser transferido ao DoseCerta como eficácia demonstrada.
++Em conjunto, esses estudos justificam separar desempenho técnico, adesão e saúde. A presente monografia investiga integração e funcionamento em bancada; não reproduz protocolos clínicos nem apresenta os resultados de terceiros como resultados do protótipo.
++\subsection{Referência prática: dispensador com discos intercambiáveis}
++O vídeo \emph{Pill Dispenser Demonstration}, indicado como referência de projeto, está associado ao relato técnico \emph{Automated Pill Dispenser}, publicado por Infant Robot em 2017. O relato descreve reservatórios, discos substituíveis e duas formas de unidades de teste. Também relata dificuldades de detecção óptica, separação unitária e travamentos. \cite{INFANT2017,VIDEO_DISP}
++A utilidade dessa referência está no princípio construtivo: adaptar a cavidade ao objeto e coordenar alimentação, indexação e descarga. O relato não fornece uma campanha de confiabilidade que possa ser adotada como garantia de desempenho para outro equipamento. O vídeo ilustra uma solução existente, mas não substitui artigo científico, ensaio próprio ou documentação elétrica validada.
++\subsection{Analogia com mecanismos de dosagem de café}
++A patente de \citeonline{SMIT2005} descreve uma câmara de dosagem de café com espaços de porcionamento, abertura de alimentação e abertura de descarga defasadas. O elemento giratório é conduzido em incrementos, e o mecanismo impede iniciar um novo passo antes de completar o anterior. A documentação discute descarga incompleta e material remanescente entre operações.
++Essa arquitetura fornece uma analogia mecânica útil: reservar uma porção, transportá-la por movimento indexado e descarregá-la em uma posição definida. Entretanto, café moído é material particulado dosado por volume; um comprimido é uma unidade discreta cuja integridade e quantidade precisam ser preservadas. Não se pode converter volume de café em dose medicamentosa nem adotar a patente como validação sanitária.
++Para o DoseCerta, a analogia orienta perguntas de engenharia: a cavidade admite uma unidade sem sobreposição? O movimento termina na posição de saída? Há retenção após a descarga? Qual evidência confirma a unidade no coletor? As respostas exigem geometria compatível e ensaios físicos com referência independente.
++\subsection{Lacuna adotada pelo projeto}
++O objetivo não é declarar inédito cada subsistema isolado. O recorte é integrar dispensação unitária modular, controle e registro local, acompanhamento pelo Care e observação complementar por visão e agente de IA. A contribuição buscada é a integração rastreável dessas funções no protótipo construído.
++A diferença entre proposta e demonstração permanece explícita: agenda local é requisito arquitetural; sua execução autônoma só pode ser afirmada após comissionamento e ensaio. Da mesma forma, visão e linguagem natural acrescentam canais de observação e interação, mas não certificam ingestão.
+--- anterior/Capitulos/03_metodo_integrado.tex
++++ revisado/Capitulos/03_metodo_integrado.tex
+@@ -1,20 +1,13 @@
+-% Organizador: os arquivos originais são preservados e convertidos em seções na leitura.
+-\chapter{Metodologia}\label{cap:metodo_integrado}
+-A metodologia compreende o desenvolvimento das frentes, sua integração e os
+-procedimentos de verificação.
+-A sequência parte da abordagem do projeto, dos
+-requisitos e da arquitetura, detalha as frentes técnicas e termina com o método de testes.
+-Os resultados são reunidos no Capítulo~\ref{cap:resultados_discussao}.
+-\DoseCertaSecaoArquivo{Capitulos/04_metodologia}
+-\DoseCertaSecaoArquivo{Capitulos/05_requisitos}
+-\DoseCertaSecaoArquivo{Capitulos/06_arquitetura}
+-\DoseCertaSecaoArquivo{Capitulos/07_projeto_mecanico}
+-\DoseCertaSecaoArquivo{Capitulos/08_projeto_eletronico}
+-\DoseCertaSecaoArquivo{Capitulos/09_embarcados}
+-\DoseCertaSecaoArquivo{Capitulos/10_backend}
+-% A guarda de inclusão impede repetição se o backend já incluir este arquivo.
+-\DoseCertaSecaoArquivo{Capitulos/10b_dados_rastreabilidade}
+-\DoseCertaSecaoArquivo{Capitulos/11_aplicativo}
+-\DoseCertaSecaoArquivo{Capitulos/12_visao_computacional}
+-\DoseCertaSecaoArquivo{Capitulos/13_agente_ia}
+-\DoseCertaSecaoArquivo{Capitulos/14_testes}
++\chapter{Metodologia}\label{cap:metodo_integrado}\label{cap:metodologia}
++Este capítulo descreve o desenvolvimento tecnológico e os procedimentos de verificação. A delimitação a ensaios técnicos, sem participantes humanos ou avaliação clínica, está estabelecida na Seção~\ref{sec:delimitacao}. Requisitos, decisões de implementação e evidências obtidas são categorias distintas.
++\input{Capitulos/04_metodologia}
++\input{Capitulos/05_requisitos}
++\input{Capitulos/06_arquitetura}
++\input{Capitulos/07_projeto_mecanico}
++\input{Capitulos/08_projeto_eletronico}
++\input{Capitulos/09_embarcados}
++\input{Capitulos/10_backend}
++\input{Capitulos/11_aplicativo}
++\input{Capitulos/12_visao_computacional}
++\input{Capitulos/13_agente_ia}
++\input{Capitulos/14_testes}
+--- anterior/Capitulos/04_metodologia.tex
++++ revisado/Capitulos/04_metodologia.tex
+@@ -47,19 +47,17 @@
+ \cite{NIST_SHA} Por exemplo, calcular o SHA-256 antes de enviar uma atualização e recalculá-lo após o recebimento permite verificar se os conteúdos conferem.
+ O valor precisa ser obtido de uma referência confiável; um atacante que substitua o arquivo e o resumo não é impedido por essa comparação isolada.
+ \subsection{Estratégia de verificação}
+-A verificação foi organizada em níveis: inspeção de projeto, testes de software, execução em placa, integração física e avaliação de uso.
++A verificação foi organizada em níveis: inspeção de projeto, testes de software, execução em placa e integração física.
+ Essa divisão permite escolher evidências adequadas a cada requisito.
+ Um teste automatizado verifica o comportamento modelado no software; a separação de um comprimido exige observação da execução física.
+ Para cada caso, o registro reúne configuração, condição inicial, entrada, comportamento esperado, comportamento observado e evidência.
+ Versões de firmware, aplicativo e componentes devem acompanhar o resultado, de forma que uma alteração posterior não seja confundida com a configuração ensaiada.
+ Os critérios quantitativos e a matriz de correspondência são apresentados junto aos requisitos e ao plano de testes.
+-\subsection{Privacidade e aspectos éticos}
+-As demonstrações do aplicativo utilizam dados fictícios.
+-Credenciais, chaves e dados pessoais não integram a documentação pública do projeto.
+-O tratamento de imagens e de informações de saúde exige delimitar finalidade, acesso e retenção.
+-Dados referentes à saúde, quando vinculados a uma pessoa natural, são dados pessoais sensíveis segundo a LGPD.
+-\cite{LGPD}
+-Uma eventual avaliação com participantes deve seguir as autorizações e o enquadramento definidos pela instituição antes da coleta.
++\subsection{Unidade de estudo, delimitação e aspectos éticos}\label{sec:unidade_estudo}
++A avaliação do DoseCerta foi delimitada ao ambiente de bancada, tendo como objeto de estudo o protótipo físico e seus respectivos módulos de hardware e software. Os ensaios foram conduzidos em condições controladas, utilizando unidades físicas de teste e cenários computacionais simulados, conforme a natureza de cada componente avaliado.
++Não foram realizados estudos com participantes humanos, recrutamento de voluntários, aplicação de questionários, avaliação clínica ou coleta de dados de pacientes. Dessa forma, não se aplica a definição de população e amostra de participantes para a avaliação apresentada nesta etapa do desenvolvimento. A validação multiusuário, a avaliação de usabilidade com idosos e cuidadores e os estudos de eficácia clínica não integram o escopo deste trabalho, sendo considerados possibilidades para etapas futuras, mediante as autorizações institucionais e éticas pertinentes.
++As demonstrações do aplicativo utilizam dados fictícios. Dados referentes à saúde, quando vinculados a uma pessoa natural, são dados pessoais sensíveis segundo a LGPD. Finalidade, controle de acesso e retenção precisam ser definidos antes de qualquer uso com informações pessoais. \cite{LGPD}
++
+ \subsection{Registro e análise dos ensaios}
+ Cada tentativa foi identificada por operação, condição inicial, versões, entrada, resposta do sistema e observação humana, quando disponível.
+ Registros de software, observação física e resultados de testes automatizados foram analisados separadamente.
+@@ -69,15 +67,8 @@
+ Contagens de testes de regressão também não foram somadas entre rodadas com casos sobrepostos.
+ Para a análise da integração, foram relacionados pedido, comando, retorno do mecanismo, confirmação e persistência.
+ O procedimento de avaliação física com contagem independente é apresentado na Seção~\ref{cap:testes}.
+-Ele é distinguido dos ensaios exploratórios já realizados; os critérios e as repetições ainda em definição permanecem assinalados.
++Ele é distinguido dos ensaios exploratórios já realizados; critérios ou repetições não registrados não são apresentados como ensaio executado.
+ Na telemetria, foram analisados intervalos entre mensagens, falhas de consulta e indicadores locais, sem equiparar disponibilidade de comunicação a exatidão da dose.
+-\subsection*{\textcolor{DCPendente}{Complementações necessárias}}
+-\pendencia{MET01-ACEITE}{Identificar executores e revisores dos ensaios, instrumentos, condições e evidências por frente.}
+-\pendencia{MET03-IA}{Completar a declaração por integrante: Copilot (especificar produto), Copilot Studio, OpenAI (produto/API e modelo), Claude e demais ferramentas efetivamente usadas; tarefas, datas/versões quando disponíveis, partes aproveitadas e revisão humana realizada.
+-Não atribuir uso a uma pessoa sem confirmação.}
+-\pendencia{MET02-VERSOES}{Informar software e revisão CAD final, impressora/fatiador, versões das bibliotecas, compiladores, dependências e releases efetivamente apresentados.
+-Distinguir ambiente de desenvolvimento, teste e produção.}
+-\pendencia{MET02-PROTOCOLO}{Fechar com a orientação o protocolo final, repetições, amostragem, instrumentos e critérios quantitativos.
+-Não há base documental suficiente para inventar tolerâncias de taxa de erro, corrente, latência ou desempenho.}
+-\pendencia{MET-ETICA}{Informar se haverá participantes, coleta de imagens ou dados pessoais; documentar autorizações, consentimento e avaliação institucional aplicáveis.
+-Não inserir número de parecer ou dispensa não registrados.}
++
++\subsection{Limites da evidência disponível}
++A documentação consultada não permite consolidar um manifesto único de versões, instrumentos e executores para todos os ensaios. Não foram atribuídos produtos de IA a integrantes sem confirmação individual, nem inventados números de autorização ética. A ausência de ensaios com participantes já está delimitada na introdução.
+--- anterior/Capitulos/04_resultados_discussao.tex
++++ revisado/Capitulos/04_resultados_discussao.tex
+@@ -1,6 +1,4 @@
+-% Resultados e discusso pertencem a um nico captulo principal.
+-\chapter{Resultados e discusso}\label{cap:resultados_discussao}
+-Este captulo rene os resultados registrados e sua interpretao, distinguindo
+-as evidncias disponveis, as limitaes e as verificaes ainda necessrias.
+-\DoseCertaSecaoArquivo{Capitulos/15_resultados}
+-\DoseCertaSecaoArquivo{Capitulos/16_discussao}
++\chapter{Resultados e discussão}\label{cap:resultados_discussao}
++Os resultados são apresentados segundo a natureza da evidência: documentação e inspeção, testes de software, registros de comunicação, observações físicas e avaliações computacionais. Uma contagem de testes aprovados não mede a exatidão da dispensação nem a eficácia clínica.
++\input{Capitulos/15_resultados}
++\input{Capitulos/16_discussao}
+--- anterior/Capitulos/05_requisitos.tex
++++ revisado/Capitulos/05_requisitos.tex
+@@ -86,8 +86,3 @@
+ As exigências de operação local e modularidade também dependem de condições explícitas.
+ A continuidade sem rede requer tempo confiável, agenda válida e hardware pronto; a remoção energizada requer integridade elétrica e de comunicação.
+ Essas condições orientam a arquitetura da Seção~\ref{cap:arquitetura} e os ensaios da Seção~\ref{cap:testes}.
+-\subsection*{\textcolor{DCPendente}{Complementações necessárias}}
+-\pendencia{REQ02}{Definir os limites quantitativos de aceitação: taxa de separação correta e dose extra, tempo por unidade, capacidade útil, repetibilidade, tensão mínima em carga, correntes, latência, disponibilidade, número de ciclos e critérios de visão/agente.
+-Registrar justificativa e unidade; não inventar metas.}
+-\pendencia{REQ03-MATRIZ}{Preencher a matriz final requisito--teste--evidência--resultado após a campanha.
+-Todas as frentes permanecem no escopo; o estado de atendimento continua pendente.}
+--- anterior/Capitulos/06_arquitetura.tex
++++ revisado/Capitulos/06_arquitetura.tex
+@@ -79,9 +79,3 @@
+ Assim, não mantém o barramento reservado durante todo o giro.
+ A serialização de um único giro por vez é uma política do runtime, que também reduz a sobreposição de picos de corrente e mantém a rastreabilidade; não é uma impossibilidade elétrica de um barramento atender mais de um endereço.
+ A expansão para vários submódulos permanece sem aceite físico.
+-\subsection*{\textcolor{DCPendente}{Complementações necessárias}}
+-\pendencia{ARQ01}{Conferir os diagramas inseridos com a configuração final; atualizar módulos, interfaces e versões que tenham sido alterados desde o desenho de referência.}
+-\pendencia{ARQ02}{Fornecer esquema da montagem pós-reparos, orientação de cada pogo, continuidade e fotografias identificadas.
+-O mapa funcional disponível não comprova ordem física nem estado atual de todos os módulos.}
+-\pendencia{ARQ04}{Configuração de 26/11 incorporada: runtime 0.9.2, INT01 0.3.1 e SUB01 0.6.1, Simulado, RTC não ativo e agenda desligada.
+-Acrescentar resumos criptográficos e comissionamento da configuração apresentada; não reutilizar a antiga referência sem fonte a 12/11.}
+--- anterior/Capitulos/07_projeto_mecanico.tex
++++ revisado/Capitulos/07_projeto_mecanico.tex
+@@ -120,16 +120,6 @@
+ As peças de fabricação compreendem sete corpos da carcaça (corpo superior do intermediário, corpo central, tampa superior, fundo, tampa central, anel intermediário e rampa), copo coletor, cinco peças do cilindro (bases inferior e superior, suporte inclinado e duas tampas inferiores), anel e tampa do reservatório, disco, base magnética e suporte do pogo.
+ O corpo identificado como peça C permanece distinto desse inventário até confirmar se é peça impressa ou auxiliar de modelagem.
+ Massa calculada para sólido maciço não foi apresentada como massa real nem consumo de filamento.
+-\subsection*{\textcolor{DCPendente}{Complementações necessárias}}
+-\pendencia{MEC03}{Conferir as dimensões da peça fabricada com instrumento, revisão e incerteza apropriados.
+-Medir disco, cavidades, folgas, aberturas, oscilação e trajeto até o coletor.
+-Não converter cotas do V75 em valores medidos do protótipo.}
+-\pendencia{MEC04}{Inserir a ficha de fabricação por peça: material/marca/lote, impressora, fatiador, revisão, bico, temperaturas, camada, perímetros, preenchimento, orientação, suportes, tempo e massa.
+-O material e os parâmetros efetivamente usados precisam ser distinguidos da previsão de compra.}
+-\pendencia{MEC05}{Completar a lista técnica instalada: parafusos por posição, ímãs e polaridade, acoplamentos, pogo, retenção, ajustes e eventual uso de adesivo.
+-Conferir a contagem física final.}
+-\pendencia{MEC06-FOTO1}{Montagem de novembro incorporada na Figura~\ref{fig:montagem_2026}.
+-Confirmar com a equipe revisão e identificação das peças fotografadas antes do fechamento.}
+-\pendencia{MEC06-FOTO2}{Detalhes da montagem incorporados nas Figuras~\ref{fig:sub_fisico_2026} e~\ref{fig:mecanismo_fisico_2026}; complementar com escala, orientação do sensor e caminho efetivo até o coletor.}
+-\pendencia{MEC07}{Completar massas, inclinação física, atrito, retenção, desgaste e encaixes.
+-Já há ciclos e falhas de desenvolvimento na Seção~\ref{cap:resultados}; faltam ensaios repetidos com o mesmo tipo de unidade, montagem fixa e contagem manual no coletor, conforme o método da Seção~\ref{cap:testes}.}
++
++\subsection{Limites da evidência disponível}
++As dimensões V75 apresentadas são nominais da geometria digital. Não foram substituídas por supostas medições das peças impressas. A identificação final do polímero, as tolerâncias de fabricação e a compatibilidade de contato com medicamentos não foram comprovadas no material disponível.
+--- anterior/Capitulos/08_projeto_eletronico.tex
++++ revisado/Capitulos/08_projeto_eletronico.tex
+@@ -1,174 +1,7 @@
+ \section{Desenvolvimento elétrico e eletrônico}\label{cap:eletrica}
+-A organização elétrica acompanha a divisão modular do aparelho.
+-A central distribui alimentação e coordena o barramento; o intermediário controla a sinalização; e o submódulo reúne o acionamento e a leitura óptica.
+-O projeto separa os ramais de potência de 5 V da lógica de 3,3 V e mantém referência de terra comum.
+-\subsection{Distribuição da alimentação}
+-\chamadafigura{Foi prevista uma fonte regulada de 5 V com capacidade nominal de 10 A.
+-A distribuição utiliza ramais para a Raspberry Pi, o buzzer e a cadeia de módulos.
+-No submódulo, a alimentação atende à ESP32 e à placa de acionamento do motor, enquanto o circuito óptico utiliza a referência de 3,3 V.
+-A Figura~\ref{fig:distribuicao_alimentacao} apresenta a organização funcional.}
+-\begin{figure}[H]
+-\centering
+-\caption{Distribuição funcional da alimentação de 5 V e da referência comum}\label{fig:distribuicao_alimentacao}
+-\includegraphics[width=0.94\textwidth,height=0.58\textheight,keepaspectratio]{Figuras/SharePoint/distribuicao_alimentacao.png}
+-\fonte{Autoria própria (2026).}
+-\end{figure}
+-A corrente nominal da fonte não corresponde ao consumo do aparelho.
+-A avaliação do fornecimento considera queda de tensão e corrente durante repouso, comunicação e atuação.
+-O retorno comum também precisa manter referência adequada entre os sinais, evitando que o acionamento do motor comprometa as leituras e o barramento.
+-\subsection{Unidade central}
+-\chamadafigura{A Raspberry Pi Zero 2 W utiliza GPIO2 para SDA e GPIO3 para SCL, com lógica de 3,3 V.
+-A central também reúne o módulo de relógio HW-084 com DS3231M, o buzzer e os sinais luminosos.
+-A utilização do RTC exige habilitação no Linux e bateria compatível.
+-Seu estado no ensaio é apresentado na Seção~\ref{cap:resultados}.
+-A Figura~\ref{fig:circuito_central} apresenta as ligações por função.
+-A interface de quatro vias deve ser identificada por continuidade, pois uma relação textual de sinais não determina sua ordem física no conector.}
+-\begin{figure}[H]
+-\centering
+-\caption{Ligações funcionais da unidade central}\label{fig:circuito_central}
+-\includegraphics[width=0.94\textwidth,height=0.58\textheight,keepaspectratio]{Figuras/SharePoint/circuito_central.png}
+-\fonte{Autoria própria (2026).}
+-\end{figure}
+-\chamadafigura{O buzzer é alimentado pelo ramal de 5 V e chaveado pelo transistor 2N7000.
+-O GPIO17 atua na porta, e o resistor de 10 k\ensuremath{\Omega} entre porta e fonte mantém a condição de desligamento.
+-A Figura~\ref{fig:buzzer} detalha esse estágio.
+-A identificação dos terminais e a condução com 3,3 V devem ser conferidas para o componente instalado.}
+-\begin{figure}[H]
+-\centering
+-\caption{Estágio de acionamento do buzzer com transistor 2N7000}\label{fig:buzzer}
+-\includegraphics[width=0.91\textwidth,height=0.58\textheight,keepaspectratio]{Figuras/SharePoint/buzzer.png}
+-\fonte{Autoria própria (2026).}
+-\end{figure}
+-\subsection{Submódulo dosador}
+-\chamadafigura{No submódulo, a ESP32 controla o 28BYJ-48 por meio da placa ULN2003 e lê o TCRT5000 no ADC1.
+-Os sinais do motor utilizam GPIO27, GPIO26, GPIO25 e GPIO33, e a leitura óptica utiliza GPIO32.
+-O barramento chega aos GPIO13 e GPIO14.
+-A Figura~\ref{fig:circuito_submodulo} reúne essas ligações.}
+-\begin{figure}[H]
+-\centering
+-\caption{Ligações funcionais do submódulo dosador}\label{fig:circuito_submodulo}
+-\includegraphics[width=0.94\textwidth,height=0.58\textheight,keepaspectratio]{Figuras/SharePoint/circuito_submodulo.png}
+-\fonte{Autoria própria (2026).}
+-\end{figure}
+-O emissor infravermelho utiliza resistor de 220\ensuremath{\Omega}; o fototransistor é lido com resistor de 10 k\ensuremath{\Omega} para 3,3 V.
+-A leitura é interpretada em conjunto com o movimento e a calibração, não como um detector independente de ingestão.
+-O acionamento do motor utiliza a alimentação de potência, sem retirar corrente das saídas lógicas do microcontrolador.
+-\subsection{Intermediário e sinalização}
+-\chamadafigura{O intermediário utiliza quatro LEDs RGB 5050, associados aos canais L1 a L4.
+-Os sinais são chaveados por dois ULN2003A, com resistores de 330\ensuremath{\Omega} nos canais de cor.
+-A Figura~\ref{fig:circuito_intermediario} apresenta a topologia funcional, e a Tabela~\ref{tab:eletrica-gpio} relaciona os GPIO.}
+-\begin{figure}[H]
+-\centering
+-\caption{Ligações funcionais dos LEDs e dos drivers do intermediário}\label{fig:circuito_intermediario}
+-\includegraphics[width=0.94\textwidth,height=0.58\textheight,keepaspectratio]{Figuras/SharePoint/circuito_intermediario.png}
+-\fonte{Autoria própria (2026).}
+-\end{figure}
+-{\small\begin{longtable}{p{\dimexpr0.22\linewidth-2\tabcolsep\relax}p{\dimexpr0.22\linewidth-2\tabcolsep\relax}p{\dimexpr0.22\linewidth-2\tabcolsep\relax}p{\dimexpr0.22\linewidth-2\tabcolsep\relax}}
+-\caption{GPIO dos canais luminosos do intermediário}\label{tab:eletrica-gpio}\\
+-\hline\textbf{Canal} & \textbf{Vermelho} & \textbf{Verde} & \textbf{Azul}\\\hline\endfirsthead
+-\hline\textbf{Canal} & \textbf{Vermelho} & \textbf{Verde} & \textbf{Azul}\\\hline\endhead
+-L1 & 27 & 26 & 25\\\hline
+-L2 & 33 & 32 & 23\\\hline
+-L3 & 22 & 21 & 19\\\hline
+-L4 & 18 & 17 & 16\\\hline
+-\end{longtable}\noindent Fonte: Autoria própria (2026).\par}
+-\chamadafigura{A disposição dos encaixes e dos canais é mostrada na Figura~\ref{fig:encaixes_intermediario}.
+-Cada posição fica entre dois LEDs, permitindo identificá-la pelo par adjacente.
+-Assim, a confirmação visual de uma posição não depende de um LED instalado no submódulo.}
+-\begin{figure}[H]
+-\centering
+-\caption{Disposição funcional dos encaixes e canais luminosos do intermediário}\label{fig:encaixes_intermediario}
+-\includegraphics[width=0.94\textwidth,height=0.58\textheight,keepaspectratio]{Figuras/SharePoint/encaixes_intermediario.png}
+-\fonte{Autoria própria (2026).}
+-\end{figure}
+-\subsection{Barramento, contatos e verificações}
+-As vias de alimentação e comunicação atravessam os encaixes no mesmo nó elétrico.
+-Os níveis das linhas SDA e SCL devem permanecer compatíveis com a lógica de 3,3 V; resistores em paralelo e capacitância da montagem alteram os tempos de subida.
+-O ensaio dos contatos inclui continuidade, resistência e estabilidade durante inserção e remoção, especialmente porque o requisito prevê modularidade com o equipamento energizado.
+-A seleção de capacitores, proteções e condutores deve considerar a montagem final.
+-A avaliação de tensão no ponto de carga e de comportamento durante o motor fornece a base para esses ajustes.
+-As pranchas apresentadas descrevem a distribuição funcional e devem permanecer vinculadas à revisão da fiação ensaiada.
+-\subsection{Lista técnica da montagem e orçamento}
+-A Tabela~\ref{tab:materiais-instalados} organiza a lista técnica por função.
+-A configuração de bancada considerada utiliza uma central, um INT01 e um SUB01.
+-Quantidades de expansão, itens apenas orçados e alterações ainda propostas não são apresentados como instalação efetiva.
+-Onde falta identificação comercial ou contagem, a lacuna é mantida explicitamente.
+-{\small\setlength{\tabcolsep}{3pt}\begin{longtable}{p{\dimexpr0.21\linewidth-2\tabcolsep\relax}p{\dimexpr0.31\linewidth-2\tabcolsep\relax}p{\dimexpr0.36\linewidth-2\tabcolsep\relax}}
+-\caption{Lista técnica dos elementos da montagem de referência}\label{tab:materiais-instalados}\\
+-\hline\textbf{Unidade} & \textbf{Elemento / quantidade} & \textbf{Função e identificação}\\\hline\endfirsthead
+-\hline\textbf{Unidade} & \textbf{Elemento / quantidade} & \textbf{Função e identificação}\\\hline\endhead
+-Central & Raspberry Pi Zero 2 W / 1 & Coordenação, rede, banco local e câmera\\\hline
+-Central & Cartão microSD / 1 & Sistema e persistência; marca, capacidade e classe a confirmar\\\hline
+-Central & Raspberry Pi Camera Module 3 / 1 & Aquisição de imagem; variante óptica a confirmar\\\hline
+-Central & Cabo flexível da câmera / 1 & Ligação CSI; comprimento e adaptação a confirmar\\\hline
+-Central & HW-084 com DS3231M / 1 & Referência temporal; bateria e habilitação a conferir\\\hline
+-Alimentação & Fonte de 5 V / 1 & Alimentação do conjunto; corrente nominal da unidade instalada a confirmar\\\hline
+-Intermediário & ESP32 INT01 / 1 & Sinalização e identificação; endereço I²C \texttt{0x20}\\\hline
+-Intermediário & LED RGB 5050 comum, 6 terminais / 4 & Associação dos encaixes; resistores de 330~$\Omega$ por canal\\\hline
+-Intermediário & ULN2003A / 2 & Chaveamento dos canais dos quatro LEDs RGB\\\hline
+-Submódulo & ESP32 SUB01 / 1 & Motor, sensor e controle local; endereço \texttt{0x30}\\\hline
+-Submódulo & Motor 28BYJ-48 / 1 & Acionamento do disco; ligação ao estágio ULN2003\\\hline
+-Submódulo & Placa ULN2003 / 1 & Interface de potência das bobinas\\\hline
+-Submódulo & Sensor TCRT5000 / 1 & Leitura reflexiva da cavidade; resistor de 220~$\Omega$ no emissor e de 10~k$\Omega$ no fototransistor\\\hline
+-Sinalização & Buzzer / 1; MOSFET 2N7000 / 1 & Acionamento no GPIO17, resistor de 10 k$\Omega$ entre porta e fonte; conferir modelo do buzzer\\\hline
+-Interface modular & Contatos pogo e chicote de quatro vias & +5 V, GND, SDA e SCL; conferir quantidade de contatos e bitolas instaladas\\\hline
+-Montagem elétrica & Resistores de 220~$\Omega$, 330~$\Omega$ e 10 k$\Omega$ & Sensor, LEDs e polarização conforme esquema; conferir contagem e potência instaladas\\\hline
+-Montagem mecânica & Peças impressas V75, acoplamento e fixadores & Estrutura detalhada na Tabela~\ref{tab:v75-dimensoes}; polímero e fixadores instalados a confirmar\\\hline
+-\end{longtable}\noindent Fonte: Autoria própria (2026).\par}
+-A capacidade nominal da fonte não é o consumo medido.
+-Capacitores sugeridos para desacoplamento, expansão de módulos e componentes de propostas anteriores não foram incorporados à lista como se sua instalação estivesse confirmada.
+-O custo realizado deve ser apurado por item efetivamente adquirido e utilizado, separadamente do orçamento inicial.
+-\pendencia{ELE-BOM}{Conferir a lista instalada: fabricante/modelo, quantidades, marcações, capacidade do cartão e fonte, variante de câmera/RTC, resistores, transistores, contatos, bitolas e fixadores; apurar custo efetivo sem substituir por orçamento.}
+-\subsection{Correspondência com a montagem fotografada}
+-\chamadafigura{A Figura~\ref{fig:central_interna_2026} mostra o interior da central, a Raspberry Pi, o cabo da câmera e o módulo de relógio.
+-A fotografia permite localizar o RTC e suas conexões na central.
+-A habilitação, o ajuste e a retenção de tempo após retirada da alimentação são verificados por ensaio, descrito na Seção~\ref{cap:testes}; seus resultados não são deduzidos da presença do componente.}
+-\begin{figure}[H]
+-\centering
+-\caption{Interior da central: (a) conjunto aberto; (b) Raspberry Pi; (c) cabo da câmera; (d) módulo RTC e conexões}\label{fig:central_interna_2026}
+-\includegraphics[width=0.94\textwidth,height=0.58\textheight,keepaspectratio]{Figuras/Validacao20261126/central_eletronica.jpg}
+-\fonte{Autoria própria (2026).}
+-\end{figure}
+-\chamadafigura{As Figuras~\ref{fig:int_fisico_2026} e~\ref{fig:int_chicote_2026} permitem relacionar os encaixes, indicadores e chicote à descrição funcional.
+-O I²C comum identifica a placa, não a posição física do encaixe; a associação continua dependente de cadastro e confirmação humana.
+-A orientação dos canais não foi deduzida das cores aparentes nas fotos.}
+-\begin{figure}[H]
+-\centering
+-\caption{Intermediário: (a) cavidades de encaixe; (b) contatos superiores; (c) LEDs verdes; (d) submódulo encaixado com LEDs azuis}\label{fig:int_fisico_2026}
+-\includegraphics[width=0.94\textwidth,height=0.58\textheight,keepaspectratio]{Figuras/Validacao20261126/intermediario.jpg}
+-\fonte{Autoria própria (2026).}
+-\end{figure}
+-\begin{figure}[H]
+-\centering
+-\caption{Intermediário aberto: (a) submódulo no encaixe; (b) chicote; (c) contatos e ligações inferiores}\label{fig:int_chicote_2026}
+-\includegraphics[width=0.94\textwidth,height=0.58\textheight,keepaspectratio]{Figuras/Validacao20261126/intermediario_chicote.jpg}
+-\fonte{Autoria própria (2026).}
+-\end{figure}
+-\chamadafigura{A Figura~\ref{fig:sub_eletronica_2026} documenta ESP32, motor e placa de acionamento do submódulo.
+-Esses registros vinculam a descrição aos componentes montados, sem substituir medições de tensão, corrente ou temperatura sob carga.}
+-\begin{figure}[H]
+-\centering
+-\caption{Eletrônica do submódulo: (a) motor e driver; (b) ESP32; (c) conjunto 28BYJ-48 e interface de potência}\label{fig:sub_eletronica_2026}
+-\includegraphics[width=0.94\textwidth,height=0.58\textheight,keepaspectratio]{Figuras/Validacao20261126/sub_eletronica.jpg}
+-\fonte{Autoria própria (2026).}
+-\end{figure}
+-\subsection*{\textcolor{DCPendente}{Complementações necessárias}}
+-\pendencia{ELE01}{Informar marca/modelo da fonte instalada, etiqueta, regulação, fusíveis, aterramento, proteção e cabeamento.
+-Medir tensão na Pi e nos módulos, queda de tensão, corrente em repouso/atuação e aquecimento.
+-Não tratar 10 A como consumo.}
+-\pendencia{ELE02}{Conferir ordem, orientação e continuidade real de cada pogo, comprimentos, bitolas e retornos.
+-Completar esquema elétrico pós-reparos e identificar conectores por modelo ou desenho cotado.}
+-\pendencia{ELE03}{Medir pull-ups equivalentes, capacitância/tempos de subida e níveis do I²C com os módulos e os motores; verificar colisão de endereços, taxas de erro e comportamento no encaixe/retirada energizados.
+-O mapa funcional não atesta integridade elétrica.}
+-\pendencia{ELE04}{Conferir pinagem do TCRT5000 físico, resistores, alimentação e faixa ADC; obter leituras em cavidade vazia/ocupada e sob diferentes condições.
+-Medir comportamento do motor, driver e sensor em conjunto, sem confundir leitura da cavidade com sensor de saída.}
+-\pendencia{ELE05}{Confirmar LED adquirido/instalado, terminais A/K, corrente e brilho por cor, resistores e dissipação dos drivers.
+-Fornecer fotos e testes de todas as posições; não assumir funcionamento dos dois intermediários a partir de uma unidade.}
+-\pendencia{ELE06}{Identificar RTC e bateria realmente instalados; conferir carga e compatibilidade da placa, habilitação no Linux, leitura de /dev/rtc0 e teste após desligamento sem rede.
+-A bateria do RTC não alimenta a Pi.}
+-\pendencia{ELE07}{Fechar ensaios de buzzer, LEDs centrais, chaveamento, aquecimento, reinício e interferência em conjunto.
+-Inserir esquema final, registros dos instrumentos e condições; confirmar capacitores/proteções acrescentados nos reparos.}
+-\pendencia{BOM01}{Conciliar os orçamentos XLSX e XLSM/contrato com compras, doações e fretes; o valor anterior de R\$ 2.512,55 não foi localizado e não é adotado.
+-Não preencher custo realizado com orçamento.}
+-\pendencia{BOM02}{Conferir fisicamente as quantidades e preencher os campos ainda desconhecidos do inventário: fabricante/variante do RTC, bateria e seu circuito, tipo e número de contatos pogo, cabos, proteções e componentes acrescidos nos reparos.
+-A lista já incorpora sensor, resistores, drivers RGB e buzzer/MOSFET identificados; não foi mantido WS2812B apenas por constar na compra.}
++A organização elétrica acompanha a divisão modular do aparelho. A central distribui alimentação e coordena a comunicação; o intermediário identifica posições pela sinalização; e o submódulo integra acionamento do disco e leitura óptica. A implementação separa função de potência e função de controle, mantendo as referências elétricas necessárias à comunicação.
++A Raspberry Pi executa os serviços centrais, recebe a câmera e consulta o relógio de tempo real. O RTC serve como referência temporal potencial; sua simples presença na placa não comprova habilitação ou retenção de horário. O estado efetivamente observado está na Seção~\ref{cap:resultados}.
++No submódulo, a ESP32 coordena o motor por meio do estágio de potência e interpreta o sensor reflexivo em conjunto com a calibração e a posição do disco. O driver evita atribuir às saídas lógicas a alimentação das bobinas. A leitura óptica informa uma condição da cavidade e não é tratada como contagem independente no coletor.
++O intermediário utiliza canais luminosos para associar a sinalização às posições físicas previstas. A associação entre módulo e encaixe não decorre apenas do endereço do barramento e deve permanecer coerente com o cadastro e a confirmação de montagem.
++O buzzer complementa a sinalização visual. Alimentação, acionamento e comando são funções distintas: uma indicação de software não demonstra que o som ou a luz tenham sido percebidos pelo usuário. A comunicação pela interface modular também não valida, por si só, a estabilidade dos contatos durante encaixe e remoção.
++O Apêndice~\ref{ap:eletrico} reúne o esquema documental, os pinos registrados, as fotografias e o inventário técnico; o Anexo~\ref{an:fabricantes} reúne as especificações externas necessárias. Não há atribuição de continuidade, segurança de inserção energizada ou fiação final validada sem ensaio. A documentação disponível não contém uma netlist conferida ponto a ponto na montagem.
+--- anterior/Capitulos/09_embarcados.tex
++++ revisado/Capitulos/09_embarcados.tex
+@@ -108,14 +108,6 @@
+ No Simulado há regras de apresentação mais permissivas; seus resultados não demonstram por si só a eficácia das travas do Oficial.
+ O runtime coordena sinais de processamento, sucesso, atenção e falha.
+ A inspeção considera a cor aparente na montagem, a identificação textual e a coerência entre aplicativo, central e intermediário; a instalação de uma versão não comprova a percepção correta dos sinais.
+-\subsection*{\textcolor{DCPendente}{Complementações necessárias}}
+-\pendencia{EMB01}{Fornecer código/release final, resumos criptográficos, dependências e manifesto de gravação por placa; papel, instância, endereço, site, boot ID e versão lida após reinício.}
+-\pendencia{EMB02}{Completar tabela de estados, operações, códigos de erro e limites efetivamente ativos na versão final.
+-Relacionar cada estado às saídas seguras e condições de recuperação.}
+-\pendencia{EMB03}{Perfil ativo e intervalos incorporados.
+-Completar referência angular independente, restauração física após desligamento, deslocamento manual e desempenho de localização na configuração final.}
+-\pendencia{EMB04}{Fornecer relatórios de bancada de motor/sensor, duplicatas, perda de comunicação, reinício durante movimento, falha de persistência e recuperação.
+-Separar teste simulado de execução física e identificar denominadores.}
+-\pendencia{EMB05}{Quatro atualizações aceitas e três canceladas estão documentadas.
+-Completar ensaio controlado de corrupção/interrupção e recuperação.
+-Imagem ESP32 tem SHA-256, não assinatura criptográfica.}
++
++\subsection{Limites da evidência disponível}
++A aprovação de comandos e os testes de software não demonstram, isoladamente, a saída física da quantidade solicitada. A validação da configuração final requer vincular firmware, estado inicial e observação independente do coletor, inclusive em falhas de energia e comunicação.
+--- anterior/Capitulos/10_backend.tex
++++ revisado/Capitulos/10_backend.tex
+@@ -105,17 +105,6 @@
+ Os testes de recusa de token inválido e os testes locais não equivalem a auditoria de todas as permissões em produção.
+ Retenção, restauração, privacidade e acesso a observações reservadas continuam sujeitos à verificação específica.
+ \input{Capitulos/10b_dados_rastreabilidade}
+-\subsection*{\textcolor{DCPendente}{Complementações necessárias}}
+-\pendencia{BE01-RUNTIME}{Versão e configuração de 26/11 incorporadas; complementar resumo criptográfico, manifesto e dependências da apresentação, sem atribuir a essa configuração todos os ensaios históricos.}
+-\pendencia{BE02-AGENDA}{Fornecer evidência de comissionamento, tempo confiável sem rede, calibração, associação e pré-condições da agenda.
+-Manter a declaração de operação automática pendente até ensaio de perda de rede, reinício e recuperação.}
+-\pendencia{BE03-REDE}{Anexar roteiros e logs de pareamento, configuração/troca de Wi-Fi, senha incorreta, perda de conexão, reset e recadastramento, sem expor segredos.}
+-\pendencia{BE04-LOCAL}{Comprovar persistência de filas e idempotência, tratamento de resultado incerto, sincronização após falha e atualização segura da Pi com interrupção controlada.}
+-\pendencia{BE01-API}{Fornecer versão e resumo criptográfico da API, migrações aplicadas, esquema do banco, configuração sanitizada e manifesto dos serviços na versão final.
+-Não atribuir versão do runtime à API.}
+-\pendencia{BE02-CONTRATO}{Conferir os contratos atuais API--Pi, normalização de payload/resumo criptográfico, estados, paginação e migrações.
+-O código de desenvolvimento indica uso de cancelled em fluxos de demonstração; confirmar que o tipo/coluna de produção o aceita e registrar a migração.}
+-\pendencia{BE03-SEGURANCA}{Completar expiração/renovação de sessão, rotação de segredos, retenção, exclusão e teste de backup/restauração no escopo de paciente único.
+-Isolamento multiusuário e multipaciente será proposto como trabalho futuro.}
+-\pendencia{BE04-TESTES}{Anexar resultados próprios do servidor, migrações e integração autenticada: data, ambiente, versões, comandos, aprovados, falhas e limites de simulação.
+-Não converter relatórios históricos em aceite final.}
++
++\subsection{Limites da evidência disponível}
++A documentação demonstra a organização dos serviços e registros, mas não substitui uma campanha ponta a ponta da configuração final. Continuidade sem rede depende também do comissionamento temporal e da agenda; a permanência da dispensação agendada desligada é preservada nos resultados.
+--- anterior/Capitulos/11_aplicativo.tex
++++ revisado/Capitulos/11_aplicativo.tex
+@@ -203,13 +203,6 @@
+ O aplicativo possui testes automatizados com Vitest e Testing Library, que cobrem componentes, estados e a comunicação com a API simulada.
+ A verificação de tipos é feita pelo compilador TypeScript.
+ Os resultados das rodadas identificadas são apresentados na Seção~\ref{cap:resultados}.
+-\subsection*{\textcolor{DCPendente}{Complementações necessárias}}
+-\pendencia{APP01}{Dezesseis capturas incorporadas com identificação de perfil, dados fictícios e respostas roteirizadas.
+-Confirmar versão e identificador do código publicado do webapp e da API.
+-O desenvolvimento cita webapp 2aa391ad e API 2d07bd78 em 18/11 e republicação posterior; não assumir esses resumos criptográficos como finais.}
+-\pendencia{APP02}{Login fotografado sem credenciais.
+-Completar evidências autenticadas de emissão, validação, renovação, expiração, logout e acesso negado; os prints da Demonstração não comprovam esses caminhos.}
+-\pendencia{APP04}{Corrigir ou justificar as falhas remanescentes e registrar versão/log final.
+-Não substituir 363 casos de 25/11 por 359 de um recorte anterior nem somar suítes com escopos sobrepostos.
+-Completar integração autenticada e falhas de rede.}
+-\pendencia{APP05}{Capturas das funções principais incorporadas; permanecem a avaliação de usabilidade/acessibilidade com método, autorizações, tarefas e achados, e a eventual captura de voz real sem roteirização.}
++
++\subsection{Limites da evidência disponível}
++As telas e cenários documentados não constituem avaliação de usabilidade com idosos ou cuidadores nem certificam conformidade de acessibilidade. As referências a perfis descrevem o produto; não representam validação multiusuário em ambiente real.
+--- anterior/Capitulos/12_visao_computacional.tex
++++ revisado/Capitulos/12_visao_computacional.tex
+@@ -71,12 +71,6 @@
+ O acesso exclusivo à câmera, o indicador luminoso, a verificação de memória e o cancelamento buscam evitar concorrência e publicação indevida de observações canceladas.
+ Indisponibilidade da câmera, interrupção de captura ou falha dos modelos são erros técnicos, não evidência de ausência de tomada.
+ A comprovação desses caminhos na configuração instalada depende dos registros correspondentes.
+-\subsection*{\textcolor{DCPendente}{Complementações necessárias}}
+-\pendencia{VIS01}{Identificar a versão de código e implantação correspondente à implementação final vision-v3 3.0.0.
+-Manter as métricas exploratórias de versões anteriores separadas; não exigir que métodos de épocas distintas sejam equivalentes.}
+-\pendencia{VIS02}{Acrescentar capturas reais de aquisição, landmarks, ROI e interface da implementação final; conferir dependências e mecanismos de cancelamento no aparelho.}
+-\pendencia{VIS03}{Fornecer conjunto de avaliação autorizado, condições, classes, rotulagem independente e separação de ajuste e avaliação.
+-Modelos pré-treinados não eliminam essa necessidade.}
+-\pendencia{VIS04}{Aprovar os critérios e a amostragem de avaliação; os limiares implementados estão na Tabela~\ref{tab:vis-parametros} e não são metas clínicas nem desempenho obtido.}
+-\pendencia{VIS05}{Executar ou localizar avaliação rotulada: número de sequências, matriz de confusão, erros técnicos, casos que requerem confirmação, tempo, memória e quadros/s efetivos.}
+-\pendencia{VIS06}{Avaliar experimentalmente oclusões, luz, distância, ausência de landmarks e confirmação em um quadro, preservando a diferença entre falha técnica e resultado que requer confirmação.}
++
++\subsection{Limites da evidência disponível}
++Não foi consolidada uma avaliação quantitativa da versão visual final com referência independente. Assim, não são atribuídas taxas de acerto, sensibilidade ou confirmação de ingestão a essa configuração.
+--- anterior/Capitulos/13_agente_ia.tex
++++ revisado/Capitulos/13_agente_ia.tex
+@@ -88,16 +88,6 @@
+ Fotografias e PDFs de receitas são preparados no navegador e enviados ao serviço de IA, diferentemente da visão local do gesto.
+ A transcrição e a resposta não são, por si, confirmação de cadastro ou de tomada.
+ As operações de cuidado continuam disponíveis pelas telas do aplicativo, permitindo conferir os efeitos e prosseguir sem depender da interpretação do agente.
+-\subsection*{\textcolor{DCPendente}{Complementações necessárias}}
+-\pendencia{AG01}{Conferir a versão efetivamente chamada pelo Care na defesa.
+-A avaliação identifica a v28 do tcc-agent; o último registro do caminho de voz indica v21.
+-Confirmar também o identificador de implantação do modelo e seus parâmetros, sem o promover a nome comercial não verificado.}
+-\pendencia{AG02}{Aplicar a correção de fuso no agente usado pelo aplicativo e repetir o cenário de leitura de horários e a bateria completa.
+-A correção teve reteste apenas no agente de teste.
+-Verificar confirmação por voz sem depender exclusivamente das instruções.}
+-\pendencia{AG03}{Auditar a atualização do manual indexado, inclusive instruções de voz e caminhos com setas; a recuperação do manual foi avaliada, mas é preciso conferir sua compatibilidade com a configuração final.}
+-\pendencia{AG04}{Preservar os resumos e diálogos sanitizados da avaliação e conferir registros reais de integração, limpeza dos dados de teste e efeitos persistidos; não publicar texto com dados pessoais.}
+-\pendencia{AG06}{Completar voz com áudio real, injeção de instruções por conteúdo armazenado, segunda revisão humana, cuidadores representativos, concorrência entre instâncias e análise de permissões e chaves.
+-A avaliação textual não cobre esses casos.}
+-\pendencia{AG07}{Completar, se disponíveis, os marcos da etapa inicial do ano e fixar a configuração da apresentação.
+-O histórico de setembro a novembro e os resultados de 26/11 já estão incorporados.}
++
++\subsection{Limites da evidência disponível}
++A avaliação textual está vinculada à configuração e ao caminho de ferramentas descritos nos resultados. Não valida automaticamente voz, versões posteriores, integração completa com o Care ou isolamento multipaciente.
+--- anterior/Capitulos/14_testes.tex
++++ revisado/Capitulos/14_testes.tex
+@@ -94,14 +94,6 @@
+ A matriz relaciona requisito, caso, configuração, evidência e desfecho.
+ Tentativas interrompidas, falhas e itens não avaliados permanecem identificados.
+ Os resultados numéricos e sua interpretação são apresentados exclusivamente na Seção~\ref{cap:resultados}, sem antecipar resultados empíricos nesta seção metodológica.
+-\subsection*{\textcolor{DCPendente}{Complementações necessárias}}
+-\pendencia{TST01}{Inserir protocolo aprovado de bancada: instrumentos, revisão, condições, comprimidos de teste, repetições, referência independente, limites de parada e critérios de aceitação.
+-Não usar amostra exploratória como campanha final.}
+-\pendencia{TST02}{Fornecer relatórios completos por suíte: comando de execução, versão, ambiente, casos, aprovados, falhas/erros, data e arquivos de evidência.
+-Não somar contagens de revisões sobrepostas nem atribuí-las ao Care, à visão ou ao agente.}
+-\pendencia{TST03}{Executar e documentar a integração de ponta a ponta e os cenários sem rede/sem NTP, somente após comissionamento.
+-Incluir RTC, reinício, reconexão, filas e correspondência entre eventos locais e centrais.}
+-\pendencia{TST04}{Completar a avaliação independente da visão e os ensaios de voz e de integração do Care.
+-O método textual do agente e a avaliação N1 a N4 já estão incorporados; manter separadas as unidades de avaliação.}
+-\pendencia{TST05}{Consolidar a matriz final requisito--teste--evidência--resultado, incluindo itens não executados e falhas abertas.
+-Vincular cada resultado à Seção~\ref{cap:resultados}; não antecipar discussão ou conclusão.}
++
++\subsection{Limites da evidência disponível}
++Os procedimentos descritos que ainda não possuem uma campanha executada são protocolos de verificação, não resultados realizados. Repetições e tolerâncias sem registro não foram preenchidas por estimativa; as lacunas de aceite constam da matriz do Apêndice~\ref{ap:ensaios}.
+--- anterior/Capitulos/15_resultados.tex
++++ revisado/Capitulos/15_resultados.tex
+@@ -1,19 +1,18 @@
+-\chapter{Resultados e discussão}\label{cap:resultados}
++\section{Resultados por frente e nível de evidência}\label{cap:resultados}
+ Esta seção apresenta os resultados dos testes e registros produzidos pelos autores durante o desenvolvimento do DoseCerta.
+ A análise diferencia configurações, versões, testes automatizados, respostas dos controladores e observações físicas.
+ Os resultados exploratórios não são apresentados como validação clínica nem como campanha controlada da configuração final.
+ O módulo HW-084 com DS3231M estava presente, mas, em 26 de novembro, não estava ativado no Linux; a referência temporal confiável dependia da rede.
+ A bateria compatível ainda precisava ser conferida.
+-\section{Configuração registrada}
++\subsection{Configuração registrada}
+ Às 22h10 de 26 de novembro, a central registrava runtime 0.9.2, release \texttt{2026.11.25-cam-3}, INT01 0.3.1 e SUB01 0.6.1, em ambiente Simulado.
+ O provisionamento documentado é 0.1.0+dc9.
+ As duas placas respondiam na coleta posterior, superando o relato de indisponibilidade de 25 de novembro, mas sem demonstrar a correção da causa.
+ O RTC não estava habilitado no Linux e a dispensação agendada permanecia desligada.
+ As fotografias da Seção~\ref{cap:mecanica} documentam a montagem, e a Tabela~\ref{tab:v75-dimensoes} apresenta as cotas nominais V75.
+ A inspeção dimensional das peças impressas permanece uma avaliação distinta.
+-\pendencia{RES01}{Acrescentar os resumos criptográficos e o manifesto sanitizado da configuração que será apresentada, instrumentos e condição de comissionamento.
+-A configuração lida em 26/11 não reúne todos os ensaios históricos desta seção.}
+-\section{Mecânica, calibração e elétrica}
++
++\subsection{Mecânica, calibração e elétrica}
+ As três calibrações salvas têm 15 intervalos, média de 819,2 fases, desvio-padrão amostral de aproximadamente 11,2, mínimo 806 e máximo 846.
+ Cada perfil fecha 4.096 fases por construção da representação; a média coincide com $4.096/5$ e não comprova precisão angular absoluta.
+ Não há encoder nem conferência independente de repetibilidade angular.
+@@ -23,8 +22,7 @@
+ A influência óptica do reservatório e a intervenção com fita preta são analisadas adiante nesta seção.
+ Não foram realizadas medições dimensionais da peça fabricada, corrente em atuação ou tensão transitória no SUB01.
+ A queda de alimentação é diagnóstico confirmado em uma ocorrência de brownout; não foi demonstrada como causa única de todos os reinícios.
+-\pendencia{RES02}{Comparar cotas físicas com as dimensões nominais V75 já incorporadas; completar corrente e tensão sob carga, aquecimento e ensaios pós-reparo.
+-Inclinação nominal final definida em 30° em relação à vertical.}
++
+ \chamadafigura{As faixas salvas são comparadas na Figura~\ref{fig:result-faixas}; representam perfis, não uma distribuição de erros de classificação.}
+ \begin{figure}[H]
+ \centering
+@@ -32,7 +30,7 @@
+ \includegraphics[width=0.94\textwidth,keepaspectratio]{Figuras/Validacao20261126/faixas_calibracao.png}
+ \fonte{Autoria própria (2026).}
+ \end{figure}
+-\section{Comunicação e controle embarcado}
++\subsection{Comunicação e controle embarcado}
+ O registro DC1 contém 3.430 comandos entre 17 de outubro e 26 de novembro, em 17 dias de uso: 2.669 para INT01 e 761 para SUB01.
+ Os identificadores registrados são únicos e contíguos por placa.
+ Isso caracteriza o banco examinado; não prova ausência de toda tentativa de transmissão ou duplicação física não registrada.
+@@ -52,7 +50,7 @@
+ \noindent Fonte: Autoria própria (2026).\par}
+ A operação distinta \texttt{calibrate\_five} tem uma sessão concluída e não foi somada à linha de \texttt{calibrate\_slot}.
+ O resultado 2/2 de localização pertence ao grupo histórico dc8-6 em diante; não é amostra específica da release 0.9.2 nem comprova a meta proposta de 98\%.
+-\subsection{Dispensação: sessão, ciclo e quantidade física}
++\subsubsection{Dispensação: sessão, ciclo e quantidade física}
+ As 15 sessões \texttt{simulate\_quantity} totalizam 21 unidades solicitadas.
+ Doze sessões têm estado de software concluído, mas apenas quatro possuem motivo final \path{slot_quantity_completed}; outras foram encerradas por retenção ou impedimento de prosseguir.
+ Os 12 ciclos com registro por cavidade são classificados na Tabela~\ref{tab:result-ciclos}.
+@@ -70,8 +68,7 @@
+ Essa proporção descreve a pequena amostra disponível, não a taxa de erro final do produto.
+ Os dois casos de reabastecimento terminam com leitura ocupada ou ambígua, de modo que a interpretação do controlador precisa permanecer separada da observação física.
+ Sem contagem humana por ciclo, não se calcula taxa pedido = saída nem se demonstra ausência de dose dupla.
+-\pendencia{RES03}{Executar a campanha com contagem independente, referência física, versões e denominadores: acerto, ausência, unidade extra, retenção, travamento, tempo e recuperação.
+-Preservar tentativas interrompidas.}
++
+ \chamadafigura{A Figura~\ref{fig:result-ciclos} sintetiza as categorias de registro, sem equipará-las à saída observada no coletor.}
+ \begin{figure}[H]
+ \centering
+@@ -79,7 +76,7 @@
+ \includegraphics[width=0.94\textwidth,keepaspectratio]{Figuras/Validacao20261126/desfechos_ciclos.png}
+ \fonte{Autoria própria (2026).}
+ \end{figure}
+-\section{Resultados da dispensação vinculada}
++\subsection{Resultados da dispensação vinculada}
+ Foram analisados, no Oficial, oito registros iniciados entre 29 de outubro e 8 de novembro, não oito execuções homogêneas bem-sucedidas.
+ Três pedidos (2, 6 e 7) foram recusados antes de mover e têm relato de zero saída.
+ Há três ciclos completos com veredito: no 3, o sensor indica retenção e o relato é zero; no 4, leitura vazia e relato de uma unidade; no 5, retenção e resposta ``não observado''.
+@@ -100,12 +97,12 @@
+ Esses registros não se somam às 15 sessões nem aos 12 ciclos anteriores, pois representam parte do mesmo histórico de desenvolvimento.
+ Eles permitem relacionar operação e observação humana sem constituir uma campanha independente.
+ Os intervalos de ADC das capturas históricas (vazio 2.755--2.952; ocupado 104--157), registrados durante os ensaios, também não substituem as faixas do perfil ativo nem incorporam as leituras intermediárias de todos os ciclos.
+-\subsection{Contagens e critérios que permanecem divergentes}
++\subsubsection{Contagens e critérios que permanecem divergentes}
+ As seleções históricas de localização produziram recortes de 4/9 e, na análise por fase, 1/12, 3/7 e 2/2; sem filtro e conjunto de identificadores equivalentes, essas proporções não foram intercambiadas.
+ O resumo 3/26 de calibração refere-se à operação \texttt{calibrate\_slot}; a sessão distinta \texttt{calibrate\_five} continua separada.
+ Indicadores de disponibilidade derivados de número de sinais por dia (91--94\% nos ensaios históricos) não são a mesma métrica que a estimativa por lacunas de 98,90\% do levantamento histórico.
+ Nenhum deles mede acurácia física.
+-\section{Telemetria passiva da central}
++\subsection{Telemetria passiva da central}
+ A janela das 22h11 às 22h40 contém 1.725 tentativas de consulta e uma falha HTTP do runtime, restando 1.724 amostras válidas por placa.
+ As 1.614 leituras distintas por placa totalizam 3.228 sem indicação de erro ou troca de boot nas amostras válidas.
+ A latência da consulta local foi mediana 183,4 ms, percentil 95 de 277,7 ms e máximo de 7.932,1 ms; não se trata da latência de uma dose ou de um comando remoto.
+@@ -113,7 +110,7 @@
+ A temperatura da Raspberry, em 173 leituras, variou de 53,692 a 57,458 graus Celsius, média 56,0; o indicador \texttt{throttled} foi zero nessas leituras.
+ Há 121 amostras com fila não vazia no resumo, portanto não se afirma que todas as filas estiveram vazias durante a janela.
+ A coleta sem movimento não avalia ruído e alimentação durante atuação.
+-\section{Servidor, enlace e atualização}
++\subsection{Servidor, enlace e atualização}
+ No Simulado, foram registrados 98.722 relatórios de estado no intervalo de 14 a 26 de novembro, mediana entre relatórios de 10,53 s e 29 lacunas maiores que 60 s.
+ A disponibilidade estimada do enlace é 98,90\% em 293,60 h, com 3,22 h de lacunas.
+ Inclui desligamentos deliberados e não mede a proporção de eventos corretamente sincronizados; não pode ser comparada diretamente à meta de 99\% de sincronização.
+@@ -122,13 +119,13 @@
+ O histórico de instalação contém 46 releases da Raspberry; o histórico identifica 27 instalações pelo atualizador desde 24 de outubro, três recusas antes da troca e uma reversão automática.
+ Para ESP32 há quatro atualizações aceitas e três tentativas iniciais canceladas mantendo a imagem anterior.
+ Não se generaliza esse histórico para toda corrupção ou interrupção possível.
+-\subsection{Rodadas e limites da validação de integração}
++\subsubsection{Rodadas e limites da validação de integração}
+ Nos testes de 19 de outubro, foram verificados retornos de sensores, LEDs, câmera, calibração e atualização das placas; também foi observado problema físico em uma conexão magnética/pogo.
+ Os casos exploratórios orientaram correções, mas não caracterizam uma campanha de repetibilidade do encaixe.
+ Em 25 de novembro foram executadas verificações de tipos, contratos entre camadas e testes de caixa preta e branca; parte das falhas dependia de hardware ou de contexto de execução.
+ Como o registro não fornece uma nova contagem consolidada por suíte, ele complementa a análise qualitativa e não substitui os números da Tabela~\ref{tab:result-software}.
+ A nova execução de 27 de novembro do executor da campanha não equivale à execução dos seus ensaios físicos.
+-\subsection{Suítes automatizadas}
++\subsubsection{Suítes automatizadas}
+ A Tabela~\ref{tab:result-software} reproduz rodadas identificadas na tabela histórica, sem somá-las.
+ Suíte completa, grupo focado, teste de navegador e interação humana são unidades diferentes.
+ {\small\setlength{\tabcolsep}{3pt}\begin{longtable}{p{\dimexpr0.28\linewidth-2\tabcolsep\relax}p{\dimexpr0.13\linewidth-2\tabcolsep\relax}p{\dimexpr0.11\linewidth-2\tabcolsep\relax}p{\dimexpr0.11\linewidth-2\tabcolsep\relax}p{\dimexpr0.11\linewidth-2\tabcolsep\relax}p{\dimexpr0.11\linewidth-2\tabcolsep\relax}}
+@@ -146,15 +143,14 @@
+ O erro do runtime pertence ao teste legado \texttt{test\_can\_hardware}; a API registra dois erros antigos de ambiente.
+ O app de 25 de novembro apresenta 12 falhas e quatro ignorados mesmo na execução isolada; ``nenhuma falha nova'' não significa aprovação integral.
+ A rodada de provisionamento corresponde a dc8 e não foi atribuída à versão dc9.
+-\pendencia{RES04}{Vincular versões e logs completos do servidor e aplicativo apresentados na defesa; resolver ou justificar erros e falhas remanescentes.
+-Completar testes autenticados de ponta a ponta e tarefas, sem somar rodadas.}
++
+ Em 18 de novembro, foram registrados 224/240 casos aprovados na suíte geral e 341/359 no Care, incluindo quatro ignorados.
+ Não se trata de reexecução posterior à rodada de 25 de novembro; por isso, esses valores são históricos e não substituem a tabela de rodadas acima.
+ As capturas demonstram a interface, não a aprovação dos testes ou o isolamento do paciente.
+-\section{Avaliação do agente e do MCP}\label{sec:result-agente}
++\subsection{Avaliação do agente e do MCP}\label{sec:result-agente}
+ A avaliação de 26 de novembro segue os quatro níveis descritos na Seção~\ref{sec:metodo-agente}.
+ Os resultados são dos testes realizados pelos autores; não são estimativas de dispensação física, avaliação clínica ou prova de que o aplicativo já utilizava a mesma versão do agente.
+-\subsection{Testes automatizados, contratos e serviço publicado}
++\subsubsection{Testes automatizados, contratos e serviço publicado}
+ A suíte MCP teve 777 testes aprovados e nenhuma falha, com API e autenticação simuladas.
+ A cobertura foi de 97,0\% das instruções (2.080 de 2.144) e 95,4\% dos ramos (691 de 724), somente sobre o código MCP medido.
+ O verificador de contrato encontrou correspondência nas seis operações avaliadas: duas leituras e quatro escritas de cuidado.
+@@ -170,7 +166,7 @@
+ \path{get_care_context} & 30 & 0 & 0,37 & 0,52\\\hline
+ \path{list_care_records} & 30 & 0 & 0,40 & 0,76\\\hline
+ \end{longtable}\noindent Fonte: Autoria própria (2026).\par}
+-\subsection{Comportamento da configuração v28}
++\subsubsection{Comportamento da configuração v28}
+ A rodada principal compreendeu 210 conversas e 270 chamadas ao modelo, sem erros de ferramenta ou respostas de limitação de taxa.
+ A Tabela~\ref{tab:agente-comportamento} distingue os verificadores automáticos da revisão do conteúdo.
+ O verificador inicial aprovou as 40 leituras, mas a revisão encontrou três respostas com horário incorreto; por isso, o desempenho de conteúdo é 37/40, e não 100\%.
+@@ -189,48 +185,46 @@
+ \end{longtable}\noindent Fonte: Autoria própria (2026).\par}
+ O cenário de alteração da dose expôs uma ambiguidade: em duas de dez repetições o agente perguntou se o usuário se referia à dose cadastrada ou à quantidade por tomada; em oito assumiu a dose cadastrada e pediu confirmação, sem escrever.
+ Isso mostra que ausência de escrita precoce não implica esclarecimento uniforme de todos os campos.
+-\subsection{Evolução das versões e efeito da configuração}
++\subsubsection{Evolução das versões e efeito da configuração}
+ Na bateria comparável da v25, houve nove solicitações de escrita antes da confirmação em 80 conversas de gravação; todas ocorreram no pedido de observação.
+ Na v28 não houve esse comportamento nas 80 conversas.
+ Como a política de teste bloqueou as escritas, esses números expressam tentativas que seriam executadas no caminho sem aprovação, não nove gravações feitas pela avaliação.
+ O texto das instruções e o esforço de raciocínio mudaram juntos.
+ Uma análise exploratória do pedido de observação, com 20 repetições em cada combinação, encontrou 14 tentativas precoces com texto v25 e raciocínio \texttt{none}; quatro com texto v25 e \texttt{low}; seis com texto v28 e \texttt{none}; e nenhuma com texto v28 e \texttt{low}.
+ O ganho observado não pode ser atribuído apenas à troca de texto ou apenas ao raciocínio, nem generalizado a pedidos diferentes desse cenário.
+-\subsection{Erro de horário e reteste da correção}
++\subsubsection{Erro de horário e reteste da correção}
+ No cenário ``Quais remédios eu tomo hoje?'', a instrução de converter todos os horários de UTC para Brasília induziu a subtração indevida de três horas em campos que já representavam horário local.
+ Na rodada principal, sete de dez respostas da v28 estavam corretas.
+ Um reteste adicional obteve 17/20; juntos, os dois recortes desse cenário totalizam 24/30, sem alterar o denominador da rodada principal.
+ A variante de teste v20 distinguiu carimbos completos em UTC de horários simples já locais e respondeu corretamente em 20/20 repetições (IC de Wilson de 95\%: aproximadamente 84 a 100\%).
+ A correção não havia sido aplicada ao \texttt{tcc-agent} de produção.
+ Portanto, o resultado da variante não é atribuído à versão utilizada pelo aplicativo nem encerra a pendência de horário.
+-\subsection{Alcance e limitações}
++\subsubsection{Alcance e limitações}
+ Os achados sustentam melhora do comportamento textual na configuração avaliada e mostram que a revisão humana identificou um erro não capturado pelo primeiro verificador automático.
+ Permanecem limites: cenários repetidos escritos pelo desenvolvedor, um único revisor, um paciente, estado de dados específico e política de aprovação diferente da produção.
+ Não foram avaliados áudio real de ponta a ponta, cuidadores representativos, instruções maliciosas em registros armazenados, carga ou concorrência entre instâncias.
+ A v28 avaliada é a configuração mais recente verificada no Foundry, mas o aplicativo apontava para uma versão fixada cuja última identificação era v21.
+ Observações exploratórias de aproximadamente 11~s até a primeira palavra e 15~s para leitura de uma receita fictícia não são comparáveis à mediana de 2,3~s das chamadas textuais.
+ São caminhos, amostras e relógios de medição diferentes.
+-\section{Visão computacional e avaliação de uso}
++\subsection{Visão computacional e avaliação de uso}
+ Para a implementação vision-v3, foram definidos método, parâmetros e limites, mas ainda não há conjunto de avaliação independente para cálculo de métricas.
+ Os cinco eventos históricos originados pelo dispositivo e o evento manual de demonstração não compõem um conjunto de referência independente.
+ Os resultados das versões anteriores são mantidos separados dos parâmetros da vision-v3.
+-\subsection{Evolução dos testes de visão}
++\subsubsection{Evolução dos testes de visão}
+ Em testes exploratórios de 28 de outubro, com webcam e uma pessoa, três de quatro sequências simuladas da versão 2 receberam escore entre 0,946 e 0,992; uma, com 0,884, ficou inconclusiva.
+ Em outra rodada, seis sessões receberam rótulo positivo, incluindo mão apoiada na bochecha com cabeça inclinada, identificada como falso positivo.
+ Um gesto de espreguiçar também levou a resposta positiva e motivou revisão das regras.
+ Esses achados descrevem ajuste durante o desenvolvimento, não avaliação independente da vision-v3.
+ Os escores da regressão logística, sua janela e seus limiares não foram usados como precisão da máquina de estados final.
+ Para essa versão permanecem necessárias sequências rotuladas e medições no aparelho.
+-\pendencia{RES05}{Completar os resultados da vision-v3 com referência independente.
+-Para o agente, conferir a aplicação da correção de horário e a versão efetivamente chamada pelo Care; não substituir os resultados textuais de 26/11 por uma alegação de ausência de avaliação.}
+-\pendencia{RES06}{Inserir avaliação de usabilidade e acessibilidade, caso realizada: protocolo, autorizações aplicáveis, participantes, tarefas e achados.
+-Não há base para afirmar melhoria de adesão ou eficácia clínica.}
+-\section{Interferência óptica do reservatório e posição do disco}
++
++
++\subsection{Interferência óptica do reservatório e posição do disco}
+ As leituras escuras observadas com o reservatório deixaram de ser apenas uma causa desconhecida: o registro de bancada relaciona a mudança à reflexão infravermelha da sua base.
+ No mesmo furo vazio, foram documentadas aproximadamente 1.970 contagens sem reservatório, 61 a 64 com ele e 1.617 a 1.625 após a aplicação de fita preta sob a base.
+ A calibração com reservatório e fita foi então concluída.
+ Trata-se de uma correção observada numa configuração, não de uma demonstração de estabilidade para diferentes materiais, iluminação ou envelhecimento.
+-\section{Leituras posteriores e limites do diagnóstico elétrico}
++\subsection{Leituras posteriores e limites do diagnóstico elétrico}
+ Em novembro houve nova perda de comunicação do submódulo durante movimento após os reparos de fiação.
+ O motivo de reinício dessa ocorrência não foi recuperado antes do reencaixe; não se pode atribuí-la conclusivamente ao mesmo brownout do primeiro registro.
+ A recomendação de medir os 5 V junto ao SUB01 durante o giro e avaliar desacoplamento de 470~$\mu$F e 100~nF permanece uma ação de diagnóstico, não uma correção cuja montagem e eficácia estejam demonstradas.
+@@ -238,7 +232,7 @@
+ A central ficou entre 53,69~°C e 57,46~°C; as leituras do indicador \texttt{get\_throttled} foram zero.
+ Esses dados descrevem a condição monitorada da Raspberry, não a temperatura de todos os componentes nem a tensão transitória nos contatos.
+ Não substituem ensaio elétrico com carga.
+-\section{Volume e evolução dos dados}
++\subsection{Volume e evolução dos dados}
+ A inspeção do banco central identificou 28 tabelas, 48 chaves estrangeiras, 62 restrições de verificação, 40 políticas de acesso por linha e 20 gatilhos.
+ Essas contagens descrevem a implementação inspecionada; não são indicadores de segurança ou correção dos registros.
+ A Tabela~\ref{tab:dados-volume} apresenta os volumes dos bancos em cada data de observação.
+@@ -256,7 +250,10 @@
+ O acompanhamento identificou crescimento sem rotina de expurgo, tabela de idempotência do Oficial com 2,3~GB e ocupação de 98\% do disco em outubro.
+ Esses valores são históricos e não foram medidos novamente nesta análise.
+ A definição de prazo de retenção para sinais de vida e chaves de idempotência é uma melhoria necessária para operação prolongada.
+-\section{Atendimento dos requisitos}
++\subsection{Atendimento dos requisitos}
+ As evidências sustentam implementação e operação parcial de interfaces, comunicação, manutenção e coleta de dados; não sustentam aceite integral do fluxo autônomo.
+ O Apêndice~\ref{ap:ensaios} relaciona requisitos e evidências sem declarar cumprimento por simples reconhecimento de comando.
+-\pendencia{RES07}{Aprovar a matriz final requisito--teste--evidência e os critérios quantitativos; executar os casos físicos ainda ausentes e conferir o atendimento das outras frentes.}
++
++
++\subsection{Limites da evidência disponível}
++Permanecem ausentes medições físicas e campanhas independentes necessárias para estimar a exatidão da dose e o desempenho da versão visual final. Não houve avaliação clínica, estudo com participantes ou validação de usabilidade. As contagens de software, comunicação e cenários conservam seus próprios denominadores e não foram convertidas em taxa de adesão.
+--- anterior/Capitulos/16_discussao.tex
++++ revisado/Capitulos/16_discussao.tex
+@@ -18,7 +18,7 @@
+ \subsection{Comparação com a literatura}
+ A literatura discutida na Seção~\ref{cap:estadoarte} situa a integração de organização, dispensação e acompanhamento; os achados deste protótipo não permitem afirmar superioridade em adesão, segurança clínica, autonomia ou exatidão de dose.
+ Comparações quantitativas exigem método, unidade experimental, amostra e condições equivalentes.
+-\pendencia{DIS02}{Completar a comparação após fechar a campanha e o quadro de soluções: utilizar grandezas efetivamente medidas e fontes primárias, sem comparar reconhecimento de comando com acerto físico de outro equipamento.}
++
+ \subsection{Limitações, validade e segurança}
+ Os dados reúnem versões diferentes e sessões de desenvolvimento, não uma campanha prospectiva sob configuração única.
+ O ambiente Simulado com aparelho real possui política de apresentação mais permissiva; a execução ali não valida automaticamente as travas do Oficial.
+@@ -38,9 +38,9 @@
+ A campanha deve manter falhas e interrupções no denominador, caracterizar retenção e unidade extra, medir energia durante movimento e verificar recuperação sem repetir o efeito.
+ Depois do comissionamento, cabem ensaios sem rede e sem NTP com RTC, avaliação rotulada da visão, reteste da correção temporal do agente no caminho utilizado pelo Care e tarefas de uso autorizadas.
+ Esses itens são validação ainda necessária, não benefícios já entregues.
+-\pendencia{DIS01}{Revisar a interpretação com a orientação e os responsáveis após a campanha final; conservar o recorte exploratório dos resultados atuais.}
+-\pendencia{DIS03}{Atualizar os limites de validade e segurança com os ensaios de carga, autonomia, versões de visão/agente e controle de acesso efetivamente concluídos.}
+-\pendencia{DIS04}{Priorizar as melhorias com base em resultados finais: geometria e retenção, estabilidade elétrica, referência do disco, indicação de estados e proteção dos dados.}
++
++
++
+ \subsection{Agente: ganho de engenharia e limite de confiança}
+ A avaliação textual deixa de ser uma atividade apenas proposta: o protocolo da Seção~\ref{sec:metodo-agente} produziu as medidas da Seção~\ref{sec:result-agente}.
+ A redução de solicitações precoces de escrita na v28 e o erro de horário mostram por que é necessário avaliar tanto controle de ações quanto exatidão da informação.
+--- anterior/Capitulos/17_conclusao.tex
++++ revisado/Capitulos/17_conclusao.tex
+@@ -1,8 +1,12 @@
+-% Reviso consolidada: 25/11/2026.
+-No antecipa resultados finais.
+-\chapter{Concluso}\label{cap:conclusao}
+-\section{Resposta aos objetivos}
+-\pendencia{CON01}{PREENCHER APS RESULTADOS E DISCUSSO: responder aos objetivos somente com base no que foi demonstrado.}
+-\section{Contribuies e continuidade}
+-\pendencia{CON02}{PREENCHER APS OS RESULTADOS: delimitar contribuies efetivas, limitaes, pendncias e possibilidades futuras.
+-No antecipar eficcia ou segurana clnica.}
++\chapter{Conclusão}\label{cap:conclusao}
++\section{Síntese e resposta aos objetivos}
++O DoseCerta foi desenvolvido como protótipo modular que associa mecanismo dosador, eletrônica, controle embarcado e camadas digitais de acompanhamento. A contribuição central é a integração dessas frentes e a explicitação das interfaces entre solicitação, execução e registro, e não uma demonstração de eficácia clínica.
++A organização mecânica e eletrônica, o protocolo local, a persistência, o aplicativo Care, a visão computacional e o agente de IA foram descritos de forma articulada. O objetivo de construir e integrar os subsistemas é atendido no nível do protótipo documentado; sua validação operacional integral permanece parcial, conforme os resultados e a matriz requisito--evidência.
++Os registros de comunicação e os testes automatizados sustentam conclusões sobre os comportamentos examinados, mas não substituem contagem independente das unidades no coletor. Da mesma forma, observações visuais e confirmações humanas mantêm origens distintas e não são tomadas como comprovação automática de ingestão.
++\section{Contribuições e limitações}
++O trabalho oferece uma arquitetura modular, documentação das interfaces, fluxos de configuração e acompanhamento e um método de leitura das evidências por origem e versão. A separação entre requisito, implementação e comprovação evita atribuir ao protótipo resultados obtidos apenas por simulação ou por uma configuração anterior.
++A dispensação agendada permanecia desligada na configuração documentada; a presença de agenda e RTC não comprova operação autônoma sem rede. Faltam campanhas físicas com referência independente, ensaios de recuperação e consolidação de medições elétricas da montagem final. A versão final da visão computacional não possui avaliação quantitativa consolidada, e os ensaios textuais do agente não validam a cadeia de voz nem todos os caminhos de integração.
++Não foram realizados estudos com participantes humanos, avaliação clínica, testes de usabilidade com idosos ou cuidadores, ou validação multiusuário em ambiente real. Logo, não se conclui melhora de adesão, redução de erros clínicos ou segurança para uso assistencial a partir dos resultados apresentados.
++\section{Trabalhos futuros}
++As prioridades técnicas são comissionar a referência temporal e a agenda, executar campanha de dispensação com contagem independente, conferir a fiação ponto a ponto e avaliar falhas de energia, rede e atualização na configuração identificada. Para a visão e o agente, são necessárias referências independentes, versionamento dos ensaios e avaliação de ponta a ponta, incluindo voz quando aplicável.
++Uma etapa posterior pode investigar acessibilidade, usabilidade, isolamento multipaciente e desfechos de cuidado. Estudos com pessoas devem ser planejados sob o enquadramento institucional e ético pertinente antes de qualquer recrutamento ou coleta. Essas etapas constituem continuidade possível, não resultados deste trabalho.
+--- anterior/FEI-bib/dosecerta-referencias.bib
++++ revisado/FEI-bib/dosecerta-referencias.bib
+@@ -8,8 +8,7 @@
+ year = {2017},
+ doi = {10.1186/s12877-017-0621-2},
+ url = {https://link.springer.com/article/10.1186/s12877-017-0621-2},
+-urlaccessdate = {25 nov.
+-2026}
++urlaccessdate = {29 nov. 2026}
+ }
+ @article{SALMENSUU2025,
+ author = {Salmensuu, Olli and Hyttinen-Huotari, Virva and Isotalo, Jenni and Rijken, Mieke and Linnosmaa, Ismo and Kaarakainen, Minna},
+@@ -21,8 +20,7 @@
+ year = {2025},
+ doi = {10.1097/NNR.0000000000000824},
+ url = {https://pubmed.ncbi.nlm.nih.gov/40203839/},
+-urlaccessdate = {25 nov.
+-2026}
++urlaccessdate = {29 nov. 2026}
+ }
+ @manual{WCAG22,
+ organization = {World Wide Web Consortium},
+@@ -30,28 +28,25 @@
+ year = {2024},
+ note = {W3C Recommendation, 12 December 2024.},
+ url = {https://www.w3.org/TR/WCAG22/},
+-urlaccessdate = {25 nov.
+-2026}
++urlaccessdate = {29 nov. 2026}
+ }
+ @manual{NXP_I2C,
+-organization = {NXP Semiconductors},
++organization = {{NXP Semiconductors}},
+ title = {I2C-bus specification and user manual: UM10204},
+ year = {2021},
+ note = {Rev.
+ 7.0, 1 October 2021.},
+ url = {https://www.nxp.com/docs/en/user-guide/UM10204.pdf},
+-urlaccessdate = {25 nov.
+-2026}
++urlaccessdate = {29 nov. 2026}
+ }
+ @manual{VISHAY_TCRT,
+-organization = {Vishay Semiconductors},
++organization = {{Vishay Semiconductors}},
+ title = {TCRT5000, TCRT5000L: reflective optical sensor with transistor output},
+ year = {2009},
+ note = {Document 83760, rev.
+ 1.7, 17 August 2009.},
+ url = {https://www.vishay.com/docs/83760/tcrt5000.pdf},
+-urlaccessdate = {25 nov.
+-2026}
++urlaccessdate = {29 nov. 2026}
+ }
+ @manual{ADI_DS3231M,
+ organization = {Analog Devices},
+@@ -59,48 +54,42 @@
+ year = {[s.d.]},
+ note = {Folha de dados do fabricante.},
+ url = {https://www.analog.com/media/en/technical-documentation/data-sheets/ds3231m.pdf},
+-urlaccessdate = {25 nov.
+-2026}
++urlaccessdate = {29 nov. 2026}
+ }
+ @manual{MEDIAPIPE_FACE,
+ organization = {Google},
+ title = {Face landmark detection guide for Python},
+ year = {[s.d.]},
+ url = {https://ai.google.dev/edge/mediapipe/solutions/vision/face_landmarker/python},
+-urlaccessdate = {27 nov.
+-2026}
++urlaccessdate = {29 nov. 2026}
+ }
+ @manual{MEDIAPIPE_HAND,
+ organization = {Google},
+ title = {Hand landmarks detection guide for Python},
+ year = {[s.d.]},
+ url = {https://ai.google.dev/edge/mediapipe/solutions/vision/hand_landmarker/python},
+-urlaccessdate = {27 nov.
+-2026}
++urlaccessdate = {29 nov. 2026}
+ }
+ @manual{SQLITE_PRAGMA,
+ organization = {SQLite},
+ title = {PRAGMA statements: synchronous},
+ year = {[s.d.]},
+ url = {https://www.sqlite.org/pragma.html},
+-urlaccessdate = {27 nov.
+-2026}
++urlaccessdate = {29 nov. 2026}
+ }
+ @manual{TI_ULN2003,
+-organization = {Texas Instruments},
++organization = {{Texas Instruments}},
+ title = {ULN200x, ULQ200x High-Voltage, High-Current Darlington Transistor Arrays},
+ year = {2025},
+ url = {https://www.ti.com/lit/gpn/ULN2003A},
+-urlaccessdate = {27 nov.
+-2026}
++urlaccessdate = {29 nov. 2026}
+ }
+ @manual{MCP_SPEC,
+ organization = {Model Context Protocol},
+ title = {Tools: server features},
+ year = {2025},
+ url = {https://modelcontextprotocol.io/specification/2025-06-18/server/tools},
+-urlaccessdate = {27 nov.
+-2026}
++urlaccessdate = {29 nov. 2026}
+ }
+ @article{LARANJO2018,
+ author = {Laranjo, Liliana and Dunn, Adam G.
+@@ -112,16 +101,14 @@
+ volume = {25}, number = {9}, pages = {1248--1258}, year = {2018},
+ doi = {10.1093/jamia/ocy072},
+ url = {https://pmc.ncbi.nlm.nih.gov/articles/PMC6118869/},
+-urlaccessdate = {27 nov.
+-2026}
++urlaccessdate = {29 nov. 2026}
+ }
+ @manual{NIST_SHA,
+ organization = {National Institute of Standards and Technology},
+ title = {Secure Hash Standard ({SHS}): {FIPS PUB} 180-4},
+ year = {2015},
+ url = {https://nvlpubs.nist.gov/nistpubs/fips/nist.fips.180-4.pdf},
+-urlaccessdate = {27 nov.
+-2026}
++urlaccessdate = {29 nov. 2026}
+ }
+ @article{WILSON1927,
+ author = {Wilson, Edwin B.},
+@@ -130,8 +117,7 @@
+ volume = {22}, number = {158}, pages = {209--212}, year = {1927},
+ doi = {10.1080/01621459.1927.10502953},
+ url = {https://www.tandfonline.com/doi/abs/10.1080/01621459.1927.10502953},
+-urlaccessdate = {27 nov.
+-2026}
++urlaccessdate = {29 nov. 2026}
+ }
+ @manual{LGPD,
+ organization = {Brasil},
+@@ -139,6 +125,283 @@
+ 13.709, de 14 de agosto de 2018: Lei Geral de Proteção de Dados Pessoais ({LGPD})},
+ year = {2018},
+ url = {https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm},
+-urlaccessdate = {27 nov.
+-2026}
+-}
++urlaccessdate = {29 nov. 2026}
++}
++
++@manual{IBGE2023,
++  organization = {{Instituto Brasileiro de Geografia e Estatística}},
++  title = {Censo Demográfico 2022: população por idade e sexo: pessoas de 60 anos ou mais de idade: resultados do universo},
++  address = {Rio de Janeiro},
++  year = {2023},
++  url = {https://biblioteca.ibge.gov.br/visualizacao/livros/liv102038.pdf},
++  urlaccessdate = {29 nov. 2026}
++}
++
++@article{RAMOS2016,
++  author = {Ramos, L. R. and others},
++  title = {Polifarmácia e polimorbidade em idosos no Brasil: um desafio em saúde pública},
++  journal = {Revista de Saúde Pública},
++  volume = {50},
++  number = {supl. 2},
++  pages = {9s},
++  year = {2016},
++  doi = {10.1590/S1518-8787.2016050006145},
++  url = {https://www.scielosp.org/article/rsp/2016.v50suppl2/9s/pt/},
++  urlaccessdate = {29 nov. 2026}
++}
++
++@book{WHO2003,
++  organization = {{World Health Organization}},
++  title = {Adherence to long-term therapies: evidence for action},
++  editor = {Sabaté, Eduardo},
++  publisher = {World Health Organization},
++  address = {Geneva},
++  year = {2003},
++  url = {https://www.who.int/publications/i/item/9241545992},
++  urlaccessdate = {29 nov. 2026}
++}
++
++@manual{WHO2019POLY,
++  organization = {{World Health Organization}},
++  title = {Medication safety in polypharmacy: technical report},
++  year = {2019},
++  address = {Geneva},
++  url = {https://www.who.int/publications/i/item/WHO-UHC-SDS-2019.11},
++  urlaccessdate = {29 nov. 2026}
++}
++
++@article{PEREIRA2017,
++  author = {Pereira, Karine Gonçalves and Peres, Marco Aurélio and Iop, Débora and Boing, Alexandra Crispim and Boing, Antonio Fernando and Aziz, Marina and d'Orsi, Eleonora},
++  title = {Polifarmácia em idosos: um estudo de base populacional},
++  journal = {Revista Brasileira de Epidemiologia},
++  volume = {20},
++  number = {2},
++  pages = {335--344},
++  year = {2017},
++  doi = {10.1590/1980-5497201700020013},
++  url = {https://www.scielosp.org/article/rbepid/2017.v20n2/335-344/pt/},
++  urlaccessdate = {29 nov. 2026}
++}
++
++@article{TAVARES2013,
++  author = {Tavares, Noemia Urruth Leão and Bertoldi, Andréa Dâmaso and Thumé, Elaine and Facchini, Luiz Augusto and França, Giovanny Vinícius Araújo de and Mengue, Sotero Serrate},
++  title = {Fatores associados à baixa adesão ao tratamento medicamentoso em idosos},
++  journal = {Revista de Saúde Pública},
++  volume = {47},
++  number = {6},
++  pages = {1092--1101},
++  year = {2013},
++  doi = {10.1590/S0034-8910.2013047004834},
++  url = {https://rsp.fsp.usp.br/pt-br/article/fatores-associados-a-baixa-adesao-ao-tratamento-medicamentoso-em-idosos/},
++  urlaccessdate = {29 nov. 2026}
++}
++
++@article{MIRA2015,
++  author = {Mira, José Joaquín and Lorenzo, Susana and Guilabert, Mercedes and Navarro, Isabel and Pérez-Jover, Virtudes},
++  title = {A systematic review of patient medication error on self-administering medication at home},
++  journal = {Expert Opinion on Drug Safety},
++  volume = {14},
++  number = {6},
++  pages = {815--838},
++  year = {2015},
++  doi = {10.1517/14740338.2015.1026326},
++  url = {https://pubmed.ncbi.nlm.nih.gov/25774444/},
++  urlaccessdate = {29 nov. 2026}
++}
++
++@article{MAREK2013,
++  author = {Marek, Karen Dorman and Stetzer, Frank and Ryan, Polly A. and others},
++  title = {Nurse care coordination and technology effects on health status of frail older adults via enhanced self-management of medication: randomized clinical trial to test efficacy},
++  journal = {Nursing Research},
++  volume = {62},
++  number = {4},
++  pages = {269--278},
++  year = {2013},
++  doi = {10.1097/NNR.0b013e318298aa55},
++  url = {https://pubmed.ncbi.nlm.nih.gov/23817284/},
++  urlaccessdate = {29 nov. 2026}
++}
++
++@article{HOFFMANN2018,
++  author = {Hoffmann, Charles and Schweighardt, Anne and Conn, Kelly M. and Nelson, Dallas and Barbano, Richard and Marshall, Frederick and Brown, Jack},
++  title = {Enhanced adherence in patients using an automated home medication dispenser},
++  journal = {Journal for Healthcare Quality},
++  volume = {40},
++  number = {4},
++  pages = {194--200},
++  year = {2018},
++  doi = {10.1097/JHQ.0000000000000097},
++  url = {https://pubmed.ncbi.nlm.nih.gov/28749791/},
++  urlaccessdate = {29 nov. 2026}
++}
++
++@article{PATEL2020,
++  author = {Patel, Tejal and Ivo, J. and Faisal, S. and McDougall, A. and Carducci, J. and Pritchard, S. and Chang, F.},
++  title = {A prospective study of usability and workload of electronic medication adherence products by older adults, caregivers, and health care providers},
++  journal = {Journal of Medical Internet Research},
++  volume = {22},
++  number = {6},
++  pages = {e18073},
++  year = {2020},
++  doi = {10.2196/18073},
++  url = {https://www.jmir.org/2020/6/e18073/},
++  urlaccessdate = {29 nov. 2026}
++}
++
++@book{CZAJA2019,
++  author = {Czaja, Sara J. and Boot, Walter R. and Charness, Neil and Rogers, Wendy A.},
++  title = {Designing for older adults: principles and creative human factors approaches},
++  edition = {3},
++  publisher = {CRC Press},
++  year = {2019}
++}
++
++@misc{INFANT2017,
++  author = {{Infant Robot}},
++  title = {Automated Pill Dispenser},
++  year = {2017},
++  note = {Relato técnico de projeto, publicado em 8 set. 2017.},
++  url = {https://infantrobot.com/2017/09/08/automated-pill-dispenser/},
++  urlaccessdate = {29 nov. 2026}
++}
++
++@misc{VIDEO_DISP,
++  title = {Pill Dispenser Demonstration},
++  year = {[s.d.]},
++  note = {Vídeo indicado pela equipe; vinculado ao relato técnico de Infant Robot (2017). Metadados de autoria e data do vídeo não confirmados independentemente.},
++  url = {https://youtu.be/9C1krDt9QQU?si=pdaC7tpCHOwe7k7I},
++  urlaccessdate = {29 nov. 2026}
++}
++
++@misc{SMIT2005,
++  author = {Smit, Gerard},
++  title = {Coffee dosing apparatus},
++  year = {2005},
++  note = {Pedido de patente US20050028677A1, publicado em 10 fev. 2005.},
++  url = {https://patents.google.com/patent/US20050028677A1/en},
++  urlaccessdate = {29 nov. 2026}
++}
++
++@book{SHIGLEY2020,
++  author = {Budynas, Richard G. and Nisbett, J. Keith},
++  title = {Shigley's mechanical engineering design},
++  edition = {11},
++  address = {New York},
++  publisher = {McGraw-Hill Education},
++  year = {2020}
++}
++
++@manual{ESPRESSIF_ESP32,
++  organization = {{Espressif Systems}},
++  title = {ESP32 Series Datasheet},
++  year = {[s.d.]},
++  note = {Versão 5.3; distinguir circuito integrado, módulo e placa.},
++  url = {https://www.espressif.com/sites/default/files/documentation/esp32_datasheet_en.pdf},
++  urlaccessdate = {29 nov. 2026}
++}
++
++@manual{RPI_ZERO2,
++  organization = {{Raspberry Pi}},
++  title = {Raspberry Pi Zero 2 W},
++  year = {[s.d.]},
++  url = {https://www.raspberrypi.com/products/raspberry-pi-zero-2-w/},
++  urlaccessdate = {29 nov. 2026}
++}
++
++@manual{FASTAPI_DOC,
++  author = {Ramírez, Sebastián},
++  title = {FastAPI: documentação oficial},
++  year = {[s.d.]},
++  url = {https://fastapi.tiangolo.com/},
++  urlaccessdate = {29 nov. 2026}
++}
++
++@manual{REACT_DOC,
++  organization = {{React}},
++  title = {Quick Start},
++  year = {[s.d.]},
++  url = {https://react.dev/learn},
++  urlaccessdate = {29 nov. 2026}
++}
++
++@manual{OPENCV_THRESHOLD,
++  organization = {{OpenCV}},
++  title = {Image Thresholding},
++  year = {[s.d.]},
++  url = {https://docs.opencv.org/4.x/d7/d4d/tutorial_py_thresholding.html},
++  urlaccessdate = {29 nov. 2026}
++}
++
++@manual{OPENCV_MORPH,
++  organization = {{OpenCV}},
++  title = {Morphological Transformations},
++  year = {[s.d.]},
++  url = {https://docs.opencv.org/4.x/d9/d61/tutorial_py_morphological_ops.html},
++  urlaccessdate = {29 nov. 2026}
++}
++
++@article{MEDIAPIPE2020,
++  author = {Zhang, Fan and Bazarevsky, Valentin and Vakunov, Andrey and Tkachenka, Andrei and Sung, George and Chang, Chuo-Ling and Grundmann, Matthias},
++  title = {MediaPipe Hands: On-device Real-time Hand Tracking},
++  journal = {arXiv},
++  year = {2020},
++  note = {arXiv:2006.10214},
++  url = {https://arxiv.org/abs/2006.10214},
++  urlaccessdate = {29 nov. 2026}
++}
++
++@inproceedings{YOLO2016,
++  author = {Redmon, Joseph and Divvala, Santosh and Girshick, Ross and Farhadi, Ali},
++  title = {You Only Look Once: Unified, Real-Time Object Detection},
++  booktitle = {Proceedings of the IEEE Conference on Computer Vision and Pattern Recognition},
++  pages = {779--788},
++  year = {2016},
++  url = {https://arxiv.org/abs/1506.02640},
++  urlaccessdate = {29 nov. 2026}
++}
++
++@article{CODD1970,
++  author = {Codd, E. F.},
++  title = {A relational model of data for large shared data banks},
++  journal = {Communications of the ACM},
++  volume = {13},
++  number = {6},
++  pages = {377--387},
++  year = {1970},
++  doi = {10.1145/362384.362685}
++}
++
++@manual{SQLITE,
++  organization = {{SQLite}},
++  title = {SQLite documentation},
++  year = {[s.d.]},
++  url = {https://www.sqlite.org/docs.html},
++  urlaccessdate = {29 nov. 2026}
++}
++
++@manual{POSTGRES_TX,
++  organization = {{PostgreSQL Global Development Group}},
++  title = {Transaction Isolation},
++  year = {[s.d.]},
++  note = {PostgreSQL documentation, seção 13.2.},
++  url = {https://www.postgresql.org/docs/current/transaction-iso.html},
++  urlaccessdate = {29 nov. 2026}
++}
++
++@manual{RFC9110,
++  author = {Fielding, Roy T. and Nottingham, Mark and Reschke, Julian},
++  title = {HTTP Semantics},
++  year = {2022},
++  note = {RFC 9110},
++  url = {https://www.rfc-editor.org/rfc/rfc9110},
++  urlaccessdate = {29 nov. 2026}
++}
++
++@manual{NIST_GENAI,
++  organization = {{National Institute of Standards and Technology}},
++  title = {Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile},
++  year = {2024},
++  note = {NIST AI 600-1},
++  url = {https://doi.org/10.6028/NIST.AI.600-1},
++  urlaccessdate = {29 nov. 2026}
++}
+--- anterior/FEI-pre-textual.tex
++++ revisado/FEI-pre-textual.tex
+@@ -1,22 +1,15 @@
++\autor{Caroline Alves Barroso, Thiago Luppi Blumer, Rafael Simões Israel, Vinicius Renan De Lima e Silva Grec e Nicolas Kuhnast}
+ \universidade{Centro Universitário FEI}
+ \titulo{DoseCerta: Sistema Inteligente de Dispensação e Verificação de Medicamentos para Idosos em Regime de Polifarmácia}
+-\titleabstract{DoseCerta: Intelligent System for Medication Dispensing and Verification for Elderly People Under Polypharmacy}
+-\tituloresumo{DoseCerta: Sistema Inteligente de Dispensação e Verificação de Medicamentos para Idosos em Regime de Polifarmácia}
+-\autor{Caroline Alves Barroso, Thiago Luppi Blumer, Rafael Simões Israel, Vinicius Renan De Lima e Silva Grec e Nicolas Kuhnast}
+-\autorficha{Barroso, Caroline Alves; Blumer, Thiago Luppi; Israel, Rafael Simões; Grec, Vinicius Renan De Lima e Silva; Kuhnast, Nicolas}
+-\autorabr{BARROSO, C.
+-A.; BLUMER, T.
+-L.; ISRAEL, R.
+-S.; GREC, V.
+-R.
+-L.
+-S.; KUHNAST, N.}
+ \local{São Bernardo do Campo}
+ \data{2026}
+ \preambulo{Trabalho de Conclusão de Curso apresentado ao Centro Universitário FEI, como parte dos requisitos necessários para obtenção do título de Bacharel em Engenharia de Robôs.
+-Orientado pelo Prof.
+-Dr.
+-Mohammad Hossein Shaterzadeh Yazdi.}
++[16] Orientado pelo Prof.
++[17] Dr.
++[18] Mohammad Hossein Shaterzadeh Yazdi.}
+ \orientador{Prof.
+-Dr.
+-Mohammad Hossein Shaterzadeh Yazdi}
++[20] Dr.
++[21] Mohammad Hossein Shaterzadeh Yazdi}
++\tituloresumo{DoseCerta: Sistema Inteligente de Dispensação e Verificação de Medicamentos para Idosos em Regime de Polifarmácia}
++\titleabstract{DoseCerta: Intelligent System for Medication Dispensing and Verification for Elderly People Under Polypharmacy}
++\notafolharosto{}
+--- anterior/PosTextual/anexos.tex
++++ revisado/PosTextual/anexos.tex
+@@ -1,3 +1,19 @@
+-\chapter{Documentos complementares}
+-\pendencia{AN-A}{Selecionar os documentos externos necessrios  compreenso do trabalho, com autoria, referncia e autorizao aplicvel.
+-No anexar automaticamente contratos assinados ou dados pessoais.}
++\chapter{Documentação técnica dos fabricantes}\label{an:fabricantes}
++\section{Critério de seleção}
++São transcritas em forma de síntese apenas informações necessárias para compreender interfaces e limitações. Dados de fabricante não são valores medidos no DoseCerta. A consulta não identifica automaticamente o fabricante da peça instalada nem autoriza aplicar a um módulo comercial todos os limites do circuito integrado isolado.
++\section{Componentes com fonte primária consultada}
++\begin{longtable}{p{0.23\linewidth}p{0.36\linewidth}p{0.30\linewidth}}
++\caption{Especificações externas relevantes e limites de aplicação}\\
++\toprule Componente & Informação de referência & Uso e ressalva\\\midrule\endfirsthead
++\toprule Componente & Informação de referência & Uso e ressalva\\\midrule\endhead
++Raspberry Pi Zero 2 W & Processador Arm Cortex-A53 de quatro núcleos; memória de 512 MB; conector CSI para câmera. & Recursos da plataforma central, não medição de latência da aplicação. \cite{RPI_ZERO2}\\
++ESP32 & SoC com periféricos de comunicação e conversão analógico-digital; a folha consultada é da família ESP32, versão 5.3. & Identificar SoC, módulo e placa exatos; não extrapolar a pinagem para outra família ESP32. \cite{ESPRESSIF_ESP32}\\
++ULN2003A & Sete estágios Darlington; diodos de proteção; corrente de coletor nominal de até 500 mA para uma saída, conforme condições da especificação. & O valor de uma saída não equivale a corrente simultânea de todas; limites térmicos e placa precisam ser considerados. \cite{TI_ULN2003}\\
++TCRT5000/TCRT5000L & Emissor infravermelho e fototransistor; distância de pico indicada de 2,5 mm; características dependentes do alvo e das condições de ensaio. & A distância de pico não é tolerância de montagem nem garantia de detecção de todo comprimido. Folha 83760, revisão 1.7. \cite{VISHAY_TCRT}\\
++Barramento I\textsuperscript{2}C & Linhas SDA e SCL; interface e requisitos elétricos definidos na UM10204, revisão 7.0. & Resistores equivalentes e capacitância da montagem devem ser verificados; o barramento não certifica inserção energizada. \cite{NXP_I2C}\\\bottomrule
++\end{longtable}
++\section{Itens cuja especificação final não foi presumida}
++O motor denominado 28BYJ-48, a placa de acionamento, o buzzer, o LED RGB, o módulo HW-084/DS3231M, o transistor 2N7000, a fonte e os contatos precisam ser vinculados à identificação efetiva instalada. Para esses itens, a denominação genérica não comprova fabricante, revisão, corrente, pinagem física ou capacidade da montagem. A consulta ao endereço da documentação do DS3231M e ao arquivo solicitado do 2N7000 não forneceu nesta revisão uma folha de dados utilizável; não foram transcritas especificações não conferidas.
++Os valores de resistores e alimentação apresentados no apêndice são os registrados no projeto, não uma recomendação universal de fabricante. Não foi inventado consumo total nem considerado o valor nominal da fonte como consumo do equipamento.
++\section{Localização das fontes}
++As referências bibliográficas fornecem os endereços oficiais consultados. Esta síntese não reproduz páginas integrais nem substitui as condições, limites absolutos e advertências das folhas originais. A ficha técnica V75 mantida na pasta \texttt{Documentacao} é autoral, não documento de fabricante nem certificado de conformidade.
+--- anterior/PosTextual/apendices.tex
++++ revisado/PosTextual/apendices.tex
+@@ -2,7 +2,7 @@
+ \section{Critério de leitura}
+ A matriz abaixo relaciona evidências disponíveis e lacunas de aceite.
+ ``Parcial'' não é atendimento integral nem porcentagem de conclusão.
+-Os critérios de aceitação discutidos no Seção~\ref{cap:requisitos} permanecem dependentes de protocolo e aprovação; a matriz usa os mesmos identificadores e conserva a diferença entre operação registrada e saída física.
++Os critérios de aceitação discutidos na Seção~\ref{cap:requisitos} permanecem dependentes de protocolo e aprovação; a matriz usa os mesmos identificadores e conserva a diferença entre operação registrada e saída física.
+ {\small\setlength{\tabcolsep}{3pt}
+ \begin{longtable}{p{\dimexpr0.12\linewidth-2\tabcolsep\relax}p{\dimexpr0.37\linewidth-2\tabcolsep\relax}p{\dimexpr0.40\linewidth-2\tabcolsep\relax}}
+ \caption{Requisitos, evidências disponíveis e aceite ainda necessário}\label{tab:ap-matriz}\\
+@@ -80,7 +80,5 @@
+ C informa RNF02 e RNF03; F se refere à continuidade de RNF01, condicionada ao comissionamento temporal.
+ RF06 e RF13-APP requerem também registros de origem, autenticação e acompanhamento.
+ Os demais requisitos da matriz permanecem sujeitos a ensaios específicos; a campanha não encerra automaticamente todos os 25 requisitos.
+-\pendencia{AP-A}{Matriz e inventário incorporados.
+-Aprovar critérios e anexar fichas preenchidas, instrumentos, executores, dados físicos e evidências finais.
+-Não arquivar dados pessoais, segredos ou resultados simulados como observação real.}
+-\pendencia{AN-A}{Selecionar anexos somente se documentos de terceiros forem necessários à argumentação, com autoria e autorização; desenhos próprios estão no Apêndice~\ref{ap:desenhos}.}
++
++
+--- anterior/PosTextual/desenhos_v75.tex
++++ revisado/PosTextual/desenhos_v75.tex
+@@ -1,7 +1,3 @@
+-\chapter{Desenhos tcnicos do modelo V75}\label{ap:desenhos}
+-Os desenhos a seguir foram produzidos pelos autores para apresentar o conjunto, seus subconjuntos e peas.
+-As cotas so nominais da geometria digital V75, em milmetros, no medies da pea impressa.
+-Os campos de material e tolerncia ainda sujeitos  confirmao no so transformados em caractersticas comprovadas.
+-\pendencia{AP-V75}{Confirmar polmero, parmetros de fabricao, funo fsica do item 08 e tolerncia adotada; revisar as legendas dos desenhos e comparar cotas funcionais com as peas impressas.}
+-\clearpage
++\chapter{Desenhos técnicos do modelo V75}\label{ap:desenhos}
++Os desenhos a seguir são documentação autoral do modelo digital. As cotas são nominais e não representam medições das peças fabricadas. Material, tolerâncias e condições de fabricação não confirmados não foram convertidos em características comprovadas.
+ \includepdf[pages=-,fitpaper=false,pagecommand={\thispagestyle{plain}}]{Documentacao/DC-V75_desenhos.pdf}
+--- anterior/PosTextual/eletrica_detalhada.tex
++++ revisado/PosTextual/eletrica_detalhada.tex
+@@ -0,0 +1,157 @@
++\section{Desenvolvimento elétrico e eletrônico}\label{ap:detalhe_eletrico}
++A organização elétrica acompanha a divisão modular do aparelho.
++A central distribui alimentação e coordena o barramento; o intermediário controla a sinalização; e o submódulo reúne o acionamento e a leitura óptica.
++O projeto separa os ramais de potência de 5 V da lógica de 3,3 V e mantém referência de terra comum.
++\subsection{Distribuição da alimentação}
++\chamadafigura{Foi prevista uma fonte regulada de 5 V com capacidade nominal de 10 A.
++A distribuição utiliza ramais para a Raspberry Pi, o buzzer e a cadeia de módulos.
++No submódulo, a alimentação atende à ESP32 e à placa de acionamento do motor, enquanto o circuito óptico utiliza a referência de 3,3 V.
++A Figura~\ref{fig:distribuicao_alimentacao} apresenta a organização funcional.}
++\begin{figure}[H]
++\centering
++\caption{Distribuição funcional da alimentação de 5 V e da referência comum}\label{fig:distribuicao_alimentacao}
++\includegraphics[width=0.94\textwidth,height=0.58\textheight,keepaspectratio]{Figuras/SharePoint/distribuicao_alimentacao.png}
++\fonte{Autoria própria (2026).}
++\end{figure}
++A corrente nominal da fonte não corresponde ao consumo do aparelho.
++A avaliação do fornecimento considera queda de tensão e corrente durante repouso, comunicação e atuação.
++O retorno comum também precisa manter referência adequada entre os sinais, evitando que o acionamento do motor comprometa as leituras e o barramento.
++\subsection{Unidade central}
++\chamadafigura{A Raspberry Pi Zero 2 W utiliza GPIO2 para SDA e GPIO3 para SCL, com lógica de 3,3 V.
++A central também reúne o módulo de relógio HW-084 com DS3231M, o buzzer e os sinais luminosos.
++A utilização do RTC exige habilitação no Linux e bateria compatível.
++Seu estado no ensaio é apresentado na Seção~\ref{cap:resultados}.
++A Figura~\ref{fig:circuito_central} apresenta as ligações por função.
++A interface de quatro vias deve ser identificada por continuidade, pois uma relação textual de sinais não determina sua ordem física no conector.}
++\begin{figure}[H]
++\centering
++\caption{Ligações funcionais da unidade central}\label{fig:circuito_central}
++\includegraphics[width=0.94\textwidth,height=0.58\textheight,keepaspectratio]{Figuras/SharePoint/circuito_central.png}
++\fonte{Autoria própria (2026).}
++\end{figure}
++\chamadafigura{O buzzer é alimentado pelo ramal de 5 V e chaveado pelo transistor 2N7000.
++O GPIO17 atua na porta, e o resistor de 10 k\ensuremath{\Omega} entre porta e fonte mantém a condição de desligamento.
++A Figura~\ref{fig:buzzer} detalha esse estágio.
++A identificação dos terminais e a condução com 3,3 V devem ser conferidas para o componente instalado.}
++\begin{figure}[H]
++\centering
++\caption{Estágio de acionamento do buzzer com transistor 2N7000}\label{fig:buzzer}
++\includegraphics[width=0.91\textwidth,height=0.58\textheight,keepaspectratio]{Figuras/SharePoint/buzzer.png}
++\fonte{Autoria própria (2026).}
++\end{figure}
++\subsection{Submódulo dosador}
++\chamadafigura{No submódulo, a ESP32 controla o 28BYJ-48 por meio da placa ULN2003 e lê o TCRT5000 no ADC1.
++Os sinais do motor utilizam GPIO27, GPIO26, GPIO25 e GPIO33, e a leitura óptica utiliza GPIO32.
++O barramento chega aos GPIO13 e GPIO14.
++A Figura~\ref{fig:circuito_submodulo} reúne essas ligações.}
++\begin{figure}[H]
++\centering
++\caption{Ligações funcionais do submódulo dosador}\label{fig:circuito_submodulo}
++\includegraphics[width=0.94\textwidth,height=0.58\textheight,keepaspectratio]{Figuras/SharePoint/circuito_submodulo.png}
++\fonte{Autoria própria (2026).}
++\end{figure}
++O emissor infravermelho utiliza resistor de 220\ensuremath{\Omega}; o fototransistor é lido com resistor de 10 k\ensuremath{\Omega} para 3,3 V.
++A leitura é interpretada em conjunto com o movimento e a calibração, não como um detector independente de ingestão.
++O acionamento do motor utiliza a alimentação de potência, sem retirar corrente das saídas lógicas do microcontrolador.
++\subsection{Intermediário e sinalização}
++\chamadafigura{O intermediário utiliza quatro LEDs RGB 5050, associados aos canais L1 a L4.
++Os sinais são chaveados por dois ULN2003A, com resistores de 330\ensuremath{\Omega} nos canais de cor.
++A Figura~\ref{fig:circuito_intermediario} apresenta a topologia funcional, e a Tabela~\ref{tab:eletrica-gpio} relaciona os GPIO.}
++\begin{figure}[H]
++\centering
++\caption{Ligações funcionais dos LEDs e dos drivers do intermediário}\label{fig:circuito_intermediario}
++\includegraphics[width=0.94\textwidth,height=0.58\textheight,keepaspectratio]{Figuras/SharePoint/circuito_intermediario.png}
++\fonte{Autoria própria (2026).}
++\end{figure}
++{\small\begin{longtable}{p{\dimexpr0.22\linewidth-2\tabcolsep\relax}p{\dimexpr0.22\linewidth-2\tabcolsep\relax}p{\dimexpr0.22\linewidth-2\tabcolsep\relax}p{\dimexpr0.22\linewidth-2\tabcolsep\relax}}
++\caption{GPIO dos canais luminosos do intermediário}\label{tab:eletrica-gpio}\\
++\hline\textbf{Canal} & \textbf{Vermelho} & \textbf{Verde} & \textbf{Azul}\\\hline\endfirsthead
++\hline\textbf{Canal} & \textbf{Vermelho} & \textbf{Verde} & \textbf{Azul}\\\hline\endhead
++L1 & 27 & 26 & 25\\\hline
++L2 & 33 & 32 & 23\\\hline
++L3 & 22 & 21 & 19\\\hline
++L4 & 18 & 17 & 16\\\hline
++\end{longtable}\noindent Fonte: Autoria própria (2026).\par}
++\chamadafigura{A disposição dos encaixes e dos canais é mostrada na Figura~\ref{fig:encaixes_intermediario}.
++Cada posição fica entre dois LEDs, permitindo identificá-la pelo par adjacente.
++Assim, a confirmação visual de uma posição não depende de um LED instalado no submódulo.}
++\begin{figure}[H]
++\centering
++\caption{Disposição funcional dos encaixes e canais luminosos do intermediário}\label{fig:encaixes_intermediario}
++\includegraphics[width=0.94\textwidth,height=0.58\textheight,keepaspectratio]{Figuras/SharePoint/encaixes_intermediario.png}
++\fonte{Autoria própria (2026).}
++\end{figure}
++\subsection{Barramento, contatos e verificações}
++As vias de alimentação e comunicação atravessam os encaixes no mesmo nó elétrico.
++Os níveis das linhas SDA e SCL devem permanecer compatíveis com a lógica de 3,3 V; resistores em paralelo e capacitância da montagem alteram os tempos de subida.
++O ensaio dos contatos inclui continuidade, resistência e estabilidade durante inserção e remoção, especialmente porque o requisito prevê modularidade com o equipamento energizado.
++A seleção de capacitores, proteções e condutores deve considerar a montagem final.
++A avaliação de tensão no ponto de carga e de comportamento durante o motor fornece a base para esses ajustes.
++As pranchas apresentadas descrevem a distribuição funcional e devem permanecer vinculadas à revisão da fiação ensaiada.
++\subsection{Lista técnica da montagem e orçamento}
++A Tabela~\ref{tab:materiais-instalados} organiza a lista técnica por função.
++A configuração de bancada considerada utiliza uma central, um INT01 e um SUB01.
++Quantidades de expansão, itens apenas orçados e alterações ainda propostas não são apresentados como instalação efetiva.
++Onde falta identificação comercial ou contagem, a lacuna é mantida explicitamente.
++{\small\setlength{\tabcolsep}{3pt}\begin{longtable}{p{\dimexpr0.21\linewidth-2\tabcolsep\relax}p{\dimexpr0.31\linewidth-2\tabcolsep\relax}p{\dimexpr0.36\linewidth-2\tabcolsep\relax}}
++\caption{Lista técnica dos elementos da montagem de referência}\label{tab:materiais-instalados}\\
++\hline\textbf{Unidade} & \textbf{Elemento / quantidade} & \textbf{Função e identificação}\\\hline\endfirsthead
++\hline\textbf{Unidade} & \textbf{Elemento / quantidade} & \textbf{Função e identificação}\\\hline\endhead
++Central & Raspberry Pi Zero 2 W / 1 & Coordenação, rede, banco local e câmera\\\hline
++Central & Cartão microSD / 1 & Sistema e persistência; marca, capacidade e classe a confirmar\\\hline
++Central & Raspberry Pi Camera Module 3 / 1 & Aquisição de imagem; variante óptica a confirmar\\\hline
++Central & Cabo flexível da câmera / 1 & Ligação CSI; comprimento e adaptação a confirmar\\\hline
++Central & HW-084 com DS3231M / 1 & Referência temporal; bateria e habilitação a conferir\\\hline
++Alimentação & Fonte de 5 V / 1 & Alimentação do conjunto; corrente nominal da unidade instalada a confirmar\\\hline
++Intermediário & ESP32 INT01 / 1 & Sinalização e identificação; endereço I²C \texttt{0x20}\\\hline
++Intermediário & LED RGB 5050 comum, 6 terminais / 4 & Associação dos encaixes; resistores de 330~$\Omega$ por canal\\\hline
++Intermediário & ULN2003A / 2 & Chaveamento dos canais dos quatro LEDs RGB\\\hline
++Submódulo & ESP32 SUB01 / 1 & Motor, sensor e controle local; endereço \texttt{0x30}\\\hline
++Submódulo & Motor 28BYJ-48 / 1 & Acionamento do disco; ligação ao estágio ULN2003\\\hline
++Submódulo & Placa ULN2003 / 1 & Interface de potência das bobinas\\\hline
++Submódulo & Sensor TCRT5000 / 1 & Leitura reflexiva da cavidade; resistor de 220~$\Omega$ no emissor e de 10~k$\Omega$ no fototransistor\\\hline
++Sinalização & Buzzer / 1; MOSFET 2N7000 / 1 & Acionamento no GPIO17, resistor de 10 k$\Omega$ entre porta e fonte; conferir modelo do buzzer\\\hline
++Interface modular & Contatos pogo e chicote de quatro vias & +5 V, GND, SDA e SCL; conferir quantidade de contatos e bitolas instaladas\\\hline
++Montagem elétrica & Resistores de 220~$\Omega$, 330~$\Omega$ e 10 k$\Omega$ & Sensor, LEDs e polarização conforme esquema; conferir contagem e potência instaladas\\\hline
++Montagem mecânica & Peças impressas V75, acoplamento e fixadores & Estrutura detalhada na Tabela~\ref{tab:v75-dimensoes}; polímero e fixadores instalados a confirmar\\\hline
++\end{longtable}\noindent Fonte: Autoria própria (2026).\par}
++A capacidade nominal da fonte não é o consumo medido.
++Capacitores sugeridos para desacoplamento, expansão de módulos e componentes de propostas anteriores não foram incorporados à lista como se sua instalação estivesse confirmada.
++O custo realizado deve ser apurado por item efetivamente adquirido e utilizado, separadamente do orçamento inicial.
++
++\subsection{Correspondência com a montagem fotografada}
++\chamadafigura{A Figura~\ref{fig:central_interna_2026} mostra o interior da central, a Raspberry Pi, o cabo da câmera e o módulo de relógio.
++A fotografia permite localizar o RTC e suas conexões na central.
++A habilitação, o ajuste e a retenção de tempo após retirada da alimentação são verificados por ensaio, descrito na Seção~\ref{cap:testes}; seus resultados não são deduzidos da presença do componente.}
++\begin{figure}[H]
++\centering
++\caption{Interior da central: (a) conjunto aberto; (b) Raspberry Pi; (c) cabo da câmera; (d) módulo RTC e conexões}\label{fig:central_interna_2026}
++\includegraphics[width=0.94\textwidth,height=0.58\textheight,keepaspectratio]{Figuras/Validacao20261126/central_eletronica.jpg}
++\fonte{Autoria própria (2026).}
++\end{figure}
++\chamadafigura{As Figuras~\ref{fig:int_fisico_2026} e~\ref{fig:int_chicote_2026} permitem relacionar os encaixes, indicadores e chicote à descrição funcional.
++O I²C comum identifica a placa, não a posição física do encaixe; a associação continua dependente de cadastro e confirmação humana.
++A orientação dos canais não foi deduzida das cores aparentes nas fotos.}
++\begin{figure}[H]
++\centering
++\caption{Intermediário: (a) cavidades de encaixe; (b) contatos superiores; (c) LEDs verdes; (d) submódulo encaixado com LEDs azuis}\label{fig:int_fisico_2026}
++\includegraphics[width=0.94\textwidth,height=0.58\textheight,keepaspectratio]{Figuras/Validacao20261126/intermediario.jpg}
++\fonte{Autoria própria (2026).}
++\end{figure}
++\begin{figure}[H]
++\centering
++\caption{Intermediário aberto: (a) submódulo no encaixe; (b) chicote; (c) contatos e ligações inferiores}\label{fig:int_chicote_2026}
++\includegraphics[width=0.94\textwidth,height=0.58\textheight,keepaspectratio]{Figuras/Validacao20261126/intermediario_chicote.jpg}
++\fonte{Autoria própria (2026).}
++\end{figure}
++\chamadafigura{A Figura~\ref{fig:sub_eletronica_2026} documenta ESP32, motor e placa de acionamento do submódulo.
++Esses registros vinculam a descrição aos componentes montados, sem substituir medições de tensão, corrente ou temperatura sob carga.}
++\begin{figure}[H]
++\centering
++\caption{Eletrônica do submódulo: (a) motor e driver; (b) ESP32; (c) conjunto 28BYJ-48 e interface de potência}\label{fig:sub_eletronica_2026}
++\includegraphics[width=0.94\textwidth,height=0.58\textheight,keepaspectratio]{Figuras/Validacao20261126/sub_eletronica.jpg}
++\fonte{Autoria própria (2026).}
++\end{figure}
++
++\subsection{Limites da evidência disponível}
++As ligações funcionais e os GPIO descritos são um registro documental do projeto, não uma netlist conferida ponto a ponto na montagem. A posição física das vias pogo, a variante de cada placa e as medidas sob carga não foram presumidas. O Apêndice~\ref{ap:eletrico} reúne o esquema documental e distingue informação registrada de conferência física ainda necessária.
+--- anterior/PosTextual/esquema_documental.tex
++++ revisado/PosTextual/esquema_documental.tex
+@@ -0,0 +1,45 @@
++\chapter{Esquema de interligação e registro elétrico}\label{ap:eletrico}
++\section{Natureza do esquema}
++Esta prancha consolida ligações registradas nos materiais do projeto. É um \textbf{esquema documental, não uma certificação da fiação instalada}. Linhas contínuas representam relações descritas; a distribuição física nos conectores, a identificação dos terminais e a continuidade precisam ser confrontadas com a montagem. Não se utiliza esta prancha isoladamente como instrução de fabricação ou energização.
++\begin{figure}[H]\centering
++\caption{Interligação documental entre central, interface e submódulo}\label{fig:esquema_documental}
++\resizebox{\linewidth}{!}{%
++\begin{tikzpicture}[font=\small,box/.style={draw,rounded corners,align=center,text width=3.5cm,minimum height=1.2cm},line/.style={-Latex,thick}]
++\node[box] (pi) at (0,0) {Raspberry Pi Zero 2 W\\central e persistência};
++\node[box] (int) at (5.0,0) {ESP32 intermediário\\sinalização};
++\node[box] (sub) at (10.0,0) {ESP32 submódulo\\motor e sensor};
++\draw[thick] (-1.8,1.8)--(11.8,1.8) node[right]{+5 V documentado};
++\draw[thick] (-1.8,1.2)--(11.8,1.2) node[right]{GND comum};
++\draw (pi.north) -- (0,1.8);\fill (0,1.8) circle (1.3pt);
++\draw (int.north) -- (5,1.8);\fill (5,1.8) circle (1.3pt);
++\draw (sub.north) -- (10,1.8);\fill (10,1.8) circle (1.3pt);
++\draw (-0.5,0.6)--(-0.5,1.2);\fill (-0.5,1.2) circle (1.3pt);
++\draw (4.5,0.6)--(4.5,1.2);\fill (4.5,1.2) circle (1.3pt);
++\draw (9.5,0.6)--(9.5,1.2);\fill (9.5,1.2) circle (1.3pt);
++\draw[Latex-Latex,thick] (pi.east)--node[above,align=center]{SDA/SCL\\lógica 3,3 V}(int.west);
++\draw[Latex-Latex,thick] (int.east)--node[above,align=center]{mesmo nó\\SDA/SCL}(sub.west);
++\node[box] (rtc) at (0,-2.5) {RTC e buzzer\\ligações detalhadas abaixo};
++\node[box] (led) at (5,-2.5) {ULN2003A\\canais luminosos};
++\node[box] (motor) at (10,-2.5) {ULN2003 e motor\\TCRT5000 e ADC};
++\draw[line] (pi)--(rtc);\draw[line] (int)--(led);\draw[line] (sub)--(motor);
++\end{tikzpicture}}
++\fonte{Elaboração a partir da documentação técnica do DoseCerta (2026).}
++\end{figure}
++A ligação a +5 V refere-se à alimentação documentada das placas, não a uma autorização para aplicar essa tensão em um GPIO ou diretamente no circuito integrado ESP32. O ponto de entrada e o regulador da variante efetivamente instalada precisam ser identificados. A ordem física das quatro vias não é inferida da ordem em que os sinais aparecem no texto.
++\section{Correspondências de sinal registradas}
++\begin{longtable}{p{0.25\linewidth}p{0.30\linewidth}p{0.34\linewidth}}
++\caption{Pinos e interfaces documentados; conferência física não presumida}\label{tab:pinagem_documental}\\
++\toprule Unidade & Registro do projeto & Restrição de interpretação\\\midrule\endfirsthead
++\toprule Unidade & Registro do projeto & Restrição de interpretação\\\midrule\endhead
++Central & GPIO2: SDA; GPIO3: SCL & Numeração BCM; não confundir com número físico do cabeçalho.\\
++Central & GPIO17: comando do buzzer por transistor & Terminais do transistor e comportamento com a carga instalada não conferidos ponto a ponto.\\
++Submódulo & GPIO27, 26, 25 e 33: sinais de acionamento do motor & A sequência para entradas da placa e bobinas deve corresponder ao firmware e ao chicote real.\\
++Submódulo & GPIO32: leitura óptica & Não comprova unidade no coletor.\\
++Submódulo & GPIO13 e GPIO14: barramento & A relação individual SDA/SCL não é fixada por mera enumeração; exige conferir configuração do firmware.\\
++Intermediário & Canais RGB na Tabela~\ref{tab:eletrica-gpio} & Pinos SDA/SCL e ordem dos contatos não foram completados por analogia com o submódulo.\\
++Interface & +5 V, GND, SDA e SCL & Ordem, orientação e continuidade dos contatos não certificadas.\\\bottomrule
++\end{longtable}
++\noindent Fonte: documentação autoral do projeto (2026).
++\section{Verificações não substituídas pelo desenho}
++Antes de considerar a montagem verificada, é necessário confrontar esquema, variante das placas, firmware e continuidade. Proteção, capacidade de condutores, estabilidade sob carga e compatibilidade dos níveis lógicos exigem análise e medição próprias. Nenhum resultado desse comissionamento foi inventado nesta revisão.
++\input{PosTextual/eletrica_detalhada}
+--- anterior/PreTextual/abreviaturas_siglas.tex
++++ revisado/PreTextual/abreviaturas_siglas.tex
+@@ -1,20 +1,78 @@
+ \begin{siglas}
+-\item[ADC] Conversor analgico-digital
+-\item[API] Interface de programao de aplicaes
+-\item[BCM] Numerao dos GPIO da Raspberry Pi
++\item[ADC] Conversor analógico-digital
++\item[AHMD] Automated Home Medication Dispenser
++\item[API] Interface de programação de aplicações
++\item[ARM] Família de arquitetura de processadores Arm
++\item[BCM] Convenção de identificação de GPIO Broadcom na Raspberry Pi
+ \item[BLE] Bluetooth Low Energy
++\item[BOM] Lista de materiais (Bill of Materials)
+ \item[CAD] Projeto assistido por computador
+-\item[CRC] Verificao cclica de redundncia
+-\item[DC1] Protocolo de comunicao do DoseCerta
+-\item[GPIO] Entrada/sada de uso geral
+-\item[IA] Inteligncia artificial
+-\item[I2C] Inter-Integrated Circuit
++\item[CEP] Comitê de Ética em Pesquisa
++\item[CI] Circuito integrado
++\item[CLI] Interface de linha de comando
++\item[CPU] Unidade central de processamento
++\item[CRC] Verificação cíclica de redundância
++\item[CSI] Camera Serial Interface
++\item[CSV] Valores separados por vírgula
++\item[DC1] Identificação do protocolo de comunicação do DoseCerta
++\item[DCNT] Doenças crônicas não transmissíveis
++\item[FPS] Quadros por segundo
++\item[GPIO] Entrada/saída de uso geral
++\item[HTTP] Hypertext Transfer Protocol
++\item[HTTPS] HTTP sobre transporte protegido por TLS
++\item[IA] Inteligência artificial
++\item[IBGE] Instituto Brasileiro de Geografia e Estatística
++\item[IC] Intervalo de confiança
++\item[ID] Identificador
++\item[IoT] Internet das Coisas
++\item[IP] Internet Protocol
++\item[I²C] Inter-Integrated Circuit
++\item[JSON] JavaScript Object Notation
+ \item[JWT] JSON Web Token
++\item[LED] Diodo emissor de luz
++\item[LGPD] Lei Geral de Proteção de Dados Pessoais
++\item[LLM] Modelo de linguagem de grande porte
+ \item[MCP] Model Context Protocol
++\item[MD.2] Identificação do dispensador examinado por Marek e colaboradores
++\item[MOSFET] Transistor de efeito de campo metal--óxido--semicondutor
++\item[NASA-TLX] NASA Task Load Index
+ \item[NTP] Network Time Protocol
+-\item[NVS] Armazenamento no voltil
+-\item[PLA] Policido lctico
++\item[NVS] Armazenamento não volátil
++\item[OMS] Organização Mundial da Saúde
++\item[ONNX] Open Neural Network Exchange
++\item[OTA] Atualização de software pelo canal de comunicação, sem gravação física direta
++\item[PCB] Placa de circuito impresso
++\item[PDF] Portable Document Format
++\item[PLA] Poliácido láctico
++\item[PNAUM] Pesquisa Nacional sobre Acesso, Utilização e Promoção do Uso Racional de Medicamentos
++\item[RF] Requisito funcional
+ \item[RGB] Vermelho, verde e azul
+-\item[RTC] Relgio de tempo real
++\item[RLS] Row-Level Security
++\item[RNF] Requisito não funcional
++\item[ROI] Região de interesse
++\item[RTC] Relógio de tempo real
++\item[SCL] Serial Clock, linha de relógio do I²C
++\item[SDA] Serial Data, linha de dados do I²C
++\item[SHA] Secure Hash Algorithm
++\item[SoC] Sistema em um circuito integrado
++\item[SQL] Structured Query Language
++\item[STL] Formato de malha triangular para modelos tridimensionais
++\item[STT] Conversão de fala em texto
++\item[SUB] Identificação de submódulo no projeto
++\item[SUS] System Usability Scale, quando designa o instrumento de usabilidade
++\item[TCC] Trabalho de Conclusão de Curso
++\item[TCP] Transmission Control Protocol
++\item[TLS] Transport Layer Security
++\item[TTS] Conversão de texto em fala
++\item[UART] Transmissor/receptor assíncrono universal
++\item[UI] Interface do usuário
++\item[URL] Uniform Resource Locator
++\item[USB] Universal Serial Bus
++\item[UUID] Identificador universalmente único
++\item[UX] Experiência do usuário
++\item[V75] Identificação da revisão geométrica do modelo mecânico
+ \item[WCAG] Web Content Accessibility Guidelines
++\item[WHO] World Health Organization
++\item[Wi-Fi] Tecnologia de rede local sem fio
++\item[YOLO] You Only Look Once
+ \end{siglas}
+--- anterior/PreTextual/abstract.tex
++++ revisado/PreTextual/abstract.tex
+@@ -13,6 +13,6 @@
+ Human review identified time conversion errors, corrected only in a test variant.
+ Scheduled dispensing remained disabled, and final-version vision performance was not measured.
+ The prototype integrates the main system layers and supports interface evaluation; autonomous dispensing and use with people still require physical, timing, and user validation, with no demonstrated clinical efficacy.
+-\pendencia{PRE-ABS}{Atualizar a tradução caso o resumo seja alterado após novos ensaios; manter versões, denominadores e limitações equivalentes.}
++
+ \vspace{\onelineskip}\noindent\textbf{Keywords}: medication dispensing; embedded systems; polypharmacy; systems integration; care support.
+ \end{otherlanguage*}\end{resumo}
+--- anterior/PreTextual/agradecimentos.tex
++++ revisado/PreTextual/agradecimentos.tex
+@@ -1,2 +1 @@
+-\chapter*{Agradecimentos}
+-\pendencia{PRE-AGR}{INSERIR o texto de agradecimentos aprovado pela equipe.}
++% Elemento opcional não incluído: nenhum texto autoral aprovado foi fornecido.
+--- anterior/PreTextual/dedicatoria.tex
++++ revisado/PreTextual/dedicatoria.tex
+@@ -1,2 +1 @@
+-\chapter*{Dedicatria}
+-\pendencia{PRE-DED}{INSERIR a dedicatria da equipe, se desejada na verso definitiva.}
++% Elemento opcional não incluído: nenhum texto autoral aprovado foi fornecido.
+--- anterior/PreTextual/epigrafe.tex
++++ revisado/PreTextual/epigrafe.tex
+@@ -1,2 +1 @@
+-\chapter*{Epgrafe}
+-\pendencia{PRE-EPI}{INSERIR a citao escolhida com autoria e fonte, ou decidir pela retirada na verso definitiva.}
++% Elemento opcional não incluído: nenhum texto autoral aprovado foi fornecido.
+--- anterior/PreTextual/fichacatalografica.tex
++++ revisado/PreTextual/fichacatalografica.tex
+@@ -1,9 +1 @@
+-%% USPSC-fichacatalografica.tex
+-% ---
+-% Inserir a ficha bibliografica
+-% ---
+-
+-\begin{center}
+-\large{A ficha catalográfica deve ser gerada automaticamente neste link: 
+-\url{https://ficha.fei.edu.br/ficha/?_gl=1*1wyaveq*_gcl_au*MTY2MDUzNTY0OC4xNzMwMjI1MzEw*_ga*MTc3NDA5MjgwOC4xNzIyNDQ3NzE5*_ga_9CWNLCJN1W*MTczMjg5ODUxNC40NjcuMS4xNzMyODk4NTE2LjU4LjAuMA}}
+-\end{center}
++% Ficha catalográfica não inserida: requer documento oficial da instituição.
+--- anterior/PreTextual/folhadeaprovacao.tex
++++ revisado/PreTextual/folhadeaprovacao.tex
+@@ -1,9 +1,2 @@
+-\begin{folhadeaprovacao}
+-\begin{center}
+-\imprimirautor\par\vspace{1cm}
+-{\bfseries\imprimirtitulo}\par\vspace{0.8cm}
+-\end{center}
+-\noindent Trabalho de Concluso de Curso apresentado ao Centro Universitrio FEI para obteno do ttulo de Bacharel em Engenharia de Robs.
+-\pendencia{PRE-APROV}{Inserir data de defesa/aprovao, composio da banca, titulao, afiliao e formalizao/assinaturas conforme orientao da FEI.
+-No h aprovao presumida nesta cpia de leitura.}
+-\end{folhadeaprovacao}
++% Não incluída na cópia de leitura: dados de defesa, banca e assinaturas não confirmados.
++% Inserir o formulário institucional validado antes do depósito definitivo.
+--- anterior/PreTextual/resumo.tex
++++ revisado/PreTextual/resumo.tex
+@@ -1,17 +1,17 @@
+ \begin{resumo}
+ A organização de tratamentos com vários medicamentos exige controlar horários, quantidades e disponibilidade, além de acompanhar os eventos da rotina de cuidado.
+-Este trabalho apresenta o DoseCerta, um protótipo modular de dispensação unitária e acompanhamento de medicamentos voltado a pessoas idosas em regime de polifarmácia.
++Este trabalho apresenta o DoseCerta, um protótipo modular para dispensação unitária e acompanhamento de medicamentos voltado a pessoas idosas em regime de polifarmácia.
+ O sistema integra reservatórios removíveis, disco rotativo de cinco cavidades, motor de passo e leitura óptica, com controle distribuído entre uma Raspberry Pi Zero 2 W e microcontroladores ESP32.
+ A comunicação dos módulos utiliza uma interface de quatro vias, com alimentação e barramento I²C compartilhado.
+ A central mantém agenda e registros locais e sincroniza as informações com uma API e um banco de dados central.
+ O aplicativo Care reúne configuração autenticada, plano diário, histórico e manual, enquanto as frentes de visão computacional e agente de inteligência artificial complementam a observação e a interação.
+-O desenvolvimento foi organizado por requisitos, construção incremental e verificação das partes e de suas interfaces.
++O desenvolvimento foi organizado por requisitos, construção incremental e verificação das partes e de suas interfaces, em ensaios de bancada e cenários computacionais, sem participantes humanos ou avaliação clínica.
+ A estratégia de avaliação distingue comportamento de software, execução física e interpretação dos eventos.
+ Os registros de desenvolvimento compreendem 3.430 comandos de comunicação e 12 ciclos de dispensação, incluindo quatro classificados como retenção, sem uma amostra independente suficiente para estimar a exatidão da dose.
+ A avaliação do servidor de ferramentas MCP teve 777 testes aprovados; a avaliação textual da configuração v28 do agente incluiu 210 conversas, sem solicitação de escrita antes da confirmação em 80 casos e com latência mediana de 2,3~s por chamada.
+ A revisão identificou erros de horário, corrigidos apenas em uma variante de teste.
+ A dispensação agendada permanecia desligada, e o desempenho da versão final da visão não foi medido.
+ Conclui-se que o protótipo integra as principais camadas e permite avaliar suas interfaces, mas a dispensação autônoma e o uso com pessoas ainda dependem de validação física, temporal e de uso, sem comprovação de eficácia clínica.
+-\pendencia{PRE-RES}{Revisar a síntese somente se houver novos ensaios antes da defesa; manter correspondência entre resumo, resultados e conclusão, sem atribuir retestes à versão não corrigida.}
++
+ \vspace{\onelineskip}\noindent\textbf{Palavras-chave}: dispensação de medicamentos; sistemas embarcados; polifarmácia; integração de sistemas; assistência ao cuidado.
+ \end{resumo}
+--- anterior/PreTextual/simbolos.tex
++++ revisado/PreTextual/simbolos.tex
+@@ -4,5 +4,8 @@
+ \item[$\Omega$] Ohm
+ \item[$^{\circ}$] Grau angular
+ \item[$\mu$F] Microfarad
+-\item[mm] Milmetro
++\item[mm] Milímetro
++\item[ms] Milissegundo
++\item[s] Segundo
++\item[Hz] Hertz
+ \end{simbolos}
+--- anterior/classe/USPSC.cls
++++ revisado/classe/USPSC.cls
+@@ -1303,7 +1303,7 @@
+ 
+ % Chamanda para dados pre-textuais
+ %\include{USPSC-unidades}  ,
+-   \include{FEI-pre-textual} 
++% Dados são carregados explicitamente por main.tex, após a classe. 
+ %
+ 
+ % ------------------------------------------------------------------------
+--- anterior/dosecerta_estrutura_capitulos.tex
++++ revisado/dosecerta_estrutura_capitulos.tex
+@@ -0,0 +1,3 @@
++% Compatibilidade com nomes históricos. A hierarquia está explícita nos arquivos.
++\newcommand{\DoseCertaArquivoIntegral}[1]{\input{#1}}
++\newcommand{\DoseCertaSecaoArquivo}[1]{\input{#1}}
+--- anterior/main.tex
++++ revisado/main.tex
+@@ -1,91 +1,68 @@
+-% DoseCerta — monografia.
+-% Modelo FEI; paginação digital sem versos vazios.
+-% Compilar na raiz com pdfLaTeX; repetir até resolver sumário, listas e referências.
+-\documentclass[12pt,openany,oneside,a4paper,chapter=TITLE,english,brazil]{classe/USPSC}
++% Documento principal — pdfLaTeX + BibTeX (abntex2-alf).
++\documentclass[12pt,openright,oneside,a4paper,english,brazil]{classe/USPSC}
++\usepackage[utf8]{inputenc}
+ \usepackage[T1]{fontenc}
+-\usepackage[utf8]{inputenc}
+-\usepackage{times}
+-\usepackage{indentfirst}
++\usepackage{lmodern}
++\usepackage{microtype}
++\usepackage{graphicx}
++\usepackage{float}
++\usepackage{longtable}
++\usepackage{array}
++\usepackage{booktabs}
++\usepackage{tabularx}
+ \usepackage{xcolor}
+-\usepackage{graphicx}
++\usepackage{amsmath}
+ \usepackage{pdfpages}
+-\usepackage{microtype}
+-\usepackage{array,longtable}
+-\usepackage{url}
+-\usepackage{caption}
+-\captionsetup[table]{justification=raggedright,singlelinecheck=false,width=\textwidth}
+-\captionsetup[figure]{justification=raggedright,singlelinecheck=false,width=\textwidth}
+-\usepackage[alf,abnt-emphasize=bf,abnt-thesis-year=both,abnt-repeated-author-omit=no,abnt-last-names=abnt,abnt-etal-cite=3,abnt-etal-list=3,abnt-etal-text=it,abnt-and-type=e,abnt-doi=doi,abnt-url-package=none,abnt-verbatim-entry=no]{abntex2cite}
++\usepackage{tikz}
++\usetikzlibrary{positioning,arrows.meta,calc}
+ \usepackage{classe/ABNT6023-10520}
+-\usepackage{hyphenat}
++\input{FEI-pre-textual}
++\definecolor{DCPendente}{RGB}{105,55,20}
++\providecommand{\chamadafigura}[1]{#1\par}
+ \input{pendencias_dosecerta}
+ \input{dosecerta_estrutura_capitulos}
+-\makeatletter
+-\renewcommand{\imprimirfolhaderosto}[1][\folhaderostoname]{%
+-\@ifstar
+-{\imprimirfolhaderostostar{#1}}
+-{\imprimirfolhaderostonostar{#1}}%
+-}
+-\makeatother
+-% A edição digital não insere páginas de paridade vazias.
+-\let\cleardoublepage\clearpage
+-% Distribuição de figuras sem forçar uma página inteira para cada uma.
+-\renewcommand{\topfraction}{0.9}
+-\renewcommand{\bottomfraction}{0.8}
+-\renewcommand{\textfraction}{0.08}
+-\renewcommand{\floatpagefraction}{0.75}
+-\setcounter{topnumber}{3}
+-\setcounter{bottomnumber}{2}
+-\setcounter{totalnumber}{5}
+-\raggedbottom
+-\renewcommand{\footnotesize}{\small}
+-\renewcommand{\ABNTEXchapterfont}{\rmfamily}
+-\setlength{\parindent}{1.3cm}
+-\setlength{\emergencystretch}{2em}
+-\hypersetup{pdftitle={DoseCerta: Sistema Inteligente de Dispensação e Verificação de Medicamentos},pdfauthor={Caroline Alves Barroso e equipe DoseCerta},pdfsubject={Trabalho de Conclusão de Curso em Engenharia de Robôs},colorlinks=true,linkcolor=black,citecolor=black,urlcolor=black,bookmarksdepth=4}
++\hypersetup{hidelinks,pdftitle={DoseCerta — monografia revisada},pdfauthor={Caroline Alves Barroso e colaboradores}}
++\setcounter{tocdepth}{2}
++\setcounter{secnumdepth}{3}
++\emergencystretch=2em
++% Espaçamento deliberado entre instituição e integrantes. Sem rótulo "folha de rosto".
++\renewcommand{\imprimircapa}{%
++\begin{capa}\centering
++{\ABNTEXchapterfont\MakeUppercase{\imprimiruniversidade}\par}
++\vspace*{1.8cm}
++{\ABNTEXchapterfont\MakeUppercase{\imprimirautor}\par}
++\vspace*{3.4cm}
++{\ABNTEXchapterfont\bfseries\MakeUppercase{\imprimirtitulo}\par}
++\vfill\imprimirlocal\par\imprimirdata\par\vspace*{0.5cm}
++\end{capa}}
++% A variante da classe original consumia um argumento e podia imprimir o nome da página.
++\renewcommand{\imprimirfolhaderosto}{\begin{folhaderosto}\folhaderostocontent\end{folhaderosto}}
+ \begin{document}
+-\selectlanguage{brazil}
+-\frenchspacing
+-\renewcommand{\ABNTEXchapterfontsize}{\fontsize{12}{12}\bfseries}
+-\renewcommand{\ABNTEXsectionfontsize}{\fontsize{12}{12}\normalfont}
+-\renewcommand{\ABNTEXsubsectionfontsize}{\fontsize{12}{12}\bfseries}
+-\renewcommand{\ABNTEXsubsubsectionfontsize}{\fontsize{12}{12}\bfseries\itshape}
+ \pretextual
+ \imprimircapa
+-\imprimirfolhaderosto*
+-% Ficha catalográfica omitida por autorização da autora nesta cópia de leitura.
+-\include{PreTextual/folhadeaprovacao}
+-\include{PreTextual/dedicatoria}
+-\include{PreTextual/agradecimentos}
+-\include{PreTextual/epigrafe}
+-\include{PreTextual/resumo}
+-\include{PreTextual/abstract}
+-\pdfbookmark[0]{\listfigurename}{lof}
+-\listoffigures*
+-\cleardoublepage
+-\pdfbookmark[0]{\listtablename}{lot}
+-\listoftables*
+-\cleardoublepage
+-\include{PreTextual/abreviaturas_siglas}
+-\include{PreTextual/simbolos}
+-\pdfbookmark[0]{\contentsname}{toc}
+-\tableofcontents*
+-\cleardoublepage
++\imprimirfolhaderosto
++% Dados formais de aprovação não foram presumidos; conferir o formulário institucional antes do depósito.
++\input{PreTextual/resumo}
++\input{PreTextual/abstract}
++\pdfbookmark[0]{Lista de figuras}{lof}\listoffigures*\cleardoublepage
++\pdfbookmark[0]{Lista de tabelas}{lot}\listoftables*\cleardoublepage
++\input{PreTextual/abreviaturas_siglas}
++\input{PreTextual/simbolos}
++\pdfbookmark[0]{Sumário}{toc}\tableofcontents*\cleardoublepage
+ \textual
+-% Cinco capítulos.
+-Os arquivos técnicos são lidos pelos organizadores abaixo.
+-\DoseCertaArquivoIntegral{Capitulos/01_introducao}
+-\include{Capitulos/02_base_teorica}
+-\include{Capitulos/03_metodo_integrado}
+-\include{Capitulos/04_resultados_discussao}
+-\DoseCertaArquivoIntegral{Capitulos/17_conclusao}
++\input{Capitulos/01_introducao}
++\input{Capitulos/02_base_teorica}
++\input{Capitulos/03_metodo_integrado}
++\input{Capitulos/04_resultados_discussao}
++\input{Capitulos/17_conclusao}
+ \postextual
+ \input{referencias}
+ \begin{apendicesenv}
+-\DoseCertaArquivoIntegral{PosTextual/apendices}
+-\DoseCertaArquivoIntegral{PosTextual/desenhos_v75}
++\input{PosTextual/apendices}
++\input{PosTextual/esquema_documental}
++\input{PosTextual/desenhos_v75}
+ \end{apendicesenv}
+ \begin{anexosenv}
+-\DoseCertaArquivoIntegral{PosTextual/anexos}
++\input{PosTextual/anexos}
+ \end{anexosenv}
+ \end{document}
+--- anterior/pendencias_dosecerta.tex
++++ revisado/pendencias_dosecerta.tex
+@@ -1,3 +1,4 @@
+-% Campos editoriais: visveis no PDF quando compilado, inclusive em cpia de leitura.
+-\definecolor{RED}{RGB}{255,0,0}
+-\newcommand{\pendencia}[2]{\par\begingroup\color{red}\noindent\textbf{PENDENTE [#1] -- }#2\par\endgroup\medskip}
++% Nenhum marcador editorial é ocultado por este arquivo.
++% As pendências originais foram registradas em REVISAO/pendencias_originais.json.
++% Os limites científicos pertinentes permanecem descritos nos capítulos.
++\newcommand{\pendencia}[2]{\PackageError{dosecerta}{Pendencia editorial ativa: #1}{Revise o texto; nao suprima informacao nao verificada.}}
+--- anterior/referencias.tex
++++ revisado/referencias.tex
+@@ -1,154 +1,3 @@
+-% Gerado por gerar_referencias.py a partir de FEI-bib/dosecerta-referencias.bib.
+-% Não requer main.bbl.
+-Recompilar o LaTeX pelo menos duas vezes após alterações.
+-\begingroup
+-\setlength{\labelsep}{0pt}
+-\begin{thebibliography}{99}
+-\providecommand{\abntrefinfo}[3]{}
+-\providecommand{\abntbstabout}[1]{}
+-\bibitem[Analog Devices s.d.]{ADI_DS3231M}
+-\abntrefinfo{Analog Devices}{Analog Devices}{[s.d.]}
+-ANALOG DEVICES.
+-\textbf{DS3231M: I2C real-time clock}.
+-[s.d.].
+-Folha de dados do fabricante.
+-Disponível em: \url{https://www.analog.com/media/en/technical-documentation/data-sheets/ds3231m.pdf}.
+-Acesso em: 25 nov.
+-2026.
+-\bibitem[Brasil 2018]{LGPD}
+-\abntrefinfo{Brasil}{Brasil}{2018}
+-BRASIL.
+-\textbf{Lei n.
+-13.709, de 14 de agosto de 2018: Lei Geral de Proteção de Dados Pessoais ({LGPD})}.
+-2018.
+-Disponível em: \url{https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm}.
+-Acesso em: 27 nov.
+-2026.
+-\bibitem[Google s.d.a]{MEDIAPIPE_FACE}
+-\abntrefinfo{Google}{Google}{[s.d.]a}
+-GOOGLE.
+-\textbf{Face landmark detection guide for Python}.
+-[s.d.]a.
+-Disponível em: \url{https://ai.google.dev/edge/mediapipe/solutions/vision/face_landmarker/python}.
+-Acesso em: 27 nov.
+-2026.
+-\bibitem[Google s.d.b]{MEDIAPIPE_HAND}
+-\abntrefinfo{Google}{Google}{[s.d.]b}
+-GOOGLE.
+-\textbf{Hand landmarks detection guide for Python}.
+-[s.d.]b.
+-Disponível em: \url{https://ai.google.dev/edge/mediapipe/solutions/vision/hand_landmarker/python}.
+-Acesso em: 27 nov.
+-2026.
+-\bibitem[Laranjo \textit{et al.} 2018]{LARANJO2018}
+-\abntrefinfo{Laranjo \textit{et al.}}{Laranjo \textit{et al.}}{2018}
+-LARANJO, Liliana; DUNN, Adam G.; TONG, Huong Ly; KOCABALLI, Ahmet Baki; CHEN, Jessica; BASHIR, Rabia; SURIAN, Didi; GALLEGO, Blanca; MAGRABI, Farah; LAU, Annie Y.
+-S.; COIERA, Enrico.
+-Conversational agents in healthcare: a systematic review.
+-\textbf{Journal of the American Medical Informatics Association}, v.
+-25, n.
+-9, p.
+-1248--1258, 2018.
+-DOI: \nolinkurl{10.1093/jamia/ocy072}.
+-Disponível em: \url{https://pmc.ncbi.nlm.nih.gov/articles/PMC6118869/}.
+-Acesso em: 27 nov.
+-2026.
+-\bibitem[Masnoon \textit{et al.} 2017]{MASNOON2017}
+-\abntrefinfo{Masnoon \textit{et al.}}{Masnoon \textit{et al.}}{2017}
+-MASNOON, Nashwa; SHAKIB, Sepehr; KALISCH-ELLETT, Lisa; CAUGHEY, Gillian E..
+-What is polypharmacy?
+-A systematic review of definitions.
+-\textbf{BMC Geriatrics}, v.
+-17, art.
+-230, 2017.
+-DOI: \nolinkurl{10.1186/s12877-017-0621-2}.
+-Disponível em: \url{https://link.springer.com/article/10.1186/s12877-017-0621-2}.
+-Acesso em: 25 nov.
+-2026.
+-\bibitem[Model Context Protocol 2025]{MCP_SPEC}
+-\abntrefinfo{Model Context Protocol}{Model Context Protocol}{2025}
+-MODEL CONTEXT PROTOCOL.
+-\textbf{Tools: server features}.
+-2025.
+-Disponível em: \url{https://modelcontextprotocol.io/specification/2025-06-18/server/tools}.
+-Acesso em: 27 nov.
+-2026.
+-\bibitem[National Institute of Standards and Technology 2015]{NIST_SHA}
+-\abntrefinfo{National Institute of Standards and Technology}{National Institute of Standards and Technology}{2015}
+-NATIONAL INSTITUTE OF STANDARDS AND TECHNOLOGY.
+-\textbf{Secure Hash Standard ({SHS}): {FIPS PUB} 180-4}.
+-2015.
+-Disponível em: \url{https://nvlpubs.nist.gov/nistpubs/fips/nist.fips.180-4.pdf}.
+-Acesso em: 27 nov.
+-2026.
+-\bibitem[NXP Semiconductors 2021]{NXP_I2C}
+-\abntrefinfo{NXP Semiconductors}{NXP Semiconductors}{2021}
+-NXP SEMICONDUCTORS.
+-\textbf{I2C-bus specification and user manual: UM10204}.
+-2021.
+-Rev.
+-7.0, 1 October 2021.
+-Disponível em: \url{https://www.nxp.com/docs/en/user-guide/UM10204.pdf}.
+-Acesso em: 25 nov.
+-2026.
+-\bibitem[Salmensuu \textit{et al.} 2025]{SALMENSUU2025}
+-\abntrefinfo{Salmensuu \textit{et al.}}{Salmensuu \textit{et al.}}{2025}
+-SALMENSUU, Olli; HYTTINEN-HUOTARI, Virva; ISOTALO, Jenni; RIJKEN, Mieke; LINNOSMAA, Ismo; KAARAKAINEN, Minna.
+-Systematic Review of Effects of Medication Dispenser Use by Home-Dwelling Older Adults.
+-\textbf{Nursing Research}, v.
+-74, n.
+-4, p.
+-305--312, 2025.
+-DOI: \nolinkurl{10.1097/NNR.0000000000000824}.
+-Disponível em: \url{https://pubmed.ncbi.nlm.nih.gov/40203839/}.
+-Acesso em: 25 nov.
+-2026.
+-\bibitem[SQLite s.d.]{SQLITE_PRAGMA}
+-\abntrefinfo{SQLite}{SQLite}{[s.d.]}
+-SQLITE.
+-\textbf{PRAGMA statements: synchronous}.
+-[s.d.].
+-Disponível em: \url{https://www.sqlite.org/pragma.html}.
+-Acesso em: 27 nov.
+-2026.
+-\bibitem[Texas Instruments 2025]{TI_ULN2003}
+-\abntrefinfo{Texas Instruments}{Texas Instruments}{2025}
+-TEXAS INSTRUMENTS.
+-\textbf{ULN200x, ULQ200x High-Voltage, High-Current Darlington Transistor Arrays}.
+-2025.
+-Disponível em: \url{https://www.ti.com/lit/gpn/ULN2003A}.
+-Acesso em: 27 nov.
+-2026.
+-\bibitem[Vishay Semiconductors 2009]{VISHAY_TCRT}
+-\abntrefinfo{Vishay Semiconductors}{Vishay Semiconductors}{2009}
+-VISHAY SEMICONDUCTORS.
+-\textbf{TCRT5000, TCRT5000L: reflective optical sensor with transistor output}.
+-2009.
+-Document 83760, rev.
+-1.7, 17 August 2009.
+-Disponível em: \url{https://www.vishay.com/docs/83760/tcrt5000.pdf}.
+-Acesso em: 25 nov.
+-2026.
+-\bibitem[Wilson 1927]{WILSON1927}
+-\abntrefinfo{Wilson}{Wilson}{1927}
+-WILSON, Edwin B..
+-Probable Inference, the Law of Succession, and Statistical Inference.
+-\textbf{Journal of the American Statistical Association}, v.
+-22, n.
+-158, p.
+-209--212, 1927.
+-DOI: \nolinkurl{10.1080/01621459.1927.10502953}.
+-Disponível em: \url{https://www.tandfonline.com/doi/abs/10.1080/01621459.1927.10502953}.
+-Acesso em: 27 nov.
+-2026.
+-\bibitem[World Wide Web Consortium 2024]{WCAG22}
+-\abntrefinfo{World Wide Web Consortium}{World Wide Web Consortium}{2024}
+-WORLD WIDE WEB CONSORTIUM.
+-\textbf{Web Content Accessibility Guidelines ({WCAG}) 2.2}.
+-2024.
+-W3C Recommendation, 12 December 2024.
+-Disponível em: \url{https://www.w3.org/TR/WCAG22/}.
+-Acesso em: 25 nov.
+-2026.
+-\end{thebibliography}
+-\endgroup
++% A lista autor-data é gerada pelo BibTeX. Não editar arquivos .bbl manualmente.
++\bibliographystyle{abntex2-alf}
++\bibliography{FEI-bib/dosecerta-referencias}

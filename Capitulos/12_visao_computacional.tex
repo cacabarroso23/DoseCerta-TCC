@@ -1,38 +1,53 @@
 \section{Visão computacional}\label{cap:visao}
-A visão computacional constitui um recurso complementar de observação da tomada. O reconhecimento de um gesto não confirma deglutição, composição ou dose. A implementação final de referência é identificada como \texttt{vision-v3}, versão 3.0.0, e seu método é apresentado a seguir. 
-
+A visão computacional constitui um recurso complementar de observação da tomada.
+O reconhecimento de um gesto não confirma deglutição, composição ou dose.
+A implementação final de referência é identificada como \texttt{vision-v3}, versão 3.0.0, e seu método é apresentado a seguir.
 \subsection{Aquisição e arquitetura}
-O método utiliza Python, OpenCV, MediaPipe e NumPy. \cite{MEDIAPIPE_FACE,MEDIAPIPE_HAND} O desenvolvimento inicial foi realizado com webcam em computador e posteriormente adaptado à Raspberry Pi Zero 2 W. A configuração prevê Camera Module 3, captura de $320\times240$ pixels a 5 quadros/s, limite de processamento de 4 quadros/s e redimensionamento para largura de 640 pixels, preservando a proporção. São parâmetros configurados, não desempenho medido na central. O processamento ocorre localmente; o resultado é trocado em JSON com o restante do sistema durante uma janela padrão de 30 s. 
-
-A sequência compreende aquisição, preparação, pontos de referência, análise de uma região de interesse entre os dedos, rastreamento do objeto e decisão temporal. As imagens de aquisição, segmentação e pontos detectados devem corresponder à execução real do método; não são substituídas por uma simulação ilustrativa.
-
+O método utiliza Python, OpenCV, MediaPipe e NumPy.
+\cite{MEDIAPIPE_FACE,MEDIAPIPE_HAND} O desenvolvimento inicial foi realizado com webcam em computador e posteriormente adaptado à Raspberry Pi Zero 2 W.
+A configuração prevê Camera Module 3, captura de $320\times240$ pixels a 5 quadros/s, limite de processamento de 4 quadros/s e redimensionamento para largura de 640 pixels, preservando a proporção.
+São parâmetros configurados, não desempenho medido na central.
+O processamento ocorre localmente; o resultado é trocado em JSON com o restante do sistema durante uma janela padrão de 30 s.
+A sequência compreende aquisição, preparação, pontos de referência, análise de uma região de interesse entre os dedos, rastreamento do objeto e decisão temporal.
+As imagens de aquisição, segmentação e pontos detectados devem corresponder à execução real do método; não são substituídas por uma simulação ilustrativa.
 \subsection{Pontos de referência e critérios geométricos}
-O Face Landmarker fornece os pontos 61 e 291 nas extremidades da boca e 13 e 14 na região interna dos lábios. O Hand Landmarker fornece os pontos 4 e 8, extremidades de polegar e indicador. Coordenadas normalizadas são convertidas para pixels, com largura $W$ e altura $H$:
+O Face Landmarker fornece os pontos 61 e 291 nas extremidades da boca e 13 e 14 na região interna dos lábios.
+O Hand Landmarker fornece os pontos 4 e 8, extremidades de polegar e indicador.
+Coordenadas normalizadas são convertidas para pixels, com largura $W$ e altura $H$:
 \begin{equation}\label{eq:vis-coordenadas}
 x_p=x_nW,\qquad y_p=y_nH.
 \end{equation}
-O centro da boca é o ponto médio entre suas extremidades. A abertura é estimada pela distância entre os lábios; a pinça, pela distância entre os dedos; a aproximação, pela distância do indicador ao centro da boca. Esses critérios dependem da escala e do enquadramento, não correspondem a distâncias físicas universais. 
-
-Dados os pontos $\mathbf{p}_{61}$ e $\mathbf{p}_{291}$, o centro é $\mathbf{c}_b=(\mathbf{p}_{61}+\mathbf{p}_{291})/2$. As medidas são
+O centro da boca é o ponto médio entre suas extremidades.
+A abertura é estimada pela distância entre os lábios; a pinça, pela distância entre os dedos; a aproximação, pela distância do indicador ao centro da boca.
+Esses critérios dependem da escala e do enquadramento, não correspondem a distâncias físicas universais.
+Dados os pontos $\mathbf{p}_{61}$ e $\mathbf{p}_{291}$, o centro é $\mathbf{c}_b=(\mathbf{p}_{61}+\mathbf{p}_{291})/2$.
+As medidas são
 \begin{equation}\label{eq:vis-distancias}
 a_b=\|\mathbf{p}_{13}-\mathbf{p}_{14}\|_2,\quad
 d_p=\|\mathbf{p}_{4}-\mathbf{p}_{8}\|_2,\quad
 d_b=\|\mathbf{p}_{8}-\mathbf{c}_b\|_2.
 \end{equation}
-Essas distâncias sustentam os limiares da Tabela~\ref{tab:vis-parametros}. 
-
+Essas distâncias sustentam os limiares da Tabela~\ref{tab:vis-parametros}.
 \subsection{Identificação e acompanhamento do objeto}
-A ROI acompanha o ponto médio entre os dedos. O processamento converte a região para cinza, aplica filtro gaussiano $5\times5$, limiarização adaptativa gaussiana com vizinhança $11\times11$ e abertura e fechamento com elemento $3\times3$. Contornos elegíveis são comparados por área $A$, circularidade $C$ e distância $d$ ao centro da ROI. A pontuação heurística utilizada é
+A ROI acompanha o ponto médio entre os dedos.
+O processamento converte a região para cinza, aplica filtro gaussiano $5\times5$, limiarização adaptativa gaussiana com vizinhança $11\times11$ e abertura e fechamento com elemento $3\times3$.
+Contornos elegíveis são comparados por área $A$, circularidade $C$ e distância $d$ ao centro da ROI.
+A pontuação heurística utilizada é
 \begin{equation}\label{eq:vis-score}
 S=A+40C-0{,}8d.
 \end{equation}
-Com perímetro $L$, a circularidade utilizada é $C=4\pi A/L^2$, para $L>0$. Trata-se de uma heurística de seleção geométrica, sem interpretação probabilística. Identificar um contorno não identifica o medicamento. 
-
-Após a seleção, a área de referência pode ser atualizada pela mediana de quadros recentes. Uma ROI de referência em cinza, filtrada e redimensionada para $80\times80$ pixels, é comparada às seguintes. Ausência de contorno válido, área inferior a 12 pixels quadrados, redução para menos de 45\% da referência ou diferença média de intensidade superior a 12 são indícios de desaparecimento aparente. Oclusão, iluminação e saída da mão da ROI também podem satisfazer essas condições. 
-
+Com perímetro $L$, a circularidade utilizada é $C=4\pi A/L^2$, para $L>0$.
+Trata-se de uma heurística de seleção geométrica, sem interpretação probabilística.
+Identificar um contorno não identifica o medicamento.
+Após a seleção, a área de referência pode ser atualizada pela mediana de quadros recentes.
+Uma ROI de referência em cinza, filtrada e redimensionada para $80\times80$ pixels, é comparada às seguintes.
+Ausência de contorno válido, área inferior a 12 pixels quadrados, redução para menos de 45\% da referência ou diferença média de intensidade superior a 12 são indícios de desaparecimento aparente.
+Oclusão, iluminação e saída da mão da ROI também podem satisfazer essas condições.
 \subsection{Decisão sequencial e parâmetros}
-A decisão utiliza seis estados: aguardando objeto, objeto confirmado, mão na boca, boca aberta, boca fechada e ``ingestão provável'', rótulo interno da implementação. Nesta monografia, o último é entendido como sequência visual compatível com a tomada, sem confirmação clínica. A evidência de desaparecimento é acompanhada em paralelo e exigida para a decisão final; não é uma etapa que obrigatoriamente ocorra depois do fechamento da boca. O tempo máximo intermediário é de 2,5 s; quando excedido, a máquina retorna ao início. 
-
+A decisão utiliza seis estados: aguardando objeto, objeto confirmado, mão na boca, boca aberta, boca fechada e ``ingestão provável'', rótulo interno da implementação.
+Nesta monografia, o último é entendido como sequência visual compatível com a tomada, sem confirmação clínica.
+A evidência de desaparecimento é acompanhada em paralelo e exigida para a decisão final; não é uma etapa que obrigatoriamente ocorra depois do fechamento da boca.
+O tempo máximo intermediário é de 2,5 s; quando excedido, a máquina retorna ao início.
 {\small\setlength{\tabcolsep}{3pt}
 \begin{longtable}{p{\dimexpr0.65\linewidth-2\tabcolsep\relax}p{\dimexpr0.25\linewidth-2\tabcolsep\relax}}
 \caption{Parâmetros documentados de vision-v3}\label{tab:vis-parametros}\\
@@ -50,14 +65,12 @@ Janela de monitoramento do objeto & 25 quadros\\\hline
 Prazo intermediário / observação padrão & 2,5 s / 30 s\\\hline
 \end{longtable}
 \noindent Fonte: Autoria própria (2026).\par}
-
 \subsection{Integração, cancelamento e falhas técnicas}
-A configuração prevê MediaPipe 0.10.18 na plataforma embarcada e 0.10.32 no computador. O módulo recebe solicitação e devolve classificação, quadros processados, estado final e informações de tempo. O acesso exclusivo à câmera, o indicador luminoso, a verificação de memória e o cancelamento buscam evitar concorrência e publicação indevida de observações canceladas. Indisponibilidade da câmera, interrupção de captura ou falha dos modelos são erros técnicos, não evidência de ausência de tomada. A comprovação desses caminhos na configuração instalada depende dos registros correspondentes. 
+A configuração prevê MediaPipe 0.10.18 na plataforma embarcada e 0.10.32 no computador.
+O módulo recebe solicitação e devolve classificação, quadros processados, estado final e informações de tempo.
+O acesso exclusivo à câmera, o indicador luminoso, a verificação de memória e o cancelamento buscam evitar concorrência e publicação indevida de observações canceladas.
+Indisponibilidade da câmera, interrupção de captura ou falha dos modelos são erros técnicos, não evidência de ausência de tomada.
+A comprovação desses caminhos na configuração instalada depende dos registros correspondentes.
 
-\subsection*{\textcolor{DCPendente}{Complementações necessárias}}
-\pendencia{VIS01}{Identificar a versão de código e implantação correspondente à implementação final vision-v3 3.0.0. Manter as métricas exploratórias de versões anteriores separadas; não exigir que métodos de épocas distintas sejam equivalentes.}
-\pendencia{VIS02}{Acrescentar capturas reais de aquisição, landmarks, ROI e interface da implementação final; conferir dependências e mecanismos de cancelamento no aparelho.}
-\pendencia{VIS03}{Fornecer conjunto de avaliação autorizado, condições, classes, rotulagem independente e separação de ajuste e avaliação. Modelos pré-treinados não eliminam essa necessidade.}
-\pendencia{VIS04}{Aprovar os critérios e a amostragem de avaliação; os limiares implementados estão na Tabela~\ref{tab:vis-parametros} e não são metas clínicas nem desempenho obtido.}
-\pendencia{VIS05}{Executar ou localizar avaliação rotulada: número de sequências, matriz de confusão, erros técnicos, casos que requerem confirmação, tempo, memória e quadros/s efetivos.}
-\pendencia{VIS06}{Avaliar experimentalmente oclusões, luz, distância, ausência de landmarks e confirmação em um quadro, preservando a diferença entre falha técnica e resultado que requer confirmação.}
+\subsection{Limites da evidência disponível}
+Não foi consolidada uma avaliação quantitativa da versão visual final com referência independente. Assim, não são atribuídas taxas de acerto, sensibilidade ou confirmação de ingestão a essa configuração.

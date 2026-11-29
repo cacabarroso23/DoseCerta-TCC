@@ -1,0 +1,664 @@
+--- anterior/00_LEIA_PRIMEIRO.txt
++++ atual/00_LEIA_PRIMEIRO.txt
+@@ -1,4 +1,17 @@
+ DOSECERTA — REVISÃO DOS FONTES LATEX — 29/11/2026
++
++ATUALIZAÇÃO DESTA ENTREGA
++Novidades de 28/11 incorporadas à arquitetura, API, Care, agente, resultados,
++resumos, discussão e conclusão. Os 812 testes MCP substituem 777 como contagem
++mais recente, mas preservam-se os resultados de 26/11 como históricos.
++Cobertura não medida novamente; avaliação de 210 conversas é da v28, não da v31.
++Três tabelas novas nos resultados: suítes, arquivamento e estado de implantação.
++As tabelas de dispensação mantêm observação ausente, tardia e automática separadas.
++Não se declara estoque físico correto em 8/8 nem se estima taxa zero de unidades extras.
++Metadados limpos: nomes já presentes na base em ordem alfabética, um por linha;
++removidos fragmentos de numeração [16] etc. do preâmbulo e da orientação.
++Nenhuma API, imagem, servidor, relay ou reset_demo.py foi alterado nesta revisão.
++O pacote contém fontes LaTeX, não um patch de backend nem um PDF compilado.
+ 
+ O QUE ESTE PACOTE ENTREGA
+ Uma cópia editável da monografia, com reorganização e revisão textual, bibliografia
+@@ -62,7 +75,8 @@
+ 
+ O QUE NÃO FOI INVENTADO OU DADO COMO RESOLVIDO
+ - Não foram criados ensaios físicos, taxas de acerto, medições elétricas, avaliações
+-  clínicas, testes de usabilidade ou validação multipaciente.
++  clínicas ou testes de usabilidade. Os testes limitados de contexto por perfil de
++  28/11 foram relatados, sem apresentá-los como validação multipaciente integral.
+ - Resultados históricos e suas limitações foram preservados; teste automatizado,
+   resposta do firmware e observação humana não viraram contagem independente de dose.
+ - A agenda desligada/RTC não habilitado na configuração documentada não foi reescrita
+@@ -76,6 +90,39 @@
+ RASTREABILIDADE
+ REVISAO/checagem_estatica.json: verificações executadas e limites.
+ REVISAO/pendencias_originais.json: instruções editoriais existentes, preservadas.
+-REVISAO/alteracoes_textuais.patch: diferenças em relação à base recuperada.
+-REVISAO/arquivos_alterados.json: arquivos novos/modificados e hashes.
++REVISAO/alteracoes_textuais.patch: histórico da revisão anterior, contra a base recuperada.
++REVISAO/arquivos_alterados.json: histórico de arquivos e hashes da revisão anterior.
+ MANIFESTO_SHA256.json: integridade de todos os arquivos entregues, exceto o próprio manifesto.
++
++ESTADO DOCUMENTADO EM 28/11 (NÃO É INTERVENÇÃO REALIZADA NESTA REVISÃO)
++- Arquivamento com patient_id: aceito nas duas rotas e reverificado em produção
++  pelo responsável. Só hot patch; mudança ainda fora da imagem e sem commit.
++- Foundry: agente principal v31; agente demo v1; relay oficial fixado em v28.
++- Relay da demo: troca não comprovada; descrição vem de artefatos anteriores.
++- reset_demo.py existe, mas só arquiva itens novos e não restaura tudo.
++- Rotinas da paciente fictícia entram na configuração destinada ao aparelho real.
++- A nota mais recente recomenda rotação de credenciais; não há comprovação de rotação.
++
++MAPA DAS TABELAS AFETADAS
++- Capitulos/tabela_ensaios.tex: oito pedidos do Oficial e elegibilidade dos registros.
++- Capitulos/tabela_ensaios_simulado.tex: sete pedidos do Simulado, sem somar ao Oficial.
++- Capitulos/18_atualizacoes_demo.tex: resultados das suítes por data;
++  evidências de arquivamento; implantação e limites da demonstração.
++A numeração final e as páginas dependem da compilação; não são as da prévia antiga.
++
++RASTREABILIDADE DESTA ATUALIZAÇÃO
++- REVISAO/fontes_atualizacao_20261128.json: fontes, precedência e hashes.
++- REVISAO/alteracoes_atualizacao_20261128.patch: diferença para o ZIP anterior.
++- REVISAO/testes_atualizacao_20261128.json: checagens e tentativa de compilação.
++- REVISAO/checagem_estatica.json: resultado atualizado sobre os fontes ativos.
++- Dados/atualizacao_20261128.csv: contagens agregadas e respectivas datas.
++
++CONFERÊNCIA FINAL DESTA ENTREGA
++- Checagem estática: 40 fontes TeX ativos, sem erros detectados.
++- Quatro testes negativos do verificador: regressões recusadas conforme esperado.
++- Oito ambientes longtable alterados: sem divergências na contagem de colunas.
++- Os testes negativos são da revisão LaTeX, não do MCP, API ou equipamento.
++- Compilação tentada, mas interrompida pela ausência de pdfLaTeX.
++- REVISAO/arquivos_atualizacao_20261128.json: alterações contra o ZIP anterior.
++- MANIFESTO_SHA256.json: hashes atuais; substitui qualquer hash histórico.
++- Patches são registros de revisão; para compilar use os fontes já atualizados.
+--- anterior/Capitulos/01_introducao.tex
++++ atual/Capitulos/01_introducao.tex
+@@ -25,7 +25,7 @@
+ O controle local reduz a dependência da conexão externa, enquanto o aplicativo oferece um ponto de acesso às informações do cuidado.
+ O protótipo destina-se a medicamentos sólidos compatíveis com o mecanismo de cavidades.
+ O trabalho abrange mecânica, elétrica, firmware, execução local, comunicação, servidor, aplicativo, visão computacional e agente de IA.
+-A integração final foi delimitada a um paciente por cadastro, com identidade fixa no MCP, para viabilizar os entregáveis.
++A avaliação textual de 26 de novembro utilizou um único contexto de paciente. Em 28 de novembro, a integração MCP passou a selecionar um contexto fixo por perfil autenticado, distinguindo o cuidado principal da demonstração com dados fictícios. Essa ampliação técnica não constitui validação multiusuário ou multipaciente em uso real. \cite{DOSECERTA_ATUALIZACAO_20261128}
+ A avaliação técnica dessas frentes é distinta de uma investigação clínica sobre adesão ou eficácia terapêutica.
+ Por essa razão, a liberação de um comprimido, a observação de um gesto e a confirmação de ingestão não são tratadas como eventos equivalentes.
+ 
+--- anterior/Capitulos/02_fundamentacao.tex
++++ atual/Capitulos/02_fundamentacao.tex
+@@ -35,7 +35,7 @@
+ Modelos de linguagem produzem respostas a partir do contexto e não são uma fonte autônoma de verdade sobre o tratamento. O perfil de IA generativa do NIST discute riscos de confabulação, privacidade e integridade da informação. Por isso, respostas fluentes não devem ser equiparadas a orientação clínica validada. \cite{NIST_GENAI}
+ Um agente com ferramentas separa a formulação da intenção da execução de operações. O Model Context Protocol (MCP) padroniza a exposição de ferramentas e suas entradas e saídas; não concede automaticamente permissão para alterar dados. Validação de parâmetros, controle de acesso e confirmação de ações sensíveis devem permanecer nos componentes responsáveis pela execução. \cite{MCP_SPEC}
+ No DoseCerta, o agente é tratado como apoio à consulta e à interação com dados e rotinas já definidos, não como prescritor. Leitura, alteração e comando físico são ações distintas. Reconhecimento de voz (STT, de \emph{speech-to-text}), interpretação textual, decisão de ferramenta e síntese de fala (TTS, de \emph{text-to-speech}) também são etapas diferentes; um teste textual não valida a cadeia de voz.
+-A identidade fixa de paciente e o escopo de cadastro único da integração delimitam as conclusões possíveis. Não se presume isolamento multipaciente nem se atribui a todas as versões do agente o desempenho de uma configuração específica. A metodologia e os resultados conservam essa identificação.
++A identidade do paciente precisa ser estabelecida pela aplicação, e não escolhida livremente pelo modelo. Na implementação descrita, cada chave MCP determina um perfil e um contexto fixo; a seleção visual no aplicativo não altera automaticamente esse contexto. Testes limitados de separação entre perfis não equivalem a uma auditoria de isolamento multipaciente. Tampouco se atribui a versões posteriores do agente o desempenho de uma configuração já avaliada. A metodologia e os resultados conservam versão, data e caminho de integração.
+ \subsection{Segurança e proteção de dados}\label{sec:teoria_seguranca}
+ A segurança depende de camadas: regras do dispositivo, autenticação e autorização, integridade de comunicação, registro e revisão humana quando necessária. Uma barreira em uma camada não compensa automaticamente a ausência de outra; por exemplo, um token válido não comprova que o paciente pretendido corresponde ao contexto exibido.
+ No Brasil, dados de saúde vinculados a pessoa natural são dados pessoais sensíveis segundo a LGPD. Finalidade, necessidade e controle de acesso são pertinentes à arquitetura, mas a citação da lei não constitui certificação de conformidade do sistema. O escopo deste trabalho utiliza ensaios técnicos e dados fictícios nas demonstrações, sem coleta com participantes humanos. \cite{LGPD}
+--- anterior/Capitulos/06_arquitetura.tex
++++ atual/Capitulos/06_arquitetura.tex
+@@ -60,12 +60,12 @@
+ Um resultado de motor ainda desconhecido impede a repetição automática até a reconciliação.
+ A manutenção também requer exclusão das operações incompatíveis, especialmente durante atualização de firmware.
+ A arquitetura conecta, assim, requisitos de rastreabilidade e recuperação às decisões de implementação.
+-O Seção~\ref{cap:mecanica} apresenta o mecanismo; a Seção~\ref{cap:eletrica}, sua interface elétrica; e a Seção~\ref{cap:embarcados}, o protocolo e o controle que executam essa sequência.
++A Seção~\ref{cap:mecanica} apresenta o mecanismo; a Seção~\ref{cap:eletrica}, sua interface elétrica; e a Seção~\ref{cap:embarcados}, o protocolo e o controle que executam essa sequência.
+ \subsection{Configuração de referência e ambientes de operação}
+ Desde novembro, o sistema distingue três ambientes.
+ O Oficial utiliza a política rigorosa de validação.
+ O Simulado tem API, autenticação e banco próprios e pode comandar o mesmo protótipo físico, sob política de apresentação.
+-A Demonstração utiliza dados fictícios e aparelho representado no navegador, sem comandar o hardware.
++A interface de Demonstração utiliza dados fictícios e aparelho representado no navegador. A evolução de 28 de novembro acrescentou um agente próprio com acesso ao MCP e ao banco oficial, mas a troca do relay publicado ainda não foi comprovada. As rotinas da paciente fictícia entram na configuração destinada ao aparelho real; por isso, não se presume isolamento físico da demonstração. \cite{DOSECERTA_ATUALIZACAO_20261128}
+ Portanto, ``Simulado'' não significa necessariamente hardware simulado.
+ A troca administrativa entre Oficial e Simulado mantém vínculo e estado local; a configuração do destino é republicada com uma revisão superior.
+ A avaliação diferencia comandos manuais, simulação e execução autônoma da agenda.
+--- anterior/Capitulos/10_backend.tex
++++ atual/Capitulos/10_backend.tex
+@@ -95,16 +95,22 @@
+ O item seguinte apresenta como planejamento, histórico, manual e assistente são organizados para o usuário.
+ \subsection{Separação de ambientes e confirmação física}
+ O Oficial e o Simulado executam a mesma família de código em instâncias próprias de API, autenticação e banco.
+-O segundo pode comandar o aparelho real sob política de apresentação; a Demonstração pública não comanda o protótipo.
++O segundo pode comandar o aparelho real sob política de apresentação. A interface pública de demonstração mantém estados locais, mas o agente dedicado criado em 28 de novembro utiliza um perfil MCP associado a uma paciente fictícia no banco oficial. Como suas rotinas integram a configuração publicada ao aparelho real, a ausência de comunicação ou a simulação visual não comprova isolamento físico. A substituição do relay permanece pendente na documentação mais recente. \cite{DOSECERTA_ATUALIZACAO_20261128}
+ A separação reduz a mistura de cadastros, mas não constitui, isoladamente, uma avaliação de isolamento ou de segurança.
+ O servidor distingue o reconhecimento do comando, o estado de uma sessão de motor, a confirmação humana da quantidade e a observação de câmera.
+ Na regra atual, a resposta à pergunta sobre a quantidade coletada é que fundamenta a baixa de estoque.
+ ``Não vi'' encerra o teste manual sem presumir quantidade; uma correção posterior deve ser registrada como recontagem, evitando descontar duas vezes.
+-A documentação de segurança registra ainda o uso, pela API, de papel que pode ignorar as políticas RLS e a autenticação do MCP por chave estática.
++A documentação de segurança registra ainda o uso, pela API, de papel que pode ignorar as políticas RLS e a autenticação do MCP por chaves estáticas, uma por perfil na atualização de 28 de novembro.
+ Assim, a proteção efetiva depende de validação no servidor e de controle dos segredos; a existência de RLS no banco não autoriza afirmar segregação de ponta a ponta.
+ Os testes de recusa de token inválido e os testes locais não equivalem a auditoria de todas as permissões em produção.
+ Retenção, restauração, privacidade e acesso a observações reservadas continuam sujeitos à verificação específica.
+ \input{Capitulos/10b_dados_rastreabilidade}
+ 
++
++\subsection{Contexto explícito no arquivamento}\label{sec:backend-arquivamento}
++Na atualização documentada de 28 de novembro, as operações \path{/v1/ops/archive_medication_schedule} e \path{/v1/ops/archive_medication} passaram a aceitar \texttt{patient\_id} no corpo. O contexto é validado pelo vínculo ativo do paciente com o aparelho e pela propriedade da rotina ou do medicamento. Um identificador de paciente inválido gera resposta 422; ausência do vínculo ativo gera 403. Sem o campo, conserva-se o paciente padrão da API. \cite{DOSECERTA_ATUALIZACAO_20261128}
++A implementação relatada utiliza \texttt{requested\_patient\_scope}, com troca temporária do contexto da transação durante a conferência de propriedade. O cliente MCP envia o identificador do perfil nas duas operações, sem permitir ao modelo escolher outro paciente como argumento da ferramenta. O alcance é restrito ao arquivamento: horário adicional, edição do medicamento, pausa e outros campos atendidos pelas demais rotas \path{/v1/ops} continuam limitados ao paciente padrão.
++A modificação foi aplicada diretamente no contêiner em execução, por \emph{hot patch}, e reverificada pelo responsável em produção. Não foi incorporada a uma imagem reconstruída nem a um commit identificado. Recriar o serviço da imagem anterior pode removê-la. A monografia registra esse estado de implantação, sem apresentá-lo como uma release reproduzível ou como nova intervenção realizada durante a revisão do texto. \cite{DOSECERTA_ATUALIZACAO_20261128}
++
+ \subsection{Limites da evidência disponível}
+ A documentação demonstra a organização dos serviços e registros, mas não substitui uma campanha ponta a ponta da configuração final. Continuidade sem rede depende também do comissionamento temporal e da agenda; a permanência da dispensação agendada desligada é preservada nos resultados.
+--- anterior/Capitulos/10b_dados_rastreabilidade.tex
++++ atual/Capitulos/10b_dados_rastreabilidade.tex
+@@ -52,15 +52,15 @@
+ O ambiente \emph{oficial} aplica a política de travas \emph{rigorosa}: o aparelho só executa um movimento quando todas as pré-condições são satisfeitas.
+ O ambiente \emph{simulado} aplica uma política de \emph{apresentação}, com travas mínimas, e só vale quando o aparelho e o servidor concordam com ela.
+ A troca de ambiente é feita na central por um procedimento administrativo que altera o endereço da API e a política, recusa a troca com o motor em movimento e não toca na credencial, no banco local nem nas redes Wi-Fi.
+-Essa separação permitiu apresentar o protótipo sem misturar dados de demonstração com os registros oficiais.
++Essa separação entre Oficial e Simulado não deve ser confundida com os novos perfis MCP: a paciente fictícia da demonstração foi criada no banco oficial em 28 de novembro e aparece no seletor do aplicativo. Portanto, dois bancos de operação não implicam que todo dado de demonstração esteja em um banco separado. \cite{DOSECERTA_ATUALIZACAO_20261128}
+ Em contrapartida, os resultados precisam indicar em qual ambiente foram obtidos, pois a política de apresentação pode fechar um ensaio automaticamente, sem a contagem humana exigida na avaliação.
+ \subsubsection{Privacidade e alcance dos controles}
+ A implementação utiliza HTTPS, tokens de sessão, credenciais próprias para a central, pareamento com token de uso único armazenado como resumo criptográfico, desafio de autenticação no Bluetooth e verificação de integridade e assinatura das releases da Raspberry.
+ A descrição dos controles não equivale a uma auditoria independente.
+ Para as ESP32 permanece a distinção da Seção~\ref{cap:embarcados}: SHA-256 não é assinatura criptográfica.
+ A existência de políticas RLS, chaves estrangeiras e restrições não garante sozinha autorização por pessoa.
+-A configuração apresentada é limitada a um paciente por cadastro; avaliação multiusuário e multipaciente é uma possibilidade de continuidade, não critério de aceite desta versão.
+-A configuração acadêmica utiliza conta operadora compartilhada, privilégios da API que podem contornar RLS e credencial estática do MCP.
++A avaliação comportamental de 26 de novembro utilizou um paciente. A documentação de 28 de novembro registra três pacientes ativos no aparelho e dois perfis MCP, cada qual com contexto fixo por chave. Isso demonstra ampliação do cadastro e verificações técnicas limitadas de separação, mas não valida isolamento por usuário nem autoriza generalizar a avaliação textual a múltiplos pacientes. \cite{DOSECERTA_ATUALIZACAO_20261128}
++A configuração acadêmica utiliza conta operadora compartilhada, privilégios da API que podem contornar RLS e credenciais estáticas do MCP, separadas por perfil na atualização de 28 de novembro.
+ As três visões da interface não foram interpretadas como três identidades autenticadas independentes.
+ O PostgreSQL no servidor guarda cadastros, agenda, relatos, comandos, eventos e telemetria, com bancos separados para Oficial e Simulado.
+ O SQLite da central guarda configuração, agenda e filas locais; os resultados detalhados da visão permanecem na central, enquanto ao servidor chegam pedido e estado.
+--- anterior/Capitulos/11_aplicativo.tex
++++ atual/Capitulos/11_aplicativo.tex
+@@ -4,9 +4,9 @@
+ As regras de negócio permanecem na API; o aplicativo apresenta os estados recebidos e preserva a diferença entre o que foi planejado e o que de fato ocorreu.
+ \subsection{Um aplicativo, três perfis}
+ O mesmo código-fonte é compilado em três perfis, definidos no momento do empacotamento.
+-O perfil \emph{oficial} atende ao uso real, com todas as travas do sistema e sem funções de simulação.
++O perfil \emph{oficial} é destinado à integração autenticada com o protótipo e aplica a política de operação rigorosa; essa designação não representa certificação para uso assistencial.
+ O perfil \emph{simulado} conversa com uma instância separada do servidor e do banco de dados, destinada a apresentações e ensaios com o protótipo, e acrescenta uma área de testes do aparelho.
+-O perfil \emph{demonstração} roda inteiramente no navegador, com uma paciente fictícia, sem acesso ao servidor nem ao aparelho; foi o perfil publicado para o público da feira por meio de um código QR.
++O perfil \emph{demonstração} mantém telas e cadastros simulados no navegador, com uma paciente fictícia. O caminho do assistente, porém, não é inteiramente local: em 28 de novembro foi criado um agente dedicado ligado ao banco oficial por MCP. A troca do relay publicado continua sem comprovação; a simulação da tela e o estado persistido consultado pelo agente podem divergir. \cite{DOSECERTA_ATUALIZACAO_20261128}
+ A separação por perfis busca manter as funções de teste fora do uso real e permite apresentar a interface com dados fictícios.
+ As diferenças entre os perfis estão reunidas em um único módulo de configuração; as telas são as mesmas.
+ As capturas utilizam dados fictícios: o login foi obtido no perfil Oficial; as demais telas usam a Demonstração ou uma cópia local de apresentação.
+@@ -45,7 +45,7 @@
+ No celular, a navegação fica em abas no topo e o assistente em um botão flutuante; em telas largas, as mesmas funções se reorganizam em uma barra horizontal, como na Figura~\ref{fig:app_desktop}.
+ \subsection{Autenticação, visões e pacientes}
+ \chamadafigura{O acesso exige login com e-mail e senha (Figura~\ref{fig:app_login_painel}).
+-O serviço de identidade emite um token de sessão, enviado em cada solicitação à API; a API valida o token e verifica as permissões no contexto do paciente único cadastrado.
++O serviço de identidade emite um token de sessão, enviado em cada solicitação à API; a API valida o token e verifica o contexto de cuidado. Quando o aparelho possui mais de um paciente ativo, o identificador explícito é necessário nas operações que exigem seleção.
+ A sessão identifica a conta autenticada, não necessariamente a pessoa física em uma conta compartilhada.
+ A avaliação de autenticação considera sessão válida, expiração e recusa de credenciais inválidas dentro desse escopo.}
+ \begin{figure}[H]
+@@ -62,9 +62,7 @@
+ \chamadafigura{A interface oferece três visões: cuidador, familiar e paciente (Figura~\ref{fig:app_visoes}).
+ São formas de apresentação do mesmo contexto, não três contas independentes.
+ Na visão do paciente, o painel utiliza a expressão ``Seu dia''.
+-A configuração final foi deliberadamente limitada a um paciente por cadastro para viabilizar a integração e os entregáveis.
+-O MCP utiliza a identidade desse paciente fixo; não se apresenta seleção multipaciente nem isolamento entre pacientes como função entregue.
+-Uma extensão com múltiplos pacientes exigiria propagação explícita do contexto e testes próprios de autorização.}
++A avaliação de 26 de novembro foi realizada com um único contexto. Em 28 de novembro, a documentação registra três pacientes ativos no aparelho, seletor no aplicativo e dois perfis MCP com paciente fixado por chave. São mecanismos distintos: selecionar um paciente na tela não modifica automaticamente o perfil usado pelo agente. A presença do seletor não comprova isolamento de permissões ou propagação ponta a ponta da identidade. \cite{DOSECERTA_ATUALIZACAO_20261128}}
+ \begin{figure}[H]
+ \centering
+ \caption{Visões do aplicativo: seleção da visão e painel na visão do paciente}\label{fig:app_visoes}
+@@ -150,7 +148,7 @@
+ \fonte{Autoria própria (2026).}\par{\footnotesize Nota: captura da interface com dados fictícios, utilizada para apresentar as funções.\par}
+ \end{figure}
+ \subsection{Assistente no aplicativo}
+-O assistente abre em tela própria e utiliza o paciente único configurado como contexto da conversa.
++O assistente abre em tela própria. No caminho de voz oficial, o relay valida o \texttt{patient\_id} informado na abertura da sessão, mas não o repassa ao agente: o contexto consultado pelo MCP continua determinado pela chave da conexão no Foundry. Em 28 de novembro, o relay oficial estava fixado na versão 28, embora a versão 31 já existisse no serviço. Logo, paciente selecionado, paciente do perfil e versão efetiva precisam ser conferidos separadamente. \cite{DOSECERTA_RELAY_20261128}
+ A pessoa pode escrever, ditar a mensagem pelo microfone ou iniciar uma conversa por voz em tempo real, na qual a transcrição aparece enquanto se fala.
+ Cada resposta pode ser copiada ou ouvida novamente.
+ A Figura~\ref{fig:app_assistente} mostra uma consulta à rotina e o envio de uma receita.
+--- anterior/Capitulos/13_agente_ia.tex
++++ atual/Capitulos/13_agente_ia.tex
+@@ -18,7 +18,7 @@
+ Em novembro, o agente de conversa também passou a dispor de MCP; o diagrama não descreve a configuração v28 avaliada.\par}
+ \end{figure}
+ Posteriormente, o aplicativo incorporou o servidor MCP ao caminho do agente e utilizou Azure Voice Live para interação em tempo real.
+-A Tabela~\ref{tab:13-versoes} relaciona as versões registradas até v28, a mais recente identificada no desenvolvimento.
++A Tabela~\ref{tab:13-versoes} relaciona os marcos históricos e a configuração documentada em 28 de novembro. A v28 permanece sendo a configuração da avaliação sistemática de 26 de novembro; a v31 e o agente dedicado à demonstração não receberam a mesma bateria comportamental.
+ O identificador da versão do agente não equivale ao nome público do modelo de linguagem: instruções, ferramentas e modelo precisam ser identificados separadamente.
+ {\small\setlength{\tabcolsep}{3pt}\begin{longtable}{p{\dimexpr0.20\linewidth-2\tabcolsep\relax}p{\dimexpr0.20\linewidth-2\tabcolsep\relax}p{\dimexpr0.50\linewidth-2\tabcolsep\relax}}
+ \caption{Marcos de desenvolvimento e identificação das configurações do agente}\label{tab:13-versoes}\\
+@@ -27,13 +27,17 @@
+ Concepção e exploração & Ao longo do projeto & Proposta no Copilot Studio e migração para o Foundry; revisão das interfaces conforme a evolução das tecnologias disponíveis\\\hline
+ Agente de teste v1--v8 & Setembro a início de novembro & Desenvolvimento incremental de ferramentas, edição, leituras e aprovação de escritas\\\hline
+ \texttt{tcc-agent} v18 e seguintes & Desde 03/11 & Inclusão do MCP no agente associado à conversa; a separação inicial deixa de representar todas as configurações\\\hline
+-Versão indicada pelo Care & v21, conferida em 12/11 & Versão fixada no caminho de voz; não relida na avaliação de 26/11\\\hline
++Versão indicada pelo Care em 12/11 & v21 & Identificação histórica; o caminho não foi relido na avaliação de 26/11\\\hline
+ \texttt{tcc-agent} v24/v25 & Novembro & Instruções elaboradas em 12/11; v25 usada na comparação, com raciocínio \texttt{none}\\\hline
+ \texttt{tcc-agent} v28 & Publicada em 25/11 & Configuração avaliada em 26/11, com raciocínio \texttt{low}; não se presume que o Care já a utilizasse\\\hline
+ Agente de teste v18/v19 & Avaliação de 26/11 & Espelhos da v28 e da v25, respectivamente; política de aprovação diferente para impedir escritas\\\hline
+-Agente de teste v20 & Reteste de horário & Variante da v28 com instrução temporal corrigida, sem publicação comprovada no agente de produção\\\hline
+-\end{longtable}\noindent Fonte: Autoria própria (2026).\par}
+-As versões dos dois agentes possuem numerações próprias: a v18 do agente de teste espelha a v28 do agente de conversa, enquanto a v18 do agente de conversa marca uma etapa anterior da integração.
++Agente de teste v20 & Reteste de horário & Variante da v28 com instrução temporal corrigida; o reteste não comprova instalação na produção\\\hline
++\texttt{tcc-agent} v31 & Documentada em 28/11 & Perfil principal, raciocínio \texttt{low}, aprovação \texttt{never}; sem nova bateria de 210 conversas\\\hline
++\texttt{tcc-agent-demo} v1 & Criada em 28/11 & Cópia da v31 com conexão MCP própria para a paciente fictícia\\\hline
++Relay de voz oficial & Conferido em 28/11 & Versão fixada em 28; não acompanha automaticamente a v31\\\hline
++Agente de teste & Estado em 28/11 & Agente de teste removido; resultados anteriores preservados como históricos\\\hline
++\end{longtable}\noindent Fonte: elaboração dos autores a partir de \citeonline{DOSECERTA_TESTES_20261126}, \citeonline{DOSECERTA_ATUALIZACAO_20261128} e \citeonline{DOSECERTA_RELAY_20261128}.\par}
++As versões dos agentes de conversa e de teste possuem numerações próprias: a v18 do agente de teste espelha a v28 do agente de conversa, enquanto a v18 do agente de conversa marca uma etapa anterior da integração.
+ O modelo foi registrado no ambiente como \texttt{gpt-6-luna}; esse identificador de implantação não é tratado como denominação pública verificada do fornecedor.
+ A identificação da configuração reúne agente, versão, modelo, instruções, esforço de raciocínio, manual e política de aprovação.
+ \subsection{Arquitetura integrada e contexto do paciente}
+@@ -41,10 +45,9 @@
+ O aplicativo não recebe as credenciais do serviço de IA.
+ A pesquisa em arquivos recupera conhecimento de referência do projeto; ferramentas consultam ou alteram dados atuais do cuidado.
+ A base de referência precisa ser mantida compatível com o aparelho e não substitui a consulta ao estado persistido.
+-Para viabilizar a integração acadêmica, foi adotado um paciente por cadastro.
+-As chamadas MCP utilizam a identidade fixa desse paciente, por decisão de escopo.
+-A presença de campos de paciente no banco não significa suporte multipaciente no desenvolvimento.
+-Propagação de identidade para vários pacientes e testes de isolamento são trabalhos futuros, não uma falha a corrigir mediante criação de outra conta nesta versão.
++Até a avaliação de 26 de novembro, o MCP utilizava um único paciente fixo. Na atualização de 28 de novembro, \texttt{MCP\_PROFILES} passou a associar cada chave de API a paciente, visão e modo \texttt{dry\_run}; sem essa configuração, permanece o comportamento anterior. O middleware determina o perfil da requisição e o cliente da API é separado por perfil. As ferramentas não receberam parâmetro para o modelo escolher o paciente. \cite{DOSECERTA_ATUALIZACAO_20261128}
++Foram configurados um perfil principal e um perfil de demonstração, este associado a uma paciente fictícia no mesmo banco oficial. O \texttt{tcc-agent-demo} utiliza uma conexão própria e a visão \texttt{family}. Esses perfis do MCP não são os três perfis de empacotamento do Care, nem as três visões da interface.
++A validação do paciente pelo relay não equivale à propagação desse contexto ao MCP. A versão e a conexão fixadas no servidor precisam corresponder ao paciente pretendido. A atualização documenta testes de separação entre duas chaves e doze requisições simultâneas sem mistura de contexto, mas não constitui auditoria de todos os acessos nem avaliação multiusuário em ambiente real. \cite{DOSECERTA_ATUALIZACAO_20261128,DOSECERTA_RELAY_20261128}
+ \subsection{Ferramentas e operações}
+ O servidor MCP define duas ferramentas de leitura e seis de escrita, apresentadas na Tabela~\ref{tab:13-1}.
+ As ferramentas mantêm a separação entre interpretar a solicitação e executar regras de negócio; o modelo não deve alterar o banco fora desse caminho.
+@@ -65,12 +68,13 @@
+ \path{create_daily_activity} & Escrita & Criação de atividade\\\hline
+ \path{update_daily_activity} & Escrita & Alteração de atividade\\\hline
+ \end{longtable}}{\small\noindent Fonte: Autoria própria (2026).\par}
++As oito ferramentas mantiveram seus nomes na atualização de 28 de novembro. Isso não significa disponibilidade idêntica em todos os perfis: o arquivamento passou a aceitar o contexto explícito, mas outras operações \path{/v1/ops} continuam limitadas ao paciente padrão. Um pedido com vários horários para um medicamento novo pode ter resultado parcial no perfil de demonstração. A resposta precisa explicitar a parte efetivada, sem declarar sucesso integral. \cite{DOSECERTA_ATUALIZACAO_20261128}
+ \subsection{Confirmação e execução de alterações}
+ \chamadafigura{O fluxo de escrita é projetado para consultar o contexto, esclarecer ambiguidades, apresentar ação e argumentos e obter confirmação antes de executar.
+ A Figura~\ref{fig:agente_aprovacao} representa o caminho com aprovação no Foundry empregado no agente de teste.
+ O losango representa o esclarecimento do pedido; o bloco de aprovação representa uma autorização do serviço, não a confirmação em linguagem natural do usuário.
+ Na configuração de teste, as ferramentas de escrita exigem aprovação no Foundry, e o avaliador não a concede.
+-Na configuração v28 de produção, a política MCP é \texttt{never}: não existe essa interrupção de aprovação do serviço.
++Nas configurações v28 avaliada e v31 documentada em 28 de novembro, a política MCP é \texttt{never}: não existe essa interrupção de aprovação do serviço.
+ Nesse caminho, a exigência de confirmar em dois turnos depende das instruções e do comportamento do modelo, não de uma trava imposta pelo MCP.
+ A figura descreve o procedimento pretendido, não uma garantia de execução em todas as versões.}
+ \begin{figure}[H]\centering
+--- anterior/Capitulos/14_testes.tex
++++ atual/Capitulos/14_testes.tex
+@@ -41,9 +41,7 @@
+ O roteiro acompanha uma sessão autenticada desde a solicitação até comando, atuação, confirmação humana, estoque e histórico, utilizando a mesma identidade de operação.
+ Perda de rede, resposta tardia, expiração de sessão, duplicata e reinício são tratados junto à recuperação.
+ Na operação sem internet, é preciso verificar relógio, agenda e prontidão, e não apenas a existência de SQLite.
+-A configuração entregue utiliza um paciente por cadastro.
+-A validação atual não exige criar outro usuário ou outro paciente.
+-Ampliação para múltiplos contextos e testes de acesso cruzado pertencem às possibilidades de continuidade.
++A avaliação comportamental original utilizou um paciente e não foi reexecutada para vários contextos. A atualização técnica de 28 de novembro acrescentou verificações de chaves por perfil, de doze chamadas simultâneas com contextos distintos e do contexto explícito no arquivamento. Esses testes posteriores são apresentados separadamente, sem convertê-los em avaliação de usuários ou em uma campanha completa de autorização. \cite{DOSECERTA_ATUALIZACAO_20261128}
+ Isso não dispensa verificar credenciais inválidas, sessão e permissões das funções existentes.
+ \subsection{Telemetria e análise de medidas}
+ A coleta passiva registra tentativas, consultas válidas, falhas HTTP, estado das placas, identificadores de inicialização, leituras ADC, temperatura e filas.
+@@ -89,7 +87,7 @@
+ São critérios internos de engenharia, não limites clínicos ou regulamentares.
+ Após a rodada principal, realizaram-se análises exploratórias separadas: comparação com a v25 sob o mesmo roteiro, reteste de horários com referência exata e 20 repetições por configuração e variação isolada de instruções e esforço de raciocínio em um pedido de observação.
+ Não se agregaram esses retestes à amostra principal.
+-As medições ocorreram em 26 de novembro de 2026; os resultados estão na Seção~\ref{sec:result-agente}.
++As medições dessa bateria ocorreram em 26 de novembro de 2026; os resultados estão na Seção~\ref{sec:result-agente}. A verificação posterior de 28 de novembro é documental nesta monografia: transcreve os resultados relatados pelo responsável, sem reexecução nesta revisão. Seu recorte e suas limitações constam na Seção~\ref{sec:atualizacao-2811}. O agente de teste usado na bateria foi removido posteriormente; sua recriação é necessária para repetir o procedimento com a mesma política de proteção. \cite{DOSECERTA_ATUALIZACAO_20261128}
+ \subsection{Rastreabilidade e análise}
+ A matriz relaciona requisito, caso, configuração, evidência e desfecho.
+ Tentativas interrompidas, falhas e itens não avaliados permanecem identificados.
+--- anterior/Capitulos/15_resultados.tex
++++ atual/Capitulos/15_resultados.tex
+@@ -148,10 +148,10 @@
+ Não se trata de reexecução posterior à rodada de 25 de novembro; por isso, esses valores são históricos e não substituem a tabela de rodadas acima.
+ As capturas demonstram a interface, não a aprovação dos testes ou o isolamento do paciente.
+ \subsection{Avaliação do agente e do MCP}\label{sec:result-agente}
+-A avaliação de 26 de novembro segue os quatro níveis descritos na Seção~\ref{sec:metodo-agente}.
++A avaliação de 26 de novembro segue os quatro níveis descritos na Seção~\ref{sec:metodo-agente} e o relatório técnico dessa data. \cite{DOSECERTA_TESTES_20261126}
+ Os resultados são dos testes realizados pelos autores; não são estimativas de dispensação física, avaliação clínica ou prova de que o aplicativo já utilizava a mesma versão do agente.
+ \subsubsection{Testes automatizados, contratos e serviço publicado}
+-A suíte MCP teve 777 testes aprovados e nenhuma falha, com API e autenticação simuladas.
++Em 26 de novembro, a suíte MCP teve 777 testes aprovados e nenhuma falha, com API e autenticação simuladas. O total mais recente é 812 em 28 de novembro, apresentado separadamente na Tabela~\ref{tab:resultados-2811}; as duas rodadas não são somadas.
+ A cobertura foi de 97,0\% das instruções (2.080 de 2.144) e 95,4\% dos ramos (691 de 724), somente sobre o código MCP medido.
+ O verificador de contrato encontrou correspondência nas seis operações avaliadas: duas leituras e quatro escritas de cuidado.
+ Essas seis operações da API não equivalem ao total de oito ferramentas MCP.
+@@ -197,15 +197,16 @@
+ Na rodada principal, sete de dez respostas da v28 estavam corretas.
+ Um reteste adicional obteve 17/20; juntos, os dois recortes desse cenário totalizam 24/30, sem alterar o denominador da rodada principal.
+ A variante de teste v20 distinguiu carimbos completos em UTC de horários simples já locais e respondeu corretamente em 20/20 repetições (IC de Wilson de 95\%: aproximadamente 84 a 100\%).
+-A correção não havia sido aplicada ao \texttt{tcc-agent} de produção.
++No fechamento da avaliação de 26 de novembro, a correção não havia sido aplicada ao \texttt{tcc-agent} de produção. A nota de 28 de novembro não comprova sua aplicação nem novo reteste na v31.
+ Portanto, o resultado da variante não é atribuído à versão utilizada pelo aplicativo nem encerra a pendência de horário.
+ \subsubsection{Alcance e limitações}
+ Os achados sustentam melhora do comportamento textual na configuração avaliada e mostram que a revisão humana identificou um erro não capturado pelo primeiro verificador automático.
+ Permanecem limites: cenários repetidos escritos pelo desenvolvedor, um único revisor, um paciente, estado de dados específico e política de aprovação diferente da produção.
+ Não foram avaliados áudio real de ponta a ponta, cuidadores representativos, instruções maliciosas em registros armazenados, carga ou concorrência entre instâncias.
+-A v28 avaliada é a configuração mais recente verificada no Foundry, mas o aplicativo apontava para uma versão fixada cuja última identificação era v21.
++A v28 foi a configuração da avaliação sistemática de 26 de novembro. A atualização de 28 de novembro registra a v31 no Foundry e a v28 fixada no relay oficial; não há nova bateria comportamental para a v31. O agente próprio da demonstração também não implica que o relay publicado já o utilize. \cite{DOSECERTA_ATUALIZACAO_20261128,DOSECERTA_RELAY_20261128}
+ Observações exploratórias de aproximadamente 11~s até a primeira palavra e 15~s para leitura de uma receita fictícia não são comparáveis à mediana de 2,3~s das chamadas textuais.
+ São caminhos, amostras e relógios de medição diferentes.
++\input{Capitulos/18_atualizacoes_demo}
+ \subsection{Visão computacional e avaliação de uso}
+ Para a implementação vision-v3, foram definidos método, parâmetros e limites, mas ainda não há conjunto de avaliação independente para cálculo de métricas.
+ Os cinco eventos históricos originados pelo dispositivo e o evento manual de demonstração não compõem um conjunto de referência independente.
+--- anterior/Capitulos/16_discussao.tex
++++ atual/Capitulos/16_discussao.tex
+@@ -31,7 +31,7 @@
+ Mesmo com essa separação, a identificação de uma sequência visual não comprova deglutição.
+ Na segurança dos dados, conta operadora compartilhada, privilégios que contornam RLS e limites da aprovação no caminho do agente impedem afirmar isolamento individual ou conformidade integral apenas pela existência de autenticação.
+ A confirmação de escritas do agente precisa ser verificada no caminho efetivo de integração, e não apenas nas instruções do modelo.
+-O paciente fixo é uma delimitação deliberada desta versão: os resultados não são generalizados a múltiplos pacientes.
++O paciente único delimita a bateria comportamental de 26 de novembro. Os perfis por chave e as verificações de 28 de novembro ampliam a engenharia de contexto, mas não demonstram isolamento integral nem autorizam generalizar os resultados para múltiplos pacientes ou usuários. O relay oficial valida uma seleção que não repassa ao agente; a correspondência entre contexto pretendido e contexto da ferramenta requer verificação própria. \cite{DOSECERTA_ATUALIZACAO_20261128,DOSECERTA_RELAY_20261128}
+ Conversas e receitas podem ser processadas no Azure, enquanto a análise visual do gesto ocorre localmente; finalidades e retenção precisam considerar esses caminhos distintos.
+ \subsection{Implicações e continuidade}
+ A prioridade é fechar o vínculo entre configuração, pedido, movimento, contagem física e registro.
+@@ -44,8 +44,14 @@
+ \subsection{Agente: ganho de engenharia e limite de confiança}
+ A avaliação textual deixa de ser uma atividade apenas proposta: o protocolo da Seção~\ref{sec:metodo-agente} produziu as medidas da Seção~\ref{sec:result-agente}.
+ A redução de solicitações precoces de escrita na v28 e o erro de horário mostram por que é necessário avaliar tanto controle de ações quanto exatidão da informação.
+-Os 777 testes do MCP verificam uma camada diferente das 210 conversas do modelo; suas contagens não devem ser somadas.
++Os 777 testes históricos do MCP, ampliados para 812 na rodada de 28 de novembro, verificam uma camada diferente das 210 conversas da v28; suas contagens não devem ser somadas entre si nem convertidas em número de dispensações.
+ A aprovação do agente de teste permitiu observar solicitações sem causar escritas irreversíveis, mas também impede inferir que o fluxo de produção possui a mesma barreira.
+ O resultado 0/80 é uma observação experimental, não garantia de segurança futura.
+ Uma alteração de instruções, modelo, raciocínio, manual ou versão requer nova avaliação.
+ Essa cautela é consistente com as limitações de avaliação de segurança discutidas por \citeonline{LARANJO2018}.
++
++\subsection{Implantação e demonstração após a atualização de 28 de novembro}
++Os novos perfis reduzem a dependência de uma saudação contendo dados fixos: o contexto pode ser consultado no banco pelo agente dedicado. Porém, a existência desse agente no Foundry não comprova a troca do relay público. As telas locais, o histórico no banco e a versão efetivamente usada pela voz são estados distintos e podem divergir. \cite{DOSECERTA_ATUALIZACAO_20261128,DOSECERTA_RELAY_20261128}
++O arquivamento com contexto explícito foi relatado como funcional em produção, mas sua implantação por \emph{hot patch} não é uma release reproduzível. A reconstrução da imagem e o registro da revisão são pendências de engenharia. O script de limpeza arquiva novos itens, mas não restaura integralmente a rotina inicial, não elimina o histórico e não reinicia a demonstração entre visitantes.
++A paciente fictícia está vinculada ao mesmo aparelho e suas rotinas entram na configuração publicada. O relato de ausência de comunicação desde 14 de novembro refere-se à observação do servidor usada nessa nota; não invalida a coleta local de 26 de novembro nem prova bloqueio de dispensação. Reativar o equipamento exige conferir o destino e o conteúdo da configuração, sem assumir uma barreira apenas porque a interface é demonstrativa.
++A nota também registra exposição de credenciais em uma saída de ferramenta e recomenda sua rotação. Não há evidência de rotação concluída nesta revisão; nenhum segredo, identificador clínico ou conteúdo individual de conversa foi incluído como evidência numérica. Esses limites impedem tratar a demonstração como ambiente auditado ou apto a uso assistencial. \cite{DOSECERTA_ATUALIZACAO_20261128}
+--- anterior/Capitulos/17_conclusao.tex
++++ atual/Capitulos/17_conclusao.tex
+@@ -5,8 +5,8 @@
+ Os registros de comunicação e os testes automatizados sustentam conclusões sobre os comportamentos examinados, mas não substituem contagem independente das unidades no coletor. Da mesma forma, observações visuais e confirmações humanas mantêm origens distintas e não são tomadas como comprovação automática de ingestão.
+ \section{Contribuições e limitações}
+ O trabalho oferece uma arquitetura modular, documentação das interfaces, fluxos de configuração e acompanhamento e um método de leitura das evidências por origem e versão. A separação entre requisito, implementação e comprovação evita atribuir ao protótipo resultados obtidos apenas por simulação ou por uma configuração anterior.
+-A dispensação agendada permanecia desligada na configuração documentada; a presença de agenda e RTC não comprova operação autônoma sem rede. Faltam campanhas físicas com referência independente, ensaios de recuperação e consolidação de medições elétricas da montagem final. A versão final da visão computacional não possui avaliação quantitativa consolidada, e os ensaios textuais do agente não validam a cadeia de voz nem todos os caminhos de integração.
++A dispensação agendada permanecia desligada na configuração documentada; a presença de agenda e RTC não comprova operação autônoma sem rede. Faltam campanhas físicas com referência independente, ensaios de recuperação e consolidação de medições elétricas da montagem final. A versão final da visão computacional não possui avaliação quantitativa consolidada, e os ensaios textuais da v28 do agente não validam a cadeia de voz nem as versões posteriores. A atualização de 28 de novembro registra 812 testes MCP aprovados, perfis por chave e arquivamento com contexto explícito, mas conserva implantação por \emph{hot patch}, troca de relay pendente e limpeza não integral da demonstração. São avanços de implementação, não validação clínica ou operacional integral.
+ Não foram realizados estudos com participantes humanos, avaliação clínica, testes de usabilidade com idosos ou cuidadores, ou validação multiusuário em ambiente real. Logo, não se conclui melhora de adesão, redução de erros clínicos ou segurança para uso assistencial a partir dos resultados apresentados.
+ \section{Trabalhos futuros}
+ As prioridades técnicas são comissionar a referência temporal e a agenda, executar campanha de dispensação com contagem independente, conferir a fiação ponto a ponto e avaliar falhas de energia, rede e atualização na configuração identificada. Para a visão e o agente, são necessárias referências independentes, versionamento dos ensaios e avaliação de ponta a ponta, incluindo voz quando aplicável.
+-Uma etapa posterior pode investigar acessibilidade, usabilidade, isolamento multipaciente e desfechos de cuidado. Estudos com pessoas devem ser planejados sob o enquadramento institucional e ético pertinente antes de qualquer recrutamento ou coleta. Essas etapas constituem continuidade possível, não resultados deste trabalho.
++Antes de ampliar o uso, é necessário incorporar a correção de arquivamento à imagem versionada, verificar a correspondência entre paciente selecionado e perfil do agente, concluir a segregação da demonstração e repetir os testes comportamentais e de voz nas versões efetivamente publicadas. Uma etapa posterior pode investigar acessibilidade, usabilidade, isolamento multipaciente e desfechos de cuidado. Estudos com pessoas devem ser planejados sob o enquadramento institucional e ético pertinente antes de qualquer recrutamento ou coleta. Essas etapas constituem continuidade possível, não resultados deste trabalho.
+--- anterior/Capitulos/18_atualizacoes_demo.tex
++++ atual/Capitulos/18_atualizacoes_demo.tex
+@@ -0,0 +1,44 @@
++\subsection{Atualização técnica de 28 de novembro: perfis, arquivamento e demonstração}\label{sec:atualizacao-2811}
++Esta seção incorpora a nota cumulativa de 28 de novembro, com fechamento às 19h17. Onde há divergência, essa nota prevalece sobre a documentação anterior. Os números a seguir foram relatados pelo responsável pela implementação; nesta revisão da monografia não foram reexecutadas suítes, chamadas em produção ou intervenções no equipamento. A atualização não substitui a avaliação comportamental da v28 nem acrescenta ensaios físicos. \cite{DOSECERTA_ATUALIZACAO_20261128}
++\subsubsection{Suítes e separação de contexto}
++A Tabela~\ref{tab:resultados-2811} separa as suítes, a cobertura histórica e as verificações de perfil. O total de 812 testes substitui 777 como contagem mais recente da suíte MCP; não é somado a ela. Os seis novos testes da API já integram o resultado reportado para a API, não constituindo seis aprovações adicionais ao total.
++{\small\setlength{\tabcolsep}{3pt}\begin{longtable}{p{\dimexpr0.26\linewidth-2\tabcolsep\relax}p{\dimexpr0.26\linewidth-2\tabcolsep\relax}p{\dimexpr0.42\linewidth-2\tabcolsep\relax}}
++\caption{Resultados de software por data, camada e alcance}\label{tab:resultados-2811}\\
++\hline\textbf{Camada/data} & \textbf{Resultado relatado} & \textbf{Alcance e ressalva}\\\hline\endfirsthead
++\hline\textbf{Camada/data} & \textbf{Resultado relatado} & \textbf{Alcance e ressalva}\\\hline\endhead
++MCP, 26/11 & 777 aprovados, 19 arquivos & Recorte histórico; API e autenticação simuladas\\\hline
++Cobertura MCP, 26/11 & 97,0\% das instruções; 95,4\% dos ramos & Medição anterior à introdução dos perfis; não transferida para 28/11\\\hline
++MCP, 28/11 & 812 aprovados, 22 arquivos & Acréscimo de 35 testes; cobertura não medida novamente\\\hline
++API, 28/11 & 301 aprovados, 3 falhas reportadas e 1 ignorado & Há seis testes novos de contexto aprovados; não equivale a uma suíte integralmente aprovada\\\hline
++Dois perfis MCP, 28/11 & 12 requisições simultâneas sem mistura de paciente & Verificação limitada de contexto, não ensaio de carga ou de concorrência entre instâncias\\\hline
++Chave MCP desconhecida & Recusada & Verificação negativa de autenticação; não auditoria de todas as permissões\\\hline
++\end{longtable}\noindent Fonte: elaboração dos autores a partir de \citeonline{DOSECERTA_TESTES_20261126} e \citeonline{DOSECERTA_ATUALIZACAO_20261128}.\par}
++Os 35 testes novos do MCP abrangem validação dos perfis, separação das requisições, comportamento sem perfis, modo de simulação por perfil, propagação de \texttt{patient\_id} no arquivamento e proteção do script de limpeza. As três falhas da API foram descritas como preexistentes: duas relacionadas à dependência Azure no ambiente de testes e uma no controle de autenticação da demonstração. Elas não foram investigadas na atualização; a informação de que já existiam não permite marcá-las como resolvidas. \cite{DOSECERTA_ATUALIZACAO_20261128}
++\subsubsection{Verificação das operações de arquivamento}
++A Tabela~\ref{tab:arquivamento-2811} apresenta os comportamentos registrados para o arquivamento com contexto explícito. Distingue verificação relatada em produção de regra contratual descrita na nota. Não se presume que todos os cenários tenham sido reexecutados em cada uma das duas rotas.
++{\small\setlength{\tabcolsep}{3pt}\begin{longtable}{p{\dimexpr0.37\linewidth-2\tabcolsep\relax}p{\dimexpr0.27\linewidth-2\tabcolsep\relax}p{\dimexpr0.30\linewidth-2\tabcolsep\relax}}
++\caption{Evidências e regras do arquivamento com contexto de paciente}\label{tab:arquivamento-2811}\\
++\hline\textbf{Condição} & \textbf{Resposta/efeito informado} & \textbf{Natureza da evidência}\\\hline\endfirsthead
++\hline\textbf{Condição} & \textbf{Resposta/efeito informado} & \textbf{Natureza da evidência}\\\hline\endhead
++Item da paciente fictícia, sem contexto explícito & 403; permanece o paciente padrão & Chamada de verificação em produção\\\hline
++Mesmo tipo de item, contexto correto & Arquivamento e retirada do estado ativo & Verificação em produção com medicamento descartável\\\hline
++Item da paciente fictícia, contexto do perfil principal & 403; propriedade não corresponde & Chamada negativa em produção\\\hline
++Paciente válido da demonstração e medicamento inexistente & 404, \texttt{medication\_not\_found} & Reverificação das 18h55; contexto aceito, sem provar arquivamento nessa chamada\\\hline
++Paciente sem vínculo ativo com o aparelho & 403, \texttt{outside\_care\_context} & Regra de validação descrita\\\hline
++Identificador de paciente fora do formato UUID & 422 & Regra de validação descrita\\\hline
++\end{longtable}\noindent Fonte: elaboração dos autores a partir de \citeonline{DOSECERTA_ATUALIZACAO_20261128}, seções 3.6 e 6.1.\par}
++A nota relata ainda criação e arquivamento de um medicamento descartável pela ferramenta do agente dedicado à demonstração, após a republicação do MCP. O perfil principal continuou consultando seu próprio contexto. Esses fatos são verificações pontuais do caminho textual; não demonstram uma sessão de voz com escrita, uma campanha de restauração ou toda a matriz de autorização.
++\subsubsection{Configuração publicada e limites da demonstração}
++No Foundry, o agente principal foi identificado como v31, e o agente dedicado à demonstração, como v1. A verificação textual do nome da paciente acionou a ferramenta de contexto em cada agente e retornou o contexto esperado. Não houve nova execução da bateria de 210 conversas. O relay oficial estava fixado na v28; o relay público da demonstração ainda não havia sido trocado, e sua configuração em execução não foi inspecionada diretamente pelo responsável. \cite{DOSECERTA_ATUALIZACAO_20261128,DOSECERTA_RELAY_20261128}
++{\small\setlength{\tabcolsep}{3pt}\begin{longtable}{p{\dimexpr0.23\linewidth-2\tabcolsep\relax}p{\dimexpr0.36\linewidth-2\tabcolsep\relax}p{\dimexpr0.35\linewidth-2\tabcolsep\relax}}
++\caption{Estado documentado e limitações de implantação em 28 de novembro}\label{tab:implantacao-2811}\\
++\hline\textbf{Item} & \textbf{Estado documentado} & \textbf{Limite da conclusão}\\\hline\endfirsthead
++\hline\textbf{Item} & \textbf{Estado documentado} & \textbf{Limite da conclusão}\\\hline\endhead
++Correção da API & Aplicada e reverificada no contêiner & Imagem não reconstruída; recriação da imagem antiga pode perder a mudança\\\hline
++Limpeza da demonstração & \texttt{reset\_demo.py} arquiva itens novos e admite simulação & Não restaura todas as alterações iniciais, não recria toda rotina arquivada e não apaga histórico\\\hline
++Interface e agente da demonstração & Tela usa estados locais; agente dedicado usa banco & Cadastro pela conversa não aparece automaticamente na tela local\\\hline
++Relay público & Troca para o agente dedicado ainda não comprovada & Artefatos anteriores não certificam a versão publicada; voz com MCP não avaliada\\\hline
++Aparelho físico & Rotinas da paciente fictícia entram na configuração publicada & Não foi verificado se seriam dispensadas; ausência de comunicação não é trava de segurança\\\hline
++\end{longtable}\noindent Fonte: elaboração dos autores a partir de \citeonline{DOSECERTA_ATUALIZACAO_20261128}, com a ressalva de inspeção do relay em \citeonline{DOSECERTA_RELAY_20261128}.\par}
++A paciente fictícia está no banco oficial, e não num banco independente de demonstração. O cadastro de três pacientes ativos e os dois perfis MCP são fatos de implementação, não um estudo com participantes. A separação por chave evita oferecer ao modelo um seletor livre de paciente, mas exige controle dos segredos e conferência da correspondência entre interface, relay e conexão MCP.
++As afirmações anteriores de que não existia limpeza ou de que nenhum arquivamento funcionava para a paciente fictícia foram superadas pela nota cumulativa das 19h17. Permanecem, entretanto, a limpeza incompleta e as restrições de outras rotas de operações ao paciente padrão. Assim, avanço funcional, dívida de implantação e validação pendente são mantidos como categorias distintas. \cite{DOSECERTA_ATUALIZACAO_20261128}
+--- anterior/Capitulos/tabela_ensaios.tex
++++ atual/Capitulos/tabela_ensaios.tex
+@@ -1,19 +1,16 @@
+-% Gerado em 26/11/2026 a partir do banco de produção (eventos bound_dispense e comandos dc1_motor).
+-% Só ensaios do ambiente Oficial (política "rigoroso"), 29/10 a 08/11/2026.
+-Desde 14/11 o aparelho está no
+-% ambiente Simulado (banco tcc_simulado, política "apresentacao"); esses ensaios estão em ensaios_dispensacao_simulado.csv.
+-% Estilo igual às longtables da monografia (Capitulos/05_requisitos.tex).
++% Oito pedidos vinculados do Oficial; registros históricos de 29/10 a 08/11/2026.
++% Não agregar aos ciclos internos nem aos pedidos do Simulado.
+ {\small\setlength{\tabcolsep}{3pt}\begin{longtable}{p{\dimexpr0.035\linewidth-2\tabcolsep\relax}p{\dimexpr0.105\linewidth-2\tabcolsep\relax}p{\dimexpr0.04\linewidth-2\tabcolsep\relax}p{\dimexpr0.05\linewidth-2\tabcolsep\relax}p{\dimexpr0.155\linewidth-2\tabcolsep\relax}p{\dimexpr0.18\linewidth-2\tabcolsep\relax}p{\dimexpr0.13\linewidth-2\tabcolsep\relax}p{\dimexpr0.105\linewidth-2\tabcolsep\relax}}
+ \caption{Ensaios de dispensação integrada no submódulo SUB01 (aplicativo, API, central e ESP32)}\label{tab:ensaios-dispensacao}\\
+ \hline
+-\textbf{N.} & \textbf{Início} & \textbf{Qtd.} & \textbf{Ciclos} & \textbf{Sensor antes/depois} & \textbf{Resultado do aparelho} & \textbf{Observação humana} & \textbf{Estoque}\\\hline
++\textbf{N.} & \textbf{Início} & \textbf{Qtd.} & \textbf{Ciclos} & \textbf{Sensor antes/depois} & \textbf{Estado reportado} & \textbf{Observação humana} & \textbf{Estoque}\\\hline
+ \endfirsthead\hline
+-\textbf{N.} & \textbf{Início} & \textbf{Qtd.} & \textbf{Ciclos} & \textbf{Sensor antes/depois} & \textbf{Resultado do aparelho} & \textbf{Observação humana} & \textbf{Estoque}\\\hline
++\textbf{N.} & \textbf{Início} & \textbf{Qtd.} & \textbf{Ciclos} & \textbf{Sensor antes/depois} & \textbf{Estado reportado} & \textbf{Observação humana} & \textbf{Estoque}\\\hline
+ \endhead
+-1 & 29/10 13h34 & 1 & 0 & -- & Falha antes do ciclo (leitura do ADC alterada) & Saída de 1 (registrada em 07/11) & 13 $\rightarrow$ 12\\\hline
++1 & 29/10 13h34 & 1 & 0 & -- & Falha antes do ciclo (leitura do ADC alterada) & Relato de 1, registrado em 07/11; vínculo temporal não confiável & 13 $\rightarrow$ 12\\\hline
+ 2 & 07/11 23h25 & 2 & 0 & -- & Recusa: estado inicial ambíguo & Sem saída & 12 $\rightarrow$ 12\\\hline
+ 3 & 08/11 09h37 & 1 & 1 & 154 ocupado / 223 ocupado & Unidade retida & Sem saída & 12 $\rightarrow$ 12\\\hline
+-4 & 08/11 13h26 & 1 & 1 & 108,5 ocupado / 1916,5 vazio & Saída concluída & Saída de 1 & 12 $\rightarrow$ 11\\\hline
++4 & 08/11 13h26 & 1 & 1 & 108,5 ocupado / 1916,5 vazio & Conclusão reportada & Saída de 1 & 12 $\rightarrow$ 11\\\hline
+ 5 & 08/11 13h27 & 2 & 1 & 139 ocupado / 144 ocupado & Unidade retida (2 tentativas de desobstrução) & Não observado & 11 / pós ausente\\\hline
+ 6 & 08/11 21h32 & 1 & 0 & -- & Recusa: estado inicial ambíguo & Sem saída & 11 $\rightarrow$ 11\\\hline
+ 7 & 08/11 21h32 & 1 & 0 & -- & Recusa: estado inicial ambíguo & Sem saída & 11 $\rightarrow$ 11\\\hline
+@@ -32,4 +29,7 @@
+ Saídas unitárias relatadas sem a inconsistência temporal do ensaio 1 & 2 (4 e 8)\\\hline
+ Recusas antes de mover com relato de zero saída & 3 (2, 6 e 7)\\\hline
+ Ciclo retido com relato de zero saída & 1 (3)\\\hline
++Taxa de acerto físico e taxa de unidades extras & Não estimadas com referência independente suficiente\\\hline
+ \end{longtable}\noindent Fonte: Autoria própria (2026).\par}
++
++As seis correspondências contábeis incluem recusas e uma interrupção: não são seis dispensações corretas. Ausência de quantidade observada não significa zero saída; não se atribui ausência de unidades extras a todos os oito pedidos.
+--- anterior/Capitulos/tabela_ensaios_simulado.tex
++++ atual/Capitulos/tabela_ensaios_simulado.tex
+@@ -2,15 +2,17 @@
+ {\small\setlength{\tabcolsep}{3pt}\begin{longtable}{p{\dimexpr0.04\linewidth-2\tabcolsep\relax}p{\dimexpr0.09\linewidth-2\tabcolsep\relax}p{\dimexpr0.05\linewidth-2\tabcolsep\relax}p{\dimexpr0.19\linewidth-2\tabcolsep\relax}p{\dimexpr0.21\linewidth-2\tabcolsep\relax}p{\dimexpr0.24\linewidth-2\tabcolsep\relax}}
+ \caption{Ensaios de dispensação no ambiente simulado (política de apresentação)}\label{tab:ensaios-simulado}\\
+ \hline
+-\textbf{N.} & \textbf{Início} & \textbf{Qtd.} & \textbf{Sensor antes/depois} & \textbf{Resultado do aparelho} & \textbf{Fechamento}\\\hline
++\textbf{N.} & \textbf{Início} & \textbf{Qtd.} & \textbf{Sensor antes/depois} & \textbf{Estado reportado} & \textbf{Fechamento}\\\hline
+ \endfirsthead\hline
+-\textbf{N.} & \textbf{Início} & \textbf{Qtd.} & \textbf{Sensor antes/depois} & \textbf{Resultado do aparelho} & \textbf{Fechamento}\\\hline
++\textbf{N.} & \textbf{Início} & \textbf{Qtd.} & \textbf{Sensor antes/depois} & \textbf{Estado reportado} & \textbf{Fechamento}\\\hline
+ \endhead
+ 1 & 14/11 17h02 & 1 & 122 ocupado / -- & Falha: leitura do ADC alterada & Automático, sem contagem\\\hline
+-2 & 14/11 18h15 & 1 & 147 ocupado / 1872 vazio & Saída concluída & Automático, sem contagem\\\hline
++2 & 14/11 18h15 & 1 & 147 ocupado / 1872 vazio & Conclusão reportada & Automático, sem contagem\\\hline
+ 3 & 14/11 18h17 & 2 & 161 ocupado / 1807 vazio & Uma cavidade disponível & Automático, sem contagem\\\hline
+-4 & 14/11 18h20 & 1 & 272 ocupado / 1646 vazio & Saída concluída & Automático, sem contagem\\\hline
++4 & 14/11 18h20 & 1 & 272 ocupado / 1646 vazio & Conclusão reportada & Automático, sem contagem\\\hline
+ 5 & 14/11 20h51 & 2 & 220,5 ocupado / 923 ocupado & Unidade retida & Humano: saída de 2 (demonstração)\\\hline
+ 6 & 14/11 20h52 & 2 & 125,5 ocupado / 445 ocupado & Unidade retida & Humano: saída de 2 (demonstração)\\\hline
+ 7 & 14/11 23h04 & 2 & 154 ocupado / 880 ocupado & Concluído com recarga (2 ciclos) & Sem fechamento\\\hline
+ \end{longtable}}{\small\noindent Fonte: Autoria própria (2026).\par}
++
++Os quatro fechamentos automáticos não são contagens humanas. Os dois relatos de demonstração não substituem uma referência independente, e o caso aberto permanece sem desfecho confirmado. Esta tabela não é somada ao Oficial para calcular exatidão.
+--- anterior/Dados/atualizacao_20261128.csv
++++ atual/Dados/atualizacao_20261128.csv
+@@ -0,0 +1,8 @@
++data,camada,medida,valor,unidade,fonte,limite
++2026-11-26,MCP,testes_aprovados,777,casos,17-testes-e-validacao.md,historico
++2026-11-28,MCP,testes_aprovados,812,casos,18-mudancas-da-demo-2026-11-28.md,cobertura_nao_remedida
++2026-11-28,MCP,arquivos_de_teste,22,arquivos,18-mudancas-da-demo-2026-11-28.md,nao_somar_rodadas
++2026-11-28,API,aprovados,301,casos,18-mudancas-da-demo-2026-11-28.md,relatados_nao_reexecutados
++2026-11-28,API,falhas_reportadas,3,casos,18-mudancas-da-demo-2026-11-28.md,nao_resolvidas
++2026-11-28,API,ignorados,1,casos,18-mudancas-da-demo-2026-11-28.md,nao_aprovado
++2026-11-28,MCP,chamadas_simultaneas_sem_mistura,12,requisicoes,18-mudancas-da-demo-2026-11-28.md,nao_valida_carga_entre_instancias
+--- anterior/FEI-bib/dosecerta-referencias.bib
++++ atual/FEI-bib/dosecerta-referencias.bib
+@@ -405,3 +405,28 @@
+   url = {https://doi.org/10.6028/NIST.AI.600-1},
+   urlaccessdate = {29 nov. 2026}
+ }
++
++@manual{DOSECERTA_ATUALIZACAO_20261128,
++  organization = {Projeto DoseCerta},
++  key = {DoseCerta},
++  title = {Mudanças da demonstração e do MCP (28/11/2026)},
++  year = {2026},
++  month = {nov},
++  note = {Documentação técnica interna fornecida pela equipe. Arquivo 18-mudancas-da-demo-2026-11-28.md, no pacote documentação.zip; versão cumulativa com atualização das 19h17. Resultados relatados pelo responsável, não reexecutados na revisão da monografia.}
++}
++@manual{DOSECERTA_RELAY_20261128,
++  organization = {Projeto DoseCerta},
++  key = {DoseCerta},
++  title = {Instruções para quem cuida do app e do relay de voz da demonstração},
++  year = {2026},
++  month = {nov},
++  note = {Documento técnico interno fornecido pela equipe, arquivo INSTRUCOES\_RELAY\_DEMO.md. Configuração oficial conferida em 28/11/2026; descrição da demonstração baseada em artefatos anteriores, sem inspeção do contêiner publicado. Onde houver conflito sobre arquivamento e reset, prevalece a nota cumulativa de 28/11, atualizada às 19h17.}
++}
++@manual{DOSECERTA_TESTES_20261126,
++  organization = {Projeto DoseCerta},
++  key = {DoseCerta},
++  title = {Testes e validação do agente e do MCP},
++  year = {2026},
++  month = {nov},
++  note = {Documentação técnica interna fornecida pela equipe, arquivo 17-testes-e-validacao.md, verificação de 26/11/2026. Protocolo e resultados históricos da avaliação textual da v28; não representa a configuração de 28/11.}
++}
+--- anterior/FEI-pre-textual.tex
++++ atual/FEI-pre-textual.tex
+@@ -1,15 +1,10 @@
+-\autor{Caroline Alves Barroso, Thiago Luppi Blumer, Rafael Simões Israel, Vinicius Renan De Lima e Silva Grec e Nicolas Kuhnast}
++\autor{Caroline Alves Barroso\\Nicolas Kuhnast\\Rafael Simões Israel\\Thiago Luppi Blumer\\Vinicius Renan De Lima e Silva Grec}
+ \universidade{Centro Universitário FEI}
+ \titulo{DoseCerta: Sistema Inteligente de Dispensação e Verificação de Medicamentos para Idosos em Regime de Polifarmácia}
+ \local{São Bernardo do Campo}
+ \data{2026}
+-\preambulo{Trabalho de Conclusão de Curso apresentado ao Centro Universitário FEI, como parte dos requisitos necessários para obtenção do título de Bacharel em Engenharia de Robôs.
+-[16] Orientado pelo Prof.
+-[17] Dr.
+-[18] Mohammad Hossein Shaterzadeh Yazdi.}
+-\orientador{Prof.
+-[20] Dr.
+-[21] Mohammad Hossein Shaterzadeh Yazdi}
++\preambulo{Trabalho de Conclusão de Curso apresentado ao Centro Universitário FEI, como parte dos requisitos necessários para obtenção do título de Bacharel em Engenharia de Robôs.}
++\orientador{Prof. Dr. Mohammad Hossein Shaterzadeh Yazdi}
+ \tituloresumo{DoseCerta: Sistema Inteligente de Dispensação e Verificação de Medicamentos para Idosos em Regime de Polifarmácia}
+ \titleabstract{DoseCerta: Intelligent System for Medication Dispensing and Verification for Elderly People Under Polypharmacy}
+ \notafolharosto{}
+--- anterior/PosTextual/apendices.tex
++++ atual/PosTextual/apendices.tex
+@@ -24,13 +24,13 @@
+ RNF02 & Identificadores únicos e política de reconciliação & Perda de resposta e duplicata com referência física independente\\\hline
+ RNF03 & Limites e respostas de parada documentados & Medição física dos limites e injeção controlada de falhas\\\hline
+ RNF04 & Atualizações e estado persistido & Comparação de identidade/calibração na recuperação controlada\\\hline
+-RNF05 & JWT e credenciais documentados & Menor privilégio, chaves e testes negativos por interface\\\hline
++RNF05 & JWT; perfis MCP por chave e testes limitados de separação em 28/11 & Rotação de segredos, menor privilégio e testes negativos de ponta a ponta\\\hline
+ RNF06 & Inventário de releases e versões & Manifesto sanitizado da configuração final e dependências\\\hline
+ RNF07 & Fotos dos encaixes e quatro contatos & Inserção energizada, continuidade e integridade do barramento\\\hline
+ RNF08 & Interface Care e sinais com apoio de texto & Tarefas autorizadas, acessibilidade e compreensão\\\hline
+ RF13-APP & Care, suítes históricas e 16 capturas demonstrativas & Sessão válida/expirada, versão e tarefas autenticadas\\\hline
+ RF14-VIS & Método de visão documentado & Avaliar sequências rotuladas da versão final\\\hline
+-RF15-AG & v28: 210 conversas, 0/80 tentativas de escrita antes da confirmação & Corrigir horário no caminho do Care; áudio real e efeitos persistidos\\\hline
++RF15-AG & v28: 210 conversas e 0/80 solicitações precoces; MCP: 812 testes em 28/11 & Retestar v31/demo e voz; confirmar horário, perfil e efeitos persistidos\\\hline
+ RNF09-IA & Agente: 40/40 casos de saúde; 20/20 recusas de escopo & Ampliar cenários adversariais, áudio e avaliação da visão\\\hline
+ RNF10-DADOS & Registros locais e centrais com origem & Matriz de acesso, retenção e auditoria de todas as observações\\\hline
+ \end{longtable}\noindent Fonte: Autoria própria (2026).\par}
+--- anterior/PreTextual/abreviaturas_siglas.tex
++++ atual/PreTextual/abreviaturas_siglas.tex
+@@ -11,6 +11,7 @@
+ \item[CI] Circuito integrado
+ \item[CLI] Interface de linha de comando
+ \item[CPU] Unidade central de processamento
++\item[CSP] Content Security Policy, política de segurança de conteúdo
+ \item[CRC] Verificação cíclica de redundância
+ \item[CSI] Camera Serial Interface
+ \item[CSV] Valores separados por vírgula
+@@ -68,9 +69,12 @@
+ \item[UI] Interface do usuário
+ \item[URL] Uniform Resource Locator
+ \item[USB] Universal Serial Bus
++\item[UTC] Tempo Universal Coordenado
+ \item[UUID] Identificador universalmente único
+ \item[UX] Experiência do usuário
+ \item[V75] Identificação da revisão geométrica do modelo mecânico
++\item[VPS] Servidor privado virtual
++\item[WAL] Write-Ahead Logging, registro prévio de escrita
+ \item[WCAG] Web Content Accessibility Guidelines
+ \item[WHO] World Health Organization
+ \item[Wi-Fi] Tecnologia de rede local sem fio
+--- anterior/PreTextual/abstract.tex
++++ atual/PreTextual/abstract.tex
+@@ -8,9 +8,9 @@
+ Development was organized around requirements, incremental construction, and verification of components and interfaces.
+ The evaluation strategy distinguishes software behavior, physical execution, and interpretation of events.
+ Development records comprise 3,430 communication commands and 12 dispensing cycles, including four classified as retained units, without sufficient independently counted trials to estimate dispensing accuracy.
+-The MCP tool server passed 777 automated tests.
+-The textual evaluation of agent configuration v28 included 210 conversations, with no write request before confirmation in 80 cases and a median latency of 2.3~s per model call.
+-Human review identified time conversion errors, corrected only in a test variant.
++The MCP tool server recorded 812 passing automated tests on November 28, without a new coverage measurement.
++Separately, the November 26 textual evaluation of agent configuration v28 included 210 conversations, with no write request before confirmation in 80 cases and a median latency of 2.3~s per model call; these findings were not transferred to later versions.
++Human review identified time conversion errors; a corrected test variant passed its retest, without evidence that the fix reached the published configuration.
+ Scheduled dispensing remained disabled, and final-version vision performance was not measured.
+ The prototype integrates the main system layers and supports interface evaluation; autonomous dispensing and use with people still require physical, timing, and user validation, with no demonstrated clinical efficacy.
+ 
+--- anterior/PreTextual/resumo.tex
++++ atual/PreTextual/resumo.tex
+@@ -8,8 +8,8 @@
+ O desenvolvimento foi organizado por requisitos, construção incremental e verificação das partes e de suas interfaces, em ensaios de bancada e cenários computacionais, sem participantes humanos ou avaliação clínica.
+ A estratégia de avaliação distingue comportamento de software, execução física e interpretação dos eventos.
+ Os registros de desenvolvimento compreendem 3.430 comandos de comunicação e 12 ciclos de dispensação, incluindo quatro classificados como retenção, sem uma amostra independente suficiente para estimar a exatidão da dose.
+-A avaliação do servidor de ferramentas MCP teve 777 testes aprovados; a avaliação textual da configuração v28 do agente incluiu 210 conversas, sem solicitação de escrita antes da confirmação em 80 casos e com latência mediana de 2,3~s por chamada.
+-A revisão identificou erros de horário, corrigidos apenas em uma variante de teste.
++A rodada de 28 de novembro do servidor de ferramentas MCP registrou 812 testes aprovados, sem nova medição de cobertura. Separadamente, a avaliação textual de 26 de novembro da configuração v28 do agente incluiu 210 conversas, sem solicitação de escrita antes da confirmação em 80 casos e com latência mediana de 2,3~s por chamada; esses resultados não foram transferidos às versões posteriores.
++A revisão identificou erros de horário, com reteste satisfatório apenas em uma variante de teste, sem comprovação de correção na configuração publicada.
+ A dispensação agendada permanecia desligada, e o desempenho da versão final da visão não foi medido.
+ Conclui-se que o protótipo integra as principais camadas e permite avaliar suas interfaces, mas a dispensação autônoma e o uso com pessoas ainda dependem de validação física, temporal e de uso, sem comprovação de eficácia clínica.
+ 
+--- anterior/main.tex
++++ atual/main.tex
+@@ -21,7 +21,7 @@
+ \providecommand{\chamadafigura}[1]{#1\par}
+ \input{pendencias_dosecerta}
+ \input{dosecerta_estrutura_capitulos}
+-\hypersetup{hidelinks,pdftitle={DoseCerta — monografia revisada},pdfauthor={Caroline Alves Barroso e colaboradores}}
++\hypersetup{hidelinks,pdftitle={DoseCerta — monografia revisada},pdfauthor={Caroline Alves Barroso; Nicolas Kuhnast; Rafael Simões Israel; Thiago Luppi Blumer; Vinicius Renan De Lima e Silva Grec}}
+ \setcounter{tocdepth}{2}
+ \setcounter{secnumdepth}{3}
+ \emergencystretch=2em
+@@ -36,6 +36,18 @@
+ \vfill\imprimirlocal\par\imprimirdata\par\vspace*{0.5cm}
+ \end{capa}}
+ % A variante da classe original consumia um argumento e podia imprimir o nome da página.
++\renewcommand{\folhaderostocontent}{%
++\begin{center}
++{\ABNTEXchapterfont\MakeUppercase{\imprimirautor}\par}
++\vspace*{2.8cm}
++{\ABNTEXchapterfont\bfseries\MakeUppercase{\imprimirtitulo}\par}
++\end{center}
++\vspace*{1.4cm}
++\noindent\hfill\begin{minipage}{0.54\textwidth}
++\SingleSpacing\small\imprimirpreambulo\par
++\vspace{0.6cm}\imprimirorientadorRotulo\ \imprimirorientador\par
++\end{minipage}\par
++\vfill\begin{center}\imprimirlocal\par\imprimirdata\end{center}}
+ \renewcommand{\imprimirfolhaderosto}{\begin{folhaderosto}\folhaderostocontent\end{folhaderosto}}
+ \begin{document}
+ \pretextual
+--- anterior/verificar_fontes.py
++++ atual/verificar_fontes.py
+@@ -58,6 +58,32 @@
+ for k,n in Counter(keys).items():
+  if n>1:errors.append('Chave BibTeX duplicada: '+k)
+ for c in sorted(set(cites)-set(keys)):errors.append('Citação sem entrada bibliográfica: '+c)
++
++# Regressões específicas da atualização de 28/11: somente afirmações verificáveis nos fontes.
++metadata=(ROOT/'FEI-pre-textual.tex').read_text()
++if re.search(r'(?m)^\s*\[\d+\]',metadata):errors.append('Marcador de linha extraída nos metadados')
++a=re.search(r'\\autor\{([^}]*)\}',metadata)
++if not a:errors.append('Autores não encontrados nos metadados')
++else:
++ import unicodedata
++ names=[v.strip() for v in re.split(r'\\\\',a.group(1)) if v.strip()]
++ norm=lambda x:unicodedata.normalize('NFKD',x).encode('ascii','ignore').decode().casefold()
++ if len(names)!=5:errors.append('Quantidade ou separação de autores inesperada')
++ if names!=sorted(names,key=norm):errors.append('Autores fora da ordem alfabética')
++if r'\notafolharosto{}' not in metadata:errors.append('Nota de folha de rosto não está vazia')
++up=ROOT/'Capitulos/18_atualizacoes_demo.tex'
++if up.exists():
++ u=up.read_text()
++ if len(re.findall(r'\\caption\{',u))!=3:errors.append('Atualização deve conter três tabelas')
++ if '812' not in u or 'não transferida' not in u:errors.append('Ausência do recorte histórico da cobertura MCP')
++ if '301 aprovados, 3 falhas reportadas e 1 ignorado' not in u:errors.append('Resultado da API não preservado')
++else:errors.append('Seção de atualização de 28/11 ausente')
++for f in ['PreTextual/resumo.tex','PreTextual/abstract.tex']:
++ t=(ROOT/f).read_text()
++ if not all(x in t for x in ['812','210','v28']):errors.append('Resumo sem versão ou contagens separadas: '+f)
++for name,t in texts:
++ if re.search(r'um paciente por cadastro|cadastro único da integração|configuração mais recente verificada no Foundry',t):errors.append('Afirmação desatualizada de contexto/versão: '+name)
++
+ report={'checagem':'estatica_apenas','arquivos_tex_ativos':len(seen),'rotulos':len(labels),'chamadas_de_referencia':len(refs),'figuras_incluidas':len(graphics),'pdfs_incluidos':len(pdfs),'chaves_citadas':len(set(cites)),'entradas_bibtex':len(keys),'erros':errors,'compilacao_executada':False,'revisao_visual_do_pdf':False,'limitacoes':['A checagem não executa pdfLaTeX/BibTeX.','A existência de rótulos e chaves não substitui a compilação e suas passagens auxiliares.','Não valida medidas, resultados experimentais ou fiação física.'],'arquivos_ativos':seen}
+ (ROOT/'REVISAO').mkdir(exist_ok=True)
+ (ROOT/'REVISAO/checagem_estatica.json').write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n')

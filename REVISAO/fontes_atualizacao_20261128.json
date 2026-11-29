@@ -1,0 +1,39 @@
+{
+  "fontes": [
+    {
+      "arquivo": "documentação.zip",
+      "membro": "documentação/18-mudancas-da-demo-2026-11-28.md",
+      "sha256_membro": "48448d19b60c4fc10dab2614fc0fdaebab2d9655ebf728a9c77843519e1a1a8a",
+      "precedencia": "Seção 6, atualização das 19h17, prevalece sobre seções anteriores."
+    },
+    {
+      "arquivo": "17-testes-e-validacao.md",
+      "sha256": "e6451887d12e81dfcef0a5ea1818c4cc0fe863532c9a0b5e252d7dcf9e65b5dd"
+    },
+    {
+      "arquivo": "INSTRUCOES_RELAY_DEMO.md",
+      "sha256": "5d1b96807093b0325d1b028a873b55ea60a02890536bcae6093549077601e379"
+    },
+    {
+      "arquivo": "SEGURANCA_E_ARMAZENAMENTO.md",
+      "sha256": "3639acd6ba514dfc0ccf4b448f5d8f9e102a1839564447d1d6328ffbf00bbe42"
+    },
+    {
+      "arquivo": "PREVIA_monografia_com_as_alteracoes.pdf",
+      "sha256": "a31c1babe21bcdd61a26221df5d74a8aa130a2e03992eeeb4fb3a631a9058049"
+    },
+    {
+      "arquivo": "FICHA_TECNICA_V75.pdf",
+      "sha256": "47acd698076750f4327b6051e331a51cb99351d3d26967ae0723fe9e6bc3eb1d"
+    }
+  ],
+  "criterios": [
+    "Nota cumulativa de 28/11 prevalece em arquivamento, reset, perfis, versões e suíte MCP.",
+    "Cobertura e avaliação comportamental de 26/11 conservadas na data e configuração originais.",
+    "Descrição do relay publicado baseada em artefatos, não em inspeção do contêiner de demonstração.",
+    "Nenhum teste MCP/API ou acesso ao servidor foi executado durante esta revisão.",
+    "Ficha V75 recebida é idêntica por SHA-256 à já incluída.",
+    "Tabelas oficiais e simuladas não agregadas nem interpretadas como exatidão clínica."
+  ],
+  "segredos": "Não reproduzidos os valores de segredos, UUIDs de pacientes ou conteúdo de conversas."
+}

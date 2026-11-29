@@ -1,0 +1,18 @@
+{
+  "checagem": "estatica_apenas",
+  "arquivos_tex_ativos": 40,
+  "rotulos": 126,
+  "chamadas_de_referencia": 123,
+  "figuras_incluidas": 57,
+  "pdfs_incluidos": 1,
+  "chaves_citadas": 44,
+  "entradas_bibtex": 46,
+  "erros": [],
+  "compilacao_executada": false,
+  "revisao_visual_do_pdf": false,
+  "limitacoes": [
+    "A checagem não executa pdfLaTeX/BibTeX.",
+    "A existência de rótulos e chaves não substitui a compilação e suas passagens auxiliares.",
+    "Não valida medidas, resultados experimentais ou fiação física."
+  ]
+}

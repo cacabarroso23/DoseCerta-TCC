@@ -1,5 +1,4 @@
-% Somente comandos de pendência: NÃO inserir bibliografia no preâmbulo.
-% As pendências existentes nos arquivos originais continuam visíveis.
-\providecommand{\pendencia}[2]{%
-  \par\noindent{\color{red}\textbf{[Pendência #1]} #2}\par
-}
+% Nenhum marcador editorial é ocultado por este arquivo.
+% As pendências originais foram registradas em REVISAO/pendencias_originais.json.
+% Os limites científicos pertinentes permanecem descritos nos capítulos.
+\newcommand{\pendencia}[2]{\PackageError{dosecerta}{Pendencia editorial ativa: #1}{Revise o texto; nao suprima informacao nao verificada.}}

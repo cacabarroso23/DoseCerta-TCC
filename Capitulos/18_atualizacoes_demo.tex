@@ -1,0 +1,44 @@
+\subsection{Atualização técnica de 28 de novembro: perfis, arquivamento e demonstração}\label{sec:atualizacao-2811}
+Esta seção incorpora a nota cumulativa de 28 de novembro, com fechamento às 19h17. Onde há divergência, essa nota prevalece sobre a documentação anterior. Os números a seguir foram relatados pelo responsável pela implementação; nesta revisão da monografia não foram reexecutadas suítes, chamadas em produção ou intervenções no equipamento. A atualização não substitui a avaliação comportamental da v28 nem acrescenta ensaios físicos. \cite{DOSECERTA_ATUALIZACAO_20261128}
+\subsubsection{Suítes e separação de contexto}
+A Tabela~\ref{tab:resultados-2811} separa as suítes, a cobertura histórica e as verificações de perfil. O total de 812 testes substitui 777 como contagem mais recente da suíte MCP; não é somado a ela. Os seis novos testes da API já integram o resultado reportado para a API, não constituindo seis aprovações adicionais ao total.
+{\small\setlength{\tabcolsep}{3pt}\begin{longtable}{p{\dimexpr0.26\linewidth-2\tabcolsep\relax}p{\dimexpr0.26\linewidth-2\tabcolsep\relax}p{\dimexpr0.42\linewidth-2\tabcolsep\relax}}
+\caption{Resultados de software por data, camada e alcance}\label{tab:resultados-2811}\\
+\hline\textbf{Camada/data} & \textbf{Resultado relatado} & \textbf{Alcance e ressalva}\\\hline\endfirsthead
+\hline\textbf{Camada/data} & \textbf{Resultado relatado} & \textbf{Alcance e ressalva}\\\hline\endhead
+MCP, 26/11 & 777 aprovados, 19 arquivos & Recorte histórico; API e autenticação simuladas\\\hline
+Cobertura MCP, 26/11 & 97,0\% das instruções; 95,4\% dos ramos & Medição anterior à introdução dos perfis; não transferida para 28/11\\\hline
+MCP, 28/11 & 812 aprovados, 22 arquivos & Acréscimo de 35 testes; cobertura não medida novamente\\\hline
+API, 28/11 & 301 aprovados, 3 falhas reportadas e 1 ignorado & Há seis testes novos de contexto aprovados; não equivale a uma suíte integralmente aprovada\\\hline
+Dois perfis MCP, 28/11 & 12 requisições simultâneas sem mistura de paciente & Verificação limitada de contexto, não ensaio de carga ou de concorrência entre instâncias\\\hline
+Chave MCP desconhecida & Recusada & Verificação negativa de autenticação; não auditoria de todas as permissões\\\hline
+\end{longtable}\noindent Fonte: elaboração dos autores a partir de \citeonline{DOSECERTA_TESTES_20261126} e \citeonline{DOSECERTA_ATUALIZACAO_20261128}.\par}
+Os 35 testes novos do MCP abrangem validação dos perfis, separação das requisições, comportamento sem perfis, modo de simulação por perfil, propagação de \texttt{patient\_id} no arquivamento e proteção do script de limpeza. As três falhas da API foram descritas como preexistentes: duas relacionadas à dependência Azure no ambiente de testes e uma no controle de autenticação da demonstração. Elas não foram investigadas na atualização; a informação de que já existiam não permite marcá-las como resolvidas. \cite{DOSECERTA_ATUALIZACAO_20261128}
+\subsubsection{Verificação das operações de arquivamento}
+A Tabela~\ref{tab:arquivamento-2811} apresenta os comportamentos registrados para o arquivamento com contexto explícito. Distingue verificação relatada em produção de regra contratual descrita na nota. Não se presume que todos os cenários tenham sido reexecutados em cada uma das duas rotas.
+{\small\setlength{\tabcolsep}{3pt}\begin{longtable}{p{\dimexpr0.37\linewidth-2\tabcolsep\relax}p{\dimexpr0.27\linewidth-2\tabcolsep\relax}p{\dimexpr0.30\linewidth-2\tabcolsep\relax}}
+\caption{Evidências e regras do arquivamento com contexto de paciente}\label{tab:arquivamento-2811}\\
+\hline\textbf{Condição} & \textbf{Resposta/efeito informado} & \textbf{Natureza da evidência}\\\hline\endfirsthead
+\hline\textbf{Condição} & \textbf{Resposta/efeito informado} & \textbf{Natureza da evidência}\\\hline\endhead
+Item da paciente fictícia, sem contexto explícito & 403; permanece o paciente padrão & Chamada de verificação em produção\\\hline
+Mesmo tipo de item, contexto correto & Arquivamento e retirada do estado ativo & Verificação em produção com medicamento descartável\\\hline
+Item da paciente fictícia, contexto do perfil principal & 403; propriedade não corresponde & Chamada negativa em produção\\\hline
+Paciente válido da demonstração e medicamento inexistente & 404, \texttt{medication\_not\_found} & Reverificação das 18h55; contexto aceito, sem provar arquivamento nessa chamada\\\hline
+Paciente sem vínculo ativo com o aparelho & 403, \texttt{outside\_care\_context} & Regra de validação descrita\\\hline
+Identificador de paciente fora do formato UUID & 422 & Regra de validação descrita\\\hline
+\end{longtable}\noindent Fonte: elaboração dos autores a partir de \citeonline{DOSECERTA_ATUALIZACAO_20261128}, seções 3.6 e 6.1.\par}
+A nota relata ainda criação e arquivamento de um medicamento descartável pela ferramenta do agente dedicado à demonstração, após a republicação do MCP. O perfil principal continuou consultando seu próprio contexto. Esses fatos são verificações pontuais do caminho textual; não demonstram uma sessão de voz com escrita, uma campanha de restauração ou toda a matriz de autorização.
+\subsubsection{Configuração publicada e limites da demonstração}
+No Foundry, o agente principal foi identificado como v31, e o agente dedicado à demonstração, como v1. A verificação textual do nome da paciente acionou a ferramenta de contexto em cada agente e retornou o contexto esperado. Não houve nova execução da bateria de 210 conversas. O relay oficial estava fixado na v28; o relay público da demonstração ainda não havia sido trocado, e sua configuração em execução não foi inspecionada diretamente pelo responsável. \cite{DOSECERTA_ATUALIZACAO_20261128,DOSECERTA_RELAY_20261128}
+{\small\setlength{\tabcolsep}{3pt}\begin{longtable}{p{\dimexpr0.23\linewidth-2\tabcolsep\relax}p{\dimexpr0.36\linewidth-2\tabcolsep\relax}p{\dimexpr0.35\linewidth-2\tabcolsep\relax}}
+\caption{Estado documentado e limitações de implantação em 28 de novembro}\label{tab:implantacao-2811}\\
+\hline\textbf{Item} & \textbf{Estado documentado} & \textbf{Limite da conclusão}\\\hline\endfirsthead
+\hline\textbf{Item} & \textbf{Estado documentado} & \textbf{Limite da conclusão}\\\hline\endhead
+Correção da API & Aplicada e reverificada no contêiner & Imagem não reconstruída; recriação da imagem antiga pode perder a mudança\\\hline
+Limpeza da demonstração & \texttt{reset\_demo.py} arquiva itens novos e admite simulação & Não restaura todas as alterações iniciais, não recria toda rotina arquivada e não apaga histórico\\\hline
+Interface e agente da demonstração & Tela usa estados locais; agente dedicado usa banco & Cadastro pela conversa não aparece automaticamente na tela local\\\hline
+Relay público & Troca para o agente dedicado ainda não comprovada & Artefatos anteriores não certificam a versão publicada; voz com MCP não avaliada\\\hline
+Aparelho físico & Rotinas da paciente fictícia entram na configuração publicada & Não foi verificado se seriam dispensadas; ausência de comunicação não é trava de segurança\\\hline
+\end{longtable}\noindent Fonte: elaboração dos autores a partir de \citeonline{DOSECERTA_ATUALIZACAO_20261128}, com a ressalva de inspeção do relay em \citeonline{DOSECERTA_RELAY_20261128}.\par}
+A paciente fictícia está no banco oficial, e não num banco independente de demonstração. O cadastro de três pacientes ativos e os dois perfis MCP são fatos de implementação, não um estudo com participantes. A separação por chave evita oferecer ao modelo um seletor livre de paciente, mas exige controle dos segredos e conferência da correspondência entre interface, relay e conexão MCP.
+As afirmações anteriores de que não existia limpeza ou de que nenhum arquivamento funcionava para a paciente fictícia foram superadas pela nota cumulativa das 19h17. Permanecem, entretanto, a limpeza incompleta e as restrições de outras rotas de operações ao paciente padrão. Assim, avanço funcional, dívida de implantação e validação pendente são mantidos como categorias distintas. \cite{DOSECERTA_ATUALIZACAO_20261128}

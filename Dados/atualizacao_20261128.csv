@@ -1,0 +1,8 @@
+data,camada,medida,valor,unidade,fonte,limite
+2026-11-26,MCP,testes_aprovados,777,casos,17-testes-e-validacao.md,historico
+2026-11-28,MCP,testes_aprovados,812,casos,18-mudancas-da-demo-2026-11-28.md,cobertura_nao_remedida
+2026-11-28,MCP,arquivos_de_teste,22,arquivos,18-mudancas-da-demo-2026-11-28.md,nao_somar_rodadas
+2026-11-28,API,aprovados,301,casos,18-mudancas-da-demo-2026-11-28.md,relatados_nao_reexecutados
+2026-11-28,API,falhas_reportadas,3,casos,18-mudancas-da-demo-2026-11-28.md,nao_resolvidas
+2026-11-28,API,ignorados,1,casos,18-mudancas-da-demo-2026-11-28.md,nao_aprovado
+2026-11-28,MCP,chamadas_simultaneas_sem_mistura,12,requisicoes,18-mudancas-da-demo-2026-11-28.md,nao_valida_carga_entre_instancias
