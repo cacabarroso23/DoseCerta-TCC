@@ -1,0 +1,105 @@
+% DoseCerta — conteúdo atualizado, apresentação restaurada pelo modelo FEI.
+% Referência: tcc/fei_latex/FEI LATEX/FEI-template.tex (SharePoint).
+% Fonte times, títulos, recuo, legendas e estilo BibTeX conforme esse modelo.
+\documentclass[12pt,oneside,a4paper,chapter=TITLE,english,french,spanish,brazil]{classe/USPSC}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{times}
+\usepackage{lastpage}
+\usepackage{indentfirst}
+\usepackage{color}
+\usepackage{graphicx}
+\usepackage{float}
+\usepackage{tikz}
+\usetikzlibrary{positioning,arrows.meta,calc}
+\usepackage{microtype}
+\usepackage{pdfpages}
+\usepackage{makeidx}
+\usepackage{hyphenat}
+\usepackage{setspace}
+\usepackage{caption}
+\usepackage{amssymb}
+\captionsetup[table]{justification=raggedright,singlelinecheck=false,width=\textwidth}
+\captionsetup[quadro]{justification=raggedright,singlelinecheck=false,width=\textwidth}
+\captionsetup[figure]{justification=raggedright,singlelinecheck=false,width=\textwidth}
+% Carregamento explícito ANTES de ABNT6023-10520: este pacote define
+% addtociteoptionlist, citeonline e os comandos de expressões latinas.
+\usepackage[alf,
+ abnt-emphasize=bf,
+ abnt-thesis-year=both,
+ abnt-repeated-author-omit=no,
+ abnt-last-names=abnt,
+ abnt-etal-cite=3,
+ abnt-etal-list=3,
+ abnt-etal-text=it,
+ abnt-and-type=e,
+ abnt-doi=doi,
+ abnt-url-package=none,
+ abnt-verbatim-entry=no]{abntex2cite}
+\bibliographystyle{classe/abntex2-alf-USPSC}
+\renewcommand{\footnotesize}{\small}
+\renewcommand{\ABNTEXchapterfont}{\rmfamily}
+\newcommand{\citefonte}[1]{\fontsize{10}{12}\selectfont\citeauthor{#1}, \citeyear{#1}}
+\usepackage{multicol}
+\usepackage{multirow}
+\usepackage{longtable}
+\usepackage{threeparttablex}
+\usepackage{array}
+% Suporte ao conteúdo técnico, sem substituir a tipografia institucional.
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{amsmath}
+\usepackage{classe/ABNT6023-10520}
+\input{FEI-pre-textual}
+\definecolor{DCPendente}{RGB}{105,55,20}
+\providecommand{\chamadafigura}[1]{#1\par}
+\input{pendencias_dosecerta}
+\input{dosecerta_estrutura_capitulos}
+\hypersetup{
+ pdftitle={DoseCerta: Sistema Inteligente de Dispensação e Verificação de Medicamentos para Idosos em Regime de Polifarmácia},
+ pdfauthor={Caroline Alves Barroso; Nicolas Kuhnast; Rafael Simões Israel; Thiago Luppi Blumer; Vinicius Renan De Lima e Silva Grec},
+ pdfsubject={Trabalho de Conclusão de Curso em Engenharia de Robôs},
+ pdfcreator={LaTeX with abnTeX2},
+ colorlinks=true,linkcolor=black,citecolor=black,filecolor=black,urlcolor=black,
+ bookmarksdepth=4}
+\setlength{\parindent}{1.3cm}
+\makeindex
+\begin{document}
+\selectlanguage{brazil}
+\frenchspacing
+% Hierarquia de títulos transcrita do template FEI, sem fonte sans-serif.
+\renewcommand{\ABNTEXchapterfontsize}{\fontsize{12}{12}\bfseries}
+\renewcommand{\ABNTEXsectionfontsize}{\fontsize{12}{12}\normalfont}
+\renewcommand{\ABNTEXsubsectionfontsize}{\fontsize{12}{12}\bfseries}
+\renewcommand{\ABNTEXsubsubsectionfontsize}{\fontsize{12}{12}\bfseries\itshape}
+\renewcommand{\ABNTEXsubsubsubsectionfontsize}{\fontsize{12}{12}\normalfont}
+\pretextual
+% Capa e folha de rosto são as rotinas do modelo classe/USPSC.cls.
+% Não se redefine seu desenho ou espaçamento em main.tex.
+\imprimircapa
+\imprimirfolhaderosto*
+% Dados formais de aprovação não foram presumidos; conferir o formulário institucional antes do depósito.
+\input{PreTextual/resumo}
+\input{PreTextual/abstract}
+\pdfbookmark[0]{Lista de figuras}{lof}\listoffigures*\cleardoublepage
+\pdfbookmark[0]{Lista de tabelas}{lot}\listoftables*\cleardoublepage
+\input{PreTextual/abreviaturas_siglas}
+\input{PreTextual/simbolos}
+\pdfbookmark[0]{Sumário}{toc}\tableofcontents*\cleardoublepage
+\textual
+\input{Capitulos/01_introducao}
+\input{Capitulos/02_base_teorica}
+\input{Capitulos/03_metodo_integrado}
+\input{Capitulos/04_resultados_discussao}
+\input{Capitulos/17_conclusao}
+\postextual
+\input{referencias}
+\begin{apendicesenv}
+\input{PosTextual/apendices}
+\input{PosTextual/esquema_documental}
+\input{PosTextual/desenhos_v75}
+\end{apendicesenv}
+\begin{anexosenv}
+\input{PosTextual/anexos}
+\end{anexosenv}
+\end{document}

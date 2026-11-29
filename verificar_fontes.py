@@ -53,14 +53,14 @@ for rel,s in texts:
 for k,n in Counter(labels).items():
  if n>1:errors.append('Rótulo duplicado: '+k)
 for r in sorted(set(refs)-set(labels)):errors.append('Referência sem rótulo: '+r)
-bib=(ROOT/'FEI-bib/dosecerta-referencias.bib').read_text()
+bib=(ROOT/'FEI-bib/dosecerta-referencias.bib').read_text(encoding='utf-8')
 keys=re.findall(r'@\w+\s*\{\s*([^,]+),',bib)
 for k,n in Counter(keys).items():
  if n>1:errors.append('Chave BibTeX duplicada: '+k)
 for c in sorted(set(cites)-set(keys)):errors.append('Citação sem entrada bibliográfica: '+c)
 
 # Regressões específicas da atualização de 28/11: somente afirmações verificáveis nos fontes.
-metadata=(ROOT/'FEI-pre-textual.tex').read_text()
+metadata=(ROOT/'FEI-pre-textual.tex').read_text(encoding='utf-8')
 if re.search(r'(?m)^\s*\[\d+\]',metadata):errors.append('Marcador de linha extraída nos metadados')
 a=re.search(r'\\autor\{([^}]*)\}',metadata)
 if not a:errors.append('Autores não encontrados nos metadados')
@@ -73,20 +73,20 @@ else:
 if r'\notafolharosto{}' not in metadata:errors.append('Nota de folha de rosto não está vazia')
 up=ROOT/'Capitulos/18_atualizacoes_demo.tex'
 if up.exists():
- u=up.read_text()
+ u=up.read_text(encoding='utf-8')
  if len(re.findall(r'\\caption\{',u))!=3:errors.append('Atualização deve conter três tabelas')
  if '812' not in u or 'não transferida' not in u:errors.append('Ausência do recorte histórico da cobertura MCP')
  if '301 aprovados, 3 falhas reportadas e 1 ignorado' not in u:errors.append('Resultado da API não preservado')
 else:errors.append('Seção de atualização de 28/11 ausente')
 for f in ['PreTextual/resumo.tex','PreTextual/abstract.tex']:
- t=(ROOT/f).read_text()
+ t=(ROOT/f).read_text(encoding='utf-8')
  if not all(x in t for x in ['812','210','v28']):errors.append('Resumo sem versão ou contagens separadas: '+f)
 for name,t in texts:
  if re.search(r'um paciente por cadastro|cadastro único da integração|configuração mais recente verificada no Foundry',t):errors.append('Afirmação desatualizada de contexto/versão: '+name)
 
 
 # Proteções de formatação: uma checagem de rótulos NÃO detecta perda do padrão FEI.
-main=clean((ROOT/'main.tex').read_text())
+main=clean((ROOT/'main.tex').read_text(encoding='utf-8'))
 packages={}
 for match in re.finditer(r'\\usepackage(?:\[[\s\S]*?\])?\{([^}]+)\}',main):
  for name in match.group(1).split(','):packages[name.strip()]=match.start()
@@ -109,12 +109,12 @@ for kind in ['table','figure','quadro']:
 styles=[]
 for _,t in texts:styles+=re.findall(r'\\bibliographystyle\{([^}]+)\}',t)
 if styles!=['classe/abntex2-alf-USPSC']:errors.append('Estilo bibliográfico FEI ausente ou duplicado')
-cls=clean((ROOT/'classe/USPSC.cls').read_text())
+cls=clean((ROOT/'classe/USPSC.cls').read_bytes().decode('latin-1'))
 for required in [r'\setlrmarginsandblock{3cm}{2cm}{*}',r'\setulmarginsandblock{3cm}{2cm}{*}',r'\OnehalfSpacing']:
  if required not in cls:errors.append('Geometria ou espaçamento do modelo alterado: '+required)
 
 report={'checagem':'estatica_apenas','arquivos_tex_ativos':len(seen),'rotulos':len(labels),'chamadas_de_referencia':len(refs),'figuras_incluidas':len(graphics),'pdfs_incluidos':len(pdfs),'chaves_citadas':len(set(cites)),'entradas_bibtex':len(keys),'erros':errors,'compilacao_executada':False,'revisao_visual_do_pdf':False,'limitacoes':['A checagem não executa pdfLaTeX/BibTeX.','A existência de rótulos e chaves não substitui a compilação e suas passagens auxiliares.','Não valida medidas, resultados experimentais ou fiação física.'],'arquivos_ativos':seen}
 (ROOT/'REVISAO').mkdir(exist_ok=True)
-(ROOT/'REVISAO/checagem_estatica.json').write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n')
+(ROOT/'REVISAO/checagem_estatica.json').write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n', encoding='utf-8')
 print(json.dumps({k:v for k,v in report.items() if k!='arquivos_ativos'},ensure_ascii=False,indent=2))
 sys.exit(bool(errors))
