@@ -1,0 +1,644 @@
+[
+  {
+    "arquivo": ".gitignore",
+    "estado": "adicionado",
+    "sha256_anterior": null,
+    "sha256_atual": "89e7cec5e88983c2b07cee2d9ff3715ac1099d215345d0e65d96d5ab0495ace3"
+  },
+  {
+    "arquivo": ".latexmkrc",
+    "estado": "adicionado",
+    "sha256_anterior": null,
+    "sha256_atual": "f2ff2c172be4cc7c69387a709d08f7092462149c1750722213635b947758b7e3"
+  },
+  {
+    "arquivo": "00_LEIA_PRIMEIRO.txt",
+    "estado": "adicionado",
+    "sha256_anterior": null,
+    "sha256_atual": "ac59976b0ca081d15b261bff6fa26fb6f6e0a1aca73d301f0b155cfc8aa9497e"
+  },
+  {
+    "arquivo": "Capitulos/01_introducao.tex",
+    "estado": "modificado",
+    "sha256_anterior": "36d04066dc0d403ecec647ac22f4f22450e9d450a63bc2af3d071eab77e1171b",
+    "sha256_atual": "ce320935219fcf630f8bfb7bc3235f27b1a2624dc253f81cd4377be671233752"
+  },
+  {
+    "arquivo": "Capitulos/02_base_teorica.tex",
+    "estado": "modificado",
+    "sha256_anterior": "90bab4a5fc01141c0726a20210d9c52696767a77319d8775730b03ed68abb700",
+    "sha256_atual": "c7fae1ef2a0a73d06217f2c909ab6e2e89c053aa5712410bed88affe69090277"
+  },
+  {
+    "arquivo": "Capitulos/02_fundamentacao.tex",
+    "estado": "modificado",
+    "sha256_anterior": "a0178c5e815c25445df9b45fc149c88906698e11a68081d547e7888cc722410e",
+    "sha256_atual": "bb212b3b20c16aea85280f1094d86ce04dc66ad90ad924d60f109159fadc1a66"
+  },
+  {
+    "arquivo": "Capitulos/02a_problematica.tex",
+    "estado": "adicionado",
+    "sha256_anterior": null,
+    "sha256_atual": "8e0740b054193a92cb27d07a02f5c1b2c1461a7ad75891d44bb6f9cf366f0a4f"
+  },
+  {
+    "arquivo": "Capitulos/02c_diretrizes.tex",
+    "estado": "adicionado",
+    "sha256_anterior": null,
+    "sha256_atual": "3a77f05107fc3ff000d531514bc72028a6beef5dc8a69d7fb498162eb77aa21b"
+  },
+  {
+    "arquivo": "Capitulos/03_estado_da_arte.tex",
+    "estado": "modificado",
+    "sha256_anterior": "4e9a863dc917c87d69c9901cc72deb93f6cfe65fc00c213eab7df96a08ea1c13",
+    "sha256_atual": "07163e0187d1c119d3e131f11e974178b1ca3d97bac2308c65149bfc98e09727"
+  },
+  {
+    "arquivo": "Capitulos/03_metodo_integrado.tex",
+    "estado": "modificado",
+    "sha256_anterior": "7d49beab4150c4c9a7074030bfe28ba8350c0d65a264707a04ed5d2ed61e85e7",
+    "sha256_atual": "375adc43d1ded3cb486780aa50c66d88b4b48c2eeb34e5c90239693d138ee1fc"
+  },
+  {
+    "arquivo": "Capitulos/04_metodologia.tex",
+    "estado": "modificado",
+    "sha256_anterior": "c4bb85f620d6c863ae0dceddea5981c4fa8fa1f0a64b752d3c389ab06a774e52",
+    "sha256_atual": "726fb4fd42049b30f65e907b9cb86d3731e4f573c3e8f37f8966ab0f7321970c"
+  },
+  {
+    "arquivo": "Capitulos/04_resultados_discussao.tex",
+    "estado": "modificado",
+    "sha256_anterior": "9a8d578cf41a74a533f108316a8abbe2085e6c55e6e77f44fc3992e316b6e351",
+    "sha256_atual": "33e2ab74a0c283f8c79c2ff28ae8279cc3379c4c93f011bf0afb5deec83f8a82"
+  },
+  {
+    "arquivo": "Capitulos/05_requisitos.tex",
+    "estado": "modificado",
+    "sha256_anterior": "ffd24409735d927fd33876d3acf23f0e5be21c1d564d2d7e4e04cba4637c47e7",
+    "sha256_atual": "0ca41579266af0558c2f84f345baa0ac3b291191c9c68367d50188bbd619e3c2"
+  },
+  {
+    "arquivo": "Capitulos/06_arquitetura.tex",
+    "estado": "modificado",
+    "sha256_anterior": "0d9a87d6fa6e4be977e9c8d39cae6fdb672db8f539a73719bf6397e0a5b13cfc",
+    "sha256_atual": "72d950dd24d5f800d90e80fa84bbc82718a8cf67c9b50da3f1d70c2ee1284ddd"
+  },
+  {
+    "arquivo": "Capitulos/07_projeto_mecanico.tex",
+    "estado": "modificado",
+    "sha256_anterior": "891ab2968f733f53b9f6a0362d65b2fe82d5546df2d7acdbcce450f3ce1623b1",
+    "sha256_atual": "37a1c6252bb88bbd6bd2395f03963ae6d7e08e3e4a4fd89453e25cddf33493d9"
+  },
+  {
+    "arquivo": "Capitulos/08_projeto_eletronico.tex",
+    "estado": "modificado",
+    "sha256_anterior": "2fdcb38aee291efc85657171f3f1a247939e602c76f2672b178baacd9fb28117",
+    "sha256_atual": "ec49f5c723b717490850fbf0c6c997e38cada715308868d61a673febd868fa9f"
+  },
+  {
+    "arquivo": "Capitulos/09_embarcados.tex",
+    "estado": "modificado",
+    "sha256_anterior": "2e93b574e4045d091b3ba9593978d473d0d68e9dc849c7226ec0672f1e991c18",
+    "sha256_atual": "8720b45d8e9fc922f101a70c80cc976bc599714881fcb7fc67ad62dba75d1734"
+  },
+  {
+    "arquivo": "Capitulos/10_backend.tex",
+    "estado": "modificado",
+    "sha256_anterior": "eade2cd163c3ca34b16ed26266a628f0369f9f9154af17298481033681577b39",
+    "sha256_atual": "79e965996a614838fc4533afb386f65e91ea75489280b5d09f7e4c691d34177d"
+  },
+  {
+    "arquivo": "Capitulos/11_aplicativo.tex",
+    "estado": "modificado",
+    "sha256_anterior": "29254e22d03a756395eb19d0ab58acea0c42d687290407ecdbb993e53b2b08d3",
+    "sha256_atual": "83f9da92a3fe0774bea098a906ca4271eeccb5a1736fcb85966023ab5b32d05d"
+  },
+  {
+    "arquivo": "Capitulos/12_visao_computacional.tex",
+    "estado": "modificado",
+    "sha256_anterior": "1b00465e50582f86ba0b0bb36e9630e6cc2946d14cb6ce45ab7e17569495fce9",
+    "sha256_atual": "251429953e2fc64460a1760e24e91cb38a814f58576535bc7d3dcf3de6ea6a0b"
+  },
+  {
+    "arquivo": "Capitulos/13_agente_ia.tex",
+    "estado": "modificado",
+    "sha256_anterior": "197c90dff7fd05a2363b46a00f036523676f456ce59664f59d771f11be6a4e5b",
+    "sha256_atual": "7085fa87a40e01ed0369b4f6d39f4844394e8c55c156d4d6d31f33d9ef454512"
+  },
+  {
+    "arquivo": "Capitulos/14_testes.tex",
+    "estado": "modificado",
+    "sha256_anterior": "4b8ca02340c25d95474d8a772322f392ff1e7242ba3f35c14fb6c2cc57fe27a9",
+    "sha256_atual": "58d20a69670b38dfdbf75f7a4084bcbef0a60afc4a5d22fea2117dc1808ad724"
+  },
+  {
+    "arquivo": "Capitulos/15_resultados.tex",
+    "estado": "modificado",
+    "sha256_anterior": "7b9807aab2ea08a8063a22ee7ec9aadb82e39e47a7cc78d7154d54fa3b6c5acc",
+    "sha256_atual": "b4fa3e15772774319e58cbbc6b216900135c7ec11d85194515ae6ff05ecac593"
+  },
+  {
+    "arquivo": "Capitulos/16_discussao.tex",
+    "estado": "modificado",
+    "sha256_anterior": "330eb6dfb67a6243c91f6220c8774c9bd970588741216ebd37fdd6d9546528b3",
+    "sha256_atual": "355138691325164f7b1da748823655be05913e76ff49ee53a2222e09f1bd0b32"
+  },
+  {
+    "arquivo": "Capitulos/17_conclusao.tex",
+    "estado": "modificado",
+    "sha256_anterior": "da247af0300adc88756653b16b5d0ba6e65f4fdc757f3514eb4f925aaded5429",
+    "sha256_atual": "c53729868206cd55546439dbe56564086b1dce8f1043fdbab5ac4a6bb32a205f"
+  },
+  {
+    "arquivo": "Dados/atualizacoes_firmware_i2c.csv",
+    "estado": "adicionado",
+    "sha256_anterior": null,
+    "sha256_atual": "4427c57aebd48f96e10188273a8829470e7cb96619451b1c9f17985de66a5e99"
+  },
+  {
+    "arquivo": "Dados/calibracoes_do_disco.csv",
+    "estado": "adicionado",
+    "sha256_anterior": null,
+    "sha256_atual": "877802faf63dcbeb87596a43b72d3b33cba3ea56b65d4977a81219f10b72f148"
+  },
+  {
+    "arquivo": "Dados/comandos_ledger_dc1.csv",
+    "estado": "adicionado",
+    "sha256_anterior": null,
+    "sha256_atual": "7b22f2349f3972583cbb83a1a9a6244ec6f34fdbc032523d0a7323e7744129a7"
+  },
+  {
+    "arquivo": "Dados/dispensacao_ciclos_por_bolso.csv",
+    "estado": "adicionado",
+    "sha256_anterior": null,
+    "sha256_atual": "943c8f4e71e53bb29aace77c6db7e2418e296ee3d9c1df2c2f4ccb0f04a7f4f2"
+  },
+  {
+    "arquivo": "Dados/instalacoes_runtime_raspberry.csv",
+    "estado": "adicionado",
+    "sha256_anterior": null,
+    "sha256_atual": "604fa9ba9dc51abeed5b22be283da300f3eec9c4f6846161c047b1edbdd5a445"
+  },
+  {
+    "arquivo": "Dados/intervalos_entre_cavidades.csv",
+    "estado": "adicionado",
+    "sha256_anterior": null,
+    "sha256_atual": "3212d190afef49362997132492f2b3cce3233bc167b548cae89a6d6765b3eb13"
+  },
+  {
+    "arquivo": "Dados/ledger_dc1_comandos_por_tipo.csv",
+    "estado": "adicionado",
+    "sha256_anterior": null,
+    "sha256_atual": "adaaec48432c94db4cc8d67f6d8fcf69a8f2a275c1b544ffd5a3a440edc5a4d0"
+  },
+  {
+    "arquivo": "Dados/ledger_dc1_por_dia.csv",
+    "estado": "adicionado",
+    "sha256_anterior": null,
+    "sha256_atual": "f33e5451549d0f4dbe8954b5003fa84a8d2f7293ada19ce985be378220fd99af"
+  },
+  {
+    "arquivo": "Dados/observacoes_bancada.csv",
+    "estado": "adicionado",
+    "sha256_anterior": null,
+    "sha256_atual": "bdb015adc5079fb38a237f551ff73cbb35940e73ee4dc70078e15ff3999bd3aa"
+  },
+  {
+    "arquivo": "Dados/ocorrencias_e_correcoes.csv",
+    "estado": "adicionado",
+    "sha256_anterior": null,
+    "sha256_atual": "f3d249792adced54807191bb8731ee99184b731c02531468a61651aa53df77c2"
+  },
+  {
+    "arquivo": "Dados/releases_instaladas_raspberry.csv",
+    "estado": "adicionado",
+    "sha256_anterior": null,
+    "sha256_atual": "f3270c7e7db6e9adc8b86c08d5ee19870a16658f06266dbb8594a6ceb8ffd081"
+  },
+  {
+    "arquivo": "Dados/servidor_oficial_comandos_ao_aparelho.csv",
+    "estado": "adicionado",
+    "sha256_anterior": null,
+    "sha256_atual": "036e03521584e08d97901de9343e299382d161c68842cdd1b9995a65b8d9d12e"
+  },
+  {
+    "arquivo": "Dados/servidor_oficial_comandos_de_motor_por_acao.csv",
+    "estado": "adicionado",
+    "sha256_anterior": null,
+    "sha256_atual": "d964702712453023ffad363006b0f32d4a6062dc49031c32e3a1457a60adea80"
+  },
+  {
+    "arquivo": "Dados/servidor_oficial_disponibilidade_do_enlace.csv",
+    "estado": "adicionado",
+    "sha256_anterior": null,
+    "sha256_atual": "0eb411ecef2d1588b8ddd295a6bb1713977578512f0282668c6173190198b7cc"
+  },
+  {
+    "arquivo": "Dados/servidor_oficial_maiores_lacunas.csv",
+    "estado": "adicionado",
+    "sha256_anterior": null,
+    "sha256_atual": "4124ab41c0d2b5e815171844172bf9b74329151b1ec6442b9dab0382e1fa8c25"
+  },
+  {
+    "arquivo": "Dados/servidor_oficial_motivos_de_falha_dos_comandos.csv",
+    "estado": "adicionado",
+    "sha256_anterior": null,
+    "sha256_atual": "3ad004641a1fd0c387e9c854fc9a0926b26e824a67db369735660cef29934150"
+  },
+  {
+    "arquivo": "Dados/servidor_oficial_registros_de_tomada.csv",
+    "estado": "adicionado",
+    "sha256_anterior": null,
+    "sha256_atual": "33099099b88660682e73de4d8b5f0bc6b91741bf429a912c337711405cad3b10"
+  },
+  {
+    "arquivo": "Dados/servidor_oficial_relatorios_de_estado_por_dia.csv",
+    "estado": "adicionado",
+    "sha256_anterior": null,
+    "sha256_atual": "e6d695d082335fdd7f0aad2235e9f2a64436296464bf3a5f6fcb6c28b3933fbe"
+  },
+  {
+    "arquivo": "Dados/servidor_simulado_comandos_ao_aparelho.csv",
+    "estado": "adicionado",
+    "sha256_anterior": null,
+    "sha256_atual": "3036fb261e388b23cd84f4877cc1fb3f79752e2007e0e0f037d6227f37a015d7"
+  },
+  {
+    "arquivo": "Dados/servidor_simulado_comandos_de_motor_por_acao.csv",
+    "estado": "adicionado",
+    "sha256_anterior": null,
+    "sha256_atual": "61096aa350c224263161c33192e5f75c81d50840e4a1a3082e84bc2738512b0f"
+  },
+  {
+    "arquivo": "Dados/servidor_simulado_disponibilidade_do_enlace.csv",
+    "estado": "adicionado",
+    "sha256_anterior": null,
+    "sha256_atual": "edd9d3b64ccedc66a619f245b563d57968c7e442b8f580e41ab1e802530771b6"
+  },
+  {
+    "arquivo": "Dados/servidor_simulado_maiores_lacunas.csv",
+    "estado": "adicionado",
+    "sha256_anterior": null,
+    "sha256_atual": "be2c52178535ceb8376a4e5991a87ad672542552cea2404ea43841e0ddab5915"
+  },
+  {
+    "arquivo": "Dados/servidor_simulado_relatorios_de_estado_por_dia.csv",
+    "estado": "adicionado",
+    "sha256_anterior": null,
+    "sha256_atual": "88ad7d68ccaf94bde013a264a3561d3d1c03070244c3ce08ec2f4e836a2c2629"
+  },
+  {
+    "arquivo": "Dados/sessoes_disco_calibracao_localizacao.csv",
+    "estado": "adicionado",
+    "sha256_anterior": null,
+    "sha256_atual": "62f1c468c4ac9f51c1978769f87ac1b50cb1af243e39b0d82aaa413afa9e3339"
+  },
+  {
+    "arquivo": "Dados/sessoes_do_disco.csv",
+    "estado": "adicionado",
+    "sha256_anterior": null,
+    "sha256_atual": "1fd60548af29c0f7667d87c53c7b9ddaae2fc4d2d99b706923ce474b0e059553"
+  },
+  {
+    "arquivo": "Dados/sessoes_do_disco_motivos_de_falha.csv",
+    "estado": "adicionado",
+    "sha256_anterior": null,
+    "sha256_atual": "039b9baead056aabcea05aef576a31d4aa17ef95cc91faa97e8a08182174df57"
+  },
+  {
+    "arquivo": "Dados/sessoes_do_disco_por_fase.csv",
+    "estado": "adicionado",
+    "sha256_anterior": null,
+    "sha256_atual": "e7e74ea6148b0f0546e5849b0afbd06b72dce5a448dc2b6a8a1fd6cf458ddfa0"
+  },
+  {
+    "arquivo": "Dados/testes_software_por_rodada.csv",
+    "estado": "adicionado",
+    "sha256_anterior": null,
+    "sha256_atual": "7b461192549aa8331544df9b260862b7a0bb77ad6e6c6bc0ff5bf6e9a7df8de5"
+  },
+  {
+    "arquivo": "Documentacao/DC-V75_desenhos.pdf",
+    "estado": "adicionado",
+    "sha256_anterior": null,
+    "sha256_atual": "3c0935cdf9712bb32b8f3351a2a2af59a8be4130cc6b4f20842b505175fc8382"
+  },
+  {
+    "arquivo": "Documentacao/FICHA_TECNICA_V75.pdf",
+    "estado": "adicionado",
+    "sha256_anterior": null,
+    "sha256_atual": "47acd698076750f4327b6051e331a51cb99351d3d26967ae0723fe9e6bc3eb1d"
+  },
+  {
+    "arquivo": "FEI-bib/dosecerta-referencias.bib",
+    "estado": "modificado",
+    "sha256_anterior": "336512d5d34451f2c02c9aa3375216c8a1f288f87fdda07efcaa0224ed4d48fb",
+    "sha256_atual": "d2b3b691dba3790ac909675f6c8dbc7230b43fd4febb3213f344f600c4a9bd1e"
+  },
+  {
+    "arquivo": "FEI-pre-textual.tex",
+    "estado": "modificado",
+    "sha256_anterior": "d98edd8c4cb322fc4be77041a27e035e9283f691cedb12890a2498ec412aa732",
+    "sha256_atual": "57f59e48fba2a964199395ca027d4d324935f0b9862de7ad2a72b6a7307c23aa"
+  },
+  {
+    "arquivo": "Figuras/App/00_login.jpg",
+    "estado": "adicionado",
+    "sha256_anterior": null,
+    "sha256_atual": "d7b156c516a3588b421e99b5031122b27837747d0e301faf95a51ac32d6e5c33"
+  },
+  {
+    "arquivo": "Figuras/App/01_guia_primeiro_acesso.jpg",
+    "estado": "adicionado",
+    "sha256_anterior": null,
+    "sha256_atual": "a40eb74785c4d9ec2c12b911c050c3a3ac1202767de85eceefdc16f13258f4a3"
+  },
+  {
+    "arquivo": "Figuras/App/02_painel.jpg",
+    "estado": "adicionado",
+    "sha256_anterior": null,
+    "sha256_atual": "8bbd2fba39f0d6d42753e797d54f72fda5a03aecc95842f430756b19b4f58984"
+  },
+  {
+    "arquivo": "Figuras/App/03_rotinas_medicamentos.jpg",
+    "estado": "adicionado",
+    "sha256_anterior": null,
+    "sha256_atual": "f3a43f83ef212adbb5449f03ca3dac6f0183a7a6268a07ac69f360fd66e497e5"
+  },
+  {
+    "arquivo": "Figuras/App/04_rotinas_dia_a_dia.jpg",
+    "estado": "adicionado",
+    "sha256_anterior": null,
+    "sha256_atual": "8f80a13c59f1aefe9b1a32f9e310a864446509628840acf4baaa081d77c73737"
+  },
+  {
+    "arquivo": "Figuras/App/05_observacoes.jpg",
+    "estado": "adicionado",
+    "sha256_anterior": null,
+    "sha256_atual": "f3a3c47af0a75eaf73da21e764e76d6a9983fad2bad1c73d87f66592d2055f03"
+  },
+  {
+    "arquivo": "Figuras/App/06_manual_3d.jpg",
+    "estado": "adicionado",
+    "sha256_anterior": null,
+    "sha256_atual": "29a5f8558ca86a8a99658eb6acaaf924b87c711df585ab16352ce9d93531f7ef"
+  },
+  {
+    "arquivo": "Figuras/App/07_aparelho.jpg",
+    "estado": "adicionado",
+    "sha256_anterior": null,
+    "sha256_atual": "55d684f969d0920483db630a7e9ceb6225aa7cef6c042cb811729ae1f08973c6"
+  },
+  {
+    "arquivo": "Figuras/App/08_estoque_reposicao.jpg",
+    "estado": "adicionado",
+    "sha256_anterior": null,
+    "sha256_atual": "68ff1769f3d4cea4989014d9d39f5deb70048c4e3ae6a12257e81172a353c31d"
+  },
+  {
+    "arquivo": "Figuras/App/09_notificacoes.jpg",
+    "estado": "adicionado",
+    "sha256_anterior": null,
+    "sha256_atual": "e6cbe1cff28e4b9aa8484a20f5de7693410e88d9e0949f64cdde4df6b7bf3eab"
+  },
+  {
+    "arquivo": "Figuras/App/10_assistente_conversa.jpg",
+    "estado": "adicionado",
+    "sha256_anterior": null,
+    "sha256_atual": "8d87bca59223917b4c283d414766bfb7fc65d4251a1c67a2b2021f3998a837b5"
+  },
+  {
+    "arquivo": "Figuras/App/11_assistente_menu_anexo.jpg",
+    "estado": "adicionado",
+    "sha256_anterior": null,
+    "sha256_atual": "94e712cb18cd6da33c12a76c7ec5d29110c5dd6a204e51d6678b76275fc21029"
+  },
+  {
+    "arquivo": "Figuras/App/12_assistente_receita.jpg",
+    "estado": "adicionado",
+    "sha256_anterior": null,
+    "sha256_atual": "6976d2d8ebf0b19fe031f3a56ba9d854005be3512bbec9ad5d473255ab357e4b"
+  },
+  {
+    "arquivo": "Figuras/App/13_visoes_cuidador_familiar_paciente.jpg",
+    "estado": "adicionado",
+    "sha256_anterior": null,
+    "sha256_atual": "04dda04dfe33455aaaae54ba0108a0983f56cd09fcf3208ffe843d60e6b4eb07"
+  },
+  {
+    "arquivo": "Figuras/App/14_painel_visao_paciente.jpg",
+    "estado": "adicionado",
+    "sha256_anterior": null,
+    "sha256_atual": "cd1736ef13a60bd9e438daef3186a4acef8731eba39810a819b1f55fa7709d04"
+  },
+  {
+    "arquivo": "Figuras/App/15_painel_desktop.jpg",
+    "estado": "adicionado",
+    "sha256_anterior": null,
+    "sha256_atual": "cebb70a099bdb026daf0d2efc6fc37915063d2facf58bae9bee2df7e93df9ed7"
+  },
+  {
+    "arquivo": "Figuras/SharePoint/agente_aprovacao.png",
+    "estado": "adicionado",
+    "sha256_anterior": null,
+    "sha256_atual": "12df240ce9d15e2f968e38ca49142b856ede048e81a4839ead567e5bc1efd453"
+  },
+  {
+    "arquivo": "Figuras/SharePoint/agente_arquitetura.png",
+    "estado": "adicionado",
+    "sha256_anterior": null,
+    "sha256_atual": "d0017bc8a4725cb6e2b169288725dc73d5d0938cc4c2f9b678290bb2ca84a5d7"
+  },
+  {
+    "arquivo": "Figuras/Validacao20261126/central_eletronica.jpg",
+    "estado": "adicionado",
+    "sha256_anterior": null,
+    "sha256_atual": "4a21c99ad1455e8efdbaa659561ef22b3c7bf41302c0f3c865005b8338be5de4"
+  },
+  {
+    "arquivo": "Figuras/Validacao20261126/central_externa.jpg",
+    "estado": "adicionado",
+    "sha256_anterior": null,
+    "sha256_atual": "99564317a5f193da003794753941500652d0c88a41fe3debcb7954341e467973"
+  },
+  {
+    "arquivo": "Figuras/Validacao20261126/conjunto.jpg",
+    "estado": "adicionado",
+    "sha256_anterior": null,
+    "sha256_atual": "165e46266ebe484ecafd91ec848664ece13ba8465e2d7ac310bd531d635eecdd"
+  },
+  {
+    "arquivo": "Figuras/Validacao20261126/desfechos_ciclos.png",
+    "estado": "adicionado",
+    "sha256_anterior": null,
+    "sha256_atual": "67d11b759fe3ea88bcea26aa94dd12401e8b7bdcd057683f25e3dbb98a949070"
+  },
+  {
+    "arquivo": "Figuras/Validacao20261126/faixas_calibracao.png",
+    "estado": "adicionado",
+    "sha256_anterior": null,
+    "sha256_atual": "7bbbc47d107b4576e79303457a7d9daaebdc3e3caf660ac61d1545e4d23f1c08"
+  },
+  {
+    "arquivo": "Figuras/Validacao20261126/intermediario.jpg",
+    "estado": "adicionado",
+    "sha256_anterior": null,
+    "sha256_atual": "69502cdfffc37aee4a0a0a294214fb0b32e2d91a38e80e2acf19a695ae8545a1"
+  },
+  {
+    "arquivo": "Figuras/Validacao20261126/intermediario_chicote.jpg",
+    "estado": "adicionado",
+    "sha256_anterior": null,
+    "sha256_atual": "263d32ae99003cdd85a947f8f985b7ebe2cb32630fa4580323b9a46ee7b7c320"
+  },
+  {
+    "arquivo": "Figuras/Validacao20261126/mecanismo.jpg",
+    "estado": "adicionado",
+    "sha256_anterior": null,
+    "sha256_atual": "475248be116691253fcb85f6d32edc8fa7e4a28c40ed4240a27557f1489c5cf1"
+  },
+  {
+    "arquivo": "Figuras/Validacao20261126/sub_eletronica.jpg",
+    "estado": "adicionado",
+    "sha256_anterior": null,
+    "sha256_atual": "c62d6b60b5b1a264179029226cf0d5ab7438fd0c22688123e47e50c9a03a4293"
+  },
+  {
+    "arquivo": "Figuras/Validacao20261126/submodulo.jpg",
+    "estado": "adicionado",
+    "sha256_anterior": null,
+    "sha256_atual": "db9229a059ec19492af6ff7623b60f8e8dcae4b68d4534c6e966bad9fba2b896"
+  },
+  {
+    "arquivo": "PosTextual/anexos.tex",
+    "estado": "modificado",
+    "sha256_anterior": "94c72a2066f2de5757b8bd7e389a2e79306b3f00432ea412c0ce5016eeb06a38",
+    "sha256_atual": "341d96542158419938e66fbafb04f2b85ad8b4ff912657abd5aa37ce6653c2f8"
+  },
+  {
+    "arquivo": "PosTextual/apendices.tex",
+    "estado": "modificado",
+    "sha256_anterior": "6576fa634aa0fae70648e2d0bbd15dc0d260f9026bb8ecfc4af191c94907cff5",
+    "sha256_atual": "a481fd50972fa1178fa9b1c2af3abb31caf23df4269007fdb15281aba5c8af54"
+  },
+  {
+    "arquivo": "PosTextual/desenhos_v75.tex",
+    "estado": "modificado",
+    "sha256_anterior": "0b0f03f3b341895dd24ea086b676dadbb0858304ace8ae0789d03e17fdb0c827",
+    "sha256_atual": "59e15149ca8871d13e8e9dabb48dfd2f847b5efac533966c173829d225f54008"
+  },
+  {
+    "arquivo": "PosTextual/eletrica_detalhada.tex",
+    "estado": "adicionado",
+    "sha256_anterior": null,
+    "sha256_atual": "bd3af52034490e3eebb57c517784a0753fb8b0e6bc0c47428dc9b5ba7d331682"
+  },
+  {
+    "arquivo": "PosTextual/esquema_documental.tex",
+    "estado": "adicionado",
+    "sha256_anterior": null,
+    "sha256_atual": "0f37cad11bb8730dddde2d2a83101864db8d5ecb656b69f54bed36f81053dfbd"
+  },
+  {
+    "arquivo": "PreTextual/abreviaturas_siglas.tex",
+    "estado": "modificado",
+    "sha256_anterior": "e7f590bffdca0b2b10673620dc9a74237191ea1d3a49b521ed7feb7c97877bf1",
+    "sha256_atual": "2a32bbfe43765ea610f60952388ebc7b8607430e725338d9e261ee76e5a5a283"
+  },
+  {
+    "arquivo": "PreTextual/abstract.tex",
+    "estado": "modificado",
+    "sha256_anterior": "4b70b0450662aa68c06f5572210e5dcce084d21dfac29fbbfdee42aeab8ab226",
+    "sha256_atual": "95c6f668f630bd61060c7e812d1f95b4e5c81f34d83297d1226c810bca641008"
+  },
+  {
+    "arquivo": "PreTextual/agradecimentos.tex",
+    "estado": "modificado",
+    "sha256_anterior": "5437ac85c1c198e19bedca93f78f1849c81a73d8eaa7b214085901c7f6f413da",
+    "sha256_atual": "82d7d75de2c307ac90a24702222124e78c2e0a0fbf5b0edb884efc2589f21c52"
+  },
+  {
+    "arquivo": "PreTextual/dedicatoria.tex",
+    "estado": "modificado",
+    "sha256_anterior": "04e3b5c9e6b626d80db851a6b9081c1a5cc4ff0161fe6bcf95b2353f71365e0c",
+    "sha256_atual": "82d7d75de2c307ac90a24702222124e78c2e0a0fbf5b0edb884efc2589f21c52"
+  },
+  {
+    "arquivo": "PreTextual/epigrafe.tex",
+    "estado": "modificado",
+    "sha256_anterior": "eadc7fce24eeb86e1fcdda2fcad6a27f4fa45531ebcabf24517ca6a8a7ee94e6",
+    "sha256_atual": "82d7d75de2c307ac90a24702222124e78c2e0a0fbf5b0edb884efc2589f21c52"
+  },
+  {
+    "arquivo": "PreTextual/fichacatalografica.tex",
+    "estado": "modificado",
+    "sha256_anterior": "2ae7eb686e11afed59b7b9264c4fe17b626c11332719edc8c8f92f5be109ee72",
+    "sha256_atual": "ea9227c428feb71344d7a0d69dcefc788206b5e6e78ffca2c6350ace8482b434"
+  },
+  {
+    "arquivo": "PreTextual/folhadeaprovacao.tex",
+    "estado": "modificado",
+    "sha256_anterior": "e93a1c3753880cb1dc761d5a892fd75e63a7f7832f4a30fb7852e4f19e734142",
+    "sha256_atual": "22d4337c03c3e8dda7f521ade10587aae9c76ecc1339fe33a95996cf3e90193c"
+  },
+  {
+    "arquivo": "PreTextual/resumo.tex",
+    "estado": "modificado",
+    "sha256_anterior": "d80f627544112a315d292472a539c318058011ddc11a22e4527f5fc651cda386",
+    "sha256_atual": "923728b308115002484545107a537fda2f3f476da78de1b546cafbb08911432f"
+  },
+  {
+    "arquivo": "PreTextual/simbolos.tex",
+    "estado": "modificado",
+    "sha256_anterior": "ee89f270a4dde3493ca0a26032b54ea6bfb6c3658b4d190a0af7fde12ed376b3",
+    "sha256_atual": "c698b044b2a5add8aeb86f37b9c60633352869fa73cea33082db15e94c86efad"
+  },
+  {
+    "arquivo": "classe/USPSC.cls",
+    "estado": "modificado",
+    "sha256_anterior": "274d174866c94d98062ebfb19571d9002a779e9d1d064057adae9a2821c3e351",
+    "sha256_atual": "fa8864c850fb1d7b7126b2196d3e574bc69184242d6214696619c2f10e4e20bf"
+  },
+  {
+    "arquivo": "compilar.sh",
+    "estado": "adicionado",
+    "sha256_anterior": null,
+    "sha256_atual": "9ee07e03c7f34802fc103e94f1bbf35c4f552f3ee01be5f7721b8cd1d5c93634"
+  },
+  {
+    "arquivo": "dosecerta_estrutura_capitulos.tex",
+    "estado": "adicionado",
+    "sha256_anterior": null,
+    "sha256_atual": "eb360bfa7079fd215e97dfccf7967eed871edce531c1b7557efb25b8a08f8c98"
+  },
+  {
+    "arquivo": "main.tex",
+    "estado": "modificado",
+    "sha256_anterior": "af1cc46e4daf53b7cd86ac06f5fc05d7c805bcaa4f324eac1e67e619831601e7",
+    "sha256_atual": "e3daae8fe2bd7f3a4fe8e57d55678be9bad9f3ca00c357bc3946d253e4fd9838"
+  },
+  {
+    "arquivo": "pendencias_dosecerta.tex",
+    "estado": "modificado",
+    "sha256_anterior": "f18430014cfd9392828f4a879a620034e1ebe15faa90d325d7fe33b9c7ddc702",
+    "sha256_atual": "ab3ccc5fdab8e4996231ca1286f224a5d1ec2dc4f7c8ba32a7b7d04640fdc8c7"
+  },
+  {
+    "arquivo": "referencias.tex",
+    "estado": "modificado",
+    "sha256_anterior": "a5bdc406f0f1de813ef721aca55d6e80041e2f7b8d49c03481a90fb0eefaf2da",
+    "sha256_atual": "ddf759a55d2933162495b1369f88d30e4da82d2837013208e01158be004d51be"
+  },
+  {
+    "arquivo": "verificar_compilacao.py",
+    "estado": "adicionado",
+    "sha256_anterior": null,
+    "sha256_atual": "4bb8d52f29171ea86c93c2a10fa69f65f20e0f419b5a5995912524f951c63492"
+  },
+  {
+    "arquivo": "verificar_fontes.py",
+    "estado": "adicionado",
+    "sha256_anterior": null,
+    "sha256_atual": "25a2d515899342bd2c48f448186e996234fe50876891561cd724b35a559e3073"
+  }
+]

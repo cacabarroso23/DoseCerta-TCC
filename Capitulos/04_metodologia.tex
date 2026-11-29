@@ -7,7 +7,7 @@ O processo foi estruturado em ciclos de especificação, implementação e revis
 Cada alteração passou a integrar uma configuração identificável, permitindo relacionar modelos mecânicos, circuitos e programas.
 A comparação entre versões foi utilizada para separar decisões substituídas das que compõem a solução apresentada.
 \subsection{Organização das frentes}
-O desenvolvimento foi distribuído entre frentes complementares: Nicolas Kuhnast, aplicativo; Vinicius Renan de Lima e Silva Grec, visão computacional; Thiago Luppi Blumer, agente de inteligência artificial; Rafael Simões Israel, mecânica, elétrica, arquitetura do sistema e programação de hardware e de software (firmware, comunicação I²C, execução local, provisionamento e atualização); e Caroline Alves Barroso, revisão bibliográfica e consolidação do trabalho.
+O desenvolvimento foi organizado em frentes complementares de mecânica, elétrica, controle embarcado, arquitetura, aplicativo, visão computacional, inteligência artificial e revisão bibliográfica, articuladas no projeto integrado.
 As interfaces entre as frentes foram tratadas como parte do projeto, especialmente nos vínculos entre aplicativo, API e dispositivo.
 Essa divisão permitiu conduzir atividades em paralelo, mantendo pontos comuns de integração: identificação dos módulos, formato dos comandos, origem dos eventos, autenticação e apresentação do resultado ao usuário.
 As verificações do sistema relacionam essas interfaces às funções esperadas, conforme a Seção~\ref{cap:testes}.
@@ -27,7 +27,7 @@ Essa organização distingue a aprovação de uma alteração em ambiente de tes
 \centering
 \caption{Etapas de desenvolvimento, revisão e implantação do software}\label{fig:fluxo_desenvolvimento}
 \includegraphics[width=0.94\textwidth,height=0.58\textheight,keepaspectratio]{Figuras/SharePoint/fluxo_desenvolvimento.png}
-\fonte{Autoria própria (2026).}
+\fonte{Elaboração própria.}
 \end{figure}
 \subsection{Ferramentas e ambientes}
 A modelagem e a impressão 3D foram utilizadas na construção mecânica.
@@ -71,4 +71,4 @@ Ele é distinguido dos ensaios exploratórios já realizados; critérios ou repe
 Na telemetria, foram analisados intervalos entre mensagens, falhas de consulta e indicadores locais, sem equiparar disponibilidade de comunicação a exatidão da dose.
 
 \subsection{Limites da evidência disponível}
-A documentação consultada não permite consolidar um manifesto único de versões, instrumentos e executores para todos os ensaios. Não foram atribuídos produtos de IA a integrantes sem confirmação individual, nem inventados números de autorização ética. A ausência de ensaios com participantes já está delimitada na introdução.
+A documentação consultada não permite consolidar um manifesto único de versões, instrumentos e executores para todos os ensaios. A ausência de ensaios com participantes já está delimitada na introdução.

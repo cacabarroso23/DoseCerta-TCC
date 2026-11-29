@@ -15,7 +15,7 @@ A Figura~\ref{fig:blocos_fisicos} mostra essa organização e os componentes ass
 \centering
 \caption{Módulo central, intermediário e submódulo: componentes e interfaces}\label{fig:blocos_fisicos}
 \includegraphics[width=0.94\textwidth,height=0.58\textheight,keepaspectratio]{Figuras/SharePoint/blocos_fisicos.png}
-\fonte{Autoria própria (2026).}
+\fonte{Elaboração própria.}
 \end{figure}
 \subsection{Conexão entre os módulos}
 A interface modular utiliza quatro vias: +5 V, GND, SDA e SCL.
@@ -29,7 +29,7 @@ Como os encaixes compartilham o mesmo nó, o endereço identifica a unidade que 
 \centering
 \caption{Topologia compartilhada do I²C e endereçamento direto dos módulos}\label{fig:barramento_compartilhado}
 \includegraphics[width=0.94\textwidth,height=0.58\textheight,keepaspectratio]{Figuras/SharePoint/barramento_compartilhado.png}
-\fonte{Autoria própria (2026).}
+\fonte{Elaboração própria.}
 \end{figure}
 A associação entre identidade, encaixe e medicamento é registrada com confirmação do usuário.
 Essa separação permite retirar um submódulo sem tratar seu endereço como sinônimo de conteúdo ou localização.
@@ -46,7 +46,7 @@ O vínculo entre solicitação e resultado é mantido durante a sincronização,
 \centering
 \caption{Divisão das responsabilidades entre aplicativo, API e execução local}\label{fig:arquitetura_borda_nuvem}
 \includegraphics[width=0.94\textwidth,height=0.58\textheight,keepaspectratio]{Figuras/SharePoint/arquitetura_borda_nuvem.png}
-\fonte{Autoria própria (2026).}
+\fonte{Elaboração própria.}
 \end{figure}
 \subsection{Fluxo funcional}
 A rotina começa com a configuração do medicamento e da agenda em sessão autenticada.
@@ -62,10 +62,10 @@ A manutenção também requer exclusão das operações incompatíveis, especial
 A arquitetura conecta, assim, requisitos de rastreabilidade e recuperação às decisões de implementação.
 A Seção~\ref{cap:mecanica} apresenta o mecanismo; a Seção~\ref{cap:eletrica}, sua interface elétrica; e a Seção~\ref{cap:embarcados}, o protocolo e o controle que executam essa sequência.
 \subsection{Configuração de referência e ambientes de operação}
-Desde novembro, o sistema distingue três ambientes.
+Na configuração integrada, o sistema distingue três ambientes.
 O Oficial utiliza a política rigorosa de validação.
 O Simulado tem API, autenticação e banco próprios e pode comandar o mesmo protótipo físico, sob política de apresentação.
-A interface de Demonstração utiliza dados fictícios e aparelho representado no navegador. A evolução de 28 de novembro acrescentou um agente próprio com acesso ao MCP e ao banco oficial, mas a troca do relay publicado ainda não foi comprovada. As rotinas da paciente fictícia entram na configuração destinada ao aparelho real; por isso, não se presume isolamento físico da demonstração. \cite{DOSECERTA_ATUALIZACAO_20261128}
+A interface de Demonstração utiliza dados fictícios e aparelho representado no navegador. A evolução dos perfis acrescentou um agente próprio com acesso ao MCP e ao banco oficial, mas a troca do relay publicado ainda não foi comprovada. As rotinas da paciente fictícia entram na configuração destinada ao aparelho real; por isso, não se presume isolamento físico da demonstração.
 Portanto, ``Simulado'' não significa necessariamente hardware simulado.
 A troca administrativa entre Oficial e Simulado mantém vínculo e estado local; a configuração do destino é republicada com uma revisão superior.
 A avaliação diferencia comandos manuais, simulação e execução autônoma da agenda.

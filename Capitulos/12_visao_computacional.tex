@@ -1,7 +1,8 @@
 \section{Visão computacional}\label{cap:visao}
-A visão computacional constitui um recurso complementar de observação da tomada.
-O reconhecimento de um gesto não confirma deglutição, composição ou dose.
-A implementação final de referência é identificada como \texttt{vision-v3}, versão 3.0.0, e seu método é apresentado a seguir.
+A visão computacional realiza a verificação do processo de tomada no DoseCerta. A câmera integrada ao dispositivo observa o usuário após a disponibilização do medicamento, e o algoritmo reconhece a sequência de manipulação do objeto e aproximação da boca. Quando as condições temporais e visuais são atendidas, o módulo produz o registro de tomada observada, identificado no software como \texttt{ingestao\_provavel}. Esse registro é a origem automática da informação de tomada e deve permanecer vinculado à rotina e à solicitação de observação correspondentes.
+O reconhecimento considera o objeto entre os dedos, a mão próxima à boca, a abertura e o fechamento da boca e o desaparecimento aparente do objeto. A combinação das etapas permite ir além do registro de retirada do copo. Se a sequência não puder ser reconhecida, o módulo retorna uma observação inconclusiva; uma falha de câmera ou processamento é registrada separadamente.
+A integração compartilha a câmera com outros serviços e delimita aquisição, processamento e publicação do resultado. A observação verifica o processo visível de ingestão, mas não confirma diretamente deglutição, identidade química ou efeito terapêutico. As próximas subseções descrevem o método implementado, seus parâmetros, a integração e a avaliação necessária.
+
 \subsection{Aquisição e arquitetura}
 O método utiliza Python, OpenCV, MediaPipe e NumPy.
 \cite{MEDIAPIPE_FACE,MEDIAPIPE_HAND} O desenvolvimento inicial foi realizado com webcam em computador e posteriormente adaptado à Raspberry Pi Zero 2 W.
@@ -9,7 +10,6 @@ A configuração prevê Camera Module 3, captura de $320\times240$ pixels a 5 qu
 São parâmetros configurados, não desempenho medido na central.
 O processamento ocorre localmente; o resultado é trocado em JSON com o restante do sistema durante uma janela padrão de 30 s.
 A sequência compreende aquisição, preparação, pontos de referência, análise de uma região de interesse entre os dedos, rastreamento do objeto e decisão temporal.
-As imagens de aquisição, segmentação e pontos detectados devem corresponder à execução real do método; não são substituídas por uma simulação ilustrativa.
 \subsection{Pontos de referência e critérios geométricos}
 O Face Landmarker fornece os pontos 61 e 291 nas extremidades da boca e 13 e 14 na região interna dos lábios.
 O Hand Landmarker fornece os pontos 4 e 8, extremidades de polegar e indicador.
@@ -64,7 +64,7 @@ Confirmação de objeto / desaparecimento & 1 quadro / 1 quadro\\\hline
 Janela de monitoramento do objeto & 25 quadros\\\hline
 Prazo intermediário / observação padrão & 2,5 s / 30 s\\\hline
 \end{longtable}
-\noindent Fonte: Autoria própria (2026).\par}
+\noindent Fonte: Elaboração própria.\par}
 \subsection{Integração, cancelamento e falhas técnicas}
 A configuração prevê MediaPipe 0.10.18 na plataforma embarcada e 0.10.32 no computador.
 O módulo recebe solicitação e devolve classificação, quadros processados, estado final e informações de tempo.
@@ -72,5 +72,20 @@ O acesso exclusivo à câmera, o indicador luminoso, a verificação de memória
 Indisponibilidade da câmera, interrupção de captura ou falha dos modelos são erros técnicos, não evidência de ausência de tomada.
 A comprovação desses caminhos na configuração instalada depende dos registros correspondentes.
 
-\subsection{Limites da evidência disponível}
+\subsection{Dados e metodologia de avaliação}
+O método utiliza os modelos pré-treinados do MediaPipe para pontos faciais e das mãos; não houve treinamento de uma rede própria nem de um classificador de ingestão. Os limiares e a pontuação geométrica são parâmetros determinísticos da implementação, não probabilidades de tomada.
+A referência experimental proposta distingue execução completa da sequência simulada e ausência dessa sequência. Os ensaios devem contemplar mão vazia próxima da boca, objeto manipulado sem aproximação, aproximação sem completar a sequência e abertura da boca sem objeto, além de variações de iluminação, distância e oclusão. As condições, a versão e cada tentativa devem ser registradas antes da análise conjunta.
+Um verdadeiro positivo (VP) é uma classificação de ingestão provável em sequência positiva de referência; falso positivo (FP), a mesma classificação em sequência negativa. Falso negativo (FN) e verdadeiro negativo (VN) correspondem à ausência de classificação positiva nas respectivas referências positiva e negativa. Para essa comparação, inconclusivos são tratados como não positivos, sem significar confirmação de ausência de ingestão. Falhas operacionais devem ser contabilizadas separadamente, com seu denominador e motivo, sem exclusão silenciosa.
+\begin{equation}\label{eq:vis-metricas-modulo}
+\begin{aligned}
+\mathrm{Acurácia}&=\frac{VP+VN}{VP+VN+FP+FN},\\
+\mathrm{Precisão}&=\frac{VP}{VP+FP},\\
+\mathrm{Sensibilidade}&=\frac{VP}{VP+FN}.
+\end{aligned}
+\end{equation}
+Além dessas métricas, devem ser apresentadas as proporções de observações inconclusivas e de falhas operacionais em relação ao total de tentativas, preservando as contagens absolutas. As métricas devem ser calculadas somente quando os denominadores forem não nulos. A frequência efetiva corresponde ao número de quadros processados dividido pelo tempo de análise; deve ser acompanhada por latência de classificação e consumo de memória na plataforma embarcada. Valores configurados de resolução e frequência não substituem essas medições.
+\subsection{Resultados de desenvolvimento e limites da evidência}
+O resultado de desenvolvimento é a implementação da cadeia de pontos de referência, análise de objeto e decisão sequencial, com interface de acompanhamento e mecanismos de integração da versão \texttt{vision-v3}, identificada como 3.0.0. A interface de desenvolvimento permite inspecionar pontos, distâncias, contornos e estado da máquina. Testes automatizados de estados, protocolo, cancelamento e câmera verificam comportamento de software, não a capacidade de reconhecimento em situações reais.
 Não foi consolidada uma avaliação quantitativa da versão visual final com referência independente. Assim, não são atribuídas taxas de acerto, sensibilidade ou confirmação de ingestão a essa configuração.
+A confirmação de objeto e a evidência de desaparecimento podem ocorrer com um único quadro processado, tornando-as sensíveis a variações momentâneas. A ausência temporária de pontos faciais pode ser interpretada como ausência de abertura da boca e favorecer transições incorretas. Oclusões pelos dedos, contornos de outros objetos e perda de quadros também podem comprometer a sequência. Esses são riscos identificados na implementação, cujo impacto ainda precisa ser medido.
+Como continuidade, propõem-se limiares proporcionais às dimensões corporais, confirmação em múltiplos quadros, tratamento explícito da perda de pontos e melhoria da seleção de objetos. Tais melhorias não são descritas como já implantadas. O módulo reconhece o processo visual, mas não identifica composição, dose química, deglutição ou resposta terapêutica.

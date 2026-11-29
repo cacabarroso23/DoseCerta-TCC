@@ -1,60 +1,65 @@
-DOSECERTA — RESTAURAÇÃO DA FORMATAÇÃO FEI — 29/11/2026
+DOSECERTA — REVISÃO EDITORIAL E TÉCNICA
 
-ESTADO DESTA ENTREGA
-Fontes corrigidos. Sem PDF novo compilado ou revisão visual certificada.
-Esta entrega substitui o ZIP DoseCerta_LaTeX_atualizado_2026-11-29.zip.
-Não confundir aprovação das checagens estáticas com aprovação da diagramação.
+ENTRADA DO PROJETO
+Abra main.tex no Overleaf e selecione pdfLaTeX. O arquivo .latexmkrc
+configura a rotina de bibliografia e referências. Importe todo o projeto.
+Alternativa local: bash compilar.sh (requer TeX Live, BibTeX e Python 3).
 
-COMO USAR
-1. Faça uma cópia/branch do projeto atual antes de substituir arquivos.
-2. Para evitar misturar preâmbulos, importe este ZIP em um projeto novo no Overleaf.
-3. Selecione main.tex como arquivo principal e pdfLaTeX como compilador.
-4. Use Recompilar do zero. Depois confira o PDF: capa, folha de rosto, resumo,
-   listas, sumário, títulos, tabelas, figuras, referências, apêndices e anexos.
-5. Só então atualize o projeto compartilhado e o PDF de entrega.
-   Enviar o ZIP ao GitHub como arquivo não atualiza os fontes dentro dele.
-6. Para compilação local com TeX e abntex2 instalados: sh compilar.sh.
-   O script interrompe em erros e executa as passagens LaTeX/BibTeX necessárias.
+STATUS DA ENTREGA
+O conteúdo-fonte foi revisado. A checagem estática não identificou erros
+nas inclusões, figuras, rótulos, referências cruzadas ou chaves bibliográficas.
+NÃO foi compilado nem gerado PDF nesta rodada, conforme solicitado.
+Paginação, quebras e diagramação visual ainda dependem da compilação.
+A ausência de marcadores no fonte não substitui sua conferência no PDF.
 
-CORREÇÕES DE FORMATAÇÃO
-- Pacote times restaurado, como no template FEI (família Times/Nimbus Roman).
-- Tamanho 12 pt e fonte romana nos títulos, com hierarquia do template.
-- Recuo de 1,3 cm e primeiro parágrafo indentado, conforme o arquivo .tex FEI.
-- Margens 3 cm (esquerda/superior), 2 cm (direita/inferior) e espaçamento 1,5
-  preservados na classe USPSC.
-- Legendas de tabelas, quadros e figuras alinhadas à esquerda, conforme o template.
-- Capa e folha de rosto voltaram às rotinas gráficas da classe FEI, sem desenho
-  autoral em main.tex. Corrigidos os argumentos dessas rotinas sem alterar o layout.
-- abntex2cite agora é carregado explicitamente antes de ABNT6023-10520.
-  A ausência desse carregamento era compatível com o texto de opção ABNT impresso
-  na capa. A dependência também foi declarada no pacote de compatibilização.
-- Estilo bibliográfico classe/abntex2-alf-USPSC restaurado, sem declaração duplicada.
-- Retiradas as sobrescritas de profundidade de títulos/sumário e demais ajustes
-  de apresentação introduzidos na entrega anterior.
+ALTERAÇÕES PRINCIPAIS
+- Dedicatória com o texto fornecido.
+- Folha de rosto: bloco da natureza com recuo de 8 cm e espaçamento
+  simples; orientador em novo parágrafo com rótulo Orientador:.
+- Guia FEI: estrutura institucional mantida; fonte Times 12 no corpo,
+  recuo de 1,25 cm e entrelinhas de 1,5; resumos em parágrafo único.
+- Resumo e abstract sem contagens de testes, com conclusão dos achados.
+- Câmera no dispositivo e reconhecimento da sequência visual desenvolvidos
+  na introdução, fundamentação, objetivos e método. O registro automático
+  da tomada vem da visão; os limites de deglutição e efeito terapêutico
+  são explicados depois da função, sem descrever o diferencial como ausente.
+- Datas do desenvolvimento retiradas da narrativa, mantendo versões,
+  durações técnicas e dados bibliográficos necessários.
+- Trabalho apresentado como coletivo, sem atribuições nominais de etapas.
+- Estudo de soluções existentes: Pivotell, Hero, MedaCube e AiCure,
+  incluindo dados, vantagens, limites e referências; referência construtiva
+  por discos rotativos descrita como ponto de partida, não cópia integral.
+- Armazenamento: fundamentos na base teórica; proposta no projeto mecânico;
+  programa de validação nos trabalhos futuros. Sete dias, 28 dias e oito
+  semanas são horizontes propostos, não validade comprovada.
+- Medições de umidade, estudos farmacêuticos e métricas ausentes não foram
+  fabricados. Contagens e proporções históricas dos resultados preservadas.
+- Associação equivocada entre uma referência de valproato e nifedipina
+  corrigida; figura original de armazenamento mantida somente no histórico.
 
-CONTEÚDO PRESERVADO
-Capítulos, pretextuais, pós-textuais, imagens, dados, bibliografia e metadados dos
-integrantes são idênticos aos do último ZIP. Não se alteraram nomes nesta correção.
-As atualizações documentadas de 28/11 continuam presentes. Testes MCP/API citados
-no texto são resultados reportados nas evidências, não executados nesta sessão.
-A ficha catalográfica e as pendências formais continuam sem solução nesta cópia.
-Não há autorização implícita para apagar pendências ou históricos do repositório.
+CONFERÊNCIA
+python3 verificar_fontes.py
+python3 verificar_compilacao.py  # somente após gerar main.pdf e main.log
+O segundo verificador identifica erros e marcadores no PDF, mas não
+substitui inspeção visual das páginas, tabelas, figuras e folha de rosto.
 
-REFERÊNCIAS E LIMITAÇÕES
-Foi consultado o texto indexado integral de FEI-template.tex na pasta fei_latex
-indicada pela autora. Não foi possível baixar os bytes desse .tex do SharePoint
-(TRANSFORM_ERROR; acesso direto retornou 403). Não se afirma cópia byte a byte
-desse arquivo. A classe e o estilo bibliográfico foram conferidos com classe.zip,
-e a família tipográfica foi conferida no FEI-template.pdf já anexado pela autora.
-Não há pdfLaTeX/BibTeX neste ambiente; a tentativa de compilação foi interrompida.
-Portanto, esta entrega NÃO certifica conformidade visual ou aprovação FEI/ABNT.
+RASTREABILIDADE
+REVISAO/checagem_estatica.json: resultado da checagem estática.
+REVISAO/arquivos_alterados.json: manifesto e hashes dos arquivos revisados.
+REVISAO/fontes_armazenamento: materiais originais de apoio, não impressos.
+Dados e Documentacao: evidências e documentação técnica preservadas.
 
-REGISTROS
-- REVISAO/correcao_formatacao_FEI.json: origem, decisões e limitações.
-- REVISAO/testes_correcao_FEI.json: testes específicos e preservação do conteúdo.
-- REVISAO/correcao_formatacao_FEI.patch: diferenças contra o último ZIP.
-- REVISAO/arquivos_correcao_FEI.json: hashes dos arquivos alterados nesta correção.
-- REVISAO/template_FEI_texto_indexado.txt: referência textual, não compilável.
-- MANIFESTO_SHA256.json: hashes atuais de todos os arquivos, exceto o próprio manifesto.
-- Demais patches, manifestos e relatórios em REVISAO são históricos de rodadas
-  anteriores; não substituem o manifesto ou o estado desta entrega.
+ATUALIZAÇÃO FINAL — SOLUÇÕES, ARMAZENAMENTO E VISÃO
+- Oito imagens reais fornecidas para revisão incluídas em quatro figuras:
+  Pivotell (2), Hero (2), MedaCube (3) e AiCure (1). Os quatro esquemas
+  anteriores foram substituídos no texto; seus PNGs são históricos.
+- Três arquivos de apoio de armazenamento integrados criticamente e
+  preservados em REVISAO/fontes_armazenamento.
+- Vínculo entre 7 dias, 28 dias e 8 semanas e as respectivas referências
+  explicitado. Cinco semanas do SPS não foram confundidas com oito.
+- Anexo DoseCerta_Visao_Computacional.docx priorizado na revisão;
+  cópia preservada em REVISAO/fontes_visao.
+- Sem resultados experimentais ou estabilidade farmacêutica inventados.
+- Conferência visual das oito imagens realizada separadamente.
+- Sem compilação e sem inspeção visual de PDF final.
+- Consulte REVISAO/conferencia_final_sem_compilar.txt para os limites.

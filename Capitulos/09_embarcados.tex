@@ -20,7 +20,7 @@ A perda da resposta não autoriza repetir um novo movimento: primeiro é necess�
 \centering
 \caption{Reserva durável, envio e acompanhamento de um comando DC1}\label{fig:transacao_dc1}
 \includegraphics[width=0.86\textwidth,height=0.58\textheight,keepaspectratio]{Figuras/SharePoint/transacao_dc1.png}
-\fonte{Autoria própria (2026).}
+\fonte{Elaboração própria.}
 \end{figure}
 O reconhecimento elétrico do I²C apenas participa da transferência.
 A admissão do comando e a conclusão do mecanismo são respostas da aplicação.
@@ -33,7 +33,7 @@ Dessa forma, o processamento da aplicação não precisa ocorrer integralmente d
 \centering
 \caption{Organização do firmware: comunicação, processamento e atuação}\label{fig:firmware_estrutura}
 \includegraphics[width=0.94\textwidth,height=0.58\textheight,keepaspectratio]{Figuras/SharePoint/firmware_estrutura.png}
-\fonte{Autoria própria (2026).}
+\fonte{Elaboração própria.}
 \end{figure}
 A cópia publicada do estado permite que a central consulte uma resposta preparada.
 No submódulo, o controle do prazo do movimento também dispõe de temporização local.
@@ -47,7 +47,7 @@ A Figura~\ref{fig:estados_motor} apresenta as transições entre prontidão, exe
 \centering
 \caption{Estados do submódulo para execução e reconhecimento de movimentos}\label{fig:estados_motor}
 \includegraphics[width=0.94\textwidth,height=0.58\textheight,keepaspectratio]{Figuras/SharePoint/estados_motor.png}
-\fonte{Autoria própria (2026).}
+\fonte{Elaboração própria.}
 \end{figure}
 Os estados de término, aborto, erro e interrupção são mantidos até o reconhecimento pertinente.
 Esse comportamento impede que uma nova solicitação apague o contexto necessário para interpretar o movimento anterior.
@@ -64,7 +64,7 @@ O controle conserva a exclusão do barramento durante essa troca, de modo que a 
 \centering
 \caption{Sequência de consulta de amostra do ADC pelo controlador da central}\label{fig:consulta_adc}
 \includegraphics[width=0.86\textwidth,height=0.58\textheight,keepaspectratio]{Figuras/SharePoint/consulta_adc.png}
-\fonte{Autoria própria (2026).}
+\fonte{Elaboração própria.}
 \end{figure}
 \subsection{Atualização pelo barramento}
 \chamadafigura{A manutenção das ESP32 utiliza o mesmo barramento modular para transferir a imagem de firmware.
@@ -76,7 +76,7 @@ A imagem da ESP32 não possui assinatura criptográfica, diferentemente da relea
 \centering
 \caption{Estrutura de atualização das ESP32 pelo barramento I²C}\label{fig:ota_blocos}
 \includegraphics[width=0.94\textwidth,height=0.58\textheight,keepaspectratio]{Figuras/SharePoint/ota_blocos.png}
-\fonte{Autoria própria (2026).}
+\fonte{Elaboração própria.}
 \end{figure}
 \chamadafigura{A sequência da Figura~\ref{fig:ota_sequencia} separa preparação, envio, finalização, reinício e confirmação.
 Ativar uma imagem e comprovar sua inicialização são etapas diferentes.
@@ -85,7 +85,7 @@ A retenção do estado de manutenção evita que a interrupção da sessão seja
 \centering
 \caption{Transferência, ativação e confirmação de uma atualização de firmware}\label{fig:ota_sequencia}
 \includegraphics[width=0.77\textwidth,height=0.58\textheight,keepaspectratio]{Figuras/SharePoint/ota_sequencia.png}
-\fonte{Autoria própria (2026).}
+\fonte{Elaboração própria.}
 \end{figure}
 A configuração instalada deve ser identificada por versão e manifesto de gravação.
 Essa identificação conecta o firmware às rotinas da central, apresentadas no item seguinte, e aos testes de interrupção, duplicata e recuperação.

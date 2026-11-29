@@ -11,7 +11,7 @@ A Figura~\ref{fig:distribuicao_alimentacao} apresenta a organização funcional.
 \centering
 \caption{Distribuição funcional da alimentação de 5 V e da referência comum}\label{fig:distribuicao_alimentacao}
 \includegraphics[width=0.94\textwidth,height=0.58\textheight,keepaspectratio]{Figuras/SharePoint/distribuicao_alimentacao.png}
-\fonte{Autoria própria (2026).}
+\fonte{Elaboração própria.}
 \end{figure}
 A corrente nominal da fonte não corresponde ao consumo do aparelho.
 A avaliação do fornecimento considera queda de tensão e corrente durante repouso, comunicação e atuação.
@@ -27,7 +27,7 @@ A interface de quatro vias deve ser identificada por continuidade, pois uma rela
 \centering
 \caption{Ligações funcionais da unidade central}\label{fig:circuito_central}
 \includegraphics[width=0.94\textwidth,height=0.58\textheight,keepaspectratio]{Figuras/SharePoint/circuito_central.png}
-\fonte{Autoria própria (2026).}
+\fonte{Elaboração própria.}
 \end{figure}
 \chamadafigura{O buzzer é alimentado pelo ramal de 5 V e chaveado pelo transistor 2N7000.
 O GPIO17 atua na porta, e o resistor de 10 k\ensuremath{\Omega} entre porta e fonte mantém a condição de desligamento.
@@ -37,7 +37,7 @@ A identificação dos terminais e a condução com 3,3 V devem ser conferidas pa
 \centering
 \caption{Estágio de acionamento do buzzer com transistor 2N7000}\label{fig:buzzer}
 \includegraphics[width=0.91\textwidth,height=0.58\textheight,keepaspectratio]{Figuras/SharePoint/buzzer.png}
-\fonte{Autoria própria (2026).}
+\fonte{Elaboração própria.}
 \end{figure}
 \subsection{Submódulo dosador}
 \chamadafigura{No submódulo, a ESP32 controla o 28BYJ-48 por meio da placa ULN2003 e lê o TCRT5000 no ADC1.
@@ -48,7 +48,7 @@ A Figura~\ref{fig:circuito_submodulo} reúne essas ligações.}
 \centering
 \caption{Ligações funcionais do submódulo dosador}\label{fig:circuito_submodulo}
 \includegraphics[width=0.94\textwidth,height=0.58\textheight,keepaspectratio]{Figuras/SharePoint/circuito_submodulo.png}
-\fonte{Autoria própria (2026).}
+\fonte{Elaboração própria.}
 \end{figure}
 O emissor infravermelho utiliza resistor de 220\ensuremath{\Omega}; o fototransistor é lido com resistor de 10 k\ensuremath{\Omega} para 3,3 V.
 A leitura é interpretada em conjunto com o movimento e a calibração, não como um detector independente de ingestão.
@@ -61,7 +61,7 @@ A Figura~\ref{fig:circuito_intermediario} apresenta a topologia funcional, e a T
 \centering
 \caption{Ligações funcionais dos LEDs e dos drivers do intermediário}\label{fig:circuito_intermediario}
 \includegraphics[width=0.94\textwidth,height=0.58\textheight,keepaspectratio]{Figuras/SharePoint/circuito_intermediario.png}
-\fonte{Autoria própria (2026).}
+\fonte{Elaboração própria.}
 \end{figure}
 {\small\begin{longtable}{p{\dimexpr0.22\linewidth-2\tabcolsep\relax}p{\dimexpr0.22\linewidth-2\tabcolsep\relax}p{\dimexpr0.22\linewidth-2\tabcolsep\relax}p{\dimexpr0.22\linewidth-2\tabcolsep\relax}}
 \caption{GPIO dos canais luminosos do intermediário}\label{tab:eletrica-gpio}\\
@@ -71,7 +71,7 @@ L1 & 27 & 26 & 25\\\hline
 L2 & 33 & 32 & 23\\\hline
 L3 & 22 & 21 & 19\\\hline
 L4 & 18 & 17 & 16\\\hline
-\end{longtable}\noindent Fonte: Autoria própria (2026).\par}
+\end{longtable}\noindent Fonte: Elaboração própria.\par}
 \chamadafigura{A disposição dos encaixes e dos canais é mostrada na Figura~\ref{fig:encaixes_intermediario}.
 Cada posição fica entre dois LEDs, permitindo identificá-la pelo par adjacente.
 Assim, a confirmação visual de uma posição não depende de um LED instalado no submódulo.}
@@ -79,7 +79,7 @@ Assim, a confirmação visual de uma posição não depende de um LED instalado 
 \centering
 \caption{Disposição funcional dos encaixes e canais luminosos do intermediário}\label{fig:encaixes_intermediario}
 \includegraphics[width=0.94\textwidth,height=0.58\textheight,keepaspectratio]{Figuras/SharePoint/encaixes_intermediario.png}
-\fonte{Autoria própria (2026).}
+\fonte{Elaboração própria.}
 \end{figure}
 \subsection{Barramento, contatos e verificações}
 As vias de alimentação e comunicação atravessam os encaixes no mesmo nó elétrico.
@@ -114,7 +114,7 @@ Sinalização & Buzzer / 1; MOSFET 2N7000 / 1 & Acionamento no GPIO17, resistor 
 Interface modular & Contatos pogo e chicote de quatro vias & +5 V, GND, SDA e SCL; conferir quantidade de contatos e bitolas instaladas\\\hline
 Montagem elétrica & Resistores de 220~$\Omega$, 330~$\Omega$ e 10 k$\Omega$ & Sensor, LEDs e polarização conforme esquema; conferir contagem e potência instaladas\\\hline
 Montagem mecânica & Peças impressas V75, acoplamento e fixadores & Estrutura detalhada na Tabela~\ref{tab:v75-dimensoes}; polímero e fixadores instalados a confirmar\\\hline
-\end{longtable}\noindent Fonte: Autoria própria (2026).\par}
+\end{longtable}\noindent Fonte: Elaboração própria.\par}
 A capacidade nominal da fonte não é o consumo medido.
 Capacitores sugeridos para desacoplamento, expansão de módulos e componentes de propostas anteriores não foram incorporados à lista como se sua instalação estivesse confirmada.
 O custo realizado deve ser apurado por item efetivamente adquirido e utilizado, separadamente do orçamento inicial.
@@ -127,7 +127,7 @@ A habilitação, o ajuste e a retenção de tempo após retirada da alimentaçã
 \centering
 \caption{Interior da central: (a) conjunto aberto; (b) Raspberry Pi; (c) cabo da câmera; (d) módulo RTC e conexões}\label{fig:central_interna_2026}
 \includegraphics[width=0.94\textwidth,height=0.58\textheight,keepaspectratio]{Figuras/Validacao20261126/central_eletronica.jpg}
-\fonte{Autoria própria (2026).}
+\fonte{Elaboração própria.}
 \end{figure}
 \chamadafigura{As Figuras~\ref{fig:int_fisico_2026} e~\ref{fig:int_chicote_2026} permitem relacionar os encaixes, indicadores e chicote à descrição funcional.
 O I²C comum identifica a placa, não a posição física do encaixe; a associação continua dependente de cadastro e confirmação humana.
@@ -136,13 +136,13 @@ A orientação dos canais não foi deduzida das cores aparentes nas fotos.}
 \centering
 \caption{Intermediário: (a) cavidades de encaixe; (b) contatos superiores; (c) LEDs verdes; (d) submódulo encaixado com LEDs azuis}\label{fig:int_fisico_2026}
 \includegraphics[width=0.94\textwidth,height=0.58\textheight,keepaspectratio]{Figuras/Validacao20261126/intermediario.jpg}
-\fonte{Autoria própria (2026).}
+\fonte{Elaboração própria.}
 \end{figure}
 \begin{figure}[H]
 \centering
 \caption{Intermediário aberto: (a) submódulo no encaixe; (b) chicote; (c) contatos e ligações inferiores}\label{fig:int_chicote_2026}
 \includegraphics[width=0.94\textwidth,height=0.58\textheight,keepaspectratio]{Figuras/Validacao20261126/intermediario_chicote.jpg}
-\fonte{Autoria própria (2026).}
+\fonte{Elaboração própria.}
 \end{figure}
 \chamadafigura{A Figura~\ref{fig:sub_eletronica_2026} documenta ESP32, motor e placa de acionamento do submódulo.
 Esses registros vinculam a descrição aos componentes montados, sem substituir medições de tensão, corrente ou temperatura sob carga.}
@@ -150,7 +150,7 @@ Esses registros vinculam a descrição aos componentes montados, sem substituir 
 \centering
 \caption{Eletrônica do submódulo: (a) motor e driver; (b) ESP32; (c) conjunto 28BYJ-48 e interface de potência}\label{fig:sub_eletronica_2026}
 \includegraphics[width=0.94\textwidth,height=0.58\textheight,keepaspectratio]{Figuras/Validacao20261126/sub_eletronica.jpg}
-\fonte{Autoria própria (2026).}
+\fonte{Elaboração própria.}
 \end{figure}
 
 \subsection{Limites da evidência disponível}

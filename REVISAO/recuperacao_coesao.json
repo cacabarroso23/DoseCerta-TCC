@@ -1,0 +1,66 @@
+[
+  {
+    "arquivo": "Capitulos/01_introducao.tex",
+    "preposicoes_recuperadas": 1
+  },
+  {
+    "arquivo": "Capitulos/02_fundamentacao.tex",
+    "preposicoes_recuperadas": 4
+  },
+  {
+    "arquivo": "Capitulos/03_estado_da_arte.tex",
+    "preposicoes_recuperadas": 4
+  },
+  {
+    "arquivo": "Capitulos/04_metodologia.tex",
+    "preposicoes_recuperadas": 3
+  },
+  {
+    "arquivo": "Capitulos/06_arquitetura.tex",
+    "preposicoes_recuperadas": 1
+  },
+  {
+    "arquivo": "Capitulos/07_projeto_mecanico.tex",
+    "preposicoes_recuperadas": 2
+  },
+  {
+    "arquivo": "Capitulos/09_embarcados.tex",
+    "preposicoes_recuperadas": 3
+  },
+  {
+    "arquivo": "Capitulos/10_backend.tex",
+    "preposicoes_recuperadas": 1
+  },
+  {
+    "arquivo": "Capitulos/11_aplicativo.tex",
+    "preposicoes_recuperadas": 2
+  },
+  {
+    "arquivo": "Capitulos/14_testes.tex",
+    "preposicoes_recuperadas": 4
+  },
+  {
+    "arquivo": "Capitulos/16_discussao.tex",
+    "preposicoes_recuperadas": 1
+  },
+  {
+    "arquivo": "Capitulos/10b_dados_rastreabilidade.tex",
+    "preposicoes_recuperadas": 2
+  },
+  {
+    "arquivo": "Capitulos/02c_diretrizes.tex",
+    "preposicoes_recuperadas": 2
+  },
+  {
+    "arquivo": "Capitulos/02d_armazenamento.tex",
+    "preposicoes_recuperadas": 5
+  },
+  {
+    "arquivo": "Capitulos/07a_proposta_armazenamento.tex",
+    "preposicoes_recuperadas": 1
+  },
+  {
+    "arquivo": "Capitulos/17a_validacao_armazenamento.tex",
+    "preposicoes_recuperadas": 3
+  }
+]

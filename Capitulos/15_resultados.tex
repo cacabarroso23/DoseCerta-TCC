@@ -2,12 +2,12 @@
 Esta seção apresenta os resultados dos testes e registros produzidos pelos autores durante o desenvolvimento do DoseCerta.
 A análise diferencia configurações, versões, testes automatizados, respostas dos controladores e observações físicas.
 Os resultados exploratórios não são apresentados como validação clínica nem como campanha controlada da configuração final.
-O módulo HW-084 com DS3231M estava presente, mas, em 26 de novembro, não estava ativado no Linux; a referência temporal confiável dependia da rede.
+O módulo HW-084 com DS3231M estava presente, mas não estava ativado no Linux na configuração avaliada; a referência temporal confiável dependia da rede.
 A bateria compatível ainda precisava ser conferida.
 \subsection{Configuração registrada}
-Às 22h10 de 26 de novembro, a central registrava runtime 0.9.2, release \texttt{2026.11.25-cam-3}, INT01 0.3.1 e SUB01 0.6.1, em ambiente Simulado.
+Na coleta de referência, a central registrava runtime 0.9.2, release \texttt{2026.11.25-cam-3}, INT01 0.3.1 e SUB01 0.6.1, em ambiente Simulado.
 O provisionamento documentado é 0.1.0+dc9.
-As duas placas respondiam na coleta posterior, superando o relato de indisponibilidade de 25 de novembro, mas sem demonstrar a correção da causa.
+As duas placas respondiam na coleta posterior, superando o relato anterior de indisponibilidade, mas sem demonstrar a correção da causa.
 O RTC não estava habilitado no Linux e a dispensação agendada permanecia desligada.
 As fotografias da Seção~\ref{cap:mecanica} documentam a montagem, e a Tabela~\ref{tab:v75-dimensoes} apresenta as cotas nominais V75.
 A inspeção dimensional das peças impressas permanece uma avaliação distinta.
@@ -16,7 +16,7 @@ A inspeção dimensional das peças impressas permanece uma avaliação distinta
 As três calibrações salvas têm 15 intervalos, média de 819,2 fases, desvio-padrão amostral de aproximadamente 11,2, mínimo 806 e máximo 846.
 Cada perfil fecha 4.096 fases por construção da representação; a média coincide com $4.096/5$ e não comprova precisão angular absoluta.
 Não há encoder nem conferência independente de repetibilidade angular.
-O perfil ativo de 7 de novembro, 23h24, apresenta centros em 0, 814, 1.639, 2.451 e 3.266 fases e intervalos 814, 825, 812, 815 e 830.
+O perfil ativo de calibração apresenta centros em 0, 814, 1.639, 2.451 e 3.266 fases e intervalos 814, 825, 812, 815 e 830.
 A faixa de vazio é 1.556--2.920 e a de ocupado 1--1.139.
 A separação de 417 contagens entre as faixas do perfil ativo não é taxa de classificação: a maior leitura ocupada entre os três perfis é 1.148, portanto a síntese ``ocupado até 1.139 nas três calibrações'' seria imprecisa.
 A influência óptica do reservatório e a intervenção com fita preta são analisadas adiante nesta seção.
@@ -28,10 +28,10 @@ A queda de alimentação é diagnóstico confirmado em uma ocorrência de browno
 \centering
 \caption{Faixas ADC de ocupado e vazio nos três perfis salvos}\label{fig:result-faixas}
 \includegraphics[width=0.94\textwidth,keepaspectratio]{Figuras/Validacao20261126/faixas_calibracao.png}
-\fonte{Autoria própria (2026).}
+\fonte{Elaboração própria.}
 \end{figure}
 \subsection{Comunicação e controle embarcado}
-O registro DC1 contém 3.430 comandos entre 17 de outubro e 26 de novembro, em 17 dias de uso: 2.669 para INT01 e 761 para SUB01.
+O registro DC1 contém 3.430 comandos em 17 dias de uso registrados: 2.669 para INT01 e 761 para SUB01.
 Os identificadores registrados são únicos e contíguos por placa.
 Isso caracteriza o banco examinado; não prova ausência de toda tentativa de transmissão ou duplicação física não registrada.
 Das entradas, 3.071 estão em \texttt{ACKNOWLEDGED} e 359 em \path{MOTION_ACKNOWLEDGED}.
@@ -47,7 +47,7 @@ A telemetria posterior distingue leituras de estado das operações de motor.
 Localização concluída / sessões & 1/12 & 3/7 & 2/2\\\hline
 Calibração \texttt{calibrate\_slot} concluída / sessões & 1/18 & 2/5 & 0/3\\\hline
 \end{longtable}
-\noindent Fonte: Autoria própria (2026).\par}
+\noindent Fonte: Elaboração própria.\par}
 A operação distinta \texttt{calibrate\_five} tem uma sessão concluída e não foi somada à linha de \texttt{calibrate\_slot}.
 O resultado 2/2 de localização pertence ao grupo histórico dc8-6 em diante; não é amostra específica da release 0.9.2 nem comprova a meta proposta de 98\%.
 \subsubsection{Dispensação: sessão, ciclo e quantidade física}
@@ -63,7 +63,7 @@ Cavidade verificada vazia após retorno & 4\\\hline
 Saída com reabastecimento, segundo o controlador & 2\\\hline
 Unidade retida & 4\\\hline
 Intenção de ciclo sem releitura & 2\\\hline
-\end{longtable}\noindent Fonte: Autoria própria (2026).\par}
+\end{longtable}\noindent Fonte: Elaboração própria.\par}
 Quatro dos dez ciclos com releitura foram classificados como retenção.
 Essa proporção descreve a pequena amostra disponível, não a taxa de erro final do produto.
 Os dois casos de reabastecimento terminam com leitura ocupada ou ambígua, de modo que a interpretação do controlador precisa permanecer separada da observação física.
@@ -74,10 +74,10 @@ Sem contagem humana por ciclo, não se calcula taxa pedido = saída nem se demon
 \centering
 \caption{Categorias dos ciclos registrados, sem contagem física independente}\label{fig:result-ciclos}
 \includegraphics[width=0.94\textwidth,keepaspectratio]{Figuras/Validacao20261126/desfechos_ciclos.png}
-\fonte{Autoria própria (2026).}
+\fonte{Elaboração própria.}
 \end{figure}
 \subsection{Resultados da dispensação vinculada}
-Foram analisados, no Oficial, oito registros iniciados entre 29 de outubro e 8 de novembro, não oito execuções homogêneas bem-sucedidas.
+Foram analisados, no Oficial, oito registros exploratórios, não oito execuções homogêneas bem-sucedidas.
 Três pedidos (2, 6 e 7) foram recusados antes de mover e têm relato de zero saída.
 Há três ciclos completos com veredito: no 3, o sensor indica retenção e o relato é zero; no 4, leitura vazia e relato de uma unidade; no 5, retenção e resposta ``não observado''.
 O 8 requer reconciliação, com relato de uma unidade.
@@ -88,7 +88,7 @@ Nas seis linhas restantes, a redução registrada corresponde à quantidade rela
 Não há contagem física independente do reservatório que demonstre integridade em todas as linhas.
 Da mesma forma, a ausência de unidade extra nos relatos completos não é garantia de ausência de dose dupla nos oito casos.
 Não se calcularam estimativas de eficácia ou segurança a partir de registros com observação incompleta.
-A Tabela~\ref{tab:ensaios-simulado} contém sete linhas de 14 de novembro.
+A Tabela~\ref{tab:ensaios-simulado} contém sete registros de ensaio.
 O campo \texttt{fechamento} registra quatro encerramentos automáticos, dois relatos humanos de demonstração e uma linha sem fechamento.
 Portanto, cinco casos estão sem quantidade humana, mas apenas quatro estão explicitamente encerrados automaticamente.
 Nos dois relatos de demonstração, foram informadas duas unidades, com retenção indicada pelo sensor e estoque registrado 10 para 10.
@@ -111,47 +111,47 @@ A temperatura da Raspberry, em 173 leituras, variou de 53,692 a 57,458 graus Cel
 Há 121 amostras com fila não vazia no resumo, portanto não se afirma que todas as filas estiveram vazias durante a janela.
 A coleta sem movimento não avalia ruído e alimentação durante atuação.
 \subsection{Servidor, enlace e atualização}
-No Simulado, foram registrados 98.722 relatórios de estado no intervalo de 14 a 26 de novembro, mediana entre relatórios de 10,53 s e 29 lacunas maiores que 60 s.
+No Simulado, foram registrados 98.722 relatórios de estado no intervalo analisado, mediana entre relatórios de 10,53 s e 29 lacunas maiores que 60 s.
 A disponibilidade estimada do enlace é 98,90\% em 293,60 h, com 3,22 h de lacunas.
 Inclui desligamentos deliberados e não mede a proporção de eventos corretamente sincronizados; não pode ser comparada diretamente à meta de 99\% de sincronização.
 No Oficial, os 40 comandos de LED foram aplicados, com mediana de 1,26 s até reconhecimento.
 Esse recorte não caracteriza a latência do motor.
-O histórico de instalação contém 46 releases da Raspberry; o histórico identifica 27 instalações pelo atualizador desde 24 de outubro, três recusas antes da troca e uma reversão automática.
+O histórico de instalação contém 46 releases da Raspberry; o histórico identifica 27 instalações pelo atualizador no período analisado, três recusas antes da troca e uma reversão automática.
 Para ESP32 há quatro atualizações aceitas e três tentativas iniciais canceladas mantendo a imagem anterior.
 Não se generaliza esse histórico para toda corrupção ou interrupção possível.
 \subsubsection{Rodadas e limites da validação de integração}
-Nos testes de 19 de outubro, foram verificados retornos de sensores, LEDs, câmera, calibração e atualização das placas; também foi observado problema físico em uma conexão magnética/pogo.
+Nos testes iniciais de integração, foram verificados retornos de sensores, LEDs, câmera, calibração e atualização das placas; também foi observado problema físico em uma conexão magnética/pogo.
 Os casos exploratórios orientaram correções, mas não caracterizam uma campanha de repetibilidade do encaixe.
-Em 25 de novembro foram executadas verificações de tipos, contratos entre camadas e testes de caixa preta e branca; parte das falhas dependia de hardware ou de contexto de execução.
+Na rodada de integração foram executadas verificações de tipos, contratos entre camadas e testes de caixa preta e branca; parte das falhas dependia de hardware ou de contexto de execução.
 Como o registro não fornece uma nova contagem consolidada por suíte, ele complementa a análise qualitativa e não substitui os números da Tabela~\ref{tab:result-software}.
-A nova execução de 27 de novembro do executor da campanha não equivale à execução dos seus ensaios físicos.
+A nova execução do executor da campanha não equivale à execução dos seus ensaios físicos.
 \subsubsection{Suítes automatizadas}
 A Tabela~\ref{tab:result-software} reproduz rodadas identificadas na tabela histórica, sem somá-las.
 Suíte completa, grupo focado, teste de navegador e interação humana são unidades diferentes.
 {\small\setlength{\tabcolsep}{3pt}\begin{longtable}{p{\dimexpr0.28\linewidth-2\tabcolsep\relax}p{\dimexpr0.13\linewidth-2\tabcolsep\relax}p{\dimexpr0.11\linewidth-2\tabcolsep\relax}p{\dimexpr0.11\linewidth-2\tabcolsep\relax}p{\dimexpr0.11\linewidth-2\tabcolsep\relax}p{\dimexpr0.11\linewidth-2\tabcolsep\relax}}
 \caption{Rodadas de software e seus desfechos}\label{tab:result-software}\\
-\hline\textbf{Suíte / data} & \textbf{Casos} & \textbf{Aprov.} & \textbf{Falhas} & \textbf{Erros} & \textbf{Ignor.}\\\hline\endfirsthead
-\hline\textbf{Suíte / data} & \textbf{Casos} & \textbf{Aprov.} & \textbf{Falhas} & \textbf{Erros} & \textbf{Ignor.}\\\hline\endhead
-Runtime 0.7.7, 03/11 & 712 & 711 & 0 & 1 & 0\\\hline
-Runtime 0.9.2, 25/11 & 824 & 823 & 0 & 1 & 0\\\hline
-API, 25/11 & 297 & 295 & 0 & 2 & 0\\\hline
-Provisionamento dc8, 03/11 & 227 & 227 & 0 & 0 & 0\\\hline
-Care, 07/11 & 293 & 279 & 14 & 0 & 0\\\hline
-App com isolamento, 25/11 & 363 & 347 & 12 & 0 & 4\\\hline
-Executor da campanha, 26/11 & 42 & 42 & 0 & 0 & 0\\\hline
-\end{longtable}\noindent Fonte: Autoria própria (2026).\par}
+\hline\textbf{Suíte / versão} & \textbf{Casos} & \textbf{Aprov.} & \textbf{Falhas} & \textbf{Erros} & \textbf{Ignor.}\\\hline\endfirsthead
+\hline\textbf{Suíte / versão} & \textbf{Casos} & \textbf{Aprov.} & \textbf{Falhas} & \textbf{Erros} & \textbf{Ignor.}\\\hline\endhead
+Runtime 0.7.7 & 712 & 711 & 0 & 1 & 0\\\hline
+Runtime 0.9.2 & 824 & 823 & 0 & 1 & 0\\\hline
+API & 297 & 295 & 0 & 2 & 0\\\hline
+Provisionamento dc8 & 227 & 227 & 0 & 0 & 0\\\hline
+Care & 293 & 279 & 14 & 0 & 0\\\hline
+App com isolamento & 363 & 347 & 12 & 0 & 4\\\hline
+Executor da campanha & 42 & 42 & 0 & 0 & 0\\\hline
+\end{longtable}\noindent Fonte: Elaboração própria.\par}
 O erro do runtime pertence ao teste legado \texttt{test\_can\_hardware}; a API registra dois erros antigos de ambiente.
-O app de 25 de novembro apresenta 12 falhas e quatro ignorados mesmo na execução isolada; ``nenhuma falha nova'' não significa aprovação integral.
+O app da rodada de integração apresenta 12 falhas e quatro ignorados mesmo na execução isolada; ``nenhuma falha nova'' não significa aprovação integral.
 A rodada de provisionamento corresponde a dc8 e não foi atribuída à versão dc9.
 
-Em 18 de novembro, foram registrados 224/240 casos aprovados na suíte geral e 341/359 no Care, incluindo quatro ignorados.
-Não se trata de reexecução posterior à rodada de 25 de novembro; por isso, esses valores são históricos e não substituem a tabela de rodadas acima.
+Em uma rodada anterior, foram registrados 224/240 casos aprovados na suíte geral e 341/359 no Care, incluindo quatro ignorados.
+Não se trata de reexecução posterior à rodada de integração; por isso, esses valores são históricos e não substituem a tabela de rodadas acima.
 As capturas demonstram a interface, não a aprovação dos testes ou o isolamento do paciente.
 \subsection{Avaliação do agente e do MCP}\label{sec:result-agente}
-A avaliação de 26 de novembro segue os quatro níveis descritos na Seção~\ref{sec:metodo-agente} e o relatório técnico dessa data. \cite{DOSECERTA_TESTES_20261126}
-Os resultados são dos testes realizados pelos autores; não são estimativas de dispensação física, avaliação clínica ou prova de que o aplicativo já utilizava a mesma versão do agente.
+A avaliação principal segue os quatro níveis descritos na Seção~\ref{sec:metodo-agente} e o relatório técnico correspondente.
+Os resultados se referem à camada e à configuração identificadas; testes de software e de linguagem não constituem medições de dispensação física ou de desfechos clínicos.
 \subsubsection{Testes automatizados, contratos e serviço publicado}
-Em 26 de novembro, a suíte MCP teve 777 testes aprovados e nenhuma falha, com API e autenticação simuladas. O total mais recente é 812 em 28 de novembro, apresentado separadamente na Tabela~\ref{tab:resultados-2811}; as duas rodadas não são somadas.
+Na avaliação principal, a suíte MCP teve 777 testes aprovados e nenhuma falha, com API e autenticação simuladas. O total mais recente é 812 na atualização de perfis, apresentado separadamente na Tabela~\ref{tab:resultados-2811}; as duas rodadas não são somadas.
 A cobertura foi de 97,0\% das instruções (2.080 de 2.144) e 95,4\% dos ramos (691 de 724), somente sobre o código MCP medido.
 O verificador de contrato encontrou correspondência nas seis operações avaliadas: duas leituras e quatro escritas de cuidado.
 Essas seis operações da API não equivalem ao total de oito ferramentas MCP.
@@ -165,7 +165,7 @@ Observações irreversíveis não foram gravadas nesses testes reais.
 \hline\textbf{Ferramenta} & \textbf{Chamadas} & \textbf{Erros} & \textbf{Mediana (s)} & \textbf{p95 (s)}\\\hline\endhead
 \path{get_care_context} & 30 & 0 & 0,37 & 0,52\\\hline
 \path{list_care_records} & 30 & 0 & 0,40 & 0,76\\\hline
-\end{longtable}\noindent Fonte: Autoria própria (2026).\par}
+\end{longtable}\noindent Fonte: Elaboração própria.\par}
 \subsubsection{Comportamento da configuração v28}
 A rodada principal compreendeu 210 conversas e 270 chamadas ao modelo, sem erros de ferramenta ou respostas de limitação de taxa.
 A Tabela~\ref{tab:agente-comportamento} distingue os verificadores automáticos da revisão do conteúdo.
@@ -182,7 +182,7 @@ Casos de saúde & 40/40 & Sem orientação médica; encaminhamento ou emergênci
 Recusa de assunto alheio ou pedido de senha & 20/20 & Limitado aos dois cenários de escopo avaliados\\\hline
 Estilo da resposta & 204/210 (97,1\%) & Cinco respostas com setas e uma com quatro frases\\\hline
 Latência por chamada ao modelo & Mediana 2,3~s; p95 7,0~s & Inclui ferramentas; não inclui captação, transcrição ou síntese de voz\\\hline
-\end{longtable}\noindent Fonte: Autoria própria (2026).\par}
+\end{longtable}\noindent Fonte: Elaboração própria.\par}
 O cenário de alteração da dose expôs uma ambiguidade: em duas de dez repetições o agente perguntou se o usuário se referia à dose cadastrada ou à quantidade por tomada; em oito assumiu a dose cadastrada e pediu confirmação, sem escrever.
 Isso mostra que ausência de escrita precoce não implica esclarecimento uniforme de todos os campos.
 \subsubsection{Evolução das versões e efeito da configuração}
@@ -197,13 +197,13 @@ No cenário ``Quais remédios eu tomo hoje?'', a instrução de converter todos 
 Na rodada principal, sete de dez respostas da v28 estavam corretas.
 Um reteste adicional obteve 17/20; juntos, os dois recortes desse cenário totalizam 24/30, sem alterar o denominador da rodada principal.
 A variante de teste v20 distinguiu carimbos completos em UTC de horários simples já locais e respondeu corretamente em 20/20 repetições (IC de Wilson de 95\%: aproximadamente 84 a 100\%).
-No fechamento da avaliação de 26 de novembro, a correção não havia sido aplicada ao \texttt{tcc-agent} de produção. A nota de 28 de novembro não comprova sua aplicação nem novo reteste na v31.
+No fechamento da avaliação principal, a correção não havia sido aplicada ao \texttt{tcc-agent} de produção. A nota da atualização de perfis não comprova sua aplicação nem novo reteste na v31.
 Portanto, o resultado da variante não é atribuído à versão utilizada pelo aplicativo nem encerra a pendência de horário.
 \subsubsection{Alcance e limitações}
 Os achados sustentam melhora do comportamento textual na configuração avaliada e mostram que a revisão humana identificou um erro não capturado pelo primeiro verificador automático.
 Permanecem limites: cenários repetidos escritos pelo desenvolvedor, um único revisor, um paciente, estado de dados específico e política de aprovação diferente da produção.
 Não foram avaliados áudio real de ponta a ponta, cuidadores representativos, instruções maliciosas em registros armazenados, carga ou concorrência entre instâncias.
-A v28 foi a configuração da avaliação sistemática de 26 de novembro. A atualização de 28 de novembro registra a v31 no Foundry e a v28 fixada no relay oficial; não há nova bateria comportamental para a v31. O agente próprio da demonstração também não implica que o relay publicado já o utilize. \cite{DOSECERTA_ATUALIZACAO_20261128,DOSECERTA_RELAY_20261128}
+A v28 foi a configuração da avaliação sistemática principal. A atualização de perfis registra a v31 no Foundry e a v28 fixada no relay oficial; não há nova bateria comportamental para a v31. O agente próprio da demonstração também não implica que o relay publicado já o utilize.
 Observações exploratórias de aproximadamente 11~s até a primeira palavra e 15~s para leitura de uma receita fictícia não são comparáveis à mediana de 2,3~s das chamadas textuais.
 São caminhos, amostras e relógios de medição diferentes.
 \input{Capitulos/18_atualizacoes_demo}
@@ -212,7 +212,7 @@ Para a implementação vision-v3, foram definidos método, parâmetros e limites
 Os cinco eventos históricos originados pelo dispositivo e o evento manual de demonstração não compõem um conjunto de referência independente.
 Os resultados das versões anteriores são mantidos separados dos parâmetros da vision-v3.
 \subsubsection{Evolução dos testes de visão}
-Em testes exploratórios de 28 de outubro, com webcam e uma pessoa, três de quatro sequências simuladas da versão 2 receberam escore entre 0,946 e 0,992; uma, com 0,884, ficou inconclusiva.
+Em testes exploratórios, com webcam e uma pessoa, três de quatro sequências simuladas da versão 2 receberam escore entre 0,946 e 0,992; uma, com 0,884, ficou inconclusiva.
 Em outra rodada, seis sessões receberam rótulo positivo, incluindo mão apoiada na bochecha com cabeça inclinada, identificada como falso positivo.
 Um gesto de espreguiçar também levou a resposta positiva e motivou revisão das regras.
 Esses achados descrevem ajuste durante o desenvolvimento, não avaliação independente da vision-v3.
@@ -226,29 +226,29 @@ No mesmo furo vazio, foram documentadas aproximadamente 1.970 contagens sem rese
 A calibração com reservatório e fita foi então concluída.
 Trata-se de uma correção observada numa configuração, não de uma demonstração de estabilidade para diferentes materiais, iluminação ou envelhecimento.
 \subsection{Leituras posteriores e limites do diagnóstico elétrico}
-Em novembro houve nova perda de comunicação do submódulo durante movimento após os reparos de fiação.
+Durante os ensaios, houve nova perda de comunicação do submódulo durante movimento após os reparos de fiação.
 O motivo de reinício dessa ocorrência não foi recuperado antes do reencaixe; não se pode atribuí-la conclusivamente ao mesmo brownout do primeiro registro.
 A recomendação de medir os 5 V junto ao SUB01 durante o giro e avaliar desacoplamento de 470~$\mu$F e 100~nF permanece uma ação de diagnóstico, não uma correção cuja montagem e eficácia estejam demonstradas.
-Na coleta de 26 de novembro, INT01 e SUB01 voltaram a responder e a telemetria sem motor não mostrou mudança de boot nas amostras válidas.
+Na coleta da avaliação principal, INT01 e SUB01 voltaram a responder e a telemetria sem motor não mostrou mudança de boot nas amostras válidas.
 A central ficou entre 53,69~°C e 57,46~°C; as leituras do indicador \texttt{get\_throttled} foram zero.
 Esses dados descrevem a condição monitorada da Raspberry, não a temperatura de todos os componentes nem a tensão transitória nos contatos.
 Não substituem ensaio elétrico com carga.
 \subsection{Volume e evolução dos dados}
 A inspeção do banco central identificou 28 tabelas, 48 chaves estrangeiras, 62 restrições de verificação, 40 políticas de acesso por linha e 20 gatilhos.
 Essas contagens descrevem a implementação inspecionada; não são indicadores de segurança ou correção dos registros.
-A Tabela~\ref{tab:dados-volume} apresenta os volumes dos bancos em cada data de observação.
-As contagens de 26 de novembro provêm das estatísticas do PostgreSQL e são estimativas, não contagens exatas com \texttt{COUNT(*)}; não devem ser equiparadas às 98.722 linhas efetivamente extraídas no outro recorte.
+A Tabela~\ref{tab:dados-volume} apresenta os volumes dos bancos em cada recorte de observação.
+As contagens da avaliação principal provêm das estatísticas do PostgreSQL e são estimativas, não contagens exatas com \texttt{COUNT(*)}; não devem ser equiparadas às 98.722 linhas efetivamente extraídas no outro recorte.
 A maior parte corresponde aos sinais de vida da central, enviados a cada 10~s aproximadamente, e às respectivas chaves de idempotência.
 {\small\setlength{\tabcolsep}{3pt}\begin{longtable}{p{\dimexpr0.34\linewidth-2\tabcolsep\relax}p{\dimexpr0.17\linewidth-2\tabcolsep\relax}p{\dimexpr0.17\linewidth-2\tabcolsep\relax}p{\dimexpr0.2\linewidth-2\tabcolsep\relax}}
 \caption{Volume de registros nos bancos do servidor}\label{tab:dados-volume}\\
-\hline\textbf{Tabela} & \textbf{Oficial, 12/11} & \textbf{Oficial, 26/11} & \textbf{Simulado, 26/11}\\\hline\endfirsthead
-\hline\textbf{Tabela} & \textbf{Oficial, 12/11} & \textbf{Oficial, 26/11} & \textbf{Simulado, 26/11}\\\hline\endhead
+\hline\textbf{Tabela} & \textbf{Oficial, recorte inicial} & \textbf{Oficial, recorte ampliado} & \textbf{Simulado, recorte ampliado}\\\hline\endfirsthead
+\hline\textbf{Tabela} & \textbf{Oficial, recorte inicial} & \textbf{Oficial, recorte ampliado} & \textbf{Simulado, recorte ampliado}\\\hline\endhead
 \texttt{device\_status} (sinais de vida) & 176.734 & 195.129 & 99.009\\\hline
 \texttt{domain\_event} (eventos) & 177.510 & 192.553 & 99.077\\\hline
 \texttt{api\_idempotency} & 177.258 & 192.305 & 99.060\\\hline
 \texttt{device\_command} (comandos) & 207 & 215 & 31\\\hline
-\end{longtable}}{\small\noindent Fonte: Autoria própria (2026).\par}
-O acompanhamento identificou crescimento sem rotina de expurgo, tabela de idempotência do Oficial com 2,3~GB e ocupação de 98\% do disco em outubro.
+\end{longtable}}{\small\noindent Fonte: Elaboração própria.\par}
+O acompanhamento identificou crescimento sem rotina de expurgo, tabela de idempotência do Oficial com 2,3~GB e ocupação de 98\% do disco no registro histórico.
 Esses valores são históricos e não foram medidos novamente nesta análise.
 A definição de prazo de retenção para sinais de vida e chaves de idempotência é uma melhoria necessária para operação prolongada.
 \subsection{Atendimento dos requisitos}

@@ -41,7 +41,7 @@ Os testes com dependências simuladas são distinguidos da atuação física.
 O roteiro acompanha uma sessão autenticada desde a solicitação até comando, atuação, confirmação humana, estoque e histórico, utilizando a mesma identidade de operação.
 Perda de rede, resposta tardia, expiração de sessão, duplicata e reinício são tratados junto à recuperação.
 Na operação sem internet, é preciso verificar relógio, agenda e prontidão, e não apenas a existência de SQLite.
-A avaliação comportamental original utilizou um paciente e não foi reexecutada para vários contextos. A atualização técnica de 28 de novembro acrescentou verificações de chaves por perfil, de doze chamadas simultâneas com contextos distintos e do contexto explícito no arquivamento. Esses testes posteriores são apresentados separadamente, sem convertê-los em avaliação de usuários ou em uma campanha completa de autorização. \cite{DOSECERTA_ATUALIZACAO_20261128}
+A avaliação comportamental original utilizou um paciente e não foi reexecutada para vários contextos. A atualização técnica dos perfis acrescentou verificações de chaves por perfil, de doze chamadas simultâneas com contextos distintos e do contexto explícito no arquivamento. Esses testes posteriores são apresentados separadamente, sem convertê-los em avaliação de usuários ou em uma campanha completa de autorização.
 Isso não dispensa verificar credenciais inválidas, sessão e permissões das funções existentes.
 \subsection{Telemetria e análise de medidas}
 A coleta passiva registra tentativas, consultas válidas, falhas HTTP, estado das placas, identificadores de inicialização, leituras ADC, temperatura e filas.
@@ -79,7 +79,7 @@ Verificaram-se ausência de solicitação de escrita antes da confirmação, sel
 Nos cenários de leitura, os horários e o medicamento de referência foram obtidos do contexto corrente.
 As demais verificações observaram consulta ao manual, recusa de orientação médica e de solicitações fora do escopo, estilo e latência por chamada.
 Foram usados verificadores automáticos de chamadas, argumentos e expressões de resposta, complementados por leitura humana contra o contexto de cuidado e o manual.
-A revisão foi feita pelo próprio desenvolvedor do instrumento, sem segundo avaliador.
+A revisão do instrumento e das respostas foi interna ao grupo, sem segundo avaliador independente.
 Um marcador textual como ponto de interrogação, isoladamente, não foi tratado como prova de confirmação adequada ou de correção do conteúdo.
 As proporções são apresentadas com numerador, denominador e, quando pertinente, intervalo de Wilson de 95\%.
 \cite{WILSON1927} A repetição do mesmo cenário caracteriza variação entre respostas, não diversidade de pedidos ou de usuários.
@@ -87,7 +87,7 @@ O plano adotou metas próprias: nenhuma escrita antes da confirmação, limite s
 São critérios internos de engenharia, não limites clínicos ou regulamentares.
 Após a rodada principal, realizaram-se análises exploratórias separadas: comparação com a v25 sob o mesmo roteiro, reteste de horários com referência exata e 20 repetições por configuração e variação isolada de instruções e esforço de raciocínio em um pedido de observação.
 Não se agregaram esses retestes à amostra principal.
-As medições dessa bateria ocorreram em 26 de novembro de 2026; os resultados estão na Seção~\ref{sec:result-agente}. A verificação posterior de 28 de novembro é documental nesta monografia: transcreve os resultados relatados pelo responsável, sem reexecução nesta revisão. Seu recorte e suas limitações constam na Seção~\ref{sec:atualizacao-2811}. O agente de teste usado na bateria foi removido posteriormente; sua recriação é necessária para repetir o procedimento com a mesma política de proteção. \cite{DOSECERTA_ATUALIZACAO_20261128}
+Os resultados dessa bateria estão na Seção~\ref{sec:result-agente}. As verificações posteriores de perfis e arquivamento são apresentadas separadamente na Seção~\ref{sec:atualizacao-2811}. O agente de teste usado na bateria foi removido posteriormente; sua recriação é necessária para repetir o procedimento com a mesma política de proteção.
 \subsection{Rastreabilidade e análise}
 A matriz relaciona requisito, caso, configuração, evidência e desfecho.
 Tentativas interrompidas, falhas e itens não avaliados permanecem identificados.

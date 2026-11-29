@@ -6,7 +6,7 @@ As regras de negócio permanecem na API; o aplicativo apresenta os estados receb
 O mesmo código-fonte é compilado em três perfis, definidos no momento do empacotamento.
 O perfil \emph{oficial} é destinado à integração autenticada com o protótipo e aplica a política de operação rigorosa; essa designação não representa certificação para uso assistencial.
 O perfil \emph{simulado} conversa com uma instância separada do servidor e do banco de dados, destinada a apresentações e ensaios com o protótipo, e acrescenta uma área de testes do aparelho.
-O perfil \emph{demonstração} mantém telas e cadastros simulados no navegador, com uma paciente fictícia. O caminho do assistente, porém, não é inteiramente local: em 28 de novembro foi criado um agente dedicado ligado ao banco oficial por MCP. A troca do relay publicado continua sem comprovação; a simulação da tela e o estado persistido consultado pelo agente podem divergir. \cite{DOSECERTA_ATUALIZACAO_20261128}
+O perfil \emph{demonstração} mantém telas e cadastros simulados no navegador, com uma paciente fictícia. O caminho do assistente, porém, não é inteiramente local: na atualização de perfis foi criado um agente dedicado ligado ao banco oficial por MCP. A troca do relay publicado continua sem comprovação; a simulação da tela e o estado persistido consultado pelo agente podem divergir.
 A separação por perfis busca manter as funções de teste fora do uso real e permite apresentar a interface com dados fictícios.
 As diferenças entre os perfis estão reunidas em um único módulo de configuração; as telas são as mesmas.
 As capturas utilizam dados fictícios: o login foi obtido no perfil Oficial; as demais telas usam a Demonstração ou uma cópia local de apresentação.
@@ -19,13 +19,13 @@ A sequência da Figura~\ref{fig:app_etapas} resume a passagem do desenho à apli
 \centering
 \caption{Referência inicial de interface criada no Google Stitch}\label{fig:app_stitch}
 \includegraphics[width=0.94\textwidth,height=0.6\textheight,keepaspectratio]{Figuras/SharePoint/app_stitch.png}
-\fonte{Autoria própria (2026).}
+\fonte{Elaboração própria.}
 \end{figure}
 \begin{figure}[H]
 \centering
 \caption{Evolução do desenvolvimento: desenho, navegação e implementação}\label{fig:app_etapas}
 \includegraphics[width=0.94\textwidth,height=0.6\textheight,keepaspectratio]{Figuras/SharePoint/app_etapas.png}
-\fonte{Autoria própria (2026).}
+\fonte{Elaboração própria.}
 \end{figure}
 \subsection{Arquitetura do frontend}
 \chamadafigura{O frontend foi implementado em React com TypeScript, empacotado com Vite e estilizado com Tailwind CSS.
@@ -35,7 +35,7 @@ A Figura~\ref{fig:app_camadas} apresenta essa separação e as interfaces com o 
 \centering
 \caption{Responsabilidades da interface, da API e da persistência}\label{fig:app_camadas}
 \includegraphics[width=0.94\textwidth,height=0.6\textheight,keepaspectratio]{Figuras/SharePoint/app_camadas.png}
-\fonte{Autoria própria (2026).}
+\fonte{Elaboração própria.}
 \end{figure}
 A implementação descrita associa às operações de escrita uma chave de idempotência gerada no navegador.
 Se a resposta se perde e a solicitação é reenviada, o servidor reconhece a chave e devolve o resultado original, em vez de criar um segundo registro.
@@ -57,12 +57,12 @@ A avaliação de autenticação considera sessão válida, expiração e recusa 
 \begin{minipage}[t]{0.42\textwidth}\centering
 \includegraphics[width=\textwidth,height=0.55\textheight,keepaspectratio]{Figuras/App/02_painel.jpg}\par\small (b) Painel
 \end{minipage}
-\fonte{Autoria própria (2026).}\par{\footnotesize Nota: captura da interface com dados fictícios, utilizada para apresentar as funções.\par}
+\fonte{Elaboração própria.}\par{\footnotesize Nota: captura da interface com dados fictícios, utilizada para apresentar as funções.\par}
 \end{figure}
 \chamadafigura{A interface oferece três visões: cuidador, familiar e paciente (Figura~\ref{fig:app_visoes}).
 São formas de apresentação do mesmo contexto, não três contas independentes.
 Na visão do paciente, o painel utiliza a expressão ``Seu dia''.
-A avaliação de 26 de novembro foi realizada com um único contexto. Em 28 de novembro, a documentação registra três pacientes ativos no aparelho, seletor no aplicativo e dois perfis MCP com paciente fixado por chave. São mecanismos distintos: selecionar um paciente na tela não modifica automaticamente o perfil usado pelo agente. A presença do seletor não comprova isolamento de permissões ou propagação ponta a ponta da identidade. \cite{DOSECERTA_ATUALIZACAO_20261128}}
+A avaliação principal foi realizada com um único contexto. Na atualização de perfis, a documentação registra três pacientes ativos no aparelho, seletor no aplicativo e dois perfis MCP com paciente fixado por chave. São mecanismos distintos: selecionar um paciente na tela não modifica automaticamente o perfil usado pelo agente. A presença do seletor não comprova isolamento de permissões ou propagação ponta a ponta da identidade. }
 \begin{figure}[H]
 \centering
 \caption{Visões do aplicativo: seleção da visão e painel na visão do paciente}\label{fig:app_visoes}
@@ -72,7 +72,7 @@ A avaliação de 26 de novembro foi realizada com um único contexto. Em 28 de n
 \begin{minipage}[t]{0.42\textwidth}\centering
 \includegraphics[width=\textwidth,height=0.55\textheight,keepaspectratio]{Figuras/App/14_painel_visao_paciente.jpg}\par\small (b) Visão do paciente
 \end{minipage}
-\fonte{Autoria própria (2026).}\par{\footnotesize Nota: captura da interface com dados fictícios, utilizada para apresentar as funções.\par}
+\fonte{Elaboração própria.}\par{\footnotesize Nota: captura da interface com dados fictícios, utilizada para apresentar as funções.\par}
 \end{figure}
 \subsection{Organização dos dados de cuidado}
 \chamadafigura{O modelo preserva o vínculo entre paciente, medicamento, horário e evento.
@@ -82,7 +82,7 @@ A Figura~\ref{fig:app_dados} apresenta um recorte conceitual dessa organização
 \centering
 \caption{Organização conceitual dos dados de cuidado}\label{fig:app_dados}
 \includegraphics[width=0.94\textwidth,height=0.6\textheight,keepaspectratio]{Figuras/SharePoint/app_dados.png}
-\fonte{Autoria própria (2026).}
+\fonte{Elaboração própria.}
 \end{figure}
 A distinção entre planejar e registrar evita que uma alteração de horário seja interpretada como tomada realizada.
 Cada registro conserva sua origem (o aparelho, uma pessoa ou o sistema) e seu autor.
@@ -102,7 +102,7 @@ Um horário vencido nunca é convertido em tomada; a ausência de informação a
 \begin{minipage}[t]{0.42\textwidth}\centering
 \includegraphics[width=\textwidth,height=0.55\textheight,keepaspectratio]{Figuras/App/04_rotinas_dia_a_dia.jpg}\par\small (b) Dia a dia
 \end{minipage}
-\fonte{Autoria própria (2026).}\par{\footnotesize Nota: captura da interface com dados fictícios, utilizada para apresentar as funções.\par}
+\fonte{Elaboração própria.}\par{\footnotesize Nota: captura da interface com dados fictícios, utilizada para apresentar as funções.\par}
 \end{figure}
 \subsubsection{Observações e notificações}
 \chamadafigura{As observações registram relatos do cuidado, com autor, horário e visibilidade (compartilhada ou reservada).
@@ -116,7 +116,7 @@ As notificações reúnem registros e avisos recentes; limpar a lista afeta apen
 \begin{minipage}[t]{0.42\textwidth}\centering
 \includegraphics[width=\textwidth,height=0.55\textheight,keepaspectratio]{Figuras/App/09_notificacoes.jpg}\par\small (b) Notificações
 \end{minipage}
-\fonte{Autoria própria (2026).}\par{\footnotesize Nota: captura da interface com dados fictícios, utilizada para apresentar as funções.\par}
+\fonte{Elaboração própria.}\par{\footnotesize Nota: captura da interface com dados fictícios, utilizada para apresentar as funções.\par}
 \end{figure}
 \subsubsection{Aparelho e estoque}
 \chamadafigura{A janela do aparelho informa o último retorno recebido da central, permite verificar a conexão e lista os medicamentos por posição com a quantidade em estoque (Figura~\ref{fig:app_aparelho}).
@@ -130,7 +130,7 @@ A reposição é registrada pelo usuário; a baixa automática ocorre apenas qua
 \begin{minipage}[t]{0.42\textwidth}\centering
 \includegraphics[width=\textwidth,height=0.55\textheight,keepaspectratio]{Figuras/App/08_estoque_reposicao.jpg}\par\small (b) Estoque e reposição
 \end{minipage}
-\fonte{Autoria própria (2026).}\par{\footnotesize Nota: captura da interface com dados fictícios, utilizada para apresentar as funções.\par}
+\fonte{Elaboração própria.}\par{\footnotesize Nota: captura da interface com dados fictícios, utilizada para apresentar as funções.\par}
 \end{figure}
 \subsubsection{Manual tridimensional e guia de primeiro acesso}
 \chamadafigura{O manual apresenta a montagem do aparelho em 16 etapas sobre um modelo tridimensional que pode ser girado, além de uma tabela dos sinais luminosos e sonoros e das instruções de conexão.
@@ -145,10 +145,10 @@ O carregamento do modelo 3D é feito apenas quando o manual é aberto, para não
 \begin{minipage}[t]{0.42\textwidth}\centering
 \includegraphics[width=\textwidth,height=0.55\textheight,keepaspectratio]{Figuras/App/01_guia_primeiro_acesso.jpg}\par\small (b) Guia
 \end{minipage}
-\fonte{Autoria própria (2026).}\par{\footnotesize Nota: captura da interface com dados fictícios, utilizada para apresentar as funções.\par}
+\fonte{Elaboração própria.}\par{\footnotesize Nota: captura da interface com dados fictícios, utilizada para apresentar as funções.\par}
 \end{figure}
 \subsection{Assistente no aplicativo}
-O assistente abre em tela própria. No caminho de voz oficial, o relay valida o \texttt{patient\_id} informado na abertura da sessão, mas não o repassa ao agente: o contexto consultado pelo MCP continua determinado pela chave da conexão no Foundry. Em 28 de novembro, o relay oficial estava fixado na versão 28, embora a versão 31 já existisse no serviço. Logo, paciente selecionado, paciente do perfil e versão efetiva precisam ser conferidos separadamente. \cite{DOSECERTA_RELAY_20261128}
+O assistente abre em tela própria. No caminho de voz oficial, o relay valida o \texttt{patient\_id} informado na abertura da sessão, mas não o repassa ao agente: o contexto consultado pelo MCP continua determinado pela chave da conexão no Foundry. Na atualização de perfis, o relay oficial estava fixado na versão 28, embora a versão 31 já existisse no serviço. Logo, paciente selecionado, paciente do perfil e versão efetiva precisam ser conferidos separadamente.
 A pessoa pode escrever, ditar a mensagem pelo microfone ou iniciar uma conversa por voz em tempo real, na qual a transcrição aparece enquanto se fala.
 Cada resposta pode ser copiada ou ouvida novamente.
 A Figura~\ref{fig:app_assistente} mostra uma consulta à rotina e o envio de uma receita.
@@ -169,7 +169,7 @@ A leitura da receita produz uma resposta em texto; qualquer alteração no cadas
 \begin{minipage}[t]{0.31\textwidth}\centering
 \includegraphics[width=\textwidth,height=0.5\textheight,keepaspectratio]{Figuras/App/12_assistente_receita.jpg}\par\small (c) Receita
 \end{minipage}
-\fonte{Autoria própria (2026).}\par{\footnotesize Nota: dados fictícios e respostas roteirizadas para apresentação da interface; não constituem avaliação do agente.\par}
+\fonte{Elaboração própria.}\par{\footnotesize Nota: dados fictícios e respostas roteirizadas para apresentação da interface; não constituem avaliação do agente.\par}
 \end{figure}
 \subsection{Integração com o aparelho: dispensação vinculada}\label{sec:app_dispensacao}
 Para os ensaios com o protótipo, o aplicativo oferece um fluxo de dispensação vinculada a um paciente, a um medicamento e a uma posição do aparelho.
@@ -195,7 +195,7 @@ A conformidade com as diretrizes depende de avaliação específica, ainda não 
 \centering
 \caption{Painel em tela larga, com a navegação reorganizada em barra horizontal}\label{fig:app_desktop}
 \includegraphics[width=0.9\textwidth,keepaspectratio]{Figuras/App/15_painel_desktop.jpg}
-\fonte{Autoria própria (2026).}\par{\footnotesize Nota: captura da interface com dados fictícios, utilizada para apresentar as funções.\par}
+\fonte{Elaboração própria.}\par{\footnotesize Nota: captura da interface com dados fictícios, utilizada para apresentar as funções.\par}
 \end{figure}
 \subsection{Verificação do aplicativo}
 O aplicativo possui testes automatizados com Vitest e Testing Library, que cobrem componentes, estados e a comunicação com a API simulada.

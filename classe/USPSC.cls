@@ -1105,6 +1105,7 @@
    \renewcommand{\abstractnamefont}{\chaptitlefont}
    \renewcommand{\abstractname}{\ABNTEXchapterupperifneeded{#1}}
    \begin{abstract}
+   \OnehalfSpacing\setlength{\parindent}{1.25cm}\indent
   }{\end{abstract}\PRIVATEclearpageifneeded}
   
 \newenvironment{resumoumacoluna}[1][\resumoname]{%
@@ -1450,24 +1451,18 @@
 		\vfill
 	\end{center}
 	\begin{center}
-		\hspace{.45\textwidth}
-		\begin{minipage}{.5\textwidth}
-			\SingleSpacing
-			% Se no arquivo USPSC-modelo.tex a fonte for \usepackage{lmodern}	
-			%{\nohyphens{{\vspace*{0,5cm}\imprimirpreambulo\par}}}
-			% Se no arquivo USPSC-modelo.tex a fonte for \usepackage{times}	
-			% insira uma % no início do comando acima e tire a % do comando abaixo
-			\ABNTEXchapterfont\small\imprimirpreambulo	
-			%\vspace*{\fill}
-			{\vspace*{0,3cm}\nohyphens{\imprimirareaRotulo~\imprimirarea\par}}
-			\abntex@ifnotempty{\imprimiropcao}{%
-				{\nohyphens{{\vspace*{0,3cm}\imprimiropcaoRotulo~\imprimiropcao\par}}}
-			}%
-			\vspace*{\fill}
-			{\nohyphens{{\vspace*{0,3cm}\imprimirorientadorRotulo~\imprimirorientador\par}}}
-			\vspace*{\fill}
-			{\nohyphens{{\vspace*{0,3cm}\imprimircoorientadorRotulo~\imprimircoorientador\par}}}
-		\end{minipage}%	
+		\noindent\hspace*{8cm}%
+        \begin{minipage}{\dimexpr\textwidth-8cm\relax}
+            \SingleSpacing\normalfont\normalsize
+            \imprimirpreambulo\par
+            \abntex@ifnotempty{\imprimirarea}{%
+                \par\noindent\imprimirareaRotulo\space\imprimirarea\par}
+            \abntex@ifnotempty{\imprimiropcao}{%
+                \par\noindent\imprimiropcaoRotulo\space\imprimiropcao\par}
+            \par\noindent\imprimirorientadorRotulo\space\imprimirorientador\par
+            \abntex@ifnotempty{\imprimircoorientador}{%
+                \par\noindent\imprimircoorientadorRotulo\space\imprimircoorientador\par}
+        \end{minipage}%	
 	\end{center}
 	\vspace*{\fill}
 	\begin{center}

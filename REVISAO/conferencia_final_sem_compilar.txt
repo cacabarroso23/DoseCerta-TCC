@@ -1,0 +1,48 @@
+DOSECERTA — CONFERÊNCIA FINAL DOS FONTES, SEM COMPILAR
+
+ESCOPO CONCLUÍDO
+1. Soluções existentes: oito imagens reais fornecidas pela autora incluídas
+   em quatro figuras: Pivotell (2), Hero (2), MedaCube (3) e AiCure (1).
+   As duas do Hero incluem a fotografia do equipamento e uma composição
+   comercial das telas do aplicativo, corretamente identificada.
+   Quatro esquemas substituídos nas inclusões ativas do capítulo.
+   Arquivos anexados preservados sem cortes, retoques ou geração por IA.
+   Inspeção visual das oito imagens; legendas, fontes, rótulos e chamadas.
+2. Armazenamento: integração de 01_Texto_adicional.md,
+   04_Referencias_armazenamento.md e 05_Pesquisa_armazenamento_completa.md.
+   Fundamentos, proposta mecânica e validação futura permanecem separados.
+3. Horizontes: 7 dias associado à referência histórica de não selados;
+   28 dias à rotina de quatro semanas; 8 semanas à referência histórica
+   de selados. São justificativas de investigação, não validade do silo.
+   O contexto de cinco semanas do SPS é explicado separadamente.
+4. Visão: texto do anexo priorizado; limiares, processamento da ROI,
+   seis estados, desaparecimento em paralelo, integração JSON, falhas,
+   avaliação proposta e limitações preservados. Sem rede própria treinada
+   e sem alegação de confirmação clínica ou métricas finais inexistentes.
+5. SharePoint: materiais anteriormente consultados contribuíram para
+   contexto e evidências do projeto. Não foi feita auditoria exaustiva
+   de toda a árvore. Segurança/armazenamento digital não foi usada como
+   evidência de conservação farmacêutica.
+
+VERIFICAÇÕES
+- python3 verificar_fontes.py: resultado em checagem_estatica.json.
+- Inclusões, arquivos de figuras, pares de ambientes e grupos, rótulos,
+  referências cruzadas, chaves BibTeX e regressões editoriais/FEI.
+- Integridade dos arquivos e do ZIP de entrega por SHA-256 e CRC.
+
+LIMITES QUE NÃO DEVEM SER OCULTADOS
+- Não houve compilação, geração ou inspeção visual do PDF final.
+- Paginação, quebras, transbordamentos e resultado de BibTeX não foram
+  comprovados; uma checagem estática não certifica diagramação.
+- Imagens recebidas da autora; origem atribuída conforme ordem e fontes
+  indicadas na conversa. Não se certifica a cadeia de direitos de uso.
+- A imagem AiCure é creditada à plataforma; não foi possível confirmar
+  correspondência exata com a fotografia citada no artigo do NIH/NCATS.
+- Imagens reais de aquisição, landmarks e segmentação do método não
+  foram fabricadas para substituir evidência da execução.
+- Não foram executados ensaios físicos, químicos, farmacêuticos ou
+  avaliação quantitativa da versão visual final.
+- Normas e referências históricas não constituem parecer de vigência
+  regulatória nem autorização de armazenamento doméstico.
+- Relatórios antigos preservados em REVISAO são históricos; esta
+  conferência e checagem_estatica.json descrevem a rodada atual.

@@ -24,16 +24,16 @@ RNF01 & SQLite e arquitetura de continuidade & RTC não ativo; falta partida sem
 RNF02 & Identificadores únicos e política de reconciliação & Perda de resposta e duplicata com referência física independente\\\hline
 RNF03 & Limites e respostas de parada documentados & Medição física dos limites e injeção controlada de falhas\\\hline
 RNF04 & Atualizações e estado persistido & Comparação de identidade/calibração na recuperação controlada\\\hline
-RNF05 & JWT; perfis MCP por chave e testes limitados de separação em 28/11 & Rotação de segredos, menor privilégio e testes negativos de ponta a ponta\\\hline
+RNF05 & JWT; perfis MCP por chave e testes limitados de separação na atualização de perfis & Rotação de segredos, menor privilégio e testes negativos de ponta a ponta\\\hline
 RNF06 & Inventário de releases e versões & Manifesto sanitizado da configuração final e dependências\\\hline
 RNF07 & Fotos dos encaixes e quatro contatos & Inserção energizada, continuidade e integridade do barramento\\\hline
 RNF08 & Interface Care e sinais com apoio de texto & Tarefas autorizadas, acessibilidade e compreensão\\\hline
 RF13-APP & Care, suítes históricas e 16 capturas demonstrativas & Sessão válida/expirada, versão e tarefas autenticadas\\\hline
 RF14-VIS & Método de visão documentado & Avaliar sequências rotuladas da versão final\\\hline
-RF15-AG & v28: 210 conversas e 0/80 solicitações precoces; MCP: 812 testes em 28/11 & Retestar v31/demo e voz; confirmar horário, perfil e efeitos persistidos\\\hline
+RF15-AG & v28: 210 conversas e 0/80 solicitações precoces; MCP: 812 testes na atualização de perfis & Retestar v31/demo e voz; confirmar horário, perfil e efeitos persistidos\\\hline
 RNF09-IA & Agente: 40/40 casos de saúde; 20/20 recusas de escopo & Ampliar cenários adversariais, áudio e avaliação da visão\\\hline
 RNF10-DADOS & Registros locais e centrais com origem & Matriz de acesso, retenção e auditoria de todas as observações\\\hline
-\end{longtable}\noindent Fonte: Autoria própria (2026).\par}
+\end{longtable}\noindent Fonte: Elaboração própria.\par}
 \section{Protocolo de bancada e alcance}
 O protocolo a seguir é um instrumento para uma campanha controlada, ainda sujeito à aprovação dos critérios e da amostragem.
 Não é apresentado como ensaio executado.
@@ -66,7 +66,7 @@ C & Falhas controladas, com procedimento seguro aprovado (rede, reinício e alim
 D & Leitura do sensor com cavidade vazia e ocupada & 60 & Faixas sem sobreposição; pelo menos 95\% corretas\\\hline
 E & Sinalização luminosa por posição e cor & 12 & Todas corretas\\\hline
 F & Agenda sem internet (RTC ativo, energia de retenção e comissionamento) & 5 & Todas no horário\\\hline
-\end{longtable}}{\small\noindent Fonte: Autoria própria (2026).\par}
+\end{longtable}}{\small\noindent Fonte: Elaboração própria.\par}
 Em todos os blocos, o estoque do aplicativo deve coincidir com a contagem física.
 Caso a amostragem e a independência sejam justificadas, as proporções deverão ser acompanhadas de intervalo de Wilson de 95\%, com numerador, denominador, exclusões e inconclusivos explícitos.
 Esses intervalos não corrigem viés de seleção, ajuste durante o teste ou repetição dependente no mesmo conjunto.

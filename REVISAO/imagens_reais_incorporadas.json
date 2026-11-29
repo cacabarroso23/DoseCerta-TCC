@@ -1,0 +1,82 @@
+[
+  {
+    "ordem_neste_envio": 1,
+    "solucao": "Pivotell Advance",
+    "arquivo_projeto": "Figuras/SolucoesExistentes/pivotell_retirada.png",
+    "sha256": "e811890d3731fc3afaea5e1aeaaeac3639534e8ffb8736bc47fc160e73546056",
+    "origem": "arquivo enviado pela autora; produto confirmado visualmente",
+    "pagina_indicada_na_conversa": "https://www.pivotell.co.uk/Pivotell+Advance+Dispenser/0_CAAA001/PRAA001.htm",
+    "imagem_exata_na_pagina_verificada": false,
+    "alteracoes": "nenhuma; cópia binária do arquivo anexado"
+  },
+  {
+    "ordem_neste_envio": 2,
+    "solucao": "Pivotell Advance",
+    "arquivo_projeto": "Figuras/SolucoesExistentes/pivotell_bandeja.png",
+    "sha256": "5734c6d35125ff28f12ee16d50f1674b8ce1f746bc07306545cc335472574b41",
+    "origem": "arquivo enviado pela autora; produto confirmado visualmente",
+    "pagina_indicada_na_conversa": "https://www.pivotell.co.uk/Pivotell+Advance+Dispenser/0_CAAA001/PRAA001.htm",
+    "imagem_exata_na_pagina_verificada": false,
+    "alteracoes": "nenhuma; cópia binária do arquivo anexado"
+  },
+  {
+    "ordem_neste_envio": 3,
+    "solucao": "Hero",
+    "arquivo_projeto": "Figuras/SolucoesExistentes/hero_equipamento.png",
+    "sha256": "fe3c9c3fa3dd45f492cc829577190b1e1ae4473e9e69d4a55670590ed48004dc",
+    "origem": "arquivo enviado pela autora; produto confirmado visualmente",
+    "pagina_indicada_na_conversa": "https://herohealth.com/our-product/",
+    "imagem_exata_na_pagina_verificada": false,
+    "alteracoes": "nenhuma; cópia binária do arquivo anexado"
+  },
+  {
+    "ordem_neste_envio": 4,
+    "solucao": "Hero",
+    "arquivo_projeto": "Figuras/SolucoesExistentes/hero_aplicativo.png",
+    "sha256": "6e8d50052232226a5153f9629cdefe77d68b72cd58201061487b84a1477864a8",
+    "origem": "arquivo enviado pela autora; produto confirmado visualmente",
+    "pagina_indicada_na_conversa": "https://herohealth.com/our-product/",
+    "imagem_exata_na_pagina_verificada": false,
+    "alteracoes": "nenhuma; cópia binária do arquivo anexado"
+  },
+  {
+    "ordem_neste_envio": 5,
+    "solucao": "MedaCube",
+    "arquivo_projeto": "Figuras/SolucoesExistentes/medacube_equipamento.png",
+    "sha256": "3b5fbc0ec7fed645878e925f1c9aaecde79fc4b7d889d0761fb8d69f5ca7808a",
+    "origem": "arquivo enviado pela autora; produto confirmado visualmente",
+    "pagina_indicada_na_conversa": "https://www.medacube.com/products/medacube-automatic-pill-dispenser",
+    "imagem_exata_na_pagina_verificada": false,
+    "alteracoes": "nenhuma; cópia binária do arquivo anexado"
+  },
+  {
+    "ordem_neste_envio": 6,
+    "solucao": "MedaCube",
+    "arquivo_projeto": "Figuras/SolucoesExistentes/medacube_abastecimento.png",
+    "sha256": "c34b8393c29305a4403e18e8d6d48e3cd205e07003141c7e92b8831808145223",
+    "origem": "arquivo enviado pela autora; produto confirmado visualmente",
+    "pagina_indicada_na_conversa": "https://www.medacube.com/products/medacube-automatic-pill-dispenser",
+    "imagem_exata_na_pagina_verificada": false,
+    "alteracoes": "nenhuma; cópia binária do arquivo anexado"
+  },
+  {
+    "ordem_neste_envio": 7,
+    "solucao": "MedaCube",
+    "arquivo_projeto": "Figuras/SolucoesExistentes/medacube_retirada.png",
+    "sha256": "f4c92c96793591c58d409a55654403cdc8bfcae2d10c258d6798f6e7a0e6c46c",
+    "origem": "arquivo enviado pela autora; produto confirmado visualmente",
+    "pagina_indicada_na_conversa": "https://www.medacube.com/products/medacube-automatic-pill-dispenser",
+    "imagem_exata_na_pagina_verificada": false,
+    "alteracoes": "nenhuma; cópia binária do arquivo anexado"
+  },
+  {
+    "ordem_neste_envio": 8,
+    "solucao": "AiCure",
+    "arquivo_projeto": "Figuras/SolucoesExistentes/aicure_observacao.png",
+    "sha256": "32271618e1f47755ccb113adbe00f55af05e2ca37956eb1619ca94acf406aa58",
+    "origem": "arquivo enviado pela autora; produto confirmado visualmente",
+    "pagina_indicada_na_conversa": "https://ncats.nih.gov/pubs/features/aicure-small-business",
+    "imagem_exata_na_pagina_verificada": false,
+    "alteracoes": "nenhuma; cópia binária do arquivo anexado"
+  }
+]
