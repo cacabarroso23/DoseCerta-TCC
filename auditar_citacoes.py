@@ -58,16 +58,31 @@ def active_texts():
             if '#' not in child:visit(child)
     visit('main.tex');return found
 
+def avaliar_padroes_editoriais(file,text):
+    """Política de redação deste projeto; não proíbe chamadas parentéticas na ABNT em geral."""
+    errors=[]
+    if not file.startswith(('Capitulos/','PosTextual/','PreTextual/')):return errors
+    if re.search(r'\\cite(?:\[[^]]*\])?\{',text):
+        errors.append('Padrão editorial: integrar autoria à frase ou identificar a fonte na tabela: '+file)
+    if re.search(r'\\citeyearpar\{[^}]*,[^}]*\}',text):
+        errors.append('Ano de múltiplas fontes sem atribuição individual: '+file)
+    for name in ['Instituto Brasileiro de Geografia e Estatística','Organização Mundial da Saúde',
+                 'World Wide Web Consortium','National Institute of Standards and Technology']:
+        if re.search(re.escape(name)+r'\s+\\(?:citeonline|cite)\{',text):
+            errors.append('Autor institucional já escrito: usar somente ano após o nome: '+file)
+    return errors
+
 def audit():
     errors=[];entries=parse_bib((ROOT/'FEI-bib/dosecerta-referencias.bib').read_text());bykey={e['key']:e for e in entries}
     for key,n in Counter(e['key'] for e in entries).items():
         if n>1:errors.append('Chave duplicada: '+key)
-    cites=[];narrative=0;parenthetical=0
+    cites=[];narrative=0;parenthetical=0;year_only=0
     for file,text in active_texts():
+        errors.extend(avaliar_padroes_editoriais(file,text))
         for m in re.finditer(r'\\(citeonline|cite|citeauthor|citeyear|citeyearpar)(?:\[[^]]*\])?\{([^}]+)\}',text):
             if '#' in m[2]:continue
             cites += [{'arquivo':file,'comando':m[1],'chave':key.strip()} for key in m[2].split(',')]
-            narrative+=m[1]=='citeonline';parenthetical+=m[1]=='cite'
+            narrative+=m[1]=='citeonline';parenthetical+=m[1]=='cite';year_only+=m[1]=='citeyearpar'
         if file.startswith(('Capitulos/','PosTextual/','PreTextual/')):
             if re.search(r'\.[ \t]*(?:\n[ \t]*)?\\cite(?:\[[^]]*\])?\{',text):errors.append('Citação solta após ponto: '+file)
             if re.search(r'(?m)^\s*\\cite(?:\[[^]]*\])?\{',text):errors.append('Chamada parentética isolada no início da linha: '+file)
@@ -84,7 +99,7 @@ def audit():
     main=(ROOT/'main.tex').read_text()
     bst=(ROOT/'classe/abntex2-alf-USPSC.bst').read_text()
     if not re.search(r"#1\s+'abnt\.cite\.style\s*:=\s*%default norm version for NBR10520\s*:\s*2023",bst):errors.append('Estilo autor-data NBR 10520:2023 não explícito no BST institucional')
-    report={'tipo':'auditoria_estatica_citacoes_abnt','entradas_bibtex':len(entries),'chaves_citadas':len({c['chave'] for c in cites}),'chamadas_narrativas':narrative,'chamadas_parenteticas':parenthetical,'erros':errors,'compilacao_executada':False,'limites':['Não executa LaTeX/BibTeX nem inspeciona PDF.','Não equivale a revisão independente de todas as fontes e dos dados experimentais.','Datas e informações ausentes não são inventadas; material sem data identificada é explicitado.'],'chamadas':cites}
+    report={'tipo':'auditoria_estatica_citacoes_abnt','entradas_bibtex':len(entries),'chaves_citadas':len({c['chave'] for c in cites}),'chamadas_narrativas':narrative,'chamadas_parenteticas':parenthetical,'anos_apos_autoria_redigida':year_only,'erros':errors,'compilacao_executada':False,'limites':['Não executa LaTeX/BibTeX nem inspeciona PDF.','Não equivale a revisão independente de todas as fontes e dos dados experimentais.','Datas e informações ausentes não são inventadas; material sem data identificada é explicitado.'],'chamadas':cites}
     (ROOT/'REVISAO/auditoria_citacoes_abnt.json').write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n')
     print(json.dumps({k:v for k,v in report.items() if k!='chamadas'},ensure_ascii=False,indent=2))
     return bool(errors)

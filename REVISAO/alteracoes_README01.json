@@ -1,0 +1,273 @@
+{
+  "versao": "README-01",
+  "data": "2026-11-29",
+  "compilacao_executada": false,
+  "alteracoes": [
+    {
+      "arquivo": "Capitulos/01_introducao.tex",
+      "antes": "Instituto Brasileiro de Geografia e Estatística \\cite{IBGE2023}",
+      "depois": "Instituto Brasileiro de Geografia e Estatística \\citeyearpar{IBGE2023}"
+    },
+    {
+      "arquivo": "Capitulos/02_fundamentacao.tex",
+      "antes": "National Institute of Standards and Technology \\cite{NIST_SHA}",
+      "depois": "National Institute of Standards and Technology \\citeyearpar{NIST_SHA}"
+    },
+    {
+      "arquivo": "Capitulos/02_fundamentacao.tex",
+      "antes": "National Institute of Standards and Technology \\cite{NIST_GENAI}",
+      "depois": "National Institute of Standards and Technology \\citeyearpar{NIST_GENAI}"
+    },
+    {
+      "arquivo": "Capitulos/04_metodologia.tex",
+      "antes": "National Institute of Standards and Technology \\cite{NIST_SHA}",
+      "depois": "National Institute of Standards and Technology \\citeyearpar{NIST_SHA}"
+    },
+    {
+      "arquivo": "Capitulos/11_aplicativo.tex",
+      "antes": "World Wide Web Consortium \\cite{WCAG22}",
+      "depois": "World Wide Web Consortium \\citeyearpar{WCAG22}"
+    },
+    {
+      "arquivo": "Capitulos/12_visao_computacional.tex",
+      "antes": "Google \\cite{MEDIAPIPE_FACE,MEDIAPIPE_HAND}",
+      "depois": "Google, nas documentações do Face Landmarker \\citeyearpar{MEDIAPIPE_FACE} e do Hand Landmarker \\citeyearpar{MEDIAPIPE_HAND}"
+    },
+    {
+      "arquivo": "Capitulos/02a_problematica.tex",
+      "antes": "Instituto Brasileiro de Geografia e Estatística \\cite{IBGE2023}",
+      "depois": "Instituto Brasileiro de Geografia e Estatística \\citeyearpar{IBGE2023}"
+    },
+    {
+      "arquivo": "Capitulos/02a_problematica.tex",
+      "antes": "Organização Mundial da Saúde \\cite{WHO2003}",
+      "depois": "Organização Mundial da Saúde \\citeyearpar{WHO2003}"
+    },
+    {
+      "arquivo": "Capitulos/02a_problematica.tex",
+      "antes": "Organização Mundial da Saúde \\cite{WHO2019POLY}",
+      "depois": "Organização Mundial da Saúde \\citeyearpar{WHO2019POLY}"
+    },
+    {
+      "arquivo": "Capitulos/02a_problematica.tex",
+      "antes": "World Wide Web Consortium \\cite{WCAG22}",
+      "depois": "World Wide Web Consortium \\citeyearpar{WCAG22}"
+    },
+    {
+      "arquivo": "Capitulos/02d_armazenamento.tex",
+      "antes": "Medicines and Medical Devices Safety Authority \\cite{MEDSAFE2014}",
+      "depois": "Medicines and Medical Devices Safety Authority \\citeyearpar{MEDSAFE2014}"
+    },
+    {
+      "arquivo": "Capitulos/02d_armazenamento.tex",
+      "antes": "Royal Pharmaceutical Society \\cite{RPS2013}",
+      "depois": "Royal Pharmaceutical Society \\citeyearpar{RPS2013}"
+    },
+    {
+      "arquivo": "Capitulos/02d_armazenamento.tex",
+      "antes": "Specialist Pharmacy Service do National Health Service \\cite{SPS_MCA}",
+      "depois": "Specialist Pharmacy Service do National Health Service \\citeyearpar{SPS_MCA}"
+    },
+    {
+      "arquivo": "Capitulos/02d_armazenamento.tex",
+      "antes": "Food and Drug Administration \\cite{FDA2020}",
+      "depois": "Food and Drug Administration \\citeyearpar{FDA2020}"
+    },
+    {
+      "arquivo": "Capitulos/07a_proposta_armazenamento.tex",
+      "antes": "Specialist Pharmacy Service do National Health Service \\cite{SPS_MCA}",
+      "depois": "Specialist Pharmacy Service do National Health Service \\citeyearpar{SPS_MCA}"
+    },
+    {
+      "arquivo": "Capitulos/01_introducao.tex",
+      "antes": "Organizadores, lembretes e dispensadores automáticos oferecem diferentes níveis de apoio: alguns separam previamente as doses, outros controlam o acesso ou liberam as unidades programadas \\cite{PATEL2020,SALMENSUU2025}.",
+      "depois": "Os produtos avaliados por \\citeonline{PATEL2020} e os dispensadores examinados na revisão de \\citeonline{SALMENSUU2025} oferecem diferentes níveis de apoio: alguns separam previamente as doses, outros controlam o acesso ou liberam as unidades programadas."
+    },
+    {
+      "arquivo": "Capitulos/02c_diretrizes.tex",
+      "antes": "A necessidade de simplificação é sustentada pelas dificuldades de uso relatadas na literatura; o atendimento pelo Care não foi avaliado com participantes \\cite{PATEL2020,CZAJA2019}.",
+      "depois": "A necessidade de simplificação se apoia nas dificuldades de uso identificadas por \\citeonline{PATEL2020} e nos critérios de projeto discutidos por \\citeonline{CZAJA2019}. O atendimento pelo Care não foi avaliado com participantes."
+    },
+    {
+      "arquivo": "Capitulos/02c_diretrizes.tex",
+      "antes": "Combinar informação visual e sonora e não transmitir significado apenas pela cor. Trata-se de diretriz, não de confirmação de acessibilidade da montagem \\cite{WCAG22}.",
+      "depois": "Combinar informação visual e sonora e não transmitir significado apenas pela cor. Essa orientação se apoia nas WCAG 2.2, publicadas pelo World Wide Web Consortium \\citeyearpar{WCAG22}, e não representa confirmação de acessibilidade da montagem."
+    },
+    {
+      "arquivo": "Capitulos/02c_diretrizes.tex",
+      "antes": "A diferença entre função do produto e desfecho de saúde é essencial para interpretar a evidência \\cite{SALMENSUU2025}.",
+      "depois": "A diversidade dos desfechos examinados por \\citeonline{SALMENSUU2025} reforça a necessidade de distinguir função do produto e resultado de saúde ao interpretar a evidência."
+    },
+    {
+      "arquivo": "Capitulos/02c_diretrizes.tex",
+      "antes": "Preservar barreiras de autorização, confirmação e parada nas ações sensíveis; não conceder ao agente autonomia clínica e delimitar a verificação visual ao processo observável de tomada, sem atribuir comprovação de deglutição ou de efeito terapêutico \\cite{NIST_GENAI,MCP_SPEC}.",
+      "depois": "O perfil de IA generativa do National Institute of Standards and Technology \\citeyearpar{NIST_GENAI} discute riscos que exigem delimitar o uso do modelo, enquanto a especificação do Model Context Protocol \\citeyearpar{MCP_SPEC} descreve controles para a interação com ferramentas. No DoseCerta, adotam-se barreiras de autorização, confirmação e parada nas ações sensíveis, sem autonomia clínica para o agente. A verificação visual limita-se ao processo observável de tomada, sem atribuir comprovação de deglutição ou de efeito terapêutico."
+    },
+    {
+      "arquivo": "Capitulos/02d_armazenamento.tex",
+      "antes": "No âmbito das farmácias e drogarias, a RDC n.º 44, da Agência Nacional de Vigilância Sanitária (Anvisa), contempla condições de conservação e organização dos produtos \\cite{ANVISA_RDC44}.",
+      "depois": "No âmbito das farmácias e drogarias, a Agência Nacional de Vigilância Sanitária, na RDC n.º 44 \\citeyearpar{ANVISA_RDC44}, estabelece condições de conservação e organização dos produtos."
+    },
+    {
+      "arquivo": "Capitulos/02d_armazenamento.tex",
+      "antes": "A RDC n.º 80 estabelece o fracionamento a partir de embalagens especialmente desenvolvidas para essa finalidade, sem exposição do medicamento ao meio externo \\cite{ANVISA_RDC80}.",
+      "depois": "A Agência Nacional de Vigilância Sanitária, na RDC n.º 80 \\citeyearpar{ANVISA_RDC80}, estabelece o fracionamento a partir de embalagens especialmente desenvolvidas para essa finalidade, sem exposição do medicamento ao meio externo."
+    },
+    {
+      "arquivo": "Capitulos/02d_armazenamento.tex",
+      "antes": "O Anexo VI da RDC n.º 67 trata do preparo de dose unitária e da unitarização em serviços de saúde \\cite{ANVISA_RDC67}.",
+      "depois": "A Agência Nacional de Vigilância Sanitária, no Anexo VI da RDC n.º 67 \\citeyearpar{ANVISA_RDC67}, trata do preparo de dose unitária e da unitarização em serviços de saúde."
+    },
+    {
+      "arquivo": "Capitulos/02d_armazenamento.tex",
+      "antes": "A RDC n.º 318 estabelece critérios de estudos de estabilidade de insumos farmacêuticos ativos e medicamentos \\cite{ANVISA_RDC318}.",
+      "depois": "A Agência Nacional de Vigilância Sanitária, na RDC n.º 318 \\citeyearpar{ANVISA_RDC318}, estabelece critérios de estudos de estabilidade de insumos farmacêuticos ativos e medicamentos."
+    },
+    {
+      "arquivo": "Capitulos/02d_armazenamento.tex",
+      "antes": "O enquadramento sanitário do equipamento também requer análise de finalidade e risco, considerando a RDC n.º 751 \\cite{ANVISA_RDC751}.",
+      "depois": "O enquadramento sanitário do equipamento também requer análise de finalidade e risco, à luz das disposições da Agência Nacional de Vigilância Sanitária na RDC n.º 751 \\citeyearpar{ANVISA_RDC751}."
+    },
+    {
+      "arquivo": "Capitulos/02d_armazenamento.tex",
+      "antes": "Uma síntese histórica da USP24/NF19 descreve até 60 dias para embalagens personalizadas de medicamentos de um paciente, limitado pelo menor prazo aplicável entre os produtos e suas condições.",
+      "depois": "Uma síntese histórica da USP24/NF19 publicada pelo Medscape \\citeyearpar{USP_HISTORICO} descreve até 60 dias para embalagens personalizadas de medicamentos de um paciente, limitado pelo menor prazo aplicável entre os produtos e suas condições."
+    },
+    {
+      "arquivo": "Capitulos/02d_armazenamento.tex",
+      "antes": "A regra de fração do prazo remanescente discutida no contexto de reembalagem unitária não deve ser fundida a esse critério como se pertencessem ao mesmo sistema de acondicionamento \\cite{USP_HISTORICO,FDA2020}.",
+      "depois": "Esse critério histórico não deve ser fundido à regra de fração do prazo remanescente apresentada pela Food and Drug Administration \\citeyearpar{FDA2020}, pois os documentos tratam de sistemas e condições de acondicionamento distintos."
+    },
+    {
+      "arquivo": "Capitulos/02d_armazenamento.tex",
+      "antes": "A síntese é diretamente relevante ao dosador: dissolução, desintegração, dureza, friabilidade, aspecto e retenção de umidade podem se alterar mesmo sem perda expressiva de teor. Alterações de superfície e geometria também podem interferir no transporte por cavidades, associando conservação farmacêutica e desempenho mecânico \\cite{RAIMI2017,LLEWELYN2010}.",
+      "depois": "Os resultados de \\citeonline{RAIMI2017} e de \\citeonline{LLEWELYN2010} mostram que propriedades físicas e de dissolução podem mudar sem perda expressiva de teor. Para o dosador, esses achados motivam avaliar dissolução, desintegração, dureza, friabilidade, aspecto e retenção de umidade. Alterações de superfície e geometria também devem ser investigadas quanto ao transporte por cavidades, associando conservação farmacêutica e desempenho mecânico; essa relação constitui uma questão de projeto do DoseCerta, não um ensaio realizado pelos estudos citados."
+    },
+    {
+      "arquivo": "Capitulos/02d_armazenamento.tex",
+      "antes": "A relação não é exaustiva \\cite{MEDSAFE2014}.",
+      "depois": "Os exemplos se apoiam nas restrições discutidas pela Medicines and Medical Devices Safety Authority \\citeyearpar{MEDSAFE2014}; a relação não é exaustiva."
+    },
+    {
+      "arquivo": "Capitulos/02d_armazenamento.tex",
+      "antes": "Há ainda risco de manipulação: preparações citotóxicas sólidas e unidades quebradas de finasterida, por exemplo, requerem precauções que ultrapassam o controle de umidade. Assim, compatibilidade geométrica com o disco não é critério suficiente de elegibilidade para o reservatório \\cite{MEDSAFE2014}.",
+      "depois": "A Medicines and Medical Devices Safety Authority \\citeyearpar{MEDSAFE2014} também aponta riscos de manipulação: preparações citotóxicas sólidas e unidades quebradas de finasterida, por exemplo, requerem precauções que ultrapassam o controle de umidade. Assim, compatibilidade geométrica com o disco não é critério suficiente de elegibilidade para o reservatório."
+    },
+    {
+      "arquivo": "Capitulos/03_estado_da_arte.tex",
+      "antes": "A simplicidade da apresentação de uma dose previamente organizada e o bloqueio dos demais compartimentos são pontos favoráveis.",
+      "depois": "Com base nas funções descritas pela \\citeonline{PIVOTELL_ADVANCE}, a apresentação de uma dose previamente organizada e o bloqueio dos demais compartimentos são avaliados neste trabalho como pontos favoráveis."
+    },
+    {
+      "arquivo": "Capitulos/03_estado_da_arte.tex",
+      "antes": ", sem observação da ação de levar o medicamento à boca \\cite{PIVOTELL_ADVANCE}.",
+      "depois": ", sem observação da ação de levar o medicamento à boca."
+    },
+    {
+      "arquivo": "Capitulos/03_estado_da_arte.tex",
+      "antes": "Os pontos favoráveis são o abastecimento por medicamento, a alteração da rotina sem remontar compartimentos diários e o acompanhamento remoto.",
+      "depois": "As funções apresentadas pela \\citeonline{HERO_PRODUTO} permitem identificar como pontos favoráveis o abastecimento por medicamento, a alteração da rotina sem remontar compartimentos diários e o acompanhamento remoto."
+    },
+    {
+      "arquivo": "Capitulos/03_estado_da_arte.tex",
+      "antes": "As restrições incluem incompatibilidade com líquidos, gomas, comprimidos fracionados, algumas cápsulas moles e formulações que exijam condições especiais; os recursos remotos dependem de conectividade.",
+      "depois": "A \\citeonline{HERO_RESTRICOES} informa incompatibilidade com líquidos, gomas, comprimidos fracionados, algumas cápsulas moles e formulações que exijam condições especiais; os recursos remotos dependem de conectividade."
+    },
+    {
+      "arquivo": "Capitulos/03_estado_da_arte.tex",
+      "antes": "fora da embalagem original \\cite{HERO_PRODUTO,HERO_RESTRICOES}.",
+      "depois": "fora da embalagem original."
+    },
+    {
+      "arquivo": "Capitulos/03_estado_da_arte.tex",
+      "antes": "O sistema entrega a dose em uma gaveta e disponibiliza fotografias das unidades dispensadas no portal de acompanhamento \\cite{MEDACUBE_USO}.",
+      "depois": "A \\citeonline{MEDACUBE_USO} descreve a entrega da dose em uma gaveta e a disponibilização de fotografias das unidades dispensadas no portal de acompanhamento."
+    },
+    {
+      "arquivo": "Capitulos/03_estado_da_arte.tex",
+      "antes": "O carregamento a granel, a configuração remota e a imagem da dose são pontos positivos para abastecimento e rastreabilidade.",
+      "depois": "Com base nas características descritas pela \\citeonline{MEDACUBE_FAQ} e nas operações apresentadas pela \\citeonline{MEDACUBE_USO}, o carregamento a granel, a configuração remota e a imagem da dose são avaliados como pontos positivos para abastecimento e rastreabilidade."
+    },
+    {
+      "arquivo": "Capitulos/03_estado_da_arte.tex",
+      "antes": "estabilidade e compatibilidade \\cite{MEDACUBE_FAQ,MEDACUBE_USO}.",
+      "depois": "estabilidade e compatibilidade."
+    },
+    {
+      "arquivo": "Capitulos/03_estado_da_arte.tex",
+      "antes": "Entretanto, a intervenção incluiu lembretes, alertas e acompanhamento: foram registradas 30 intervenções diretas da equipe com nove participantes.",
+      "depois": "Entretanto, no estudo de \\citeonline{LITWIN2020}, a intervenção incluiu lembretes, alertas e acompanhamento: foram registradas 30 intervenções diretas da equipe com nove participantes."
+    },
+    {
+      "arquivo": "Capitulos/03_estado_da_arte.tex",
+      "antes": "observação da tomada e efeito terapêutico são medidas diferentes \\cite{LITWIN2020}.",
+      "depois": "observação da tomada e efeito terapêutico são medidas diferentes."
+    },
+    {
+      "arquivo": "Capitulos/02_fundamentacao.tex",
+      "antes": "As diretrizes de acessibilidade e a literatura de projeto para idosos orientam a apresentação de estados, prevenção de erros e redução de etapas. A validação de usabilidade requer tarefas, participantes e instrumentos próprios, não executados neste trabalho \\cite{WCAG22,CZAJA2019,PATEL2020}.",
+      "depois": "As WCAG 2.2 do World Wide Web Consortium \\citeyearpar{WCAG22}, os princípios de \\citeonline{CZAJA2019} e a avaliação de produtos de \\citeonline{PATEL2020} fundamentam a apresentação de estados, a prevenção de erros e a redução de etapas. No DoseCerta, esses referenciais orientam o projeto, mas não substituem validação de usabilidade com tarefas, participantes e instrumentos próprios, não executada neste trabalho."
+    },
+    {
+      "arquivo": "Capitulos/02_fundamentacao.tex",
+      "antes": "O OpenCV utiliza a ordem BGR em diversas operações, enquanto os modelos empregados do MediaPipe recebem RGB. Essa diferença exige conversão da ordem dos canais, sem alterar a cena observada. Para segmentação do objeto, a escala de cinza reduz as componentes a uma intensidade; na conversão usual, $Y=0{,}299R+0{,}587G+0{,}114B$. Cor, intensidade e geometria cumprem funções distintas no processamento \\cite{MEDIAPIPE_HAND,MEDIAPIPE_FACE,OPENCV_THRESHOLD}.",
+      "depois": "A documentação do Google para o Hand Landmarker \\citeyearpar{MEDIAPIPE_HAND} e para o Face Landmarker \\citeyearpar{MEDIAPIPE_FACE} orienta a preparação da imagem para os modelos do MediaPipe. No método adotado, a imagem capturada pelo OpenCV em BGR é convertida para RGB antes da inferência, sem alteração da cena observada. Para a segmentação, o tutorial de limiarização do OpenCV \\citeyearpar{OPENCV_THRESHOLD} oferece a base de processamento em escala de cinza. Nessa representação, reduzem-se as componentes de cor a uma intensidade; na conversão usual, $Y=0{,}299R+0{,}587G+0{,}114B$. Cor, intensidade e geometria cumprem funções distintas no processamento."
+    },
+    {
+      "arquivo": "Capitulos/02_fundamentacao.tex",
+      "antes": "A documentação do Google descreve os 21 pontos por mão do Hand Landmarker \\cite{MEDIAPIPE_HAND} e a localização de estruturas faciais, incluindo os lábios, pelo Face Landmarker \\cite{MEDIAPIPE_FACE}.",
+      "depois": "O Google descreve, na documentação do Hand Landmarker \\citeyearpar{MEDIAPIPE_HAND}, os 21 pontos por mão e, no guia do Face Landmarker \\citeyearpar{MEDIAPIPE_FACE}, a localização de estruturas faciais, incluindo os lábios."
+    },
+    {
+      "arquivo": "Capitulos/02_fundamentacao.tex",
+      "antes": "No Brasil, a Lei Geral de Proteção de Dados Pessoais (LGPD) classifica como sensíveis os dados de saúde vinculados a pessoa natural \\cite{LGPD}.",
+      "depois": "No Brasil, a Lei n.º 13.709 \\citeyearpar{LGPD}, denominada Lei Geral de Proteção de Dados Pessoais (LGPD), classifica como sensíveis os dados de saúde vinculados a pessoa natural."
+    },
+    {
+      "arquivo": "Capitulos/04_metodologia.tex",
+      "antes": "Dados referentes à saúde, quando vinculados a uma pessoa natural, são dados pessoais sensíveis segundo a LGPD. Finalidade, controle de acesso e retenção precisam ser definidos antes de qualquer uso com informações pessoais \\cite{LGPD}.",
+      "depois": "A Lei n.º 13.709 \\citeyearpar{LGPD}, denominada Lei Geral de Proteção de Dados Pessoais (LGPD), classifica como sensíveis os dados referentes à saúde quando vinculados a uma pessoa natural. Finalidade, controle de acesso e retenção precisam ser definidos antes de qualquer uso com informações pessoais."
+    },
+    {
+      "arquivo": "Capitulos/17a_validacao_armazenamento.tex",
+      "antes": "Medir a umidade do ar interno não demonstra, isoladamente, a estabilidade do medicamento; é necessário relacionar a proteção do conjunto à qualidade de cada apresentação \\cite{FDA2020}.",
+      "depois": "As condições de proteção e qualidade discutidas pela Food and Drug Administration \\citeyearpar{FDA2020} reforçam que medir a umidade do ar interno não demonstra, isoladamente, a estabilidade do medicamento; é necessário relacionar a proteção do conjunto à qualidade de cada apresentação."
+    },
+    {
+      "arquivo": "Capitulos/17a_validacao_armazenamento.tex",
+      "antes": "Aspecto, massa, dureza, friabilidade, desintegração, dissolução, teor e produtos de degradação devem ser selecionados conforme o risco, sem reduzir a análise a inspeção visual \\cite{RAIMI2017,LLEWELYN2010,REDMAYNE2015,ANVISA_RDC318}.",
+      "depois": "Os estudos de \\citeonline{RAIMI2017}, \\citeonline{LLEWELYN2010} e \\citeonline{REDMAYNE2015} examinam alterações físicas e químicas em apresentações e condições específicas. Em conjunto com os critérios da Agência Nacional de Vigilância Sanitária na RDC n.º 318 \\citeyearpar{ANVISA_RDC318}, esses trabalhos orientam a seleção, conforme o risco, de avaliações de aspecto, massa, dureza, friabilidade, desintegração, dissolução, teor e produtos de degradação, sem reduzir a análise à inspeção visual."
+    },
+    {
+      "arquivo": "Capitulos/03_estado_da_arte.tex",
+      "tipo": "fontes_narrativas_identificadas_nas_tabelas"
+    },
+    {
+      "arquivo": "Capitulos/07a_proposta_armazenamento.tex",
+      "tipo": "fontes_narrativas_identificadas_nas_tabelas"
+    },
+    {
+      "arquivo": "PosTextual/anexos.tex",
+      "tipo": "fontes_narrativas_identificadas_nas_tabelas"
+    },
+    {
+      "arquivo": "PreTextual/agradecimentos.tex",
+      "antes": "Redigir e inserir os agradecimentos aprovados pela equipe. Este aviso permanece visível para indicar a ação ainda necessária; não é o texto dos agradecimentos.",
+      "depois": "\\textbf{FALTAM OS AGRADECIMENTOS.} A equipe deve redigir e aprovar o texto e inseri-lo nesta página. Este aviso vermelho é uma pendência aberta, não o texto definitivo dos agradecimentos. Remover o aviso somente depois da inclusão do texto aprovado."
+    },
+    {
+      "arquivo": "pendencias_dosecerta.tex",
+      "antes": "\\begingroup\\color{DCPendente}\\small",
+      "depois": "\\begingroup\\color{DCPendente}\\normalsize"
+    },
+    {
+      "arquivo": "main.tex",
+      "antes": "\\imprimirfolhaderosto*",
+      "depois": "\\imprimirfolhaderosto*\n\\input{PreTextual/pendencias_revisao}"
+    },
+    {
+      "arquivo": "Capitulos/02d_armazenamento.tex",
+      "tipo": "autoria_do_CFF_integrada_sem_repeticao"
+    }
+  ]
+}

@@ -4,7 +4,7 @@ O reconhecimento considera o objeto entre os dedos, a mão próxima à boca, a a
 A integração compartilha a câmera com outros serviços e delimita aquisição, processamento e publicação do resultado. A observação verifica o processo visível de ingestão, mas não confirma diretamente deglutição, identidade química ou efeito terapêutico. As próximas subseções descrevem o método implementado, seus parâmetros, a integração e a avaliação necessária.
 
 \subsection{Aquisição e arquitetura}
-O método utiliza Python, OpenCV, MediaPipe e NumPy. As interfaces de detecção de pontos de referência são descritas na documentação do Google \cite{MEDIAPIPE_FACE,MEDIAPIPE_HAND}. O desenvolvimento inicial foi realizado com webcam em computador e posteriormente adaptado à Raspberry Pi Zero 2 W.
+O método utiliza Python, OpenCV, MediaPipe e NumPy. As interfaces de detecção de pontos de referência são descritas na documentação do Google, nas documentações do Face Landmarker \citeyearpar{MEDIAPIPE_FACE} e do Hand Landmarker \citeyearpar{MEDIAPIPE_HAND}. O desenvolvimento inicial foi realizado com webcam em computador e posteriormente adaptado à Raspberry Pi Zero 2 W.
 A configuração prevê Camera Module 3, captura de $320\times240$ pixels a 5 quadros/s, limite de processamento de 4 quadros/s e redimensionamento para largura de 640 pixels, preservando a proporção.
 São parâmetros configurados, não desempenho medido na central.
 O processamento ocorre localmente; o resultado é trocado em JSON com o restante do sistema durante uma janela padrão de 30 s.

@@ -1,0 +1,36 @@
+{
+  "versao": "README-01",
+  "data": "2026-11-29",
+  "resultado": "aprovado_nas_verificacoes_estaticas",
+  "testes_regressao": 11,
+  "avisos_revisao_preservados": 31,
+  "arquivos_dados_documentacao_figuras_preservados_por_sha256": 102,
+  "entradas_bibtex": 73,
+  "chaves_citadas": 67,
+  "chamadas_narrativas": 93,
+  "anos_apos_autoria_redigida": 41,
+  "chamadas_parenteticas": 0,
+  "compilacao_executada": false,
+  "revisao_visual_pdf": false,
+  "validacao_bibliografica_independente_integral": false,
+  "verificacoes": [
+    {
+      "comando": "python3 verificar_fontes.py",
+      "codigo_saida": 0,
+      "stdout": "{\n  \"checagem\": \"estatica_apenas\",\n  \"arquivos_tex_ativos\": 48,\n  \"rotulos\": 138,\n  \"chamadas_de_referencia\": 135,\n  \"figuras_incluidas\": 65,\n  \"pdfs_incluidos\": 1,\n  \"chaves_citadas\": 67,\n  \"entradas_bibtex\": 73,\n  \"erros\": [],\n  \"compilacao_executada\": false,\n  \"revisao_visual_do_pdf\": false,\n  \"copia_de_revisao\": true,\n  \"quantidade_avisos_revisao\": 31,\n  \"avisos_revisao\": [\n    {\n      \"arquivo\": \"PreTextual/folhadeaprovacao.tex\",\n      \"id\": \"PRE-APROV\"\n    },\n    {\n      \"arquivo\": \"PreTextual/agradecimentos.tex\",\n      \"id\": \"PRE-AGR\"\n    },\n    {\n      \"arquivo\": \"PreTextual/epigrafe.tex\",\n      \"id\": \"PRE-EPI\"\n    },\n    {\n      \"arquivo\": \"Capitulos/03_estado_da_arte.tex\",\n      \"id\": \"IMG-FONTES\"\n    },\n    {\n      \"arquivo\": \"Capitulos/04_metodologia.tex\",\n      \"id\": \"MET01-ACEITE\"\n    },\n    {\n      \"arquivo\": \"Capitulos/04_metodologia.tex\",\n      \"id\": \"MET02-VERSOES\"\n    },\n    {\n      \"arquivo\": \"Capitulos/04_metodologia.tex\",\n      \"id\": \"MET03-IA\"\n    },\n    {\n      \"arquivo\": \"Capitulos/05_requisitos.tex\",\n      \"id\": \"REQ02\"\n    },\n    {\n      \"arquivo\": \"Capitulos/06_arquitetura.tex\",\n      \"id\": \"ARQ01\"\n    },\n    {\n      \"arquivo\": \"Capitulos/07_projeto_mecanico.tex\",\n      \"id\": \"MEC03\"\n    },\n    {\n      \"arquivo\": \"Capitulos/07_projeto_mecanico.tex\",\n      \"id\": \"MEC04\"\n    },\n    {\n      \"arquivo\": \"Capitulos/08_projeto_eletronico.tex\",\n      \"id\": \"ELE02\"\n    },\n    {\n      \"arquivo\": \"Capitulos/08_projeto_eletronico.tex\",\n      \"id\": \"ELE01\"\n    },\n    {\n      \"arquivo\": \"Capitulos/09_embarcados.tex\",\n      \"id\": \"EMB01\"\n    },\n    {\n      \"arquivo\": \"Capitulos/10_backend.tex\",\n      \"id\": \"BE02-AGENDA\"\n    },\n    {\n      \"arquivo\": \"Capitulos/10_backend.tex\",\n      \"id\": \"BE05-IMPLANTACAO\"\n    },\n    {\n      \"arquivo\": \"Capitulos/10b_dados_rastreabilidade.tex\",\n      \"id\": \"BE03-SEGURANCA\"\n    },\n    {\n      \"arquivo\": \"Capitulos/11_aplicativo.tex\",\n      \"id\": \"APP01\"\n    },\n    {\n      \"arquivo\": \"Capitulos/11_aplicativo.tex\",\n      \"id\": \"APP04\"\n    },\n    {\n      \"arquivo\": \"Capitulos/12_visao_computacional.tex\",\n      \"id\": \"VIS02\"\n    },\n    {\n      \"arquivo\": \"Capitulos/12_visao_computacional.tex\",\n      \"id\": \"VIS01\"\n    },\n    {\n      \"arquivo\": \"Capitulos/12_visao_computacional.tex\",\n      \"id\": \"VIS05\"\n    },\n    {\n      \"arquivo\": \"Capitulos/13_agente_ia.tex\",\n      \"id\": \"AG01\"\n    },\n    {\n      \"arquivo\": \"Capitulos/13_agente_ia.tex\",\n      \"id\": \"AG03\"\n    },\n    {\n      \"arquivo\": \"Capitulos/14_testes.tex\",\n      \"id\": \"TST01\"\n    },\n    {\n      \"arquivo\": \"Capitulos/15_resultados.tex\",\n      \"id\": \"RES01\"\n    },\n    {\n      \"arquivo\": \"Capitulos/16_discussao.tex\",\n      \"id\": \"DIS01\"\n    },\n    {\n      \"arquivo\": \"Capitulos/17_conclusao.tex\",\n      \"id\": \"CON01\"\n    },\n    {\n      \"arquivo\": \"PosTextual/apendices.tex\",\n      \"id\": \"TST05\"\n    },\n    {\n      \"arquivo\": \"PosTextual/eletrica_detalhada.tex\",\n      \"id\": \"BOM01\"\n    },\n    {\n      \"arquivo\": \"PosTextual/desenhos_v75.tex\",\n      \"id\": \"AP-V75\"\n    }\n  ],\n  \"limitacoes\": [\n    \"A checagem não executa pdfLaTeX/BibTeX.\",\n    \"A existência de rótulos e chaves não substitui a compilação e suas passagens auxiliares.\",\n    \"Não valida medidas, resultados experimentais ou fiação física.\"\n  ]\n}\n",
+      "stderr": ""
+    },
+    {
+      "comando": "python3 auditar_citacoes.py",
+      "codigo_saida": 0,
+      "stdout": "{\n  \"tipo\": \"auditoria_estatica_citacoes_abnt\",\n  \"entradas_bibtex\": 73,\n  \"chaves_citadas\": 67,\n  \"chamadas_narrativas\": 93,\n  \"chamadas_parenteticas\": 0,\n  \"anos_apos_autoria_redigida\": 41,\n  \"erros\": [],\n  \"compilacao_executada\": false,\n  \"limites\": [\n    \"Não executa LaTeX/BibTeX nem inspeciona PDF.\",\n    \"Não equivale a revisão independente de todas as fontes e dos dados experimentais.\",\n    \"Datas e informações ausentes não são inventadas; material sem data identificada é explicitado.\"\n  ]\n}\n",
+      "stderr": ""
+    },
+    {
+      "comando": "python3 testar_revisao.py",
+      "codigo_saida": 0,
+      "stdout": "",
+      "stderr": "test_agradecimentos_pendentes_na_pagina_correta (__main__.RevisaoEditorial.test_agradecimentos_pendentes_na_pagina_correta) ... ok\ntest_autor_escrito_ano_apenas (__main__.RevisaoEditorial.test_autor_escrito_ano_apenas) ... ok\ntest_autores_individuais_na_frase (__main__.RevisaoEditorial.test_autores_individuais_na_frase) ... ok\ntest_aviso_resumido_ativo_na_entrada (__main__.RevisaoEditorial.test_aviso_resumido_ativo_na_entrada) ... ok\ntest_avisos_mantem_cor_e_tamanho_legivel (__main__.RevisaoEditorial.test_avisos_mantem_cor_e_tamanho_legivel) ... ok\ntest_fontes_atuais_respeitam_politica (__main__.RevisaoEditorial.test_fontes_atuais_respeitam_politica) ... ok\ntest_ibge_sem_repeticao_nos_dois_capitulos (__main__.RevisaoEditorial.test_ibge_sem_repeticao_nos_dois_capitulos) ... ok\ntest_readme_explica_status_pastas_e_atualizacoes (__main__.RevisaoEditorial.test_readme_explica_status_pastas_e_atualizacoes) ... ok\ntest_rejeita_autor_duplicado (__main__.RevisaoEditorial.test_rejeita_autor_duplicado) ... ok\ntest_rejeita_chamada_solteira (__main__.RevisaoEditorial.test_rejeita_chamada_solteira) ... ok\ntest_rejeita_variante_online_duplicada (__main__.RevisaoEditorial.test_rejeita_variante_online_duplicada) ... ok\n\n----------------------------------------------------------------------\nRan 11 tests in 0.021s\n\nOK\n"
+    }
+  ]
+}

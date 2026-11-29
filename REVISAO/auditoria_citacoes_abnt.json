@@ -2,8 +2,9 @@
   "tipo": "auditoria_estatica_citacoes_abnt",
   "entradas_bibtex": 73,
   "chaves_citadas": 67,
-  "chamadas_narrativas": 57,
-  "chamadas_parenteticas": 56,
+  "chamadas_narrativas": 93,
+  "chamadas_parenteticas": 0,
+  "anos_apos_autoria_redigida": 41,
   "erros": [],
   "compilacao_executada": false,
   "limites": [
@@ -14,7 +15,7 @@
   "chamadas": [
     {
       "arquivo": "Capitulos/01_introducao.tex",
-      "comando": "cite",
+      "comando": "citeyearpar",
       "chave": "IBGE2023"
     },
     {
@@ -29,12 +30,12 @@
     },
     {
       "arquivo": "Capitulos/01_introducao.tex",
-      "comando": "cite",
+      "comando": "citeonline",
       "chave": "PATEL2020"
     },
     {
       "arquivo": "Capitulos/01_introducao.tex",
-      "comando": "cite",
+      "comando": "citeonline",
       "chave": "SALMENSUU2025"
     },
     {
@@ -44,7 +45,7 @@
     },
     {
       "arquivo": "Capitulos/02a_problematica.tex",
-      "comando": "cite",
+      "comando": "citeyearpar",
       "chave": "IBGE2023"
     },
     {
@@ -64,7 +65,7 @@
     },
     {
       "arquivo": "Capitulos/02a_problematica.tex",
-      "comando": "cite",
+      "comando": "citeyearpar",
       "chave": "WHO2003"
     },
     {
@@ -79,7 +80,7 @@
     },
     {
       "arquivo": "Capitulos/02a_problematica.tex",
-      "comando": "cite",
+      "comando": "citeyearpar",
       "chave": "WHO2019POLY"
     },
     {
@@ -99,7 +100,7 @@
     },
     {
       "arquivo": "Capitulos/02a_problematica.tex",
-      "comando": "cite",
+      "comando": "citeyearpar",
       "chave": "WCAG22"
     },
     {
@@ -114,7 +115,7 @@
     },
     {
       "arquivo": "Capitulos/03_estado_da_arte.tex",
-      "comando": "cite",
+      "comando": "citeonline",
       "chave": "PIVOTELL_ADVANCE"
     },
     {
@@ -134,12 +135,12 @@
     },
     {
       "arquivo": "Capitulos/03_estado_da_arte.tex",
-      "comando": "cite",
+      "comando": "citeonline",
       "chave": "HERO_PRODUTO"
     },
     {
       "arquivo": "Capitulos/03_estado_da_arte.tex",
-      "comando": "cite",
+      "comando": "citeonline",
       "chave": "HERO_RESTRICOES"
     },
     {
@@ -149,7 +150,7 @@
     },
     {
       "arquivo": "Capitulos/03_estado_da_arte.tex",
-      "comando": "cite",
+      "comando": "citeonline",
       "chave": "MEDACUBE_USO"
     },
     {
@@ -159,12 +160,12 @@
     },
     {
       "arquivo": "Capitulos/03_estado_da_arte.tex",
-      "comando": "cite",
+      "comando": "citeonline",
       "chave": "MEDACUBE_FAQ"
     },
     {
       "arquivo": "Capitulos/03_estado_da_arte.tex",
-      "comando": "cite",
+      "comando": "citeonline",
       "chave": "MEDACUBE_USO"
     },
     {
@@ -184,47 +185,47 @@
     },
     {
       "arquivo": "Capitulos/03_estado_da_arte.tex",
-      "comando": "cite",
+      "comando": "citeonline",
       "chave": "LITWIN2020"
     },
     {
       "arquivo": "Capitulos/03_estado_da_arte.tex",
-      "comando": "cite",
+      "comando": "citeonline",
       "chave": "PIVOTELL_ADVANCE"
     },
     {
       "arquivo": "Capitulos/03_estado_da_arte.tex",
-      "comando": "cite",
+      "comando": "citeonline",
       "chave": "HERO_CAPACIDADE"
     },
     {
       "arquivo": "Capitulos/03_estado_da_arte.tex",
-      "comando": "cite",
+      "comando": "citeonline",
       "chave": "HERO_MECANISMO"
     },
     {
       "arquivo": "Capitulos/03_estado_da_arte.tex",
-      "comando": "cite",
+      "comando": "citeonline",
       "chave": "HERO_RESTRICOES"
     },
     {
       "arquivo": "Capitulos/03_estado_da_arte.tex",
-      "comando": "cite",
+      "comando": "citeonline",
       "chave": "HERO_PRODUTO"
     },
     {
       "arquivo": "Capitulos/03_estado_da_arte.tex",
-      "comando": "cite",
+      "comando": "citeonline",
       "chave": "MEDACUBE_FAQ"
     },
     {
       "arquivo": "Capitulos/03_estado_da_arte.tex",
-      "comando": "cite",
+      "comando": "citeonline",
       "chave": "MEDACUBE_USO"
     },
     {
       "arquivo": "Capitulos/03_estado_da_arte.tex",
-      "comando": "cite",
+      "comando": "citeonline",
       "chave": "LITWIN2020"
     },
     {
@@ -249,7 +250,7 @@
     },
     {
       "arquivo": "Capitulos/02d_armazenamento.tex",
-      "comando": "cite",
+      "comando": "citeyearpar",
       "chave": "MEDSAFE2014"
     },
     {
@@ -264,42 +265,42 @@
     },
     {
       "arquivo": "Capitulos/02d_armazenamento.tex",
-      "comando": "cite",
+      "comando": "citeyearpar",
       "chave": "ANVISA_RDC44"
     },
     {
       "arquivo": "Capitulos/02d_armazenamento.tex",
-      "comando": "citeonline",
+      "comando": "citeyearpar",
       "chave": "CFF2023"
     },
     {
       "arquivo": "Capitulos/02d_armazenamento.tex",
-      "comando": "cite",
+      "comando": "citeyearpar",
       "chave": "ANVISA_RDC80"
     },
     {
       "arquivo": "Capitulos/02d_armazenamento.tex",
-      "comando": "cite",
+      "comando": "citeyearpar",
       "chave": "ANVISA_RDC67"
     },
     {
       "arquivo": "Capitulos/02d_armazenamento.tex",
-      "comando": "cite",
+      "comando": "citeyearpar",
       "chave": "ANVISA_RDC318"
     },
     {
       "arquivo": "Capitulos/02d_armazenamento.tex",
-      "comando": "cite",
+      "comando": "citeyearpar",
       "chave": "ANVISA_RDC751"
     },
     {
       "arquivo": "Capitulos/02d_armazenamento.tex",
-      "comando": "cite",
+      "comando": "citeyearpar",
       "chave": "RPS2013"
     },
     {
       "arquivo": "Capitulos/02d_armazenamento.tex",
-      "comando": "cite",
+      "comando": "citeyearpar",
       "chave": "SPS_MCA"
     },
     {
@@ -309,22 +310,22 @@
     },
     {
       "arquivo": "Capitulos/02d_armazenamento.tex",
-      "comando": "cite",
+      "comando": "citeyearpar",
       "chave": "USP_HISTORICO"
     },
     {
       "arquivo": "Capitulos/02d_armazenamento.tex",
-      "comando": "cite",
+      "comando": "citeyearpar",
       "chave": "FDA2020"
     },
     {
       "arquivo": "Capitulos/02d_armazenamento.tex",
-      "comando": "cite",
+      "comando": "citeyearpar",
       "chave": "FDA2020"
     },
     {
       "arquivo": "Capitulos/02d_armazenamento.tex",
-      "comando": "cite",
+      "comando": "citeyearpar",
       "chave": "MEDSAFE2014"
     },
     {
@@ -359,27 +360,27 @@
     },
     {
       "arquivo": "Capitulos/02d_armazenamento.tex",
-      "comando": "cite",
+      "comando": "citeonline",
       "chave": "RAIMI2017"
     },
     {
       "arquivo": "Capitulos/02d_armazenamento.tex",
-      "comando": "cite",
+      "comando": "citeonline",
       "chave": "LLEWELYN2010"
     },
     {
       "arquivo": "Capitulos/02d_armazenamento.tex",
-      "comando": "cite",
+      "comando": "citeyearpar",
       "chave": "MEDSAFE2014"
     },
     {
       "arquivo": "Capitulos/02d_armazenamento.tex",
-      "comando": "cite",
+      "comando": "citeyearpar",
       "chave": "MEDSAFE2014"
     },
     {
       "arquivo": "Capitulos/02d_armazenamento.tex",
-      "comando": "cite",
+      "comando": "citeyearpar",
       "chave": "MEDSAFE2014"
     },
     {
@@ -444,7 +445,7 @@
     },
     {
       "arquivo": "Capitulos/02_fundamentacao.tex",
-      "comando": "cite",
+      "comando": "citeyearpar",
       "chave": "NIST_SHA"
     },
     {
@@ -454,17 +455,17 @@
     },
     {
       "arquivo": "Capitulos/02_fundamentacao.tex",
-      "comando": "cite",
+      "comando": "citeyearpar",
       "chave": "WCAG22"
     },
     {
       "arquivo": "Capitulos/02_fundamentacao.tex",
-      "comando": "cite",
+      "comando": "citeonline",
       "chave": "CZAJA2019"
     },
     {
       "arquivo": "Capitulos/02_fundamentacao.tex",
-      "comando": "cite",
+      "comando": "citeonline",
       "chave": "PATEL2020"
     },
     {
@@ -474,17 +475,17 @@
     },
     {
       "arquivo": "Capitulos/02_fundamentacao.tex",
-      "comando": "cite",
+      "comando": "citeyearpar",
       "chave": "MEDIAPIPE_HAND"
     },
     {
       "arquivo": "Capitulos/02_fundamentacao.tex",
-      "comando": "cite",
+      "comando": "citeyearpar",
       "chave": "MEDIAPIPE_FACE"
     },
     {
       "arquivo": "Capitulos/02_fundamentacao.tex",
-      "comando": "cite",
+      "comando": "citeyearpar",
       "chave": "OPENCV_THRESHOLD"
     },
     {
@@ -504,17 +505,17 @@
     },
     {
       "arquivo": "Capitulos/02_fundamentacao.tex",
-      "comando": "cite",
+      "comando": "citeyearpar",
       "chave": "MEDIAPIPE_HAND"
     },
     {
       "arquivo": "Capitulos/02_fundamentacao.tex",
-      "comando": "cite",
+      "comando": "citeyearpar",
       "chave": "MEDIAPIPE_FACE"
     },
     {
       "arquivo": "Capitulos/02_fundamentacao.tex",
-      "comando": "cite",
+      "comando": "citeyearpar",
       "chave": "NIST_GENAI"
     },
     {
@@ -524,47 +525,47 @@
     },
     {
       "arquivo": "Capitulos/02_fundamentacao.tex",
-      "comando": "cite",
+      "comando": "citeyearpar",
       "chave": "LGPD"
     },
     {
       "arquivo": "Capitulos/02c_diretrizes.tex",
-      "comando": "cite",
+      "comando": "citeonline",
       "chave": "PATEL2020"
     },
     {
       "arquivo": "Capitulos/02c_diretrizes.tex",
-      "comando": "cite",
+      "comando": "citeonline",
       "chave": "CZAJA2019"
     },
     {
       "arquivo": "Capitulos/02c_diretrizes.tex",
-      "comando": "cite",
+      "comando": "citeyearpar",
       "chave": "WCAG22"
     },
     {
       "arquivo": "Capitulos/02c_diretrizes.tex",
-      "comando": "cite",
+      "comando": "citeonline",
       "chave": "SALMENSUU2025"
     },
     {
       "arquivo": "Capitulos/02c_diretrizes.tex",
-      "comando": "cite",
+      "comando": "citeyearpar",
       "chave": "NIST_GENAI"
     },
     {
       "arquivo": "Capitulos/02c_diretrizes.tex",
-      "comando": "cite",
+      "comando": "citeyearpar",
       "chave": "MCP_SPEC"
     },
     {
       "arquivo": "Capitulos/04_metodologia.tex",
-      "comando": "cite",
+      "comando": "citeyearpar",
       "chave": "NIST_SHA"
     },
     {
       "arquivo": "Capitulos/04_metodologia.tex",
-      "comando": "cite",
+      "comando": "citeyearpar",
       "chave": "LGPD"
     },
     {
@@ -574,47 +575,47 @@
     },
     {
       "arquivo": "Capitulos/07a_proposta_armazenamento.tex",
-      "comando": "cite",
+      "comando": "citeonline",
       "chave": "CHURCH2006"
     },
     {
       "arquivo": "Capitulos/07a_proposta_armazenamento.tex",
-      "comando": "cite",
+      "comando": "citeonline",
       "chave": "RPS2013"
     },
     {
       "arquivo": "Capitulos/07a_proposta_armazenamento.tex",
-      "comando": "cite",
+      "comando": "citeonline",
       "chave": "SPS_MCA"
     },
     {
       "arquivo": "Capitulos/07a_proposta_armazenamento.tex",
-      "comando": "cite",
+      "comando": "citeonline",
       "chave": "CHURCH2006"
     },
     {
       "arquivo": "Capitulos/07a_proposta_armazenamento.tex",
-      "comando": "cite",
+      "comando": "citeonline",
       "chave": "SPS_MCA"
     },
     {
       "arquivo": "Capitulos/07a_proposta_armazenamento.tex",
-      "comando": "cite",
+      "comando": "citeyearpar",
       "chave": "SPS_MCA"
     },
     {
       "arquivo": "Capitulos/11_aplicativo.tex",
-      "comando": "cite",
+      "comando": "citeyearpar",
       "chave": "WCAG22"
     },
     {
       "arquivo": "Capitulos/12_visao_computacional.tex",
-      "comando": "cite",
+      "comando": "citeyearpar",
       "chave": "MEDIAPIPE_FACE"
     },
     {
       "arquivo": "Capitulos/12_visao_computacional.tex",
-      "comando": "cite",
+      "comando": "citeyearpar",
       "chave": "MEDIAPIPE_HAND"
     },
     {
@@ -634,52 +635,52 @@
     },
     {
       "arquivo": "Capitulos/17a_validacao_armazenamento.tex",
-      "comando": "cite",
+      "comando": "citeyearpar",
       "chave": "FDA2020"
     },
     {
       "arquivo": "Capitulos/17a_validacao_armazenamento.tex",
-      "comando": "cite",
+      "comando": "citeonline",
       "chave": "RAIMI2017"
     },
     {
       "arquivo": "Capitulos/17a_validacao_armazenamento.tex",
-      "comando": "cite",
+      "comando": "citeonline",
       "chave": "LLEWELYN2010"
     },
     {
       "arquivo": "Capitulos/17a_validacao_armazenamento.tex",
-      "comando": "cite",
+      "comando": "citeonline",
       "chave": "REDMAYNE2015"
     },
     {
       "arquivo": "Capitulos/17a_validacao_armazenamento.tex",
-      "comando": "cite",
+      "comando": "citeyearpar",
       "chave": "ANVISA_RDC318"
     },
     {
       "arquivo": "PosTextual/anexos.tex",
-      "comando": "cite",
+      "comando": "citeonline",
       "chave": "RPI_ZERO2"
     },
     {
       "arquivo": "PosTextual/anexos.tex",
-      "comando": "cite",
+      "comando": "citeonline",
       "chave": "ESPRESSIF_ESP32"
     },
     {
       "arquivo": "PosTextual/anexos.tex",
-      "comando": "cite",
+      "comando": "citeonline",
       "chave": "TI_ULN2003"
     },
     {
       "arquivo": "PosTextual/anexos.tex",
-      "comando": "cite",
+      "comando": "citeonline",
       "chave": "VISHAY_TCRT"
     },
     {
       "arquivo": "PosTextual/anexos.tex",
-      "comando": "cite",
+      "comando": "citeonline",
       "chave": "NXP_I2C"
     }
   ]
