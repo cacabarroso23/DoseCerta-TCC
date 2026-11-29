@@ -1,7 +1,7 @@
 \section{Método de integração e testes}\label{cap:testes}
 A avaliação foi organizada em inspeção de projeto, testes automatizados, execução nas placas e integração de ponta a ponta.
 O desenvolvimento incluiu testes de caixa preta, exercitando entradas, saídas e estados observáveis, e de caixa branca, verificando regras internas, persistência e tratamento de erros.
-O procedimento distingue testes executados durante o desenvolvimento do protocolo controlado ainda a concluir.
+O procedimento distingue os ensaios executados e seus retestes das campanhas ampliadas que não integram a amostra disponível. O complemento de 29/11/2026 foi considerado na atualização da verificação de rede e de dispensação.
 \subsection{Preparação, configuração e unidade de ensaio}
 Antes de cada bloco, devem ser registrados revisão mecânica, disco, unidade física de teste, alimentação, versões de firmware/runtime/API/Care, ambiente e política de travas.
 A referência temporal, a calibração, a identidade dos módulos e a ausência de operação incerta são condições de preparação.
@@ -40,7 +40,7 @@ Os testes com dependências simuladas são distinguidos da atuação física.
 \subsection{Integração Care--API--central e recuperação}
 O roteiro acompanha uma sessão autenticada desde a solicitação até comando, atuação, confirmação humana, estoque e histórico, utilizando a mesma identidade de operação.
 Perda de rede, resposta tardia, expiração de sessão, duplicata e reinício são tratados junto à recuperação.
-Na operação sem internet, é preciso verificar relógio, agenda e prontidão, e não apenas a existência de SQLite.
+O ensaio sem rede compreendeu indisponibilidade do servidor com Wi-Fi ligado e desligamento efetivo do Wi-Fi. Foram observados o início da dose pela agenda local, o resultado físico e a entrega posterior do registro, sem tratar esses três eventos como equivalentes. Relógio sem comprovação e reinício foram analisados separadamente. A existência de SQLite, isoladamente, não foi utilizada como prova de autonomia.
 A avaliação comportamental original utilizou um paciente e não foi reexecutada para vários contextos. A atualização técnica dos perfis acrescentou verificações de chaves por perfil, de doze chamadas simultâneas com contextos distintos e do contexto explícito no arquivamento. Esses testes posteriores são apresentados separadamente, sem convertê-los em avaliação de usuários ou em uma campanha completa de autorização.
 Isso não dispensa verificar credenciais inválidas, sessão e permissões das funções existentes.
 \subsection{Telemetria e análise de medidas}
@@ -54,10 +54,21 @@ Ajuste e avaliação devem usar conjuntos separados.
 A máquina de estados final é avaliada independentemente dos escores de versões anteriores.
 Para precisão $P$, sensibilidade $R$ e acurácia, com VP, FP, VN e FN definidos pela referência, utilizam-se:
 \begin{equation}\label{eq:vis-metricas}
-P=\frac{VP}{VP+FP},\quad R=\frac{VP}{VP+FN},\quad
-\mathrm{Acc}=\frac{VP+VN}{VP+VN+FP+FN},\quad
+P=\frac{\mathrm{VP}}{\mathrm{VP}+\mathrm{FP}}.
+\end{equation}
+Na Equação~\ref{eq:vis-metricas}, $P$ é a precisão, $\mathrm{VP}$ representa os verdadeiros positivos e $\mathrm{FP}$, os falsos positivos.
+\begin{equation}\label{eq:vis-sensibilidade}
+R=\frac{\mathrm{VP}}{\mathrm{VP}+\mathrm{FN}}.
+\end{equation}
+Na Equação~\ref{eq:vis-sensibilidade}, $R$ é a sensibilidade e $\mathrm{FN}$ representa os falsos negativos.
+\begin{equation}\label{eq:vis-acuracia}
+\mathrm{Acc}=\frac{\mathrm{VP}+\mathrm{VN}}{\mathrm{VP}+\mathrm{VN}+\mathrm{FP}+\mathrm{FN}}.
+\end{equation}
+Na Equação~\ref{eq:vis-acuracia}, $\mathrm{Acc}$ é a acurácia e $\mathrm{VN}$ representa os verdadeiros negativos. As contagens são determinadas pela referência independente.
+\begin{equation}\label{eq:vis-fps}
 \mathrm{FPS}=\frac{N_q}{\Delta t}.
 \end{equation}
+Na Equação~\ref{eq:vis-fps}, $N_q$ é o número de quadros processados no intervalo $\Delta t$, medido em segundos; $\mathrm{FPS}$ expressa a taxa em quadros por segundo.
 Denominador nulo resulta em métrica não definida.
 Inconclusivos e falhas técnicas são reportados separadamente, sem interpretar ausência de detecção como prova de ausência de tomada.
 \subsection{Método de avaliação do MCP e do agente}\label{sec:metodo-agente}

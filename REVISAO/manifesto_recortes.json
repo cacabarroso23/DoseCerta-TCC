@@ -1,0 +1,702 @@
+[
+  {
+    "original_anexo": "01_conjunto_frente.jpg",
+    "sha256_original": "165e46266ebe484ecafd91ec848664ece13ba8465e2d7ac310bd531d635eecdd",
+    "tamanho_original": [
+      739,
+      1600
+    ],
+    "recorte_pixels": [
+      59,
+      352,
+      717,
+      1216
+    ],
+    "saida": [
+      1200,
+      900
+    ],
+    "sha256_recorte": "112fbc8dc489db03006f1286023663d182f89ef6afd22956da568108c001815a",
+    "substitui": "conjunto.jpg"
+  },
+  {
+    "original_anexo": "02_conjunto_tres_quartos_esquerda.jpg",
+    "sha256_original": "b00cae6bca5e456f59ac8921ae127e7038ac5d93544764ec537314ad157ae539",
+    "tamanho_original": [
+      739,
+      1600
+    ],
+    "recorte_pixels": [
+      44,
+      320,
+      717,
+      1184
+    ],
+    "saida": [
+      1200,
+      900
+    ],
+    "sha256_recorte": "41e78af71f924e92eab03eda9ea0528152798062f045bc95d9f91706f0f6a96b",
+    "substitui": null
+  },
+  {
+    "original_anexo": "03_conjunto_sem_tampa_sub_encaixado.jpg",
+    "sha256_original": "80b6fd21ced66868019942b51359c0be4843638e6f4fe7f6d4542a2fced42139",
+    "tamanho_original": [
+      739,
+      1600
+    ],
+    "recorte_pixels": [
+      22,
+      416,
+      724,
+      1344
+    ],
+    "saida": [
+      1200,
+      900
+    ],
+    "sha256_recorte": "f560b44753dfc8ac47bbfe4457464fda64013b317160e90e05a83c1458785745",
+    "substitui": null
+  },
+  {
+    "original_anexo": "10_central_tres_quartos_frente.jpg",
+    "sha256_original": "99564317a5f193da003794753941500652d0c88a41fe3debcb7954341e467973",
+    "tamanho_original": [
+      739,
+      1600
+    ],
+    "recorte_pixels": [
+      15,
+      400,
+      724,
+      1104
+    ],
+    "saida": [
+      1200,
+      900
+    ],
+    "sha256_recorte": "857100391811d2c1b593a40c1c6954fd86ee711b4bc98ec2198d6b36fae883f4",
+    "substitui": "central_externa.jpg"
+  },
+  {
+    "original_anexo": "11_central_retirando_copinho.jpg",
+    "sha256_original": "f86d96474fed8852f34d630b71ef5730077f230a5c271773ea96792629594302",
+    "tamanho_original": [
+      739,
+      1600
+    ],
+    "recorte_pixels": [
+      0,
+      368,
+      739,
+      1168
+    ],
+    "saida": [
+      1200,
+      900
+    ],
+    "sha256_recorte": "a7efc5f77ac392a83db4d12c1b22ba8049cb2f57755f7673831054a527bc9ce1",
+    "substitui": null
+  },
+  {
+    "original_anexo": "12_central_copinho_removido.jpg",
+    "sha256_original": "e9943038f953e102929ce2bc542b4d71f19d57b221271e591cd3548fb623b17c",
+    "tamanho_original": [
+      739,
+      1600
+    ],
+    "recorte_pixels": [
+      0,
+      352,
+      739,
+      1232
+    ],
+    "saida": [
+      1200,
+      900
+    ],
+    "sha256_recorte": "fb44f7ef3b37d960f559131a045d329e49c5da9be3e1c7b9f57c839771d59f30",
+    "substitui": null
+  },
+  {
+    "original_anexo": "13_central_face_superior_contatos.jpg",
+    "sha256_original": "74f7123aeca1dfe5dc3f75df9ef3df7a5d7bb3aa2ced5c26840165206ec49e66",
+    "tamanho_original": [
+      739,
+      1600
+    ],
+    "recorte_pixels": [
+      0,
+      416,
+      739,
+      1328
+    ],
+    "saida": [
+      1200,
+      900
+    ],
+    "sha256_recorte": "ab398cfc03fc9e17b43c390425169a200d3d05c71bae8aaeeeb04b89250c2bd1",
+    "substitui": null
+  },
+  {
+    "original_anexo": "14_central_traseira_usb.jpg",
+    "sha256_original": "3a41c6d8f8b8605fb905e6d825c978cf80d3ad253e526a96850f4a75c1fbf11f",
+    "tamanho_original": [
+      1600,
+      739
+    ],
+    "recorte_pixels": [
+      368,
+      67,
+      1296,
+      643
+    ],
+    "saida": [
+      1200,
+      900
+    ],
+    "sha256_recorte": "9ba426aecdec35235f4aeea6460152a74a18ed7e5096f8ea4714662927661ec7",
+    "substitui": null
+  },
+  {
+    "original_anexo": "15_central_invertida_tampa_inferior.jpg",
+    "sha256_original": "07d5638a632d5173af98b52dc74f4275039ba08e097010ea15a7e7951c5e1bc6",
+    "tamanho_original": [
+      739,
+      1600
+    ],
+    "recorte_pixels": [
+      52,
+      368,
+      709,
+      1088
+    ],
+    "saida": [
+      1200,
+      900
+    ],
+    "sha256_recorte": "91cdd3220245fce165a1cb43a6e59404b33abb3546898fc2a03dfa37305641ed",
+    "substitui": null
+  },
+  {
+    "original_anexo": "16_central_aberta_raspberry_rtc.jpg",
+    "sha256_original": "4a21c99ad1455e8efdbaa659561ef22b3c7bf41302c0f3c865005b8338be5de4",
+    "tamanho_original": [
+      739,
+      1600
+    ],
+    "recorte_pixels": [
+      7,
+      320,
+      732,
+      1168
+    ],
+    "saida": [
+      1200,
+      900
+    ],
+    "sha256_recorte": "647306f750363cab8ed0346735c583eb0b36cf300bc67096f013809b7121a535",
+    "substitui": "central_eletronica.jpg"
+  },
+  {
+    "original_anexo": "17_central_raspberry_detalhe.jpg",
+    "sha256_original": "584bc7b003ea106c50d7799696c78310bd0904c20269bb388eed3782f53795ae",
+    "tamanho_original": [
+      739,
+      1600
+    ],
+    "recorte_pixels": [
+      0,
+      32,
+      739,
+      1568
+    ],
+    "saida": [
+      1200,
+      900
+    ],
+    "sha256_recorte": "663f75851041e0c945b971193c9f0157181c37aab459c4d9a79b36f1bdf31fb0",
+    "substitui": null
+  },
+  {
+    "original_anexo": "18_central_cabo_camera.jpg",
+    "sha256_original": "cd7938b68069dc65c7bd065182d88338cebaa530f4b9367fe02dd764a7bb704b",
+    "tamanho_original": [
+      739,
+      1600
+    ],
+    "recorte_pixels": [
+      0,
+      0,
+      739,
+      1600
+    ],
+    "saida": [
+      1200,
+      900
+    ],
+    "sha256_recorte": "7d67bb185723a3b9c302c297493f19b487d355a1ba36ce57c2023ddde7b64136",
+    "substitui": null
+  },
+  {
+    "original_anexo": "19_central_rtc_usb_contato.jpg",
+    "sha256_original": "0a9320e5340d5800a6bddf87e5f00123c1fba55be952200797c52bae41e759a5",
+    "tamanho_original": [
+      739,
+      1600
+    ],
+    "recorte_pixels": [
+      0,
+      0,
+      739,
+      1600
+    ],
+    "saida": [
+      1200,
+      900
+    ],
+    "sha256_recorte": "b050c2979e41cbbb52ea870cfb84cf620f536e56c8025f597dd6e4238dcf2607",
+    "substitui": null
+  },
+  {
+    "original_anexo": "20_intermediario_sem_tampa_encaixes.jpg",
+    "sha256_original": "69502cdfffc37aee4a0a0a294214fb0b32e2d91a38e80e2acf19a695ae8545a1",
+    "tamanho_original": [
+      739,
+      1600
+    ],
+    "recorte_pixels": [
+      0,
+      256,
+      739,
+      1136
+    ],
+    "saida": [
+      1200,
+      900
+    ],
+    "sha256_recorte": "a893b94be9b00440547cd51431d1a8a188b2836a30f80bbcfaf09cc0984f5a57",
+    "substitui": "intermediario.jpg"
+  },
+  {
+    "original_anexo": "21_intermediario_vista_superior_contatos.jpg",
+    "sha256_original": "05d46ffe3ba93fe0241db9403626b64d672b5e5c0bef05816541f198dd2f9a64",
+    "tamanho_original": [
+      739,
+      1600
+    ],
+    "recorte_pixels": [
+      0,
+      272,
+      739,
+      1168
+    ],
+    "saida": [
+      1200,
+      900
+    ],
+    "sha256_recorte": "2092a6b6a30ae78135c27c612915a25091c345776e603c15316151335247e84c",
+    "substitui": null
+  },
+  {
+    "original_anexo": "22_intermediario_leds_verdes.jpg",
+    "sha256_original": "97ec92244acd3a08ef129df06539e158200756ab773a3829dc18b71eab8d23d8",
+    "tamanho_original": [
+      739,
+      1600
+    ],
+    "recorte_pixels": [
+      0,
+      240,
+      739,
+      1168
+    ],
+    "saida": [
+      1200,
+      900
+    ],
+    "sha256_recorte": "ef4435c351a62345f61cef6da74c030d491248aa33ad907b34811c56326c7d8c",
+    "substitui": null
+  },
+  {
+    "original_anexo": "23_intermediario_sub_encaixado_leds_azuis.jpg",
+    "sha256_original": "bb23a486cb31ec64f154faec517a4c34790c3263659a47ffc688819f5c074929",
+    "tamanho_original": [
+      739,
+      1600
+    ],
+    "recorte_pixels": [
+      0,
+      512,
+      739,
+      1408
+    ],
+    "saida": [
+      1200,
+      900
+    ],
+    "sha256_recorte": "569a4d8483e1fbdb1688827a4b499ff13f72974fe5249c9a7720ffbb8b3080d0",
+    "substitui": null
+  },
+  {
+    "original_anexo": "24_intermediario_sub_aberto_no_encaixe.jpg",
+    "sha256_original": "5ff7a5b528a8e03c206707b13d288d7387231951aac97007726b37300573806a",
+    "tamanho_original": [
+      739,
+      1600
+    ],
+    "recorte_pixels": [
+      0,
+      352,
+      739,
+      1376
+    ],
+    "saida": [
+      1200,
+      900
+    ],
+    "sha256_recorte": "68da56cd54c4618e89af285cf312a7f4b1ecf5bd5561e3a0baab51647312bbf0",
+    "substitui": null
+  },
+  {
+    "original_anexo": "25_intermediario_aberto_chicote.jpg",
+    "sha256_original": "263d32ae99003cdd85a947f8f985b7ebe2cb32630fa4580323b9a46ee7b7c320",
+    "tamanho_original": [
+      739,
+      1600
+    ],
+    "recorte_pixels": [
+      0,
+      432,
+      739,
+      1392
+    ],
+    "saida": [
+      1200,
+      900
+    ],
+    "sha256_recorte": "478da0b7ec8372dfa1ad08a3142a8a7da1baf329088c9a81bd5b8124482936b0",
+    "substitui": "intermediario_chicote.jpg"
+  },
+  {
+    "original_anexo": "26_intermediario_tampa_inferior_pogo_fios.jpg",
+    "sha256_original": "c064f7cde90cf946f32df4a5854a88234bc68830eedf3a890ca9045152233f06",
+    "tamanho_original": [
+      739,
+      1600
+    ],
+    "recorte_pixels": [
+      0,
+      256,
+      739,
+      1248
+    ],
+    "saida": [
+      1200,
+      900
+    ],
+    "sha256_recorte": "bf6d1e1c0cd8e931efb81210f820696e0a0cb90b3ab60b5c56bbf317f46a3289",
+    "substitui": null
+  },
+  {
+    "original_anexo": "30_submodulo_frente.jpg",
+    "sha256_original": "db9229a059ec19492af6ff7623b60f8e8dcae4b68d4534c6e966bad9fba2b896",
+    "tamanho_original": [
+      739,
+      1600
+    ],
+    "recorte_pixels": [
+      44,
+      352,
+      732,
+      1168
+    ],
+    "saida": [
+      1200,
+      900
+    ],
+    "sha256_recorte": "820d9b8a096bb64b441281b9516be40df099b49355c2bea6f3ada4c699385619",
+    "substitui": "submodulo.jpg"
+  },
+  {
+    "original_anexo": "31_submodulo_lateral.jpg",
+    "sha256_original": "bdf0ef54a93152dce0939da7fb4fa70d000cf03d5e0c9640d8af9faebbe4ca41",
+    "tamanho_original": [
+      739,
+      1600
+    ],
+    "recorte_pixels": [
+      30,
+      336,
+      739,
+      1216
+    ],
+    "saida": [
+      1200,
+      900
+    ],
+    "sha256_recorte": "526c7835952ccffbeb973463a040453872c057d0fe3d915a789e84fb008adf0d",
+    "substitui": null
+  },
+  {
+    "original_anexo": "32_submodulo_reservatorio_comprimidos.jpg",
+    "sha256_original": "e86cb5d6ee569f5188c27978bac7ef5cf3beb814d5191f3cb3d6d033d9d26cf2",
+    "tamanho_original": [
+      739,
+      1600
+    ],
+    "recorte_pixels": [
+      0,
+      448,
+      739,
+      1280
+    ],
+    "saida": [
+      1200,
+      900
+    ],
+    "sha256_recorte": "ad9c6934bf3840db7fc9ff96b03d9671936b5c55bed592ec8c433addb4b08460",
+    "substitui": null
+  },
+  {
+    "original_anexo": "33_submodulo_disco_vista_superior.jpg",
+    "sha256_original": "79d1ea1af96a022cc26a8536fd137a03dc7b04b4adf9e9c654166f737705773d",
+    "tamanho_original": [
+      739,
+      1600
+    ],
+    "recorte_pixels": [
+      0,
+      352,
+      739,
+      1264
+    ],
+    "saida": [
+      1200,
+      900
+    ],
+    "sha256_recorte": "578e27fa7a394adbf51e0a0e422a24e57b489a807905db8f018ffece737e7ab6",
+    "substitui": null
+  },
+  {
+    "original_anexo": "34_submodulo_sem_disco_lateral.jpg",
+    "sha256_original": "3a588a71e6990b20dc3511bf60110a49a3e0ee11729c8b88df04d36147012419",
+    "tamanho_original": [
+      739,
+      1600
+    ],
+    "recorte_pixels": [
+      0,
+      352,
+      739,
+      1216
+    ],
+    "saida": [
+      1200,
+      900
+    ],
+    "sha256_recorte": "2a06a5fe88f0531ccca7ad2226dbdac59ca4db398208b3e71a1e2fc407577883",
+    "substitui": null
+  },
+  {
+    "original_anexo": "35_submodulo_vista_explodida.jpg",
+    "sha256_original": "4c739b89d247594f24bd3013525ae515ebfa12d7b2ef782e4cc3b8e350b2e3c6",
+    "tamanho_original": [
+      739,
+      1600
+    ],
+    "recorte_pixels": [
+      0,
+      224,
+      739,
+      1376
+    ],
+    "saida": [
+      1200,
+      900
+    ],
+    "sha256_recorte": "fed1cec1ca23ffd019c47ec582e7ff02ed9cf295b965186326a0ad42c5030e73",
+    "substitui": null
+  },
+  {
+    "original_anexo": "36_submodulo_vista_explodida_b.jpg",
+    "sha256_original": "2627f581f36f82be2a101293b4f9a3af63b219cc361e4fdb2389bc8d47182ef0",
+    "tamanho_original": [
+      739,
+      1600
+    ],
+    "recorte_pixels": [
+      0,
+      336,
+      739,
+      1360
+    ],
+    "saida": [
+      1200,
+      900
+    ],
+    "sha256_recorte": "9c8a7f8c53190419a75c70cd261ce7e1262fb9c848ea3a284a134d8d20fc4706",
+    "substitui": null
+  },
+  {
+    "original_anexo": "37_submodulo_invertido_conector.jpg",
+    "sha256_original": "f9e701d3dba359e5a181122d8c9d1953beb7d0cdb919f1d013146102fbb68c45",
+    "tamanho_original": [
+      739,
+      1600
+    ],
+    "recorte_pixels": [
+      0,
+      112,
+      739,
+      1200
+    ],
+    "saida": [
+      1200,
+      900
+    ],
+    "sha256_recorte": "1f17ea117cd96661e15188e48aff38d2d475cccb51f77bc2cd87ddff7c4e8bb8",
+    "substitui": null
+  },
+  {
+    "original_anexo": "38_submodulo_aberto_motor_driver.jpg",
+    "sha256_original": "c62d6b60b5b1a264179029226cf0d5ab7438fd0c22688123e47e50c9a03a4293",
+    "tamanho_original": [
+      739,
+      1600
+    ],
+    "recorte_pixels": [
+      0,
+      448,
+      739,
+      1376
+    ],
+    "saida": [
+      1200,
+      900
+    ],
+    "sha256_recorte": "29818859f482e4ef84e8afad2fd96a5642327a681f4f5e64274fc27edc8d250c",
+    "substitui": "sub_eletronica.jpg"
+  },
+  {
+    "original_anexo": "39_submodulo_aberto_esp32.jpg",
+    "sha256_original": "6e3a831f72012ecb50cbe2c5d157398975d01221a25f89dcc942c5a4925fa78c",
+    "tamanho_original": [
+      739,
+      1600
+    ],
+    "recorte_pixels": [
+      0,
+      192,
+      739,
+      1232
+    ],
+    "saida": [
+      1200,
+      900
+    ],
+    "sha256_recorte": "a3644c50be600f5cd876397dbd3de5c51651054337b2c5b4afdd4149b9f22952",
+    "substitui": null
+  },
+  {
+    "original_anexo": "40_detalhe_disco_cavidades_sensor.jpg",
+    "sha256_original": "475248be116691253fcb85f6d32edc8fa7e4a28c40ed4240a27557f1489c5cf1",
+    "tamanho_original": [
+      739,
+      1600
+    ],
+    "recorte_pixels": [
+      0,
+      432,
+      739,
+      1392
+    ],
+    "saida": [
+      1200,
+      900
+    ],
+    "sha256_recorte": "a9702f2a9b962471296644eb206641e31b9862d52ae3f895765eaa9969981f40",
+    "substitui": "mecanismo.jpg"
+  },
+  {
+    "original_anexo": "41_detalhe_placa_apoio_eixo_sensor_saida.jpg",
+    "sha256_original": "68387efde7f660063f49486472d4cd7355c0814ad80d715140f48429cdac67b0",
+    "tamanho_original": [
+      739,
+      1600
+    ],
+    "recorte_pixels": [
+      0,
+      368,
+      739,
+      1344
+    ],
+    "saida": [
+      1200,
+      900
+    ],
+    "sha256_recorte": "19316fca4ff347e4ccaaff99ff8cbc0762d5890d0ac20447380a071527061606",
+    "substitui": null
+  },
+  {
+    "original_anexo": "42_detalhe_motor_28byj48_driver.jpg",
+    "sha256_original": "1c140df30a199dd8d19daeddb0e7869e56a60f48d41385c679cf6d04a74c9965",
+    "tamanho_original": [
+      739,
+      1600
+    ],
+    "recorte_pixels": [
+      0,
+      320,
+      739,
+      1376
+    ],
+    "saida": [
+      1200,
+      900
+    ],
+    "sha256_recorte": "d3ffd264fc7b293bc505addb9cf508eae39070decef789664d49ac4fa2cfb329",
+    "substitui": null
+  },
+  {
+    "original_anexo": "43_detalhe_fixacao_motor.jpg",
+    "sha256_original": "8be1f24f95344ab3163788c876e3ad9095218485eb91cc15144de95378efb4b5",
+    "tamanho_original": [
+      739,
+      1600
+    ],
+    "recorte_pixels": [
+      0,
+      512,
+      739,
+      1600
+    ],
+    "saida": [
+      1200,
+      900
+    ],
+    "sha256_recorte": "5c23e96b98bb3a5792c002f430dacc432e2fd231078ec06ab1792da742e6a4c3",
+    "substitui": null
+  },
+  {
+    "original_anexo": "44_detalhe_conector_submodulo.jpg",
+    "sha256_original": "1619a6d36722ac7adc618df4ca96e02219eb933badddb910010fbb00cdd671d8",
+    "tamanho_original": [
+      739,
+      1600
+    ],
+    "recorte_pixels": [
+      0,
+      480,
+      739,
+      1440
+    ],
+    "saida": [
+      1200,
+      900
+    ],
+    "sha256_recorte": "393b0a15a4fbf8710cdf1fb72e5d0138dc8ba31cab41f401e36ea4268351dbae",
+    "substitui": null
+  }
+]

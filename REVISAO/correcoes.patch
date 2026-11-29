@@ -1,0 +1,220 @@
+--- a/Capitulos/01_introducao.tex
++++ b/Capitulos/01_introducao.tex
+@@ -1,6 +1,6 @@
+ \chapter{Introdução}\label{cap:introducao}
+ \section{Contextualização e problema}
+-O envelhecimento populacional e a convivência com doenças crônicas ampliam a necessidade de apoio à administração de medicamentos. Segundo o Instituto Brasileiro de Geografia e Estatística \cite{IBGE2023}, o Censo Demográfico registrou 32,1 milhões de pessoas com 60 anos ou mais no Brasil, equivalentes a 15,8\% da população. Na análise nacional da Pesquisa Nacional sobre Acesso, Utilização e Promoção do Uso Racional de Medicamentos (PNAUM), \citeonline{RAMOS2016} identificaram polifarmácia em 18,0\% dos idosos com pelo menos uma das oito doenças crônicas investigadas, considerando o uso de cinco ou mais medicamentos para essas condições.
++O envelhecimento populacional e a convivência com doenças crônicas ampliam a necessidade de apoio à administração de medicamentos. Segundo o Instituto Brasileiro de Geografia e Estatística \cite{IBGE2023}, o Censo Demográfico registrou 32,1 milhões de pessoas com 60 anos ou mais no Brasil, equivalentes a 15,8\% da população. O estudo de \citeonline{RAMOS2016}, publicado na \emph{Revista de Saúde Pública} e baseado na Pesquisa Nacional sobre Acesso, Utilização e Promoção do Uso Racional de Medicamentos (PNAUM), identificou polifarmácia em 18,0\% dos idosos com pelo menos uma das oito doenças crônicas investigadas, considerando o uso de cinco ou mais medicamentos para essas condições.
+ 
+ Administrar diferentes medicamentos exige organizar horários, quantidades, disponibilidade e identificação correta das doses. Esquecimentos, trocas e erros de quantidade estão entre os problemas da autoadministração domiciliar. A revisão de \citeonline{MIRA2015} encontrou frequências de erros entre 19\% e 59\% nos estudos incluídos, com diferenças de população e de método. Esses problemas motivam recursos que auxiliem tanto a organização quanto o acompanhamento da tomada.
+ 
+--- a/Capitulos/03_estado_da_arte.tex
++++ b/Capitulos/03_estado_da_arte.tex
+@@ -17,7 +17,7 @@
+ \includegraphics[width=\linewidth,height=5.5cm,keepaspectratio]{Figuras/SolucoesExistentes/pivotell_bandeja.png}
+ \par\smallskip{\footnotesize (b) Bandeja com a tampa aberta.\par}
+ \end{minipage}
+-\fonte{\citeonline{PIVOTELL_ADVANCE}. Imagens fornecidas para a revisão, com origem indicada na página do fabricante.}
++\fonte{Pivotell \cite{PIVOTELL_ADVANCE}.}
+ \end{figure}
+ 
+ A simplicidade da apresentação de uma dose previamente organizada e o bloqueio dos demais compartimentos são pontos favoráveis. Em contrapartida, o abastecimento depende da separação manual de cada dose. A autonomia depende do número de compartimentos consumidos por dia: 28 posições não significam necessariamente 28 dias de uso. O mecanismo de retirada também exige que o usuário consiga inclinar o aparelho. O evento registrado corresponde à disponibilização ou retirada, sem observação da ação de levar o medicamento à boca \cite{PIVOTELL_ADVANCE}.
+@@ -40,7 +40,7 @@
+ \includegraphics[width=\linewidth,height=5.5cm,keepaspectratio]{Figuras/SolucoesExistentes/hero_aplicativo.png}
+ \par\smallskip{\footnotesize (b) Telas de divulgação do aplicativo.\par}
+ \end{minipage}
+-\fonte{\citeonline{HERO_PRODUTO}. Imagens fornecidas para a revisão, com origem indicada na página do produto.}
++\fonte{Hero Health \cite{HERO_PRODUTO}.}
+ \end{figure}
+ 
+ Os pontos favoráveis são o abastecimento por medicamento, a alteração da rotina sem remontar compartimentos diários e o acompanhamento remoto. As restrições incluem incompatibilidade com líquidos, gomas, comprimidos fracionados, algumas cápsulas moles e formulações que exijam condições especiais; os recursos remotos dependem de conectividade. Há ainda dependência do serviço de assinatura. A capacidade anunciada de 90 dias é uma característica do produto, não uma demonstração de estabilidade para qualquer medicamento fora da embalagem original \cite{HERO_PRODUTO,HERO_RESTRICOES}.
+@@ -68,7 +68,7 @@
+ \includegraphics[width=\linewidth,height=5.5cm,keepaspectratio]{Figuras/SolucoesExistentes/medacube_retirada.png}
+ \par\smallskip{\footnotesize (c) Retirada da dose.\par}
+ \end{minipage}
+-\fonte{\citeonline{MEDACUBE_USO}. Imagens fornecidas para a revisão; as operações ilustradas são descritas pelo fabricante.}
++\fonte{MedaCube \cite{MEDACUBE_IMAGEM}.}
+ \end{figure}
+ 
+ O carregamento a granel, a configuração remota e a imagem da dose são pontos positivos para abastecimento e rastreabilidade. A fotografia permite conferir o conteúdo entregue, mas seu objeto é a dose, não o processo de ingestão. O reabastecimento exige correspondência correta entre recipiente e medicamento, e a capacidade volumétrica não elimina a necessidade de avaliar estabilidade e compatibilidade \cite{MEDACUBE_FAQ,MEDACUBE_USO}.
+@@ -85,7 +85,7 @@
+ \centering
+ \includegraphics[width=\linewidth,height=5.5cm,keepaspectratio]{Figuras/SolucoesExistentes/aicure_observacao.png}
+ \end{minipage}
+-\fonte{\citeonline{AICURE_IMAGEM}. Imagem de divulgação fornecida para a revisão; não corresponde à execução do DoseCerta.}
++\fonte{AiCure, reproduzida pelo National Center for Advancing Translational Sciences \cite{AICURE_IMAGEM}.}
+ \end{figure}
+ 
+ A contribuição técnica é observar a ação de administração, em vez de inferi-la somente pela abertura de uma embalagem. O sistema também separou confirmação visual, autorrelato, dose perdida e administração na clínica. Entretanto, a intervenção incluiu lembretes, alertas e acompanhamento: foram registradas 30 intervenções diretas da equipe com nove participantes. A amostra reduzida e a ausência de grupo controle impedem atribuir os resultados apenas ao algoritmo. Dois participantes apresentaram alta adesão visual registrada sem atingir resposta virológica sustentada, ilustrando que observação da tomada e efeito terapêutico são medidas diferentes \cite{LITWIN2020}.
+@@ -120,5 +120,3 @@
+ 
+ Os resultados clínicos de dispensadores não são uniformes. No ensaio randomizado de \citeonline{MAREK2013}, com três grupos, a inclusão do MD.2 na coordenação do cuidado por enfermagem não melhorou os desfechos de saúde em relação à coordenação associada a um organizador. A revisão de \citeonline{SALMENSUU2025} sobre dispensadores domiciliares também identifica efeitos diferentes conforme o domínio avaliado. Isso orienta a separar desempenho mecânico, reconhecimento visual, adesão e saúde na avaliação da solução integrada.
+ 
+-% Aviso editorial da cópia de revisão; não integra a prosa acadêmica.
+-\pendencia{IMG-FONTES}{Conferir a página de origem e as condições de reprodução das oito imagens fornecidas para revisão, especialmente a correspondência da imagem AiCure com a fonte indicada. As imagens, suas chamadas e legendas já estão inseridas; não é necessário solicitá-las novamente.}
+--- a/Capitulos/04_metodologia.tex
++++ b/Capitulos/04_metodologia.tex
+@@ -71,13 +71,7 @@
+ Na telemetria, foram analisados intervalos entre mensagens, falhas de consulta e indicadores locais, sem equiparar disponibilidade de comunicação a exatidão da dose.
+ 
+ \subsection{Limites da evidência disponível}
+-A documentação consultada não permite consolidar um manifesto único de versões, instrumentos e executores para todos os ensaios. A ausência de ensaios com participantes já está delimitada na introdução.
++Os ensaios são identificados por rodada e por configuração, conservando as versões registradas em cada fonte. O complemento de 29/11/2026 distingue os runtimes 0.9.4, 0.9.5 e 0.9.6; esses registros não são convertidos em um manifesto único de CAD, fabricação, bibliotecas e serviços. A identificação de instrumentos e executores permanece limitada ao que consta das fichas originais. A ausência de ensaios com participantes já está delimitada na introdução.
+ 
+-% Aviso editorial da cópia de revisão; não integra a prosa acadêmica.
+-\pendencia{MET01-ACEITE}{Consolidar, a partir dos registros disponíveis, instrumentos, condições e responsáveis pela execução e conferência dos ensaios. Anexar a identificação às fichas técnicas sem atribuir etapas individuais na narrativa coletiva. O que não puder ser recuperado deve permanecer indicado como limitação.}
+ 
+-% Aviso editorial da cópia de revisão; não integra a prosa acadêmica.
+-\pendencia{MET02-VERSOES}{Conferir as versões efetivamente utilizadas e reunir um manifesto sanitizado da configuração apresentada: CAD, fabricação, bibliotecas, firmware, central, API e Care. Não substituir lacunas por versões presumidas nem reunir ambientes distintos como se fossem um só.}
+ 
+-% Aviso editorial da cópia de revisão; não integra a prosa acadêmica.
+-\pendencia{MET03-IA}{Conferir com a equipe a declaração de uso de ferramentas de inteligência artificial, as tarefas apoiadas e a revisão humana. Complementar produtos, modelos e versões apenas quando confirmados, sem atribuir uso a integrantes por suposição.}
+--- a/Capitulos/05_requisitos.tex
++++ b/Capitulos/05_requisitos.tex
+@@ -87,5 +87,8 @@
+ A continuidade sem rede requer tempo confiável, agenda válida e hardware pronto; a remoção energizada requer integridade elétrica e de comunicação.
+ Essas condições orientam a arquitetura da Seção~\ref{cap:arquitetura} e os ensaios da Seção~\ref{cap:testes}.
+ 
+-% Aviso editorial da cópia de revisão; não integra a prosa acadêmica.
+-\pendencia{REQ02}{Revisar com a orientação os limites quantitativos de aceitação e as amostragens propostas. Distinguir metas de engenharia, parâmetros implementados e desempenho medido; critérios sem aprovação não devem aparecer como aceite concluído.}
++
++\subsection{Metas, parâmetros e desempenho observado}
++Os valores adotados no projeto são classificados em três categorias. Metas de engenharia expressam o comportamento desejado e orientam o desenvolvimento; não equivalem a limites clínicos, regulamentares ou aprovados pela orientação. Parâmetros implementados são valores presentes em uma configuração identificada do software ou do hardware. Desempenho observado corresponde exclusivamente aos resultados de ensaios executados, com numerador, denominador, condição e versão registrados.
++Os limites internos do agente descritos na Seção~\ref{sec:metodo-agente} são metas de engenharia. Prazos de comunicação, tolerâncias e políticas de bloqueio são parâmetros de implementação e podem variar entre versões. Já os retestes de dispensação e de recuperação de rede são evidências de desempenho restritas às respectivas amostras, apresentadas na Seção~\ref{cap:resultados}.
++Uma aprovação de caso de teste não constitui aceite global do equipamento. Não se atribui aprovação da orientação a limites ou amostragens sem registro formal. Também não se agrupam rodadas anteriores e posteriores a correções como se correspondessem a uma configuração única.
+--- a/Capitulos/07_projeto_mecanico.tex
++++ b/Capitulos/07_projeto_mecanico.tex
+@@ -67,7 +67,7 @@
+ \begin{figure}[H]
+ \centering
+ \caption{Protótipo montado: (a) vista frontal; (b) três quartos; (c) conjunto sem a tampa superior}\label{fig:montagem_2026}
+-\includegraphics[width=0.94\textwidth,height=0.59\textheight,keepaspectratio]{Figuras/Validacao20261126/conjunto.jpg}
++\includegraphics[width=0.90\textwidth,height=0.43\textheight,keepaspectratio]{Figuras/Validacao20261126/conjunto.jpg}
+ \fonte{Elaboração própria.}
+ \end{figure}
+ \chamadafigura{A Figura~\ref{fig:central_fisica_2026} apresenta a central, a retirada do copinho, o coletor separado, a face de contato e o acesso USB.
+@@ -75,7 +75,7 @@
+ \begin{figure}[H]
+ \centering
+ \caption{Central fabricada: (a) conjunto; (b) retirada do copinho; (c) copinho removido; (d) contatos superiores; (e) acesso USB; (f) face inferior}\label{fig:central_fisica_2026}
+-\includegraphics[width=0.94\textwidth,height=0.58\textheight,keepaspectratio]{Figuras/Validacao20261126/central_externa.jpg}
++\includegraphics[width=0.90\textwidth,height=0.43\textheight,keepaspectratio]{Figuras/Validacao20261126/central_externa.jpg}
+ \fonte{Elaboração própria.}
+ \end{figure}
+ \chamadafigura{As Figuras~\ref{fig:sub_fisico_2026} e~\ref{fig:mecanismo_fisico_2026} mostram o reservatório, o disco removível, o conector e o apoio do mecanismo.
+@@ -84,13 +84,13 @@
+ \begin{figure}[H]
+ \centering
+ \caption{Submódulo: (a--b) corpo; (c) reservatório; (d) disco de cinco cavidades; (e) componentes separados; (f) conector inferior}\label{fig:sub_fisico_2026}
+-\includegraphics[width=0.94\textwidth,height=0.58\textheight,keepaspectratio]{Figuras/Validacao20261126/submodulo.jpg}
++\includegraphics[width=0.90\textwidth,height=0.43\textheight,keepaspectratio]{Figuras/Validacao20261126/submodulo.jpg}
+ \fonte{Elaboração própria.}
+ \end{figure}
+ \begin{figure}[H]
+ \centering
+ \caption{Detalhes do mecanismo: (a--b) desmontagem; (c) disco; (d) apoio e sensor; (e) fixação do motor; (f) conector}\label{fig:mecanismo_fisico_2026}
+-\includegraphics[width=0.94\textwidth,height=0.58\textheight,keepaspectratio]{Figuras/Validacao20261126/mecanismo.jpg}
++\includegraphics[width=0.90\textwidth,height=0.43\textheight,keepaspectratio]{Figuras/Validacao20261126/mecanismo.jpg}
+ \fonte{Elaboração própria.}
+ \end{figure}
+ \subsection{Dimensões nominais da revisão final V75}
+--- a/Capitulos/10_backend.tex
++++ b/Capitulos/10_backend.tex
+@@ -113,10 +113,8 @@
+ A modificação foi aplicada diretamente no contêiner em execução, por \emph{hot patch}, e reverificada em produção. Não foi incorporada a uma imagem reconstruída nem a um commit identificado. Recriar o serviço da imagem anterior pode removê-la. A configuração deve ser incorporada a uma imagem versionada para que sua implantação seja reproduzível.
+ 
+ \subsection{Limites da evidência disponível}
+-A documentação demonstra a organização dos serviços e registros, mas não substitui uma campanha ponta a ponta da configuração final. Continuidade sem rede depende também do comissionamento temporal e da agenda; a permanência da dispensação agendada desligada é preservada nos resultados.
++A evidência de operação sem rede foi complementada pelos ensaios de 27 a 29/11/2026. A restrição histórica de agenda desabilitada não descreve a configuração do reteste final: a execução local e a sincronização posterior foram exercitadas. A continuidade permanece condicionada a agenda válida, referência temporal confiável e prontidão do hardware. Reinício por falta de energia sem internet não é equiparado à perda de rede com o aparelho já sincronizado; o protótipo ainda não dispõe de comprovação de autonomia temporal por RTC com bateria.
+ 
+-% Aviso editorial da cópia de revisão; não integra a prosa acadêmica.
+-\pendencia{BE02-AGENDA}{Conferir RTC, bateria compatível, referência temporal e comissionamento da agenda na configuração apresentada. Se não houver ensaio documentado sem rede e após reinício, manter a operação autônoma como não demonstrada.}
+ 
+ % Aviso editorial da cópia de revisão; não integra a prosa acadêmica.
+ \pendencia{BE05-IMPLANTACAO}{Confirmar se a correção de arquivamento aplicada por hot patch foi incorporada a uma imagem versionada e a um commit. Atualizar o texto apenas com evidência de implantação reproduzível; esta revisão não alterou serviços externos.}
+--- a/Capitulos/14_testes.tex
++++ b/Capitulos/14_testes.tex
+@@ -1,7 +1,7 @@
+ \section{Método de integração e testes}\label{cap:testes}
+ A avaliação foi organizada em inspeção de projeto, testes automatizados, execução nas placas e integração de ponta a ponta.
+ O desenvolvimento incluiu testes de caixa preta, exercitando entradas, saídas e estados observáveis, e de caixa branca, verificando regras internas, persistência e tratamento de erros.
+-O procedimento distingue testes executados durante o desenvolvimento do protocolo controlado ainda a concluir.
++O procedimento distingue os ensaios executados e seus retestes das campanhas ampliadas que não integram a amostra disponível. O complemento de 29/11/2026 foi considerado na atualização da verificação de rede e de dispensação.
+ \subsection{Preparação, configuração e unidade de ensaio}
+ Antes de cada bloco, devem ser registrados revisão mecânica, disco, unidade física de teste, alimentação, versões de firmware/runtime/API/Care, ambiente e política de travas.
+ A referência temporal, a calibração, a identidade dos módulos e a ausência de operação incerta são condições de preparação.
+@@ -40,7 +40,7 @@
+ \subsection{Integração Care--API--central e recuperação}
+ O roteiro acompanha uma sessão autenticada desde a solicitação até comando, atuação, confirmação humana, estoque e histórico, utilizando a mesma identidade de operação.
+ Perda de rede, resposta tardia, expiração de sessão, duplicata e reinício são tratados junto à recuperação.
+-Na operação sem internet, é preciso verificar relógio, agenda e prontidão, e não apenas a existência de SQLite.
++O ensaio sem rede compreendeu indisponibilidade do servidor com Wi-Fi ligado e desligamento efetivo do Wi-Fi. Foram observados o início da dose pela agenda local, o resultado físico e a entrega posterior do registro, sem tratar esses três eventos como equivalentes. Relógio sem comprovação e reinício foram analisados separadamente. A existência de SQLite, isoladamente, não foi utilizada como prova de autonomia.
+ A avaliação comportamental original utilizou um paciente e não foi reexecutada para vários contextos. A atualização técnica dos perfis acrescentou verificações de chaves por perfil, de doze chamadas simultâneas com contextos distintos e do contexto explícito no arquivamento. Esses testes posteriores são apresentados separadamente, sem convertê-los em avaliação de usuários ou em uma campanha completa de autorização.
+ Isso não dispensa verificar credenciais inválidas, sessão e permissões das funções existentes.
+ \subsection{Telemetria e análise de medidas}
+@@ -54,10 +54,21 @@
+ A máquina de estados final é avaliada independentemente dos escores de versões anteriores.
+ Para precisão $P$, sensibilidade $R$ e acurácia, com VP, FP, VN e FN definidos pela referência, utilizam-se:
+ \begin{equation}\label{eq:vis-metricas}
+-P=\frac{VP}{VP+FP},\quad R=\frac{VP}{VP+FN},\quad
+-\mathrm{Acc}=\frac{VP+VN}{VP+VN+FP+FN},\quad
++P=\frac{\mathrm{VP}}{\mathrm{VP}+\mathrm{FP}}.
++\end{equation}
++Na Equação~\ref{eq:vis-metricas}, $P$ é a precisão, $\mathrm{VP}$ representa os verdadeiros positivos e $\mathrm{FP}$, os falsos positivos.
++\begin{equation}\label{eq:vis-sensibilidade}
++R=\frac{\mathrm{VP}}{\mathrm{VP}+\mathrm{FN}}.
++\end{equation}
++Na Equação~\ref{eq:vis-sensibilidade}, $R$ é a sensibilidade e $\mathrm{FN}$ representa os falsos negativos.
++\begin{equation}\label{eq:vis-acuracia}
++\mathrm{Acc}=\frac{\mathrm{VP}+\mathrm{VN}}{\mathrm{VP}+\mathrm{VN}+\mathrm{FP}+\mathrm{FN}}.
++\end{equation}
++Na Equação~\ref{eq:vis-acuracia}, $\mathrm{Acc}$ é a acurácia e $\mathrm{VN}$ representa os verdadeiros negativos. As contagens são determinadas pela referência independente.
++\begin{equation}\label{eq:vis-fps}
+ \mathrm{FPS}=\frac{N_q}{\Delta t}.
+ \end{equation}
++Na Equação~\ref{eq:vis-fps}, $N_q$ é o número de quadros processados no intervalo $\Delta t$, medido em segundos; $\mathrm{FPS}$ expressa a taxa em quadros por segundo.
+ Denominador nulo resulta em métrica não definida.
+ Inconclusivos e falhas técnicas são reportados separadamente, sem interpretar ausência de detecção como prova de ausência de tomada.
+ \subsection{Método de avaliação do MCP e do agente}\label{sec:metodo-agente}
+--- a/Capitulos/02_fundamentacao.tex
++++ b/Capitulos/02_fundamentacao.tex
+@@ -45,7 +45,11 @@
+ \subsubsection{Representação da imagem, cor e aquisição}
+ Uma imagem monocromática pode ser representada por uma matriz $I\in\{0,\ldots,255\}^{H\times W}$, em que $H$ e $W$ são altura e largura em pixels e cada elemento contém a intensidade luminosa. Em imagens coloridas de oito bits por canal, cada pixel reúne três componentes. A resolução determina o detalhamento espacial disponível e o volume de processamento: ampliar digitalmente uma imagem não recupera informações que não foram capturadas.
+ 
+-O OpenCV utiliza a ordem BGR em diversas operações, enquanto os modelos empregados do MediaPipe recebem RGB. Essa diferença exige conversão da ordem dos canais, sem alterar a cena observada. Para segmentação do objeto, a escala de cinza reduz as componentes a uma intensidade; na conversão usual, $Y=0{,}299R+0{,}587G+0{,}114B$. Cor, intensidade e geometria cumprem funções distintas no processamento \cite{MEDIAPIPE_HAND,MEDIAPIPE_FACE,OPENCV_THRESHOLD}.
++O OpenCV utiliza a ordem BGR em diversas operações, enquanto os modelos empregados do MediaPipe recebem RGB. Essa diferença exige conversão da ordem dos canais, sem alterar a cena observada. Para segmentação do objeto, a escala de cinza reduz as componentes a uma intensidade; a intensidade na conversão usual é expressa pela Equação~\ref{eq:fund-cinza}.
++\begin{equation}\label{eq:fund-cinza}
++Y=0{,}299R+0{,}587G+0{,}114B.
++\end{equation}
++Nessa expressão, $Y$ é a intensidade em escala de cinza; $R$, $G$ e $B$ são os valores dos canais vermelho, verde e azul, respectivamente. Cor, intensidade e geometria cumprem funções distintas no processamento \cite{MEDIAPIPE_HAND,MEDIAPIPE_FACE,OPENCV_THRESHOLD}.
+ 
+ Iluminação, foco, distância e enquadramento afetam a qualidade da aquisição. No dispositivo embarcado, a frequência configurada de captura também se distingue da frequência efetiva de análise: o processamento pode não acompanhar todos os quadros disponibilizados. Essa relação precisa ser medida para avaliar movimentos rápidos e perdas temporais.
+ \subsubsection{Região de interesse e preparação das imagens}
+@@ -55,9 +59,24 @@
+ 
+ Conforme a documentação do \citeonline{OPENCV_MORPH}, as operações morfológicas atuam sobre a máscara segmentada. A abertura combina erosão e dilatação para reduzir pequenas estruturas; o fechamento combina dilatação e erosão para reduzir pequenas falhas. O elemento estruturante determina a escala dessas operações. Nenhuma delas garante, isoladamente, que o contorno remanescente seja de um comprimido.
+ \subsubsection{Contornos e características geométricas}
+-Contornos representam limites das estruturas segmentadas. Área, perímetro, dimensões e posição possibilitam rejeitar candidatos incompatíveis com o objeto esperado. Para área $A$ e perímetro $L>0$, a circularidade é $C=4\pi A/L^2$; valores mais próximos da forma circular favorecem determinados candidatos, sem identificar composição ou apresentação farmacêutica.
++Contornos representam limites das estruturas segmentadas. Área, perímetro, dimensões e posição possibilitam rejeitar candidatos incompatíveis com o objeto esperado. A circularidade é calculada pela Equação~\ref{eq:fund-circularidade}.
++\begin{equation}\label{eq:fund-circularidade}
++C=\frac{4\pi A}{L^2}.
++\end{equation}
++Nessa expressão, $C$ é a circularidade adimensional, $A$ é a área do contorno e $L>0$ é seu perímetro, usando unidades consistentes. Valores mais próximos da forma circular favorecem determinados candidatos, sem identificar composição ou apresentação farmacêutica.
+ 
+-A distância entre pontos $\mathbf{p}=(p_x,p_y)$ e $\mathbf{q}=(q_x,q_y)$ é dada por $\|\mathbf{p}-\mathbf{q}\|_2=\sqrt{(p_x-q_x)^2+(p_y-q_y)^2}$. Quando as coordenadas são normalizadas, sua conversão para pixels utiliza $x_p=x_nW$ e $y_p=y_nH$. Consequentemente, limiares expressos em pixels dependem da resolução e da distância à câmera; não representam medidas corporais universais.
++A distância euclidiana entre dois pontos é dada pela Equação~\ref{eq:fund-distancia}.
++\begin{equation}\label{eq:fund-distancia}
++d=\|\mathbf{p}-\mathbf{q}\|_2=\sqrt{(p_x-q_x)^2+(p_y-q_y)^2}.
++\end{equation}
++Nessa expressão, $\mathbf{p}=(p_x,p_y)$ e $\mathbf{q}=(q_x,q_y)$ representam os pontos no mesmo sistema de coordenadas, e $d$ é a distância entre eles. Quando as coordenadas são normalizadas, a conversão para pixels utiliza as Equações~\ref{eq:fund-pixel-x} e~\ref{eq:fund-pixel-y}.
++\begin{equation}\label{eq:fund-pixel-x}
++x_p=x_nW.
++\end{equation}
++\begin{equation}\label{eq:fund-pixel-y}
++y_p=y_nH.
++\end{equation}
++Nessas expressões, $x_n$ e $y_n$ são coordenadas normalizadas, $W$ e $H$ são a largura e a altura da imagem em pixels, e $x_p$ e $y_p$ são as coordenadas correspondentes em pixels. Consequentemente, limiares expressos em pixels dependem da resolução e da distância à câmera; não representam medidas corporais universais.
+ \subsubsection{Modelos pré-treinados e pontos de referência}
+ O MediaPipe fornece modelos pré-treinados para estimar pontos de referência anatômicos; \citeonline{MEDIAPIPE2020} descrevem a abordagem para as mãos. A documentação do Google descreve os 21 pontos por mão do Hand Landmarker \cite{MEDIAPIPE_HAND} e a localização de estruturas faciais, incluindo os lábios, pelo Face Landmarker \cite{MEDIAPIPE_FACE}. A representação geométrica possibilita analisar pinça, proximidade mão--boca e abertura da boca sem treinar uma rede específica para cada uma dessas relações.
+ 

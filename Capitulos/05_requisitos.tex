@@ -87,5 +87,8 @@ As exigências de operação local e modularidade também dependem de condiçõe
 A continuidade sem rede requer tempo confiável, agenda válida e hardware pronto; a remoção energizada requer integridade elétrica e de comunicação.
 Essas condições orientam a arquitetura da Seção~\ref{cap:arquitetura} e os ensaios da Seção~\ref{cap:testes}.
 
-% Aviso editorial da cópia de revisão; não integra a prosa acadêmica.
-\pendencia{REQ02}{Revisar com a orientação os limites quantitativos de aceitação e as amostragens propostas. Distinguir metas de engenharia, parâmetros implementados e desempenho medido; critérios sem aprovação não devem aparecer como aceite concluído.}
+
+\subsection{Metas, parâmetros e desempenho observado}
+Os valores adotados no projeto são classificados em três categorias. Metas de engenharia expressam o comportamento desejado e orientam o desenvolvimento; não equivalem a limites clínicos, regulamentares ou aprovados pela orientação. Parâmetros implementados são valores presentes em uma configuração identificada do software ou do hardware. Desempenho observado corresponde exclusivamente aos resultados de ensaios executados, com numerador, denominador, condição e versão registrados.
+Os limites internos do agente descritos na Seção~\ref{sec:metodo-agente} são metas de engenharia. Prazos de comunicação, tolerâncias e políticas de bloqueio são parâmetros de implementação e podem variar entre versões. Já os retestes de dispensação e de recuperação de rede são evidências de desempenho restritas às respectivas amostras, apresentadas na Seção~\ref{cap:resultados}.
+Uma aprovação de caso de teste não constitui aceite global do equipamento. Não se atribui aprovação da orientação a limites ou amostragens sem registro formal. Também não se agrupam rodadas anteriores e posteriores a correções como se correspondessem a uma configuração única.

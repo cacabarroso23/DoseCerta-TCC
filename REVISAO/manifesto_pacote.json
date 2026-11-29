@@ -1,0 +1,347 @@
+[
+  {
+    "arquivo": "Capitulos/01_introducao.tex",
+    "bytes": 7255,
+    "sha256": "8ff24952beb7ceee14aa9cb5897bc8dc790a952c4f3854d6d8ad723306c432be"
+  },
+  {
+    "arquivo": "Capitulos/02_fundamentacao.tex",
+    "bytes": 19197,
+    "sha256": "40ecd0900c66ee8605b0f27d2e3bf17daece89ba72274f4ca182e78cda421758"
+  },
+  {
+    "arquivo": "Capitulos/03_estado_da_arte.tex",
+    "bytes": 14986,
+    "sha256": "8b494d79d521aa36543dd61d8faf1fe77bcc01bf9322121ccd9b6f7060ce2143"
+  },
+  {
+    "arquivo": "Capitulos/04_metodologia.tex",
+    "bytes": 9630,
+    "sha256": "eeb0706e074772e2d917ac437bfc796985b1ff8106ee9dffe279eb897fb3ee87"
+  },
+  {
+    "arquivo": "Capitulos/05_requisitos.tex",
+    "bytes": 8551,
+    "sha256": "98561411656a088e01682d11ec2ab0a59322a4539baa8e27e208e793de6b772d"
+  },
+  {
+    "arquivo": "Capitulos/07_projeto_mecanico.tex",
+    "bytes": 12194,
+    "sha256": "8fa08b2b8d22a642879de333215a7bed8fa983d755b922aeca20e52563f70e08"
+  },
+  {
+    "arquivo": "Capitulos/10_backend.tex",
+    "bytes": 11870,
+    "sha256": "cd81253fe972300042248e549601b4ba3902b51923620444384f1aaf38bed0f0"
+  },
+  {
+    "arquivo": "Capitulos/14_testes.tex",
+    "bytes": 12892,
+    "sha256": "ec78110d959b9fd03fd1f2a18e4c7447bb63f00f2229a1ce92d35df4b3d637b3"
+  },
+  {
+    "arquivo": "Capitulos/15b_reteste_rede_20261129.tex",
+    "bytes": 2724,
+    "sha256": "34417a340d2a1451eb9cdc091962446c7c7a7a5d46faf7301f7778544c9f0e54"
+  },
+  {
+    "arquivo": "Dados/validacao20261129/ENSAIO_PERDA_DE_REDE.pdf",
+    "bytes": 817053,
+    "sha256": "2919a40fdd383140e7c10def9ada3a80f57ae223d7dcf6dfed374948c6e119cc"
+  },
+  {
+    "arquivo": "Dados/validacao20261129/LEIA-ME.md",
+    "bytes": 4301,
+    "sha256": "42ed1d07c7bec59b661b5b97036a56895903b7ff5be8fd6304d1fdab023e5987"
+  },
+  {
+    "arquivo": "Dados/validacao20261129/RESULTADOS_ENSAIOS_CAIXA_BRANCA_E_PRETA.pdf",
+    "bytes": 200703,
+    "sha256": "c15af6858cdaa90fba96248d64c3be56dde73320ceae8373b7ecb2d118e38867"
+  },
+  {
+    "arquivo": "Dados/validacao20261129/RETESTE_E_EFICACIA_2026-11-29.pdf",
+    "bytes": 242493,
+    "sha256": "3dfa661de19d0720aed3ff6a13f586ab751c70455fc6baf09e5d985ab76d44f2"
+  },
+  {
+    "arquivo": "Dados/validacao20261129/eficacia_doses_28-29_11.csv",
+    "bytes": 2227,
+    "sha256": "5ea7a47eacc90bec3c660069fa52180437c06edcc50c9340e2c313c68ed43fe6"
+  },
+  {
+    "arquivo": "Dados/validacao20261129/ensaios_caixa_preta_27-29_11.csv",
+    "bytes": 7743,
+    "sha256": "7f629e00d5cfb6b22190d1e87b4ab704a81f7c9e2e6aefcf926992281b6cf0ae"
+  },
+  {
+    "arquivo": "Dados/validacao20261129/matriz_testes_caixa_branca_preta.csv",
+    "bytes": 3458,
+    "sha256": "aee2bf81a64316e965ad0ca082ade346908631593b9059c0493304e255d01f82"
+  },
+  {
+    "arquivo": "Dados/validacao20261129/testes_caixa_branca_27-29_11.csv",
+    "bytes": 3694,
+    "sha256": "0c6eee78e9de883d467a3e28e1cb36c6dd0c1b811e81bb4cacfcd78304606132"
+  },
+  {
+    "arquivo": "FEI-bib/fontes_imagens_conferidas.bib",
+    "bytes": 1382,
+    "sha256": "d48bd2db0ad4440e4ac61e107ab8915d923febaf9c13c87135c18e5f9b052e47"
+  },
+  {
+    "arquivo": "Figuras/FotosRecortadas/01_conjunto_frente.jpg",
+    "bytes": 156920,
+    "sha256": "112fbc8dc489db03006f1286023663d182f89ef6afd22956da568108c001815a"
+  },
+  {
+    "arquivo": "Figuras/FotosRecortadas/02_conjunto_tres_quartos_esquerda.jpg",
+    "bytes": 170841,
+    "sha256": "41e78af71f924e92eab03eda9ea0528152798062f045bc95d9f91706f0f6a96b"
+  },
+  {
+    "arquivo": "Figuras/FotosRecortadas/03_conjunto_sem_tampa_sub_encaixado.jpg",
+    "bytes": 144590,
+    "sha256": "f560b44753dfc8ac47bbfe4457464fda64013b317160e90e05a83c1458785745"
+  },
+  {
+    "arquivo": "Figuras/FotosRecortadas/10_central_tres_quartos_frente.jpg",
+    "bytes": 154484,
+    "sha256": "857100391811d2c1b593a40c1c6954fd86ee711b4bc98ec2198d6b36fae883f4"
+  },
+  {
+    "arquivo": "Figuras/FotosRecortadas/11_central_retirando_copinho.jpg",
+    "bytes": 181978,
+    "sha256": "a7efc5f77ac392a83db4d12c1b22ba8049cb2f57755f7673831054a527bc9ce1"
+  },
+  {
+    "arquivo": "Figuras/FotosRecortadas/12_central_copinho_removido.jpg",
+    "bytes": 172350,
+    "sha256": "fb44f7ef3b37d960f559131a045d329e49c5da9be3e1c7b9f57c839771d59f30"
+  },
+  {
+    "arquivo": "Figuras/FotosRecortadas/13_central_face_superior_contatos.jpg",
+    "bytes": 153922,
+    "sha256": "ab398cfc03fc9e17b43c390425169a200d3d05c71bae8aaeeeb04b89250c2bd1"
+  },
+  {
+    "arquivo": "Figuras/FotosRecortadas/14_central_traseira_usb.jpg",
+    "bytes": 117133,
+    "sha256": "9ba426aecdec35235f4aeea6460152a74a18ed7e5096f8ea4714662927661ec7"
+  },
+  {
+    "arquivo": "Figuras/FotosRecortadas/15_central_invertida_tampa_inferior.jpg",
+    "bytes": 167215,
+    "sha256": "91cdd3220245fce165a1cb43a6e59404b33abb3546898fc2a03dfa37305641ed"
+  },
+  {
+    "arquivo": "Figuras/FotosRecortadas/16_central_aberta_raspberry_rtc.jpg",
+    "bytes": 217831,
+    "sha256": "647306f750363cab8ed0346735c583eb0b36cf300bc67096f013809b7121a535"
+  },
+  {
+    "arquivo": "Figuras/FotosRecortadas/17_central_raspberry_detalhe.jpg",
+    "bytes": 169402,
+    "sha256": "663f75851041e0c945b971193c9f0157181c37aab459c4d9a79b36f1bdf31fb0"
+  },
+  {
+    "arquivo": "Figuras/FotosRecortadas/18_central_cabo_camera.jpg",
+    "bytes": 156560,
+    "sha256": "7d67bb185723a3b9c302c297493f19b487d355a1ba36ce57c2023ddde7b64136"
+  },
+  {
+    "arquivo": "Figuras/FotosRecortadas/19_central_rtc_usb_contato.jpg",
+    "bytes": 137134,
+    "sha256": "b050c2979e41cbbb52ea870cfb84cf620f536e56c8025f597dd6e4238dcf2607"
+  },
+  {
+    "arquivo": "Figuras/FotosRecortadas/20_intermediario_sem_tampa_encaixes.jpg",
+    "bytes": 141132,
+    "sha256": "a893b94be9b00440547cd51431d1a8a188b2836a30f80bbcfaf09cc0984f5a57"
+  },
+  {
+    "arquivo": "Figuras/FotosRecortadas/21_intermediario_vista_superior_contatos.jpg",
+    "bytes": 129369,
+    "sha256": "2092a6b6a30ae78135c27c612915a25091c345776e603c15316151335247e84c"
+  },
+  {
+    "arquivo": "Figuras/FotosRecortadas/22_intermediario_leds_verdes.jpg",
+    "bytes": 126137,
+    "sha256": "ef4435c351a62345f61cef6da74c030d491248aa33ad907b34811c56326c7d8c"
+  },
+  {
+    "arquivo": "Figuras/FotosRecortadas/23_intermediario_sub_encaixado_leds_azuis.jpg",
+    "bytes": 178083,
+    "sha256": "569a4d8483e1fbdb1688827a4b499ff13f72974fe5249c9a7720ffbb8b3080d0"
+  },
+  {
+    "arquivo": "Figuras/FotosRecortadas/24_intermediario_sub_aberto_no_encaixe.jpg",
+    "bytes": 164683,
+    "sha256": "68da56cd54c4618e89af285cf312a7f4b1ecf5bd5561e3a0baab51647312bbf0"
+  },
+  {
+    "arquivo": "Figuras/FotosRecortadas/25_intermediario_aberto_chicote.jpg",
+    "bytes": 210054,
+    "sha256": "478da0b7ec8372dfa1ad08a3142a8a7da1baf329088c9a81bd5b8124482936b0"
+  },
+  {
+    "arquivo": "Figuras/FotosRecortadas/26_intermediario_tampa_inferior_pogo_fios.jpg",
+    "bytes": 214605,
+    "sha256": "bf6d1e1c0cd8e931efb81210f820696e0a0cb90b3ab60b5c56bbf317f46a3289"
+  },
+  {
+    "arquivo": "Figuras/FotosRecortadas/30_submodulo_frente.jpg",
+    "bytes": 155291,
+    "sha256": "820d9b8a096bb64b441281b9516be40df099b49355c2bea6f3ada4c699385619"
+  },
+  {
+    "arquivo": "Figuras/FotosRecortadas/31_submodulo_lateral.jpg",
+    "bytes": 140766,
+    "sha256": "526c7835952ccffbeb973463a040453872c057d0fe3d915a789e84fb008adf0d"
+  },
+  {
+    "arquivo": "Figuras/FotosRecortadas/32_submodulo_reservatorio_comprimidos.jpg",
+    "bytes": 170210,
+    "sha256": "ad9c6934bf3840db7fc9ff96b03d9671936b5c55bed592ec8c433addb4b08460"
+  },
+  {
+    "arquivo": "Figuras/FotosRecortadas/33_submodulo_disco_vista_superior.jpg",
+    "bytes": 163530,
+    "sha256": "578e27fa7a394adbf51e0a0e422a24e57b489a807905db8f018ffece737e7ab6"
+  },
+  {
+    "arquivo": "Figuras/FotosRecortadas/34_submodulo_sem_disco_lateral.jpg",
+    "bytes": 205401,
+    "sha256": "2a06a5fe88f0531ccca7ad2226dbdac59ca4db398208b3e71a1e2fc407577883"
+  },
+  {
+    "arquivo": "Figuras/FotosRecortadas/35_submodulo_vista_explodida.jpg",
+    "bytes": 216655,
+    "sha256": "fed1cec1ca23ffd019c47ec582e7ff02ed9cf295b965186326a0ad42c5030e73"
+  },
+  {
+    "arquivo": "Figuras/FotosRecortadas/36_submodulo_vista_explodida_b.jpg",
+    "bytes": 220586,
+    "sha256": "9c8a7f8c53190419a75c70cd261ce7e1262fb9c848ea3a284a134d8d20fc4706"
+  },
+  {
+    "arquivo": "Figuras/FotosRecortadas/37_submodulo_invertido_conector.jpg",
+    "bytes": 158239,
+    "sha256": "1f17ea117cd96661e15188e48aff38d2d475cccb51f77bc2cd87ddff7c4e8bb8"
+  },
+  {
+    "arquivo": "Figuras/FotosRecortadas/38_submodulo_aberto_motor_driver.jpg",
+    "bytes": 194351,
+    "sha256": "29818859f482e4ef84e8afad2fd96a5642327a681f4f5e64274fc27edc8d250c"
+  },
+  {
+    "arquivo": "Figuras/FotosRecortadas/39_submodulo_aberto_esp32.jpg",
+    "bytes": 171820,
+    "sha256": "a3644c50be600f5cd876397dbd3de5c51651054337b2c5b4afdd4149b9f22952"
+  },
+  {
+    "arquivo": "Figuras/FotosRecortadas/40_detalhe_disco_cavidades_sensor.jpg",
+    "bytes": 152311,
+    "sha256": "a9702f2a9b962471296644eb206641e31b9862d52ae3f895765eaa9969981f40"
+  },
+  {
+    "arquivo": "Figuras/FotosRecortadas/41_detalhe_placa_apoio_eixo_sensor_saida.jpg",
+    "bytes": 158097,
+    "sha256": "19316fca4ff347e4ccaaff99ff8cbc0762d5890d0ac20447380a071527061606"
+  },
+  {
+    "arquivo": "Figuras/FotosRecortadas/42_detalhe_motor_28byj48_driver.jpg",
+    "bytes": 177714,
+    "sha256": "d3ffd264fc7b293bc505addb9cf508eae39070decef789664d49ac4fa2cfb329"
+  },
+  {
+    "arquivo": "Figuras/FotosRecortadas/43_detalhe_fixacao_motor.jpg",
+    "bytes": 170334,
+    "sha256": "5c23e96b98bb3a5792c002f430dacc432e2fd231078ec06ab1792da742e6a4c3"
+  },
+  {
+    "arquivo": "Figuras/FotosRecortadas/44_detalhe_conector_submodulo.jpg",
+    "bytes": 223294,
+    "sha256": "393b0a15a4fbf8710cdf1fb72e5d0138dc8ba31cab41f401e36ea4268351dbae"
+  },
+  {
+    "arquivo": "Figuras/Validacao20261126/central_eletronica.jpg",
+    "bytes": 217831,
+    "sha256": "647306f750363cab8ed0346735c583eb0b36cf300bc67096f013809b7121a535"
+  },
+  {
+    "arquivo": "Figuras/Validacao20261126/central_externa.jpg",
+    "bytes": 154484,
+    "sha256": "857100391811d2c1b593a40c1c6954fd86ee711b4bc98ec2198d6b36fae883f4"
+  },
+  {
+    "arquivo": "Figuras/Validacao20261126/conjunto.jpg",
+    "bytes": 156920,
+    "sha256": "112fbc8dc489db03006f1286023663d182f89ef6afd22956da568108c001815a"
+  },
+  {
+    "arquivo": "Figuras/Validacao20261126/intermediario.jpg",
+    "bytes": 141132,
+    "sha256": "a893b94be9b00440547cd51431d1a8a188b2836a30f80bbcfaf09cc0984f5a57"
+  },
+  {
+    "arquivo": "Figuras/Validacao20261126/intermediario_chicote.jpg",
+    "bytes": 210054,
+    "sha256": "478da0b7ec8372dfa1ad08a3142a8a7da1baf329088c9a81bd5b8124482936b0"
+  },
+  {
+    "arquivo": "Figuras/Validacao20261126/mecanismo.jpg",
+    "bytes": 152311,
+    "sha256": "a9702f2a9b962471296644eb206641e31b9862d52ae3f895765eaa9969981f40"
+  },
+  {
+    "arquivo": "Figuras/Validacao20261126/sub_eletronica.jpg",
+    "bytes": 194351,
+    "sha256": "29818859f482e4ef84e8afad2fd96a5642327a681f4f5e64274fc27edc8d250c"
+  },
+  {
+    "arquivo": "Figuras/Validacao20261126/submodulo.jpg",
+    "bytes": 155291,
+    "sha256": "820d9b8a096bb64b441281b9516be40df099b49355c2bea6f3ada4c699385619"
+  },
+  {
+    "arquivo": "LEIA-ME_REVISAO.md",
+    "bytes": 9256,
+    "sha256": "372b8442186e9d0466a6f89cb916a92b65328990eb25127f8b9ef82ee317b3a6"
+  },
+  {
+    "arquivo": "REVISAO/arquivos_corrigidos.json",
+    "bytes": 1905,
+    "sha256": "f2d785356e9505e7118e19479da29e7d715237c39220d56cef86796c79fdc83d"
+  },
+  {
+    "arquivo": "REVISAO/candidatos_limpeza.csv",
+    "bytes": 5449,
+    "sha256": "4b80415bb47504bff56ee83f736ca4cc6ec8b6508e7fdca118e24add56712dfe"
+  },
+  {
+    "arquivo": "REVISAO/conferencia_recortes.jpg",
+    "bytes": 359035,
+    "sha256": "1b29d4593c887a8eaf06a38248a69b6a8b0780f3ee88fb9c8f6c8693050406ec"
+  },
+  {
+    "arquivo": "REVISAO/correcoes.patch",
+    "bytes": 25636,
+    "sha256": "83da99073a820ccd9ff8fb2d16135ee2edaf3bd0b4820032fee39749d79f1c52"
+  },
+  {
+    "arquivo": "REVISAO/manifesto_recortes.json",
+    "bytes": 15683,
+    "sha256": "77c65443573023450c949d0c385bfccb21caea7c04c14b05263f1f63e8a9cdf5"
+  },
+  {
+    "arquivo": "REVISAO/verificacao_local.json",
+    "bytes": 252,
+    "sha256": "de527e4565c92c369eb7d8c53a2c1fc37239d582266abe8b71c29828b90863c4"
+  },
+  {
+    "arquivo": "aplicar_em_copia.py",
+    "bytes": 5870,
+    "sha256": "8a951a23d1bf733a90113e803965a6bcce9633d9745c533cafcd112ee7f550ff"
+  }
+]

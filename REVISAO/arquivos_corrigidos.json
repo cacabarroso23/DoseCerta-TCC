@@ -1,0 +1,42 @@
+[
+  {
+    "arquivo": "Capitulos/01_introducao.tex",
+    "sha256_original": "a2e2e11b51356c1ebaf89889761380d5cbe6505373f08e16021e5444dac677c6",
+    "sha256_corrigido": "8ff24952beb7ceee14aa9cb5897bc8dc790a952c4f3854d6d8ad723306c432be"
+  },
+  {
+    "arquivo": "Capitulos/03_estado_da_arte.tex",
+    "sha256_original": "f9884a9d812b06db16c96dafdfdbc7f7e197e0d78c198c782db1fabaa08df45c",
+    "sha256_corrigido": "8b494d79d521aa36543dd61d8faf1fe77bcc01bf9322121ccd9b6f7060ce2143"
+  },
+  {
+    "arquivo": "Capitulos/04_metodologia.tex",
+    "sha256_original": "f95255fa2affe38f6942168c9b34fa6d826db361eb8060b1c076c0810c3ecb6a",
+    "sha256_corrigido": "eeb0706e074772e2d917ac437bfc796985b1ff8106ee9dffe279eb897fb3ee87"
+  },
+  {
+    "arquivo": "Capitulos/05_requisitos.tex",
+    "sha256_original": "61eb328f9857482e87c4979a9413c0caee650806835338d43ddfcb695d670df3",
+    "sha256_corrigido": "98561411656a088e01682d11ec2ab0a59322a4539baa8e27e208e793de6b772d"
+  },
+  {
+    "arquivo": "Capitulos/07_projeto_mecanico.tex",
+    "sha256_original": "1b36ad7c95ea8fe37fb90521ba1b23d50419e16a8b0c74a15df8ab5a0bb9cb4e",
+    "sha256_corrigido": "8fa08b2b8d22a642879de333215a7bed8fa983d755b922aeca20e52563f70e08"
+  },
+  {
+    "arquivo": "Capitulos/10_backend.tex",
+    "sha256_original": "59f1e516d4a919c22b963c91c5d06b0574d53d3296f766a467d47e7862a42cd8",
+    "sha256_corrigido": "cd81253fe972300042248e549601b4ba3902b51923620444384f1aaf38bed0f0"
+  },
+  {
+    "arquivo": "Capitulos/14_testes.tex",
+    "sha256_original": "c8f718527729ad7e17fb87248d3c7de09d1bcc016a40f0ec06c9d9a3b25cb8d0",
+    "sha256_corrigido": "ec78110d959b9fd03fd1f2a18e4c7447bb63f00f2229a1ce92d35df4b3d637b3"
+  },
+  {
+    "arquivo": "Capitulos/02_fundamentacao.tex",
+    "sha256_original": "7960e1ac2ae12cd76fd2c27bfe6de15f4e378568c7d91e9aa4e4b7e5e9ba9d8c",
+    "sha256_corrigido": "40ecd0900c66ee8605b0f27d2e3bf17daece89ba72274f4ca182e78cda421758"
+  }
+]

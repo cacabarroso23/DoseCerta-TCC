@@ -45,7 +45,11 @@ A visão computacional extrai informações de imagens para interpretar objetos,
 \subsubsection{Representação da imagem, cor e aquisição}
 Uma imagem monocromática pode ser representada por uma matriz $I\in\{0,\ldots,255\}^{H\times W}$, em que $H$ e $W$ são altura e largura em pixels e cada elemento contém a intensidade luminosa. Em imagens coloridas de oito bits por canal, cada pixel reúne três componentes. A resolução determina o detalhamento espacial disponível e o volume de processamento: ampliar digitalmente uma imagem não recupera informações que não foram capturadas.
 
-O OpenCV utiliza a ordem BGR em diversas operações, enquanto os modelos empregados do MediaPipe recebem RGB. Essa diferença exige conversão da ordem dos canais, sem alterar a cena observada. Para segmentação do objeto, a escala de cinza reduz as componentes a uma intensidade; na conversão usual, $Y=0{,}299R+0{,}587G+0{,}114B$. Cor, intensidade e geometria cumprem funções distintas no processamento \cite{MEDIAPIPE_HAND,MEDIAPIPE_FACE,OPENCV_THRESHOLD}.
+O OpenCV utiliza a ordem BGR em diversas operações, enquanto os modelos empregados do MediaPipe recebem RGB. Essa diferença exige conversão da ordem dos canais, sem alterar a cena observada. Para segmentação do objeto, a escala de cinza reduz as componentes a uma intensidade; a intensidade na conversão usual é expressa pela Equação~\ref{eq:fund-cinza}.
+\begin{equation}\label{eq:fund-cinza}
+Y=0{,}299R+0{,}587G+0{,}114B.
+\end{equation}
+Nessa expressão, $Y$ é a intensidade em escala de cinza; $R$, $G$ e $B$ são os valores dos canais vermelho, verde e azul, respectivamente. Cor, intensidade e geometria cumprem funções distintas no processamento \cite{MEDIAPIPE_HAND,MEDIAPIPE_FACE,OPENCV_THRESHOLD}.
 
 Iluminação, foco, distância e enquadramento afetam a qualidade da aquisição. No dispositivo embarcado, a frequência configurada de captura também se distingue da frequência efetiva de análise: o processamento pode não acompanhar todos os quadros disponibilizados. Essa relação precisa ser medida para avaliar movimentos rápidos e perdas temporais.
 \subsubsection{Região de interesse e preparação das imagens}
@@ -55,9 +59,24 @@ A filtragem gaussiana suaviza variações locais antes da binarização. Conform
 
 Conforme a documentação do \citeonline{OPENCV_MORPH}, as operações morfológicas atuam sobre a máscara segmentada. A abertura combina erosão e dilatação para reduzir pequenas estruturas; o fechamento combina dilatação e erosão para reduzir pequenas falhas. O elemento estruturante determina a escala dessas operações. Nenhuma delas garante, isoladamente, que o contorno remanescente seja de um comprimido.
 \subsubsection{Contornos e características geométricas}
-Contornos representam limites das estruturas segmentadas. Área, perímetro, dimensões e posição possibilitam rejeitar candidatos incompatíveis com o objeto esperado. Para área $A$ e perímetro $L>0$, a circularidade é $C=4\pi A/L^2$; valores mais próximos da forma circular favorecem determinados candidatos, sem identificar composição ou apresentação farmacêutica.
+Contornos representam limites das estruturas segmentadas. Área, perímetro, dimensões e posição possibilitam rejeitar candidatos incompatíveis com o objeto esperado. A circularidade é calculada pela Equação~\ref{eq:fund-circularidade}.
+\begin{equation}\label{eq:fund-circularidade}
+C=\frac{4\pi A}{L^2}.
+\end{equation}
+Nessa expressão, $C$ é a circularidade adimensional, $A$ é a área do contorno e $L>0$ é seu perímetro, usando unidades consistentes. Valores mais próximos da forma circular favorecem determinados candidatos, sem identificar composição ou apresentação farmacêutica.
 
-A distância entre pontos $\mathbf{p}=(p_x,p_y)$ e $\mathbf{q}=(q_x,q_y)$ é dada por $\|\mathbf{p}-\mathbf{q}\|_2=\sqrt{(p_x-q_x)^2+(p_y-q_y)^2}$. Quando as coordenadas são normalizadas, sua conversão para pixels utiliza $x_p=x_nW$ e $y_p=y_nH$. Consequentemente, limiares expressos em pixels dependem da resolução e da distância à câmera; não representam medidas corporais universais.
+A distância euclidiana entre dois pontos é dada pela Equação~\ref{eq:fund-distancia}.
+\begin{equation}\label{eq:fund-distancia}
+d=\|\mathbf{p}-\mathbf{q}\|_2=\sqrt{(p_x-q_x)^2+(p_y-q_y)^2}.
+\end{equation}
+Nessa expressão, $\mathbf{p}=(p_x,p_y)$ e $\mathbf{q}=(q_x,q_y)$ representam os pontos no mesmo sistema de coordenadas, e $d$ é a distância entre eles. Quando as coordenadas são normalizadas, a conversão para pixels utiliza as Equações~\ref{eq:fund-pixel-x} e~\ref{eq:fund-pixel-y}.
+\begin{equation}\label{eq:fund-pixel-x}
+x_p=x_nW.
+\end{equation}
+\begin{equation}\label{eq:fund-pixel-y}
+y_p=y_nH.
+\end{equation}
+Nessas expressões, $x_n$ e $y_n$ são coordenadas normalizadas, $W$ e $H$ são a largura e a altura da imagem em pixels, e $x_p$ e $y_p$ são as coordenadas correspondentes em pixels. Consequentemente, limiares expressos em pixels dependem da resolução e da distância à câmera; não representam medidas corporais universais.
 \subsubsection{Modelos pré-treinados e pontos de referência}
 O MediaPipe fornece modelos pré-treinados para estimar pontos de referência anatômicos; \citeonline{MEDIAPIPE2020} descrevem a abordagem para as mãos. A documentação do Google descreve os 21 pontos por mão do Hand Landmarker \cite{MEDIAPIPE_HAND} e a localização de estruturas faciais, incluindo os lábios, pelo Face Landmarker \cite{MEDIAPIPE_FACE}. A representação geométrica possibilita analisar pinça, proximidade mão--boca e abertura da boca sem treinar uma rede específica para cada uma dessas relações.
 

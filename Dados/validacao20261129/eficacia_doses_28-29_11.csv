@@ -1,0 +1,14 @@
+fase;versao;dose;rede;inicio_sem_rede;leitura_bolso;acomodacoes;resultado_disco;chegou_apos_rede_s;comprimidos_saida;esperado;correto;observacao
+Noite 28-29/11 (antes);0.9.4;D1;rede normal;—;125;0;slot_quantity_completed;—;1;1;sim;girou e soltou
+Noite 28-29/11 (antes);0.9.4;D2;servidor fora (Wi-Fi ligado);sim;1441 (ambíguo);0;slot_pre_ambiguous;85;0;1;não;recusou sem girar: bolso ambíguo (defeito P6)
+Noite 28-29/11 (antes);0.9.4;D3;servidor fora (Wi-Fi ligado);sim;1441 (ambíguo);0;slot_pre_ambiguous;156;0;1;não;recusou sem girar: bolso ambíguo (defeito P6)
+Noite 28-29/11 (antes);0.9.4;D4;Wi-Fi desligado;sim;1441 (ambíguo);0;slot_pre_ambiguous;23;0;1;não;recusou sem girar: bolso ambíguo (defeito P6)
+Reteste 1 (0.9.5);0.9.5;R1;servidor fora (Wi-Fi ligado);sim;1584 → 1713 → 126;1;slot_quantity_completed;24;1;1;sim;acomodou o bolso ambíguo e soltou (P6 corrigido)
+Reteste 1 (0.9.5);0.9.5;R2;servidor fora (Wi-Fi ligado);sim;901;0;slot_requires_reconciliation (giro incerto);5;0;1;não;"comprimido só em parte no bolso (901) não saiu; destravamento perdeu a vez no barramento (defeitos corrigidos na 0.9.6)"
+Reteste sem comprimido (0.9.6);0.9.6;V1;servidor fora (Wi-Fi ligado);sim;furos (silo vazio);0;slot_insufficient_candidates;31;0;0;sim;silo vazio: percorreu os 5 bolsos e reconheceu que não havia comprimido
+Reteste sem comprimido (0.9.6);0.9.6;V2;Wi-Fi desligado;sim;furos (silo vazio);0;slot_insufficient_candidates;1;0;0;sim;silo vazio: percorreu os 5 bolsos e reconheceu que não havia comprimido
+Rodada final com comprimido (0.9.6);0.9.6;P1;rede normal;—;2416 → 2463 → 149;0;slot_quantity_completed;—;1;1;sim;soltou 1
+Rodada final com comprimido (0.9.6);0.9.6;P2;servidor fora (Wi-Fi ligado);sim;1808 → 116;0;slot_quantity_completed;11;1;1;sim;soltou 1
+Rodada final com comprimido (0.9.6);0.9.6;P3;Wi-Fi desligado;sim;1875 → 131;0;slot_quantity_completed;2;1;1;sim;soltou 1
+Rodada final com comprimido (0.9.6);0.9.6;P4;rede normal;—;2035 → 131;0;slot_quantity_completed;—;1;1;sim;soltou 1
+Rodada final com comprimido (0.9.6);0.9.6;P5;servidor fora (Wi-Fi ligado);sim;1616 → 1807 → 119;1;slot_quantity_completed;2;1;1;sim;acomodou o bolso 1x e soltou 1

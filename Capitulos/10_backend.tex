@@ -113,10 +113,8 @@ A implementação relatada utiliza \texttt{requested\_patient\_scope}, com troca
 A modificação foi aplicada diretamente no contêiner em execução, por \emph{hot patch}, e reverificada em produção. Não foi incorporada a uma imagem reconstruída nem a um commit identificado. Recriar o serviço da imagem anterior pode removê-la. A configuração deve ser incorporada a uma imagem versionada para que sua implantação seja reproduzível.
 
 \subsection{Limites da evidência disponível}
-A documentação demonstra a organização dos serviços e registros, mas não substitui uma campanha ponta a ponta da configuração final. Continuidade sem rede depende também do comissionamento temporal e da agenda; a permanência da dispensação agendada desligada é preservada nos resultados.
+A evidência de operação sem rede foi complementada pelos ensaios de 27 a 29/11/2026. A restrição histórica de agenda desabilitada não descreve a configuração do reteste final: a execução local e a sincronização posterior foram exercitadas. A continuidade permanece condicionada a agenda válida, referência temporal confiável e prontidão do hardware. Reinício por falta de energia sem internet não é equiparado à perda de rede com o aparelho já sincronizado; o protótipo ainda não dispõe de comprovação de autonomia temporal por RTC com bateria.
 
-% Aviso editorial da cópia de revisão; não integra a prosa acadêmica.
-\pendencia{BE02-AGENDA}{Conferir RTC, bateria compatível, referência temporal e comissionamento da agenda na configuração apresentada. Se não houver ensaio documentado sem rede e após reinício, manter a operação autônoma como não demonstrada.}
 
 % Aviso editorial da cópia de revisão; não integra a prosa acadêmica.
 \pendencia{BE05-IMPLANTACAO}{Confirmar se a correção de arquivamento aplicada por hot patch foi incorporada a uma imagem versionada e a um commit. Atualizar o texto apenas com evidência de implantação reproduzível; esta revisão não alterou serviços externos.}
