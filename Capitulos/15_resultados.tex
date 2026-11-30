@@ -23,13 +23,12 @@ A influência óptica do reservatório e a intervenção com fita preta são ana
 Não foram realizadas medições dimensionais da peça fabricada, corrente em atuação ou tensão transitória no SUB01.
 A queda de alimentação é diagnóstico confirmado em uma ocorrência de brownout; não foi demonstrada como causa única de todos os reinícios.
 
-\chamadafigura{As faixas salvas são comparadas na Figura~\ref{fig:result-faixas}; representam perfis, não uma distribuição de erros de classificação.}
-\begin{figure}[H]
-\centering
+\begin{figuracontextual}{As faixas salvas são comparadas na Figura~\ref{fig:result-faixas}; representam perfis, não uma distribuição de erros de classificação.}
 \caption{Faixas ADC de ocupado e vazio nos três perfis salvos}\label{fig:result-faixas}
-\includegraphics[width=0.94\textwidth,keepaspectratio]{Figuras/Validacao20261126/faixas_calibracao.png}
+\includegraphics[width=0.94\textwidth,height=0.52\textheight,keepaspectratio]{Figuras/Validacao20261126/faixas_calibracao.png}
 \fonte{Elaboração própria.}
-\end{figure}
+\end{figuracontextual}
+
 \subsection{Comunicação e controle embarcado}
 O registro DC1 contém 3.430 comandos em 17 dias de uso registrados: 2.669 para INT01 e 761 para SUB01.
 Os identificadores registrados são únicos e contíguos por placa.
@@ -69,13 +68,12 @@ Essa proporção descreve a pequena amostra disponível, não a taxa de erro fin
 Os dois casos de reabastecimento terminam com leitura ocupada ou ambígua, de modo que a interpretação do controlador precisa permanecer separada da observação física.
 Sem contagem humana por ciclo, não se calcula taxa pedido = saída nem se demonstra ausência de dose dupla.
 
-\chamadafigura{A Figura~\ref{fig:result-ciclos} sintetiza as categorias de registro, sem equipará-las à saída observada no coletor.}
-\begin{figure}[H]
-\centering
+\begin{figuracontextual}{A Figura~\ref{fig:result-ciclos} sintetiza as categorias de registro, sem equipará-las à saída observada no coletor.}
 \caption{Categorias dos ciclos registrados, sem contagem física independente}\label{fig:result-ciclos}
-\includegraphics[width=0.94\textwidth,keepaspectratio]{Figuras/Validacao20261126/desfechos_ciclos.png}
+\includegraphics[width=0.94\textwidth,height=0.52\textheight,keepaspectratio]{Figuras/Validacao20261126/desfechos_ciclos.png}
 \fonte{Elaboração própria.}
-\end{figure}
+\end{figuracontextual}
+
 \subsection{Resultados da dispensação vinculada}
 Foram analisados, no Oficial, oito registros exploratórios, não oito execuções homogêneas bem-sucedidas.
 Três pedidos (2, 6 e 7) foram recusados antes de mover e têm relato de zero saída.
@@ -219,7 +217,6 @@ Esses achados descrevem ajuste durante o desenvolvimento, não avaliação indep
 Os escores da regressão logística, sua janela e seus limiares não foram usados como precisão da máquina de estados final.
 Para essa versão permanecem necessárias sequências rotuladas e medições no aparelho.
 
-
 \subsection{Interferência óptica do reservatório e posição do disco}
 As leituras escuras observadas com o reservatório deixaram de ser apenas uma causa desconhecida: o registro de bancada relaciona a mudança à reflexão infravermelha da sua base.
 No mesmo furo vazio, foram documentadas aproximadamente 1.970 contagens sem reservatório, 61 a 64 com ele e 1.617 a 1.625 após a aplicação de fita preta sob a base.
@@ -254,7 +251,6 @@ A definição de prazo de retenção para sinais de vida e chaves de idempotênc
 \subsection{Atendimento dos requisitos}
 As evidências sustentam implementação e operação parcial de interfaces, comunicação, manutenção e coleta de dados; não sustentam aceite integral do fluxo autônomo.
 O Apêndice~\ref{ap:ensaios} relaciona requisitos e evidências sem declarar cumprimento por simples reconhecimento de comando.
-
 
 \subsection{Limites da evidência disponível}
 Permanecem ausentes medições físicas e campanhas independentes necessárias para estimar a exatidão da dose e o desempenho da versão visual final. Não houve avaliação clínica, estudo com participantes ou validação de usabilidade. As contagens de software, comunicação e cenários conservam seus próprios denominadores e não foram convertidas em taxa de adesão.

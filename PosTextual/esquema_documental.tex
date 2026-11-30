@@ -1,7 +1,7 @@
 \chapter{Esquema de interligação e registro elétrico}\label{ap:eletrico}
 \section{Natureza do esquema}
 Esta prancha consolida ligações registradas nos materiais do projeto. É um \textbf{esquema documental, não uma certificação da fiação instalada}. Linhas contínuas representam relações descritas; a distribuição física nos conectores, a identificação dos terminais e a continuidade precisam ser confrontadas com a montagem. Não se utiliza esta prancha isoladamente como instrução de fabricação ou energização.
-\begin{figure}[H]\centering
+\begin{figuracontextual}{A Figura~\ref{fig:esquema_documental} sintetiza as interligações documentadas entre a central, o intermediário e o submódulo.}
 \caption{Interligação documental entre central, interface e submódulo}\label{fig:esquema_documental}
 \resizebox{\linewidth}{!}{%
 \begin{tikzpicture}[font=\small,box/.style={draw,rounded corners,align=center,text width=3.5cm,minimum height=1.2cm},line/.style={-Latex,thick}]
@@ -24,7 +24,8 @@ Esta prancha consolida ligações registradas nos materiais do projeto. É um \t
 \draw[line] (pi)--(rtc);\draw[line] (int)--(led);\draw[line] (sub)--(motor);
 \end{tikzpicture}}
 \fonte{Elaboração a partir da documentação técnica do DoseCerta (2026).}
-\end{figure}
+\end{figuracontextual}
+
 A ligação a +5 V refere-se à alimentação documentada das placas, não a uma autorização para aplicar essa tensão em um GPIO ou diretamente no circuito integrado ESP32. O ponto de entrada e o regulador da variante efetivamente instalada precisam ser identificados. A ordem física das quatro vias não é inferida da ordem em que os sinais aparecem no texto.
 \section{Correspondências de sinal registradas}
 \begin{longtable}{p{0.25\linewidth}p{0.30\linewidth}p{0.34\linewidth}}

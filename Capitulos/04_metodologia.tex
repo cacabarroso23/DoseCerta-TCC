@@ -21,14 +21,13 @@ Antes da energização funcional, a verificação de continuidade, polaridade e 
 No software, o desenvolvimento foi dividido entre firmware das ESP32, execução local na Raspberry Pi, API e aplicativo.
 A comunicação entre central e módulos foi definida por protocolo próprio sobre I²C.
 Nas camadas superiores, a persistência local e central, a identificação das operações e a sincronização foram tratadas em conjunto com os cenários de interrupção.
-A Figura~\ref{fig:fluxo_desenvolvimento} apresenta a separação entre desenvolvimento, conferência e implantação.
-Essa organização distingue a aprovação de uma alteração em ambiente de teste de sua instalação no servidor ou no aparelho.
-\begin{figure}[H]
-\centering
+\begin{figuracontextual}{A Figura~\ref{fig:fluxo_desenvolvimento} apresenta a separação entre desenvolvimento, conferência e implantação.
+Essa organização distingue a aprovação de uma alteração em ambiente de teste de sua instalação no servidor ou no aparelho.}
 \caption{Etapas de desenvolvimento, revisão e implantação do software}\label{fig:fluxo_desenvolvimento}
 \includegraphics[width=0.94\textwidth,height=0.58\textheight,keepaspectratio]{Figuras/SharePoint/fluxo_desenvolvimento.png}
 \fonte{Elaboração própria.}
-\end{figure}
+\end{figuracontextual}
+
 \subsection{Ferramentas e ambientes}
 A modelagem e a impressão 3D foram utilizadas na construção mecânica.
 O controle dos módulos emprega ESP32, enquanto a central executa serviços Python em Linux na Raspberry Pi Zero 2 W.
@@ -72,6 +71,3 @@ Na telemetria, foram analisados intervalos entre mensagens, falhas de consulta e
 
 \subsection{Limites da evidência disponível}
 Os ensaios são identificados por rodada e por configuração, conservando as versões registradas em cada fonte. O complemento de 29/11/2026 distingue os runtimes 0.9.4, 0.9.5 e 0.9.6; esses registros não são convertidos em um manifesto único de CAD, fabricação, bibliotecas e serviços. A identificação de instrumentos e executores permanece limitada ao que consta das fichas originais. A ausência de ensaios com participantes já está delimitada na introdução.
-
-
-

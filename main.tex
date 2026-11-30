@@ -36,7 +36,9 @@
  abnt-doi=doi,
  abnt-url-package=none,
  abnt-verbatim-entry=no]{abntex2cite}
-\bibliographystyle{abntex2-alf}
+% Usar o BST local: autor-data da NBR 10520:2023 e rótulos protegidos.
+% Após substituir o estilo: LaTeX, BibTeX e LaTeX duas vezes.
+\bibliographystyle{classe/abntex2-alf-USPSC}
 \renewcommand{\ABNTEXfontereduzida}{\fontsize{10}{12}\selectfont}
 % Blocos de citação direta: fonte menor, espaço simples e recuo padronizado.
 \setlength{\ABNTEXcitacaorecuo}{4cm}
@@ -55,6 +57,23 @@
 \input{FEI-pre-textual}
 \definecolor{DCPendente}{RGB}{180,0,0}
 \providecommand{\chamadafigura}[1]{#1\par}
+% Uma chamada curta, a imagem, a legenda, a fonte e as notas formam um
+% único bloco não flutuante. Se faltar espaço, o bloco inteiro passa à
+% página seguinte; não se intercala no meio de outro parágrafo ou subseção.
+% As explicações extensas ficam na prosa anterior, sem aumentar o bloco.
+\newenvironment{figuracontextual}[1]{%
+  \par\addvspace{\intextsep}%
+  \noindent\begin{minipage}{\linewidth}%
+  \captionsetup{type=figure,position=top}%
+  \setlength{\parindent}{1.25cm}%
+  #1\par\medskip
+  \begingroup\centering\SingleSpacing
+}{%
+  \par\endgroup
+  \end{minipage}%
+  \par\addvspace{\intextsep}\ignorespacesafterend
+}
+
 \input{pendencias_dosecerta}
 \input{dosecerta_estrutura_capitulos}
 \hypersetup{
@@ -70,6 +89,8 @@
 \begin{document}
 \selectlanguage{brazil}
 \frenchspacing
+% Não esticar os espaços entre parágrafos para preencher páginas com figuras.
+\raggedbottom
 % Hierarquia de títulos transcrita do template FEI, sem fonte sans-serif.
 \renewcommand{\ABNTEXchapterfontsize}{\fontsize{12}{12}\bfseries}
 \renewcommand{\ABNTEXsectionfontsize}{\fontsize{12}{12}\normalfont}

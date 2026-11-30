@@ -1368,12 +1368,13 @@ FUNCTION {calc.simple.label}
  year empty$ 'skip$ {" " * year *} if$
 }
 
+% DoseCerta: agrupar o rótulo opcional para admitir datas como [s. d.].
 FUNCTION {output.bibitem}
 { newline$
   abnt.alf
-    {"\bibitem[" write$
+    {"\bibitem[{" write$
     calc.simple.label
-    write$ "]{"}
+    write$ "}]{"}
     {"\bibitem{"}
   if$
   write$ cite$ write$ "}" write$ newline$
@@ -2050,7 +2051,7 @@ FUNCTION {set.default.abnt.variables}
   abnt.doi.expand.to.url 'abnt.doi :=
   #3 'abnt.etal.cite :=
   #3 'abnt.etal.list :=
-  "[\textit{et al.}]" 'abnt.etal.text :=
+  "\textit{et al.}" 'abnt.etal.text :=
   #0 'abnt.full.initials :=
   #0 'abnt.last.names :=      %#0 abnt-style, #1 bibtex-style
   #1 'abnt.ldots.type :=      %#0 use nothing, #1 use \ldots, #2 use $\ldots$, 3# use {...}

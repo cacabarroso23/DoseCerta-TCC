@@ -39,7 +39,7 @@ O aplicativo descrito nesta monografia utiliza React e TypeScript. React Native 
 
 Os perfis de paciente, cuidador e familiar representam necessidades de acesso e apresentação. Sua existência na interface não comprova isolamento de permissões no servidor nem validação multiusuário. Na versão delimitada, o desenvolvimento e a avaliação não incluem estudo de uso com esses públicos em ambiente real.
 
-As diretrizes de acessibilidade e a literatura de projeto para idosos orientam a apresentação de estados, prevenção de erros e redução de etapas. A validação de usabilidade requer tarefas, participantes e instrumentos próprios, não executados neste trabalho \cite{WCAG22,CZAJA2019,PATEL2020}.
+As diretrizes de acessibilidade e a literatura de projeto para idosos orientam a apresentação de estados, prevenção de erros e redução de etapas. A validação de usabilidade requer tarefas, participantes e instrumentos próprios, não executados neste trabalho \cite{CZAJA2019,PATEL2020,WCAG22}.
 \subsection{Visão computacional e reconhecimento temporal da tomada}\label{sec:teoria_visao}
 A visão computacional extrai informações de imagens para interpretar objetos, configurações e ações. Na verificação medicamentosa, o problema consiste em reconhecer um processo distribuído no tempo, combinando a presença de um objeto, os movimentos da mão e a configuração da boca. Isso permite produzir um registro visual da tomada, em vez de inferi-la apenas pela abertura da embalagem ou pela retirada da dose. \citeonline{LITWIN2020} empregaram observação automatizada da administração no acompanhamento medicamentoso, com limites de avaliação próprios.
 \subsubsection{Representação da imagem, cor e aquisição}
@@ -49,7 +49,7 @@ O OpenCV utiliza a ordem BGR em diversas operações, enquanto os modelos empreg
 \begin{equation}\label{eq:fund-cinza}
 Y=0{,}299R+0{,}587G+0{,}114B.
 \end{equation}
-Nessa expressão, $Y$ é a intensidade em escala de cinza; $R$, $G$ e $B$ são os valores dos canais vermelho, verde e azul, respectivamente. Cor, intensidade e geometria cumprem funções distintas no processamento \cite{MEDIAPIPE_HAND,MEDIAPIPE_FACE,OPENCV_THRESHOLD}.
+Nessa expressão, $Y$ é a intensidade em escala de cinza; $R$, $G$ e $B$ são os valores dos canais vermelho, verde e azul, respectivamente. Cor, intensidade e geometria cumprem funções distintas no processamento \cite{MEDIAPIPE_FACE,MEDIAPIPE_HAND,OPENCV_THRESHOLD}.
 
 Iluminação, foco, distância e enquadramento afetam a qualidade da aquisição. No dispositivo embarcado, a frequência configurada de captura também se distingue da frequência efetiva de análise: o processamento pode não acompanhar todos os quadros disponibilizados. Essa relação precisa ser medida para avaliar movimentos rápidos e perdas temporais.
 \subsubsection{Região de interesse e preparação das imagens}
