@@ -1,0 +1,60 @@
+\section{Discussão}\label{cap:discussao}
+\subsection{Interpretação dos achados}
+Uma contribuição do desenvolvimento é permitir distinguir montagem, comunicação e resultado de dispensação.
+Os registros DC1 e a telemetria demonstram que central e placas participaram de operações e publicaram estados nas condições registradas.
+Entretanto, ausência de identificadores repetidos no banco não mede diretamente repetição de dose, e estado de sessão concluída não mede quantidade entregue.
+Essa distinção limita o alcance das afirmações de confiabilidade.
+A leitura com o reservatório montado alterou substancialmente a referência óptica e motivou uma intervenção física e ajustes de amostragem.
+O caso evidencia que um limiar adequado sem o reservatório não é automaticamente transferível à montagem completa.
+As quatro retenções nos dez ciclos com releitura também mostram que reconhecer ocupação e transportar a unidade são problemas distintos.
+A coincidência da média dos intervalos com o nominal decorre do fechamento dos perfis em uma volta de 4.096 fases.
+Sem referência angular independente, a dispersão desses intervalos descreve a distribuição no modelo, mas não demonstra precisão mecânica ou repetibilidade entre ensaios controlados.
+Uma amostra de duas localizações posteriores bem-sucedidas é um indício exploratório, não comprovação estatística de 98\% de acerto.
+\subsubsection{Rastreabilidade das dispensações vinculadas}
+A análise dos oito casos vinculados no Oficial relaciona relatos humanos e identificadores, mas revela uma observação muito tardia e outra não realizada.
+Há saídas relatadas e recusas antes do movimento; os campos de estoque permitem verificar consistência contábil em seis linhas sem a inconsistência temporal.
+Isso melhora a rastreabilidade, sem sustentar ``estoque físico correto em 8/8'' ou taxa final de acerto.
+Os sete casos do Simulado têm quatro fechamentos automáticos, dois relatos de apresentação e um caso aberto; não substituem contagem independente.
+\subsection{Comparação com a literatura}
+A literatura discutida na Seção~\ref{cap:estadoarte} situa a integração de organização, dispensação e acompanhamento; os achados deste protótipo não permitem afirmar superioridade em adesão, segurança clínica, autonomia ou exatidão de dose.
+Comparações quantitativas exigem método, unidade experimental, amostra e condições equivalentes.
+
+\subsection{Limitações, validade e segurança}
+Os dados reúnem versões diferentes e sessões de desenvolvimento, não uma campanha prospectiva sob configuração única.
+O ambiente Simulado com aparelho real possui política de apresentação mais permissiva; a execução ali não valida automaticamente as travas do Oficial.
+A coleta passiva sem motor também não resolve a instabilidade elétrica sob carga.
+Esses fatores limitam generalizações.
+A arquitetura de continuidade local depende de relógio confiável, referência mecânica e comissionamento.
+Como o RTC não está ativo e a dispensação agendada permanece desligada, a operação autônoma sem rede não foi demonstrada.
+O fato de o enlace recuperar comunicação não comprova que a agenda execute uma dose corretamente após reinício.
+Na visão, os escores históricos não são combinados com o método vision-v3.
+Mesmo com essa separação, a identificação de uma sequência visual não comprova deglutição.
+Na segurança dos dados, conta operadora compartilhada, privilégios que contornam RLS e limites da aprovação no caminho do agente impedem afirmar isolamento individual ou conformidade integral apenas pela existência de autenticação.
+A confirmação de escritas do agente precisa ser verificada no caminho efetivo de integração, e não apenas nas instruções do modelo.
+O paciente único delimita a bateria comportamental da avaliação principal. Os perfis por chave e as verificações da atualização de perfis ampliam a engenharia de contexto, mas não demonstram isolamento integral nem autorizam generalizar os resultados para múltiplos pacientes ou usuários. O relay oficial valida uma seleção que não repassa ao agente; a correspondência entre contexto pretendido e contexto da ferramenta requer verificação própria.
+Conversas e receitas podem ser processadas no Azure, enquanto a análise visual do gesto ocorre localmente; finalidades e retenção precisam considerar esses caminhos distintos.
+\subsection{Implicações e continuidade}
+A prioridade é fechar o vínculo entre configuração, pedido, movimento, contagem física e registro.
+A campanha deve manter falhas e interrupções no denominador, caracterizar retenção e unidade extra, medir energia durante movimento e verificar recuperação sem repetir o efeito.
+Depois do comissionamento, cabem ensaios sem rede e sem NTP com RTC, avaliação rotulada da visão, reteste da correção temporal do agente no caminho utilizado pelo Care e tarefas de uso autorizadas.
+Esses itens são validação ainda necessária, não benefícios já entregues.
+
+
+
+\subsection{Agente: ganho de engenharia e limite de confiança}
+A avaliação textual deixa de ser uma atividade apenas proposta: o protocolo da Seção~\ref{sec:metodo-agente} produziu as medidas da Seção~\ref{sec:result-agente}.
+A redução de solicitações precoces de escrita na v28 e o erro de horário mostram por que é necessário avaliar tanto controle de ações quanto exatidão da informação.
+Os 777 testes históricos do MCP, ampliados para 812 na rodada com perfis, verificam uma camada diferente das 210 conversas da v28; suas contagens não devem ser somadas entre si nem convertidas em número de dispensações.
+A aprovação do agente de teste permitiu observar solicitações sem causar escritas irreversíveis, mas também impede inferir que o fluxo de produção possui a mesma barreira.
+O resultado 0/80 é uma observação experimental, não garantia de segurança futura.
+Uma alteração de instruções, modelo, raciocínio, manual ou versão requer nova avaliação.
+A revisão de \citeonline{LARANJO2018} também identifica limitações na avaliação de segurança dos agentes conversacionais.
+
+\subsection{Implantação e demonstração após a atualização de perfis}
+Os novos perfis reduzem a dependência de uma saudação contendo dados fixos: o contexto pode ser consultado no banco pelo agente dedicado. Porém, a existência desse agente no Foundry não comprova a troca do relay público. As telas locais, o histórico no banco e a versão efetivamente usada pela voz são estados distintos e podem divergir.
+O arquivamento com contexto explícito foi relatado como funcional em produção, mas sua implantação por \emph{hot patch} não é uma release reproduzível. A reconstrução da imagem e o registro da revisão são pendências de engenharia. O script de limpeza arquiva novos itens, mas não restaura integralmente a rotina inicial, não elimina o histórico e não reinicia a demonstração entre visitantes.
+A paciente fictícia está vinculada ao mesmo aparelho e suas rotinas entram na configuração publicada. O relato de ausência de comunicação no registro anterior refere-se à observação do servidor usada nessa nota; não invalida a coleta local da avaliação principal nem prova bloqueio de dispensação. Reativar o equipamento exige conferir o destino e o conteúdo da configuração, sem assumir uma barreira apenas porque a interface é demonstrativa.
+A nota também registra exposição de credenciais em uma saída de ferramenta e recomenda sua rotação. O encerramento da rotação não está documentado; as evidências numéricas apresentadas não incluem segredos, identificadores clínicos ou conteúdo individual de conversa. Esses limites impedem tratar a demonstração como ambiente auditado ou apto a uso assistencial.
+
+% Aviso editorial da cópia de revisão; não integra a prosa acadêmica.
+\pendencia{DIS01}{Revisar a interpretação com a orientação após conferir as evidências finais. Alterar comparações e conclusões apenas se houver novos dados que as sustentem; os resultados clínicos das soluções comerciais não são resultados do DoseCerta.}

@@ -1,0 +1,13 @@
+\section{Desenvolvimento elétrico e eletrônico}\label{cap:eletrica}
+A organização elétrica acompanha a divisão modular do aparelho. A central distribui alimentação e coordena a comunicação; o intermediário identifica posições pela sinalização; e o submódulo integra acionamento do disco e leitura óptica. A implementação separa função de potência e função de controle, mantendo as referências elétricas necessárias à comunicação.
+A Raspberry Pi executa os serviços centrais, recebe a câmera e consulta o relógio de tempo real. O RTC serve como referência temporal potencial; sua simples presença na placa não comprova habilitação ou retenção de horário. O estado efetivamente observado está na Seção~\ref{cap:resultados}.
+No submódulo, a ESP32 coordena o motor por meio do estágio de potência e interpreta o sensor reflexivo em conjunto com a calibração e a posição do disco. O driver evita atribuir às saídas lógicas a alimentação das bobinas. A leitura óptica informa uma condição da cavidade e não é tratada como contagem independente no coletor.
+O intermediário utiliza canais luminosos para associar a sinalização às posições físicas previstas. A associação entre módulo e encaixe não decorre apenas do endereço do barramento e deve permanecer coerente com o cadastro e a confirmação de montagem.
+O buzzer complementa a sinalização visual. Alimentação, acionamento e comando são funções distintas: uma indicação de software não demonstra que o som ou a luz tenham sido percebidos pelo usuário. A comunicação pela interface modular também não valida, por si só, a estabilidade dos contatos durante encaixe e remoção.
+O Apêndice~\ref{ap:eletrico} reúne o esquema documental, os pinos registrados, as fotografias e o inventário técnico; o Anexo~\ref{an:fabricantes} reúne as especificações externas necessárias. Não há atribuição de continuidade, segurança de inserção energizada ou fiação final validada sem ensaio. A documentação disponível não contém uma netlist conferida ponto a ponto na montagem.
+
+% Aviso editorial da cópia de revisão; não integra a prosa acadêmica.
+\pendencia{ELE02}{Conferir a montagem pós-reparos: ordem e orientação das vias pogo, continuidade ponto a ponto, bitolas e proteções. Vincular esquema e fotografias à configuração conferida; os diagramas funcionais existentes não substituem essa verificação.}
+
+% Aviso editorial da cópia de revisão; não integra a prosa acadêmica.
+\pendencia{ELE01}{Complementar, quando houver registros de bancada, a identificação da fonte instalada, tensão nos pontos de carga, corrente em atuação, aquecimento e comportamento do barramento com o motor. Sem essas medições, manter os limites declarados e não afirmar validação elétrica integral.}
