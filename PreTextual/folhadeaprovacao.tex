@@ -1,55 +1,65 @@
-% Folha de aprovação preenchível, baseada no modelo de TCC do guia FEI (2025).
-% Data informada pela autora; assinaturas devem ser colhidas pela banca.
-% Não se declara aprovação nem se reproduzem assinaturas neste arquivo.
+% DoseCerta — folha de aprovação adaptada à disposição do template FEI.
+% Mantém os dados definidos em FEI-pre-textual.tex.
+% Espaçamentos adaptados aos cinco autores e ao título extenso.
+% As linhas abaixo são espaços para assinatura, não assinaturas reproduzidas.
 \begingroup
 \begin{folhadeaprovacao}
 \thispagestyle{empty}
 \normalfont\normalsize
-\OnehalfSpacing
+\SingleSpacing
 \setlength{\parindent}{0pt}
 \setlength{\parskip}{0pt}
-\setlength{\ABNTEXsignwidth}{12cm}
-\setlength{\ABNTEXsignskip}{1cm}
-\setlength{\ABNTEXsignthickness}{0.4pt}
 
-\begin{center}
+% Dimensões das assinaturas do modelo original da classe FEI.
+\setlength{\ABNTEXsignwidth}{8cm}
+\setlength{\ABNTEXsignthickness}{1pt}
+\setlength{\ABNTEXsignskip}{0.7cm}
+
+% Autores centralizados, sem o aviso destinado à pós-graduação.
+{\centering
+  \ABNTEXchapterfont\normalfont
   \imprimirautor\par
-  \vspace{0.9cm}
-  {\bfseries\imprimirtitulo\par}
-\end{center}
+}
 
-\vspace{0.7cm}
-\noindent\hspace*{8cm}%
-\begin{minipage}[t]{\dimexpr\textwidth-8cm\relax}
-  \SingleSpacing
+\vspace{1cm}
+
+% Título em negrito e caixa alta, conforme o template.
+{\centering
+  \ABNTEXchapterfont\bfseries
+  \MakeUppercase{\imprimirtitulo}\par
+}
+
+\vspace{2cm}
+
+% Mesma largura e deslocamento horizontal usados no modelo FEI.
+\noindent\hspace*{.45\textwidth}%
+\begin{minipage}[t]{.5\textwidth}
+  \normalfont\normalsize\SingleSpacing
   \setlength{\parindent}{0pt}
   \imprimirpreambulo\par
-\end{minipage}
-\par
-\vspace{0.7cm}
+\end{minipage}\par
 
-\begin{center}
-  Comissão julgadora
-\end{center}
+\vspace{1.3cm}
 
-\assinatura{Prof.~Dr.~Mohammad Hossein Shaterzadeh Yazdi\\
-  Orientador\\
-  Centro Universitário FEI}
+{\centering
+  \ABNTEXchapterfont\normalfont
+  Comissão Julgadora:\par
+}
+\vspace{0.3cm}
 
-\assinatura{Prof.~Dr.~André Luiz Perin\\
-  Examinador\\
-  Centro Universitário FEI}
-
-\assinatura{Prof.~Dr.~Danilo Hernani Perico\\
-  Examinador\\
-  Centro Universitário FEI}
+% Apenas os nomes sob as linhas, como no template original.
+\assinatura{Prof.~Dr.~Mohammad Hossein Shaterzadeh Yazdi}
+\vspace{0.5cm}
+\assinatura{Prof.~Dr.~André Luiz Perin}
+\vspace{0.5cm}
+\assinatura{Prof.~Dr.~Danilo Hernani Perico}
 
 \vfill
-\vspace{0.7cm}
-\begin{center}
+
+{\centering
+  \ABNTEXchapterfont\normalfont
   \imprimirlocal\par
-  \vspace{0.3cm}
-  02 de dezembro de 2026
-\end{center}
+  02 de dezembro de 2026\par
+}
 \end{folhadeaprovacao}
 \endgroup
