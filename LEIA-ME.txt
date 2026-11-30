@@ -1,0 +1,13 @@
+CORREÇÃO DAS PÁGINAS 2 E 3 — DoseCerta
+
+Faça uma cópia de segurança do projeto. Extraia o ZIP na raiz e substitua:
+- classe/USPSC.cls
+- PreTextual/folhadeaprovacao.tex
+
+Recompile main.tex. Não basta trocar apenas a folha de aprovação: a folha de rosto é gerada pela classe.
+
+Folha de rosto: orientação integrada ao mesmo parágrafo, sem o rótulo Orientador: separado.
+Aprovação: mesmo texto e distribuição vertical reorganizada para autores, título, apresentação, banca e rodapé.
+Dados, data e nomes preservados. Nenhuma ficha catalográfica foi criada ou alterada.
+
+Verificações estáticas realizadas; não há motor TeX disponível, portanto o PDF não foi compilado nem validado visualmente.

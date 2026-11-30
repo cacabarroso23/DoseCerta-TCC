@@ -1454,12 +1454,11 @@
 		\noindent\hspace*{8cm}%
         \begin{minipage}{\dimexpr\textwidth-8cm\relax}
             \SingleSpacing\normalfont\normalsize
-            \imprimirpreambulo\par
+            \imprimirpreambulo\space Orientado pelo \imprimirorientador\par
             \abntex@ifnotempty{\imprimirarea}{%
                 \par\noindent\imprimirareaRotulo\space\imprimirarea\par}
             \abntex@ifnotempty{\imprimiropcao}{%
                 \par\noindent\imprimiropcaoRotulo\space\imprimiropcao\par}
-            \par\noindent\imprimirorientadorRotulo\space\imprimirorientador\par
             \abntex@ifnotempty{\imprimircoorientador}{%
                 \par\noindent\imprimircoorientadorRotulo\space\imprimircoorientador\par}
         \end{minipage}%	

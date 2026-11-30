@@ -1,65 +1,63 @@
-% DoseCerta — folha de aprovação adaptada à disposição do template FEI.
-% Mantém os dados definidos em FEI-pre-textual.tex.
-% Espaçamentos adaptados aos cinco autores e ao título extenso.
-% As linhas abaixo são espaços para assinatura, não assinaturas reproduzidas.
+% DoseCerta — aprovação: distribuição vertical em uma única página.
+% Os dados acadêmicos continuam definidos em FEI-pre-textual.tex.
 \begingroup
 \begin{folhadeaprovacao}
 \thispagestyle{empty}
-\normalfont\normalsize
-\SingleSpacing
+\normalfont\normalsize\SingleSpacing
 \setlength{\parindent}{0pt}
 \setlength{\parskip}{0pt}
-
-% Dimensões das assinaturas do modelo original da classe FEI.
 \setlength{\ABNTEXsignwidth}{8cm}
 \setlength{\ABNTEXsignthickness}{1pt}
 \setlength{\ABNTEXsignskip}{0.7cm}
 
-% Autores centralizados, sem o aviso destinado à pós-graduação.
-{\centering
-  \ABNTEXchapterfont\normalfont
-  \imprimirautor\par
-}
-
-\vspace{1cm}
-
-% Título em negrito e caixa alta, conforme o template.
-{\centering
-  \ABNTEXchapterfont\bfseries
-  \MakeUppercase{\imprimirtitulo}\par
-}
-
-\vspace{2cm}
-
-% Mesma largura e deslocamento horizontal usados no modelo FEI.
-\noindent\hspace*{.45\textwidth}%
-\begin{minipage}[t]{.5\textwidth}
-  \normalfont\normalsize\SingleSpacing
-  \setlength{\parindent}{0pt}
-  \imprimirpreambulo\par
-\end{minipage}\par
-
-\vspace{1.3cm}
-
-{\centering
-  \ABNTEXchapterfont\normalfont
-  Comissão Julgadora:\par
-}
-\vspace{0.3cm}
-
-% Apenas os nomes sob as linhas, como no template original.
-\assinatura{Prof.~Dr.~Mohammad Hossein Shaterzadeh Yazdi}
-\vspace{0.5cm}
-\assinatura{Prof.~Dr.~André Luiz Perin}
-\vspace{0.5cm}
-\assinatura{Prof.~Dr.~Danilo Hernani Perico}
-
-\vfill
-
-{\centering
-  \ABNTEXchapterfont\normalfont
-  \imprimirlocal\par
-  02 de dezembro de 2026\par
-}
+% Os três primeiros blocos ocupam 53% da altura útil da página.
+% As caixas não acrescentam os intervalos implícitos do ambiente center.
+\vbox to \textheight{%
+  \hsize=\textwidth
+  \vbox to .15\textheight{%
+    \hsize=\textwidth
+    \centering\ABNTEXchapterfont\normalfont
+    \imprimirautor\par
+    \vfil
+  }%
+  \nointerlineskip
+  \vbox to .17\textheight{%
+    \hsize=\textwidth
+    \centering\ABNTEXchapterfont\bfseries
+    \MakeUppercase{\imprimirtitulo}\par
+    \vfil
+  }%
+  \nointerlineskip
+  \vbox to .21\textheight{%
+    \hsize=\textwidth
+    \noindent\hspace*{.45\textwidth}%
+    \begin{minipage}[t]{.5\textwidth}
+      \normalfont\normalsize\SingleSpacing
+      \setlength{\parindent}{0pt}
+      \imprimirpreambulo\space Orientado pelo \imprimirorientador\par
+    \end{minipage}\par
+    \vfil
+  }%
+  \nointerlineskip
+  \vbox{%
+    \hsize=\textwidth
+    {\centering\ABNTEXchapterfont\normalfont
+      Comissão Julgadora:\par}
+    \vspace{0.3cm}
+    \assinatura{Prof.~Dr.~Mohammad Hossein Shaterzadeh Yazdi}
+    \vspace{0.5cm}
+    \assinatura{Prof.~Dr.~André Luiz Perin}
+    \vspace{0.5cm}
+    \assinatura{Prof.~Dr.~Danilo Hernani Perico}
+  }%
+  \vfil
+  \nointerlineskip
+  \vbox{%
+    \hsize=\textwidth
+    \centering\ABNTEXchapterfont\normalfont
+    \imprimirlocal\par
+    02 de dezembro de 2026\par
+  }%
+}%
 \end{folhadeaprovacao}
 \endgroup
