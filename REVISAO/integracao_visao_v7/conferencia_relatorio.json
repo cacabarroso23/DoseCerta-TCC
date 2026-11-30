@@ -1,0 +1,83 @@
+{
+  "escopo": "Conferência integral do relatório Relatorio_DoseCerta_V1_Matriz_Atualizada.docx contra os três fontes de visão/resultados recuperados do repositório, e complementação localizada de 15d_visao_v1.tex. Não é auditoria de todas as contribuições históricas de todos os autores.",
+  "base_url": "https://raw.githubusercontent.com/cacabarroso23/DoseCerta-TCC/refs/heads/main/Capitulos/15d_visao_v1.tex",
+  "base": "Leitura textual do ramo main; sem hash de commit recuperado. Quebras de linha foram normalizadas a partir dos trechos completos recuperados.",
+  "sha256_base_texto_normalizado": "7d7994145f0e2922b5fb679979689367e280511c291bfee7c0b8d502c78f0721",
+  "sha256_relatorio": "338a1fca96a45b3acd3bb836d19faaf7d0566ddc4136a7395396f55316438ad2",
+  "sha256_imagem_original": "64b843236a7f20635d639e0b354db269cd77708100dd92c0cd8d0fc424bdb560",
+  "sha256_fonte_entregue": "6b3f28e7c8f9c62d7a82f21485eb24f292b8281ebd4a54f5c33d99fcf46961a5",
+  "nenhum_trecho_da_base_removido": true,
+  "compilacao_latex_executada": false,
+  "inspecao_pdf_da_revisao_executada": false,
+  "cobertura": [
+    {
+      "origem": "Síntese e escopo",
+      "destino": "Abertura e limites da subseção; métricas também organizadas em nova tabela",
+      "situacao": "preservado"
+    },
+    {
+      "origem": "1. Protocolo de avaliação",
+      "destino": "Nova subsubseção Protocolo e registro da versão avaliada",
+      "situacao": "complementado com selftest, arquivo congelado, hash, seis vídeos, teto e fontes de evidência"
+    },
+    {
+      "origem": "2. Classificação e matriz de confusão",
+      "destino": "Tabela tab:vis-v1-confusao e nova tabela tab:vis-v1-metricas",
+      "situacao": "tabela original de contagens mantida; seis métricas em tabela"
+    },
+    {
+      "origem": "2.1. Matriz de confusão — visualização",
+      "destino": "Figura fig:vis-v1-matriz-original",
+      "situacao": "imagem original reintegrada; ordem dos eixos explicitada; anotação sobre rótulos preserva a ressalva do protocolo"
+    },
+    {
+      "origem": "3. Inconclusivos, encerramento e desempenho",
+      "destino": "Execução e tempo da sequência; tab:vis-v1-execucao",
+      "situacao": "preservado"
+    },
+    {
+      "origem": "3.1. Definição do tempo de resposta",
+      "destino": "Nova tab:vis-v1-tempos, com nove linhas e nota sobre pos_9",
+      "situacao": "marcas individuais reintegradas"
+    },
+    {
+      "origem": "3.2. Falhas técnicas",
+      "destino": "Abertura de Execução e tempo da sequência",
+      "situacao": "preservado, sem equiparar source_exhausted a ausência de exceções"
+    },
+    {
+      "origem": "4. Aquisição e landmarks",
+      "destino": "fig:vis-v1-aquisicao",
+      "situacao": "texto e cinco arquivos de imagens já referenciados preservados"
+    },
+    {
+      "origem": "5. ROI, segmentação e interface",
+      "destino": "fig:vis-v1-segmentacao e fig:vis-v1-alerta",
+      "situacao": "preservado"
+    },
+    {
+      "origem": "6. Discussão",
+      "destino": "Alertas e matriz de confusão; interpretação das imagens; limites",
+      "situacao": "preservado, sem resultados de teste novos"
+    },
+    {
+      "origem": "7. Limitações e itens pendentes",
+      "destino": "Protocolo, interpretação de inconclusive e Limites e continuidade",
+      "situacao": "oito temas mantidos em prosa; não se duplica quadro burocrático"
+    },
+    {
+      "origem": "8. Escopo final e conclusão",
+      "destino": "Abertura, medições e fechamento da subseção",
+      "situacao": "preservado; V1 não equivale automaticamente a vision-v3"
+    }
+  ],
+  "validacao": {
+    "verificacoes_estaticas_executadas": 18,
+    "verificacoes_estaticas_aprovadas": 18,
+    "imagem_original_inspecionada": true,
+    "compilacao_latex_executada": false,
+    "inspecao_pdf_da_revisao_executada": false,
+    "comparacao_textual": "Todas as linhas do capítulo-base recuperado estão presentes, em ordem, na versão complementada. Leitura normaliza quebras de linha; não equivale a comparação byte a byte com o repositório.",
+    "versao_do_repositorio": "Ramo main consultado nesta conversa; nenhum commit ou alteração foi enviado ao GitHub."
+  }
+}

@@ -1,0 +1,38 @@
+DoseCerta — complemento da visão V7
+
+Extraia este ZIP na raiz da cópia atual do projeto, preservando as pastas.
+Substitua Capitulos/15d_visao_v1.tex e acrescente a imagem e os registros.
+Não substitua main.tex, a classe, a bibliografia ou outros capítulos.
+Não é necessário excluir arquivos. Faça uma cópia do capítulo atual antes.
+
+O QUE FOI REINTEGRADO
+- Gráfico original da matriz de confusão, sem redesenho e sem alterar os eixos.
+- Tabela organizada com as seis métricas do relatório.
+- Tabela com os nove registros de tempo e nota explícita sobre pos_9 sem alerta.
+- Detalhes do protocolo: registro da versão congelada, autoteste, hash reportado,
+  condições de gravação e fontes utilizadas na consolidação.
+
+A tabela numérica da matriz, as cinco capturas anteriores, os resultados,
+interpretações e limitações já existentes foram preservados. Os números
+referem-se à V1 no conjunto de desenvolvimento, não a avaliação independente
+nem a medições na Raspberry Pi. Não foram gerados novos resultados de teste.
+A indicação de rótulo humano no gráfico original é acompanhada de nota sobre
+a revisão individual ainda pendente, conforme o próprio relatório.
+
+CONFERÊNCIA
+conferencia_relatorio.json relaciona as contribuições das oito seções do
+relatório ao destino no texto. O escopo desta conferência é esse relatório
+de visão, não todos os materiais históricos de todos os integrantes.
+A imagem é byte a byte igual à embutida no DOCX original.
+O fonte-base foi recuperado da versão main do repositório por leitura
+textual; houve normalização de quebras de linha. Nenhum commit foi criado.
+
+VALIDAÇÃO
+18 verificações estáticas passaram, cobrindo preservação de conteúdo,
+contagens, métricas, tempos, rótulos, chaves e ambientes LaTeX.
+Não há compilador LaTeX disponível neste ambiente: este pacote NÃO contém
+um PDF compilado e não comprova a paginação ou o dimensionamento final.
+Compile pelo mesmo procedimento que já funcionou no seu computador,
+aguarde a execução terminar e não inicie outra compilação em paralelo.
+Confira as listas e referências após a recompilação, pois novos elementos
+mudam a numeração. Não altere números manualmente.
