@@ -1,0 +1,25 @@
+{
+  "E01": [
+    "Capitulos/15_resultados.tex",
+    "Dados/validacao_20261126"
+  ],
+  "E02": [
+    "Dados/validacao20261129/eficacia_doses_28-29_11.csv",
+    "Dados/validacao20261129/matriz_testes_caixa_branca_preta.csv",
+    "Dados/validacao20261129/RETESTE_E_EFICACIA_2026-11-29.pdf"
+  ],
+  "E03": [
+    "Dados/complementos20261130/RELATO_DA_EQUIPE.txt"
+  ],
+  "E04": [
+    "Figuras/App/18_validacao_email_invalido.png",
+    "Figuras/App/19_login_recusado.png"
+  ],
+  "E05": [
+    "Dados/complementos20261130/DoseCerta_Software_e_Firmware.docx"
+  ],
+  "E06": [
+    "Dados/complementos20261130/RELATO_DA_EQUIPE.txt",
+    "Dados/complementos20261130/Lista_de_materiais.xlsx"
+  ]
+}

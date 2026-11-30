@@ -1,9 +1,6 @@
-% Cópia de revisão: avisos visíveis para os autores, não lacunas na narrativa.
-% Não confundir avisos editoriais com referências cruzadas não resolvidas.
-% Remover cada chamada apenas após atender a ação ou registrar a decisão de escopo.
-\newcommand{\pendencia}[2]{%
-  \par\addvspace{\baselineskip}%
-  \begingroup\color{DCPendente}\small
-  \noindent\textbf{PENDÊNCIA DE REVISÃO [#1]: }#2\par
-  \endgroup\addvspace{\baselineskip}%
+% Compatibilidade com versões antigas. A cópia final não carrega este arquivo.
+% Não ocultar novas chamadas: interromper a compilação se forem reintroduzidas.
+\providecommand{\pendencia}[2]{%
+  \PackageError{DoseCerta}{Aviso editorial reintroduzido: #1}%
+    {Resolva o aviso no fonte. O historico anterior esta em REVISAO/correcao_20261130.}%
 }

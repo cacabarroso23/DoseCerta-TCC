@@ -83,9 +83,9 @@ O método utiliza os modelos pré-treinados do MediaPipe para pontos faciais e d
 Um verdadeiro positivo (VP) é uma classificação de ingestão provável em sequência positiva de referência; falso positivo (FP), a mesma classificação em sequência negativa. Falso negativo (FN) e verdadeiro negativo (VN) correspondem à ausência de classificação positiva nas respectivas referências positiva e negativa. Para essa comparação, inconclusivos são tratados como não positivos, sem significar confirmação de ausência de ingestão. Falhas operacionais devem ser contabilizadas separadamente, com seu denominador e motivo, sem exclusão silenciosa.
 \begin{equation}\label{eq:vis-metricas-modulo}
 \begin{aligned}
-\mathrm{Acurácia}&=\frac{VP+VN}{VP+VN+FP+FN},\\
-\mathrm{Precisão}&=\frac{VP}{VP+FP},\\
-\mathrm{Sensibilidade}&=\frac{VP}{VP+FN}.
+\text{Acurácia}&=\frac{VP+VN}{VP+VN+FP+FN},\\
+\text{Precisão}&=\frac{VP}{VP+FP},\\
+\text{Sensibilidade}&=\frac{VP}{VP+FN}.
 \end{aligned}
 \end{equation}
 Além dessas métricas, devem ser apresentadas as proporções de observações inconclusivas e de falhas operacionais em relação ao total de tentativas, preservando as contagens absolutas. As métricas devem ser calculadas somente quando os denominadores forem não nulos. A frequência efetiva corresponde ao número de quadros processados dividido pelo tempo de análise; deve ser acompanhada por latência de classificação e consumo de memória na plataforma embarcada. Valores configurados de resolução e frequência não substituem essas medições.
@@ -95,12 +95,3 @@ O resultado de desenvolvimento é a implementação da cadeia de pontos de refer
 A confirmação de objeto e a evidência de desaparecimento podem ocorrer com um único quadro processado, tornando-as sensíveis a variações momentâneas. A ausência temporária de pontos faciais pode ser interpretada como ausência de abertura da boca e favorecer transições incorretas. Oclusões pelos dedos, contornos de outros objetos e perda de quadros também podem comprometer a sequência. Esses são riscos identificados na implementação, cujo impacto ainda precisa ser medido. Como continuidade, propõem-se limiares proporcionais às dimensões corporais, confirmação em múltiplos quadros, tratamento explícito da perda de pontos e melhoria da seleção de objetos. Tais melhorias não são descritas como já implantadas.
 
 O módulo reconhece o processo visual, mas não identifica composição, dose química, deglutição ou resposta terapêutica.
-
-% Aviso editorial da cópia de revisão; não integra a prosa acadêmica.
-\pendencia{VIS02}{Acrescentar capturas reais da versão final mostrando aquisição, pontos de referência, ROI, segmentação e interface, caso existam e possam ser divulgadas. Não substituir essas evidências por imagens geradas ou fotografias das soluções comerciais.}
-
-% Aviso editorial da cópia de revisão; não integra a prosa acadêmica.
-\pendencia{VIS01}{Conferir o identificador do código e a implantação de vision-v3 3.0.0 no aparelho, com dependências e registros de câmera, cancelamento e falhas. Os parâmetros do anexo já foram integrados e não precisam ser preenchidos novamente.}
-
-% Aviso editorial da cópia de revisão; não integra a prosa acadêmica.
-\pendencia{VIS05}{Localizar eventual avaliação independente da versão final, com sequências rotuladas, condições, matriz de confusão, inconclusivos, falhas técnicas, latência e frequência efetiva. Se não foi realizada, manter a declaração atual de ausência de métricas e o protocolo como continuidade; não inventar resultados nem confundir com versões anteriores.}

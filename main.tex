@@ -37,7 +37,7 @@
  abnt-url-package=none,
  abnt-verbatim-entry=no]{abntex2cite}
 % Usar o BST local: autor-data da NBR 10520:2023 e rótulos protegidos.
-% Após substituir o estilo: LaTeX, BibTeX e LaTeX duas vezes.
+% Executar COMPILAR_E_CONFERIR.ps1: isola auxiliares antigos e regenera a bibliografia.
 \bibliographystyle{classe/abntex2-alf-USPSC}
 \renewcommand{\ABNTEXfontereduzida}{\fontsize{10}{12}\selectfont}
 % Blocos de citação direta: fonte menor, espaço simples e recuo padronizado.
@@ -64,7 +64,6 @@
 \Urlmuskip=0mu plus 1mu
 \expandafter\def\expandafter\UrlBreaks\expandafter{\UrlBreaks\do\/\do\_\do\-\do\.}
 \input{FEI-pre-textual}
-\definecolor{DCPendente}{RGB}{180,0,0}
 \providecommand{\chamadafigura}[1]{#1\par}
 % Compatibilidade com capítulos de entregas anteriores que usavam este ambiente.
 % Não se coloca texto extenso em caixa indivisível.
@@ -72,7 +71,6 @@
   \par #1\par
   \begin{figure}[!htbp]\centering
 }{\end{figure}}
-\input{pendencias_dosecerta}
 \input{dosecerta_estrutura_capitulos}
 \hypersetup{
  pdftitle={DoseCerta: Sistema Inteligente de Dispensação e Verificação de Medicamentos para Idosos em Regime de Polifarmácia},
@@ -110,7 +108,7 @@
 \imprimircapa
 \imprimirfolhaderosto*
 \hypersetup{pageanchor=true}
-% Elementos reabertos como páginas de revisão, com avisos visíveis.
+% Preservar todos os elementos autorais: aprovação, dedicatória, agradecimentos e epígrafe.
 \input{PreTextual/folhadeaprovacao}
 \input{PreTextual/dedicatoria}
 \input{PreTextual/agradecimentos}

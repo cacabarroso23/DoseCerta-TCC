@@ -1289,9 +1289,9 @@ FUNCTION {format.title.for.label}
      }
   while$
 s t = %title equals first word, dont use bbl.ldots
-%% 22/11/2023 Inclusão do "{" para corrigir \cite para entrada pelo título
-  {"{"t  "}{" * t
-  abnt.cite.style #0 = {"u" change.case$ * } 'skip$ if$}
+%% 30/11/2026 Correção local: concatenar os dois rótulos sem deixar literais na pilha.
+  {t "}{" * t
+  abnt.cite.style #0 = {"u" change.case$} 'skip$ if$ *}
   {t bbl.ldots * "}{" * t
   abnt.cite.style #0 = {"u" change.case$} 'skip$ if$ * bbl.ldots *}
 if$
@@ -1385,9 +1385,9 @@ FUNCTION {output.bibitem}
 FUNCTION {output.hiddenbibitem}
 { newline$
   abnt.alf
-    {"\hiddenbibitem[" write$
+    {"\hiddenbibitem[{" write$
     calc.simple.label
-    write$ "]{"}
+    write$ "}]{"}
     {"\bibitem{"}
   if$
   write$ cite$ write$ "}" write$ newline$

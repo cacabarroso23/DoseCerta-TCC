@@ -1,0 +1,26 @@
+requisito;caso;evidencia;situacao;alcance_e_limite
+RF01;T01: armazenamento e dose;"E01: ciclos históricos; E02: P1--P5; E06: fabricação";Parcial;"5/5 saídas unitárias corretas na 0.9.6, três sem rede; sem repetição final de doses 2 e 3."
+RF02;T02: posição e associação;E01: fotos INT01/SUB01 e registros de associação;Parcial;"Indicação e confirmação documentadas; falta conferir todas as posições da montagem final."
+RF03;T03: aviso, presença e agenda;"E01: sinais e contratos; E02: dez tentativas sem rede";Parcial;"Agenda e início local documentados; falta roteiro que confronte aviso, presença e recusa em cada caso."
+RF04;T04: releitura da cavidade;"E01: dez ciclos com releitura; E02: P1--P5; E03: alvo branco";Parcial;"Cinco saídas finais contadas; teste com papel e ajuste de contraste não equivalem a avaliação estatística do sensor."
+RF05;T05: referência do disco;"E01: calibração e localização; E02: R2";Parcial;"Reconciliação registrada; falta recuperação física controlada de posição após interrupções."
+RF06;T06: registro e sincronização;"E01: ledger DC1 e eventos; E02: dez tentativas offline";Parcial;"10/10 registros entregues após reconexão; não equivale a dez dispensações fisicamente corretas."
+RF07;T07: configuração Bluetooth;"E01: provisionamento e testes; E02: cenário B1";Parcial;"Abertura e fechamento do pareamento registrados; falta roteiro completo autenticado com celular."
+RF08;T08: recuperação de rede;E02: servidor indisponível e Wi-Fi desligado;Parcial;"Reconexão observada; troca, recadastro e rede desconhecida ainda não concluídos na matriz original."
+RF09;T09: reinício e recadastro;"E01: fluxos de manutenção; E02: reinício de software";Parcial;"Um reinício durante perda de rede relatado sem perda; não comprova todos os fluxos de recadastro."
+RF10;T10: atualização ESP32;"E01: atualizações registradas; E05: USB inicial/I²C posterior";Parcial;"Versões INT-01 0.3.1 e SUB-01 0.6.1 identificadas; faltam corrupção, interrupção e reversão controladas."
+RF11;T11: atualização da central;"E01: instalação e reversão; E02: cinco instalações; E05: assinatura";Parcial;"Cinco instalações e uma recusa por dose incerta relatadas; falta ensaio físico de interrupção e assinatura inválida."
+RF12;T12: convenções de sinais;"E01: fotos e registros; E02: relógio sem comprovação";Parcial;"Recusa e retomada de LED observadas; sem avaliação completa da matriz de sinais com usuários."
+RNF01;T13: agenda sem rede;E02: dez tentativas e P2/P3/P5;Parcial;"Agenda e sincronização observadas com tempo previamente confiável; falta partida sem NTP/RTC comprovado."
+RNF02;T14: não repetição;"E01: suíte computacional; E02: R2 e reconciliação";Parcial;Idempotência e reconciliação não provam ausência de repetição física sob toda falha de energia.
+RNF03;T15: limites locais;"E01: controlador, fases e limites; E02: silo vazio V1/V2";Parcial;"Respostas e restrições documentadas; faltam medição dos limites e injeção controlada de falhas."
+RNF04;T16: preservação do estado;"E01: atualizações e persistência; E02: reinício de software";Parcial;"Há registros de continuidade; falta comparar identidade e calibração após falta física de energia."
+RNF05;T17: proteção de credenciais;"E01: contratos e perfis MCP; E04: recusa de login";Parcial;Sem auditoria integral, prova de rotação de credenciais ou isolamento por pessoa.
+RNF06;T18: rastreio de versões;"E01: inventário histórico; E05: runtime e firmwares";Parcial;"Runtime 0.9.8 e firmwares identificados; faltam hashes e manifesto sanitizado da configuração conjunta."
+RNF07;T19: remoção energizada;"E01: fotos dos encaixes; E06: dimensões declaradas";Parcial;"Geometria e encaixe documentados; sem ciclos controlados de remoção energizada e integridade elétrica."
+RNF08;T20: compreensão e acesso;E01: Care, manual e sinais;Não avaliado com público-alvo;Sem estudo formal de tarefas com idosos/cuidadores ou certificação de acessibilidade.
+RF13-APP;T21: login e configuração Care;"E01: suítes e interfaces; E04: duas capturas";Parcial;"Validação de e-mail e recusa de login inseridas; faltam revisão publicada e sessão expirada documentada."
+RF14-VIS;T22: sequência visual;E01: método vision-v3 e parâmetros;Não validado quantitativamente;"Faltam sequências rotuladas, capturas finais e matriz de confusão; sem prova de deglutição."
+RF15-AG;T23: agente e confirmação;"E01: v28, 210 conversas; perfis MCP";Parcial;"Avaliação textual vinculada à v28; não transferida para voz ou versões posteriores."
+RNF09-IA;T24: escopo e incerteza;"E01: saúde 40/40; recusa 20/20; limites de visão";Parcial;"Cenários textuais específicos; não constituem validação clínica nem avaliação multimodal adversarial integral."
+RNF10-DADOS;T25: origem e acesso;"E01: registros locais/centrais; E02: sincronização";Parcial;"Origem e eventos documentados; faltam matriz integral de acesso, retenção e auditoria das observações."

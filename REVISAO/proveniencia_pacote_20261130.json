@@ -1,0 +1,21 @@
+{
+  "repositorio": "https://github.com/cacabarroso23/DoseCerta-TCC",
+  "snapshot_consultado": "bbeb3cb7f8a8bb64abb00ff5f5007e40be3ae257",
+  "data_consulta": "2026-11-30",
+  "arquivos_git_na_arvore": 357,
+  "arquivos_originais_recuperados": 355,
+  "todos_fontes_e_recursos_ativos_recuperados": true,
+  "espelho_bit_a_bit": false,
+  "exclusoes": [
+    {
+      "arquivo": "main.pdf",
+      "motivo": "PDF compilado antigo, não recuperado nem apresentado como saída desta revisão."
+    },
+    {
+      "arquivo": "Figuras/Artigo/arquitetura_artigo.png",
+      "motivo": "Recurso histórico não referenciado em nenhum fonte TeX; recuperação bloqueada por limite de tamanho. Nenhuma figura ativa depende dele."
+    }
+  ],
+  "compilacao_latex_executada": false,
+  "publicacao_no_github_executada": false
+}

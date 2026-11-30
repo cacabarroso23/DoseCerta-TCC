@@ -1,0 +1,40 @@
+{
+  "ok": true,
+  "tipo": "verificacao_estatica_independente",
+  "arquivos_tex_ativos": 48,
+  "recursos_referenciados": 68,
+  "recursos_unicos": 68,
+  "rotulos": 153,
+  "chaves_citadas_distintas": 68,
+  "avisos_ativos": 12,
+  "avisos": [
+    "PRE-AGR",
+    "PRE-EPI",
+    "ELE02",
+    "ELE01",
+    "EMB01",
+    "BE05-IMPLANTACAO",
+    "APP01",
+    "VIS02",
+    "VIS05",
+    "AG03",
+    "TST01",
+    "BOM01"
+  ],
+  "requisitos_originais": 25,
+  "linhas_matriz": 25,
+  "reteste": {
+    "tentativas_sem_rede": 10,
+    "doses_finais": 5,
+    "doses_finais_sem_rede": 3,
+    "casos_silo_vazio_separados": 2
+  },
+  "erros": [],
+  "limites": [
+    "Compilação LaTeX/BibTeX não executada; sem revisão visual ou PDF novo.",
+    "Códigos-fonte das implementações não foram fornecidos para inclusão integral nos apêndices.",
+    "Pacote não é espelho bit a bit do GitHub: exclui PDF antigo e imagem histórica não utilizada, conforme proveniência."
+  ],
+  "compilacao_executada": false,
+  "scripts_originais_executados": false
+}

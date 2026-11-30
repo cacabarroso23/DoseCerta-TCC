@@ -1,0 +1,276 @@
+{
+  "repositorio": "cacabarroso23/DoseCerta-TCC",
+  "commit_base": "5de6dba4a4f5efa88a2a1c46364050f6fa107f8c",
+  "arquivos_base_recuperados_e_verificados": 80,
+  "originais_de_arquivos_substituidos_no_historico": 40,
+  "arquivos_excluidos": [],
+  "compilacao_executada": false,
+  "revisao_visual_do_pdf": false,
+  "mudancas": [
+    {
+      "arquivo": "COMPILAR_E_CONFERIR.ps1",
+      "operacao": "substituir",
+      "sha256_entregue": "4fdaca611eb3cd56463cabb070dd5a1c1c8a12542b06afaebc8bb8c66278a912",
+      "git_blob_sha1_original": "e35de9bb81bbd71280590d5520428dfa61130b3b"
+    },
+    {
+      "arquivo": "Capitulos/01_introducao.tex",
+      "operacao": "substituir",
+      "sha256_entregue": "8771849852d34f4ff52a470cc6e5d8feee77aa751e77d7709009f33c98faa806",
+      "git_blob_sha1_original": "afc2c5f4b71809518baafa1a6bbeec85c63e173f"
+    },
+    {
+      "arquivo": "Capitulos/02a_problematica.tex",
+      "operacao": "substituir",
+      "sha256_entregue": "d692393868508d915f97f45b7351a6887d5ebdd4a90c038f20cec64848b4a9ab",
+      "git_blob_sha1_original": "a59ceba5f612460361301691c423b2575eeba667"
+    },
+    {
+      "arquivo": "Capitulos/05_consideracoes_finais.tex",
+      "operacao": "substituir",
+      "sha256_entregue": "d950d602e74acc6c4bcf33c3e3b864dfd598106489fc2ac93533c910025937ee",
+      "git_blob_sha1_original": "faf3fcb321ed1f88803fa50e0c2883cbaa9acd35"
+    },
+    {
+      "arquivo": "Capitulos/06_arquitetura.tex",
+      "operacao": "substituir",
+      "sha256_entregue": "e13c32b0e7b3c722175514257884829a5616b15cd483da1b5c11c5bd77036128",
+      "git_blob_sha1_original": "fdfc2b58ea447a640b40b9614d8289aabaac9502"
+    },
+    {
+      "arquivo": "Capitulos/07_projeto_mecanico.tex",
+      "operacao": "substituir",
+      "sha256_entregue": "62969531f837a7a27c3e80817b4be7e84a7b52bfd6021351604a96bb280030f5",
+      "git_blob_sha1_original": "348d937c845233016cf65df67694093a9c3bcbe3"
+    },
+    {
+      "arquivo": "Capitulos/08_projeto_eletronico.tex",
+      "operacao": "substituir",
+      "sha256_entregue": "1f6099969b3113bb2fc26a8d3e5a2b40bb2dbc47fe6281d8450c6759cc18725f",
+      "git_blob_sha1_original": "d038730529a3af6f5a0ace096c3608b5995747d1"
+    },
+    {
+      "arquivo": "Capitulos/09_embarcados.tex",
+      "operacao": "substituir",
+      "sha256_entregue": "5f46881ce657df48dfd7340e097474f6984021d8059bba71e6889d99ed0dcfaa",
+      "git_blob_sha1_original": "abb3ca5122bb3719c6f6c388868a3c1881145c75"
+    },
+    {
+      "arquivo": "Capitulos/10_backend.tex",
+      "operacao": "substituir",
+      "sha256_entregue": "023102ea915a5951e79609f23118f29882b2f591611579b62b9b3bed6edd8fcc",
+      "git_blob_sha1_original": "15457c3a9871d4dc3a179613a96932a8c2a4ac17"
+    },
+    {
+      "arquivo": "Capitulos/10b_dados_rastreabilidade.tex",
+      "operacao": "substituir",
+      "sha256_entregue": "6c9529a2e7bcae3041bd1e03f3ba75b4f246c59e53894c122404e2a9541579c6",
+      "git_blob_sha1_original": "0ca5e4292dda5969ce89773014f38bdda067709e"
+    },
+    {
+      "arquivo": "Capitulos/11_aplicativo.tex",
+      "operacao": "substituir",
+      "sha256_entregue": "38c596c0de041928632db29189d979f01e264f70acd0900c22d38d23353bd2e6",
+      "git_blob_sha1_original": "29898b32252ad61874a091ca610077ff494fb5b6"
+    },
+    {
+      "arquivo": "Capitulos/12_visao_computacional.tex",
+      "operacao": "substituir",
+      "sha256_entregue": "c713589cbddc9831afb2c8bb5fd1ae946be02723dda7157f18489df21363b961",
+      "git_blob_sha1_original": "b7a3f16b1a0993861942b2fdbfdda9b57a631939"
+    },
+    {
+      "arquivo": "Capitulos/13_agente_ia.tex",
+      "operacao": "substituir",
+      "sha256_entregue": "c619d8759943a482b6ec24b1256d9569bf2ef2266da3e9b669a263e7f3dc9b5a",
+      "git_blob_sha1_original": "0242aba1fa10df93e7bbf4b704510351d639017b"
+    },
+    {
+      "arquivo": "Capitulos/14_testes.tex",
+      "operacao": "substituir",
+      "sha256_entregue": "885e4f21d3d1f7609a497d4da024cfa993980000e985914fa091e5ff62f9e9b4",
+      "git_blob_sha1_original": "2e7cda015106a7a66e2e15a19b9ed01f4d17775c"
+    },
+    {
+      "arquivo": "Capitulos/15_resultados.tex",
+      "operacao": "substituir",
+      "sha256_entregue": "1f7b1e833e3dd1374d5dbfc06d82401e24e0afc85f16a8b9c440be10da144803",
+      "git_blob_sha1_original": "1e2392ca8eb0aabbce13a871cb074cc712618dbd"
+    },
+    {
+      "arquivo": "Capitulos/16_discussao.tex",
+      "operacao": "substituir",
+      "sha256_entregue": "15e86df95e580a8eeab09a37f2b8610c52da4b43eb6092cb35a50b99a22f281b",
+      "git_blob_sha1_original": "580033ad046febe538937411f3b32344f45b30fd"
+    },
+    {
+      "arquivo": "Capitulos/17_conclusao.tex",
+      "operacao": "substituir",
+      "sha256_entregue": "377f7ca62fcd43462960c324ed23a85a4072d8a893f88602ab92910f56391f29",
+      "git_blob_sha1_original": "54afaeec3d5e0a66290a37585a02adfb0acad639"
+    },
+    {
+      "arquivo": "FEI-bib/dosecerta_complemento_20261130.bib",
+      "operacao": "substituir",
+      "sha256_entregue": "740be7f024d7b321d3aa9a30879be9052d4600567a9a828371eb980680250540",
+      "git_blob_sha1_original": "b9cac3ba9f09891d51b516a3d2f07ec07f11d19a"
+    },
+    {
+      "arquivo": "PENDENCIAS_ABERTAS.json",
+      "operacao": "substituir",
+      "sha256_entregue": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "git_blob_sha1_original": "ea5985d07d9d4e85833bccb81d479914c19f13c2"
+    },
+    {
+      "arquivo": "PENDENCIAS_ABERTAS.txt",
+      "operacao": "substituir",
+      "sha256_entregue": "4181940af6c405e4dcdb9d3b70558c5558d6899d3977b9305fc0e0e6d6d21a82",
+      "git_blob_sha1_original": "bfd91ec5282d0098fdddec0a27f9a7009764727b"
+    },
+    {
+      "arquivo": "PENDENCIAS_ENCERRADAS.json",
+      "operacao": "substituir",
+      "sha256_entregue": "82ebf1eb1e1b193ac26984049dee14d81332cd83a615d8767b5571850110a95d",
+      "git_blob_sha1_original": "8fed8ac04f419f31d9919f87f840b2e68edc7e46"
+    },
+    {
+      "arquivo": "PosTextual/apendices.tex",
+      "operacao": "substituir",
+      "sha256_entregue": "ac2795d19e2e8931c29a06aff34ada8db0792ec29babe3d61f505bf48ed475e4",
+      "git_blob_sha1_original": "a75fb06f7654122b8a1fec70a8b523badedcc00b"
+    },
+    {
+      "arquivo": "PosTextual/desenhos_v75.tex",
+      "operacao": "substituir",
+      "sha256_entregue": "59e15149ca8871d13e8e9dabb48dfd2f847b5efac533966c173829d225f54008",
+      "git_blob_sha1_original": "88aacc716f173601bd78a2a510d54c9700bca71b"
+    },
+    {
+      "arquivo": "PosTextual/eletrica_detalhada.tex",
+      "operacao": "substituir",
+      "sha256_entregue": "bf827cfe898360854f59c293eb8e096c589f7eaf80b46ad9ba272893c1f25a18",
+      "git_blob_sha1_original": "13cfdc8e2305476bb3bac93943acf0e8dbc99d7f"
+    },
+    {
+      "arquivo": "PreTextual/agradecimentos.tex",
+      "operacao": "substituir",
+      "sha256_entregue": "1afed0594be745533ed658dc2a6c372557780cb7fe2fe35b5a41ff91df66ec42",
+      "git_blob_sha1_original": "76faf4841f5f1e4f106b5b24ff56fdf307b1ec61"
+    },
+    {
+      "arquivo": "PreTextual/dedicatoria.tex",
+      "operacao": "substituir",
+      "sha256_entregue": "6b2a91fb14dbbb65945fbfe6266ef27276702f8c492290f041ae84460fd6965f",
+      "git_blob_sha1_original": "92d16d0bace966402de46c63dd275d09cb4e85a1"
+    },
+    {
+      "arquivo": "PreTextual/epigrafe.tex",
+      "operacao": "substituir",
+      "sha256_entregue": "0436a12f838626069c55c84b99efc758a699839edf028386b7d5634b33462c20",
+      "git_blob_sha1_original": "bf30c4d07371e75bbbd33b321a74a2aefe42f51b"
+    },
+    {
+      "arquivo": "PreTextual/pendencias_revisao.tex",
+      "operacao": "substituir",
+      "sha256_entregue": "b012ca1fe37a0a7537dd983b9fbe9ec98a44bf6e70e87d998d1fc1d85b7259d4",
+      "git_blob_sha1_original": "15a99ec017fb3c655f740976013d950db05423f6"
+    },
+    {
+      "arquivo": "README.md",
+      "operacao": "substituir",
+      "sha256_entregue": "cb85bc9b926e049934a5537ae085f9246c3698ecc543146eb83a1b4c040c1713",
+      "git_blob_sha1_original": "8e82ba85888bff194f01fa5e2401fd58c8963701"
+    },
+    {
+      "arquivo": "REVISAO/avisos_revisao_restaurados.json",
+      "operacao": "substituir",
+      "sha256_entregue": "3cd85c7dbb3b89b37a15d3a1be2bd0d79ce0df4e6f03aaebc94a529d279476f3",
+      "git_blob_sha1_original": "5ba8e5ee75cebf09be166a7f162a112ec6b9d238"
+    },
+    {
+      "arquivo": "REVISAO/correcao_20261130/HISTORICO_PRESERVADO.json",
+      "operacao": "adicionar",
+      "sha256_entregue": "28d44629eb1d8951ebb13ee664f875728be633ecec2ba9fb2b315075c146922e",
+      "git_blob_sha1_original": null
+    },
+    {
+      "arquivo": "REVISAO/correcao_20261130/auditoria_citacoes_abnt.json",
+      "operacao": "adicionar",
+      "sha256_entregue": "6427c25052b6680012e506d3f11b06babc7b02b6d31afb4f1791d15cc577aa56",
+      "git_blob_sha1_original": null
+    },
+    {
+      "arquivo": "REVISAO/correcao_20261130/checagem_estatica.json",
+      "operacao": "adicionar",
+      "sha256_entregue": "c12c298d7941e5dc2772b66e339c381395eb0df640fd1b23899c96ff6fb8db8f",
+      "git_blob_sha1_original": null
+    },
+    {
+      "arquivo": "REVISAO/correcao_20261130/testes_regressao.txt",
+      "operacao": "adicionar",
+      "sha256_entregue": "bc616d04909fdd2e5b7fff9e534316f3be71cc202a86c3984553e4cffd396476",
+      "git_blob_sha1_original": null
+    },
+    {
+      "arquivo": "auditar_citacoes.py",
+      "operacao": "substituir",
+      "sha256_entregue": "68bef701777744adf20654dacd3d58b80053fd06fdee5ace31bd0d06f34606ac",
+      "git_blob_sha1_original": "9fc0d2f4a070c21b416a52df01522f62e5c68ab3"
+    },
+    {
+      "arquivo": "classe/abntex2-alf-USPSC.bst",
+      "operacao": "substituir",
+      "sha256_entregue": "5a6c70e9bc95627971266f39f19791d435cb28cfce5cd87e6ab14c3e7015f5c2",
+      "git_blob_sha1_original": "a321473665e7dccadbf64d5fe70e05c5113a6c39"
+    },
+    {
+      "arquivo": "compilar.sh",
+      "operacao": "substituir",
+      "sha256_entregue": "358e1f357d09e6c4ba14372f9d94f8bd3ccde98d21ee440e1f319f91c701d148",
+      "git_blob_sha1_original": "87bb8391a664c26844749b5ff945aa7e6e7132fd"
+    },
+    {
+      "arquivo": "compilar_banca.bat",
+      "operacao": "substituir",
+      "sha256_entregue": "604d30fbccd8a88f364438b5fc2bfbee6d7a547bb2a36ec60b8853a31bab89c3",
+      "git_blob_sha1_original": "d81c43605906e83c3f48aefb1a654013d5ca98cc"
+    },
+    {
+      "arquivo": "compilar_banca.py",
+      "operacao": "substituir",
+      "sha256_entregue": "91e08e3e2d57817ac9c776f664e1e9e6330f3064248637f7e20e131b576a5e04",
+      "git_blob_sha1_original": "1bb2737197a7d403454978a474fa02f935099ce8"
+    },
+    {
+      "arquivo": "main.tex",
+      "operacao": "substituir",
+      "sha256_entregue": "79fad28370941df84e83c31ad28f427aad78512b9bd789ca57d10c05bccf839e",
+      "git_blob_sha1_original": "7cff869b922c88f0226680a3731c2d2dda2c7d29"
+    },
+    {
+      "arquivo": "pendencias.json",
+      "operacao": "substituir",
+      "sha256_entregue": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "git_blob_sha1_original": "c7ac98e67406623b81085558c24ee48de9328fa8"
+    },
+    {
+      "arquivo": "pendencias_dosecerta.tex",
+      "operacao": "substituir",
+      "sha256_entregue": "e07b799339a3dfe612ca2a60bacf3a184413ce6fbfd36ef9af3ca6e5203fc8b4",
+      "git_blob_sha1_original": "03deeb00bd1428c2e146103a08720a8e19bbb498"
+    },
+    {
+      "arquivo": "testar_revisao.py",
+      "operacao": "substituir",
+      "sha256_entregue": "c2321e49810ec652ffbec1993022ef2a8d5427a365472e35613e965455ccce4a",
+      "git_blob_sha1_original": "5199201eaef33f67123f98ceecb10fe00eca6227"
+    },
+    {
+      "arquivo": "verificar_fontes.py",
+      "operacao": "substituir",
+      "sha256_entregue": "55f4fbcd18cf5c1993ebd5662906d931cf43607b68c691e4a389b6af89e975a0",
+      "git_blob_sha1_original": "8daf480d93c15654aa6b5cd20754a53d3f0fef66"
+    }
+  ],
+  "observacao": "ZIP incremental: aplique sobre o commit-base, sem apagar os demais arquivos. O GitHub não foi alterado. O inventário abaixo não inclui este relatório nem o manifesto, que são arquivos novos de auditoria."
+}

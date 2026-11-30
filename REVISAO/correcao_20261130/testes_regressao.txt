@@ -1,0 +1,25 @@
+test_auxiliares_nao_sao_copiados (__main__.Compilador.test_auxiliares_nao_sao_copiados) ... ok
+test_rejeita_erros_bibtex (__main__.Compilador.test_rejeita_erros_bibtex) ... ok
+test_rejeita_erros_de_tex (__main__.Compilador.test_rejeita_erros_de_tex) ... ok
+test_sem_compilador_nao_altera_arquivos (__main__.Compilador.test_sem_compilador_nao_altera_arquivos) ... ok
+test_sem_erros_limpos (__main__.Compilador.test_sem_erros_limpos) ... ok
+test_autor_escrito_ano_apenas (__main__.RevisaoEditorial.test_autor_escrito_ano_apenas) ... ok
+test_autores_individuais_na_frase (__main__.RevisaoEditorial.test_autores_individuais_na_frase) ... ok
+test_bibliografias_todas_lidas (__main__.RevisaoEditorial.test_bibliografias_todas_lidas) ... ok
+test_fontes_atuais_respeitam_politica (__main__.RevisaoEditorial.test_fontes_atuais_respeitam_politica) ... ok
+test_ibge_nos_dois_capitulos (__main__.RevisaoEditorial.test_ibge_nos_dois_capitulos) ... ok
+test_pretextuais_presentes_e_incluidos (__main__.RevisaoEditorial.test_pretextuais_presentes_e_incluidos) ... ok
+test_readme_atual_e_historico (__main__.RevisaoEditorial.test_readme_atual_e_historico) ... ok
+test_rejeita_autor_duplicado (__main__.RevisaoEditorial.test_rejeita_autor_duplicado) ... ok
+test_rejeita_chamada_solteira (__main__.RevisaoEditorial.test_rejeita_chamada_solteira) ... ok
+test_rejeita_comando_incompativel (__main__.RevisaoEditorial.test_rejeita_comando_incompativel) ... ok
+test_rotulos_bibtex_protegidos (__main__.RevisaoEditorial.test_rotulos_bibtex_protegidos) ... ok
+test_sem_avisos_editoriais_ativos (__main__.RevisaoEditorial.test_sem_avisos_editoriais_ativos) ... ok
+test_snapshot_original_integro (__main__.RevisaoEditorial.test_snapshot_original_integro) ... ok
+test_textos_autorais_preservados (__main__.RevisaoEditorial.test_textos_autorais_preservados) ... ok
+
+----------------------------------------------------------------------
+Ran 19 tests in 0.263s
+
+OK
+pdfLaTeX e BibTeX precisam estar instalados e disponíveis no PATH. Nenhum arquivo foi alterado.

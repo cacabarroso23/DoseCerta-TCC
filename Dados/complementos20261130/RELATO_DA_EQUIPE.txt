@@ -1,0 +1,11 @@
+Relato da equipe fornecido em chat — complemento de 30/11/2026.
+Notebook: acesso à Raspberry Pi e scripts em Python para registrar quedas e medir reconexão.
+Multímetro em tensão contínua: 5 V na alimentação do driver, motor parado. Corrente em ampères sem medição registrada.
+Sensor óptico: papel branco como alvo; leituras acompanhadas na ESP32.
+Dispensação: contagem manual dos comprimidos no copo e comparação com o registro do aparelho.
+Ajuste de contraste: fita isolante preta, disco preto e região inferior branca; melhora relatada, sem taxa de acurácia rotulada.
+Dimensões: equipe confirma iguais ao desenho técnico, necessárias ao encaixe. Não foram fornecidos registros de paquímetro, tolerâncias ou metrologia por peça.
+Fabricação: impressão 3D em PLA. Impressoras informadas literalmente como “bambu lab 1” e “crealit k1c”. No texto: Bambu Lab (informada como Bambu Lab 1, modelo exato não inferido) e Creality K1C.
+Parâmetros de fatiamento, temperaturas, bico, preenchimento, lote e distribuição das peças entre as impressoras não foram informados.
+Pendências 10 e 14: resolução confirmada pela autora; novas contagens, logs ou versões não foram informados.
+Pendência 12: autora decidiu destinar os códigos ao apêndice; implementações integrais não foram fornecidas neste complemento.

@@ -92,23 +92,19 @@ A contribuição técnica é observar a ação de administração, em vez de inf
 
 Essa solução demonstra a pertinência de utilizar visão computacional na verificação medicamentosa. O DoseCerta adota outro arranjo: câmera integrada ao dispensador e reconhecimento local de uma sequência por pontos de referência, análise de objeto e máquina de estados. A presença dessa função na literatura orienta o projeto, mas os índices do estudo piloto não são métricas do protótipo.
 \subsection{Comparação funcional e implicações para o projeto}
-O Quadro~\ref{qua:solucoes-existentes} sintetiza as diferenças de operação e de evidência. Os pontos favoráveis e as limitações decorrem dos recursos descritos, não de testes próprios desses produtos.
-\par\addvspace{\intextsep}
-\noindent\begin{minipage}{\linewidth}
-\captionsetup{type=quadro,position=top}
-\caption{Soluções de dispensação e verificação medicamentosa}\label{qua:solucoes-existentes}
-\centering\small\SingleSpacing\setlength{\tabcolsep}{3pt}
-\begin{tabular}{|>{\raggedright\arraybackslash}p{\dimexpr0.18\linewidth-2\tabcolsep-2\arrayrulewidth\relax}|>{\raggedright\arraybackslash}p{\dimexpr0.27\linewidth-2\tabcolsep-2\arrayrulewidth\relax}|>{\raggedright\arraybackslash}p{\dimexpr0.25\linewidth-2\tabcolsep-2\arrayrulewidth\relax}|>{\raggedright\arraybackslash}p{\dimexpr0.30\linewidth-2\tabcolsep-2\arrayrulewidth\relax}|}
-\hline\textbf{Solução} & \textbf{Funcionamento e dados} & \textbf{Pontos favoráveis} & \textbf{Limitações e aplicação}\\\hline
+A Tabela~\ref{tab:solucoes-existentes} sintetiza as diferenças de operação e de evidência. Os pontos favoráveis e as limitações decorrem dos recursos descritos, não de testes próprios desses produtos.
+{\small\SingleSpacing\setlength{\tabcolsep}{3pt}
+\begin{longtable}{p{\dimexpr0.18\linewidth-2\tabcolsep\relax}p{\dimexpr0.27\linewidth-2\tabcolsep\relax}p{\dimexpr0.25\linewidth-2\tabcolsep\relax}p{\dimexpr0.30\linewidth-2\tabcolsep\relax}}
+\caption{Soluções de dispensação e verificação medicamentosa}\label{tab:solucoes-existentes}\\
+\hline\textbf{Solução} & \textbf{Funcionamento e dados} & \textbf{Pontos favoráveis} & \textbf{Limitações e aplicação}\\\hline\endfirsthead
+\hline\textbf{Solução} & \textbf{Funcionamento e dados} & \textbf{Pontos favoráveis} & \textbf{Limitações e aplicação}\\\hline\endhead
 Pivotell Advance & Bandeja rotativa; 28 compartimentos; até 24 alarmes/dia & Acesso restrito à dose; sinalização & Separação manual no abastecimento; retirada por inclinação; não observa a tomada \cite{PIVOTELL_ADVANCE}.\\\hline
-Hero & Até dez medicamentos; sucção; copo coletor; capacidade anunciada de até 90 dias & Abastecimento a granel e acompanhamento por aplicativo & Restrições de formulação; assinatura; conectividade para recursos remotos \cite{HERO_CAPACIDADE,HERO_PRODUTO,HERO_MECANISMO,HERO_RESTRICOES}.\\\hline
+Hero & Até dez medicamentos; sucção; copo coletor; capacidade anunciada de até 90 dias & Abastecimento a granel e acompanhamento por aplicativo & Restrições de formulação; assinatura; conectividade para recursos remotos \cite{HERO_CAPACIDADE,HERO_MECANISMO,HERO_RESTRICOES,HERO_PRODUTO}.\\\hline
 MedaCube & Até 16 medicamentos conforme os recipientes; fotografia da dose & Imagem das unidades entregues e programação remota & Fotografia não acompanha a ingestão; limites de volume e de compatibilidade \cite{MEDACUBE_FAQ,MEDACUBE_USO}.\\\hline
 AiCure & Observação por câmera; piloto com 17 participantes; adesão visual média de 91,3\% & Verificação da sequência de administração e diferenciação da origem dos registros & Sem separação mecânica de doses; piloto sem controle e com apoio humano \cite{LITWIN2020}.\\\hline
 DoseCerta & Reservatórios modulares, disco de cinco cavidades, câmera no dispositivo e processamento local & Integra dispensação e reconhecimento da tomada no mesmo conjunto & Campanha física, avaliação quantitativa da visão e estabilidade no reservatório ainda necessárias.\\\hline
-\end{tabular}
-\par\smallskip{\fontsize{10}{12}\selectfont\raggedright\noindent Fonte: elaboração própria com base nas referências indicadas.\par}
-\end{minipage}\par\addvspace{\intextsep}
-
+\end{longtable}
+\noindent Fonte: elaboração própria com base nas referências indicadas.\par}
 \subsection{Referência construtiva: discos rotativos intercambiáveis}
 O relato técnico \emph{Automated Pill Dispenser}, publicado por \citeonline{INFANT2017}, apresenta um dispensador com reservatórios e discos substituíveis, cujas cavidades são adaptadas às unidades transportadas. O relato descreve dificuldades de separação, detecção óptica e travamento, úteis para identificar requisitos de geometria e sensoriamento.
 

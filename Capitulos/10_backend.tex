@@ -102,7 +102,6 @@ A nota posterior que relata v32/Yara não comprova por si essa troca; as configu
 A documentação de segurança registra ainda o uso, pela API, de papel que pode ignorar as políticas RLS e a autenticação do MCP por chaves estáticas, uma por perfil na atualização de perfis. Assim, a proteção efetiva depende de validação no servidor e de controle dos segredos; a existência de RLS no banco não autoriza afirmar segregação de ponta a ponta. Os testes de recusa de token inválido e os testes locais não equivalem a auditoria de todas as permissões em produção. Retenção, restauração, privacidade e acesso a observações reservadas continuam sujeitos à verificação específica.
 \input{Capitulos/10b_dados_rastreabilidade}
 
-
 \subsection{Contexto explícito no arquivamento}\label{sec:backend-arquivamento}
 Na atualização documentada dos perfis, as operações \path{/v1/ops/archive_medication_schedule} e \path{/v1/ops/archive_medication} passaram a aceitar \texttt{patient\_id} no corpo. O contexto é validado pelo vínculo ativo do paciente com o aparelho e pela propriedade da rotina ou do medicamento. Um identificador de paciente inválido gera resposta 422; ausência do vínculo ativo gera 403. Sem o campo, conserva-se o paciente padrão da API. A implementação relatada utiliza \texttt{requested\_\allowbreak{}patient\_\allowbreak{}scope}, com troca temporária do contexto da transação durante a conferência de propriedade. O cliente MCP envia o identificador do perfil nas duas operações, sem permitir ao modelo escolher outro paciente como argumento da ferramenta.
 
@@ -110,7 +109,3 @@ O alcance é restrito ao arquivamento: horário adicional, edição do medicamen
 
 \subsection{Limites da evidência disponível}
 A evidência de operação sem rede foi complementada pelos ensaios de 27 a 29/11/2026. A restrição histórica de agenda desabilitada não descreve a configuração do reteste final: a execução local e a sincronização posterior foram exercitadas. A continuidade permanece condicionada a agenda válida, referência temporal confiável e prontidão do hardware. Reinício por falta de energia sem internet não é equiparado à perda de rede com o aparelho já sincronizado; o protótipo ainda não dispõe de comprovação de autonomia temporal por RTC com bateria.
-
-
-% Aviso editorial da cópia de revisão; não integra a prosa acadêmica.
-\pendencia{BE05-IMPLANTACAO}{Confirmar se a correção de arquivamento aplicada por hot patch foi incorporada a uma imagem versionada e a um commit. Atualizar o texto apenas com evidência de implantação reproduzível; esta revisão não alterou serviços externos.}

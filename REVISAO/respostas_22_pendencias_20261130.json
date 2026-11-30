@@ -1,0 +1,186 @@
+{
+  "base": "bbeb3cb7f8a8bb64abb00ff5f5007e40be3ae257",
+  "criterio_numeracao": "Ordem dos 22 avisos técnicos no fonte atual; exclui três pré-textuais. BE02-AGENDA já não era chamada ativa. A lista histórica de 31 avisos estava desatualizada.",
+  "removidas": [
+    1,
+    2,
+    3,
+    8,
+    10,
+    12,
+    14,
+    17,
+    18,
+    19,
+    20,
+    22
+  ],
+  "mantidas": [
+    4,
+    5,
+    6,
+    7,
+    9,
+    11,
+    13,
+    15,
+    16,
+    21
+  ],
+  "itens": [
+    {
+      "numero": 1,
+      "id": "ARQ01",
+      "status": "Encerrada por confirmação",
+      "detalhe": "A autora confirmou a arquitetura; aviso ARQ01 removido.",
+      "aviso_removido": true
+    },
+    {
+      "numero": 2,
+      "id": "MEC03",
+      "status": "Encerrada por confirmação",
+      "detalhe": "Correspondência com desenho V75 registrada como declaração da equipe, sem inventar medidas instrumentais.",
+      "aviso_removido": true
+    },
+    {
+      "numero": 3,
+      "id": "MEC04",
+      "status": "Encerrada no escopo de fabricação",
+      "detalhe": "Impressão 3D em PLA, Bambu Lab informada como Bambu Lab 1 e Creality K1C registradas. Parâmetros não recuperados permanecem uma limitação, não valores presumidos.",
+      "aviso_removido": true
+    },
+    {
+      "numero": 4,
+      "id": "ELE02",
+      "status": "Aguardando Toca",
+      "detalhe": "Conferência final de vias, polaridade, continuidade, bitolas e proteções; aviso ELE02 mantido.",
+      "aviso_removido": false
+    },
+    {
+      "numero": 5,
+      "id": "ELE01",
+      "status": "Complementada; aguardando Toca",
+      "detalhe": "Lista prevê fonte 5 V/10 A; medida registrada de 5 V no driver parado. Corrente, transientes e confirmação da fonte instalada ainda ausentes.",
+      "aviso_removido": false
+    },
+    {
+      "numero": 6,
+      "id": "EMB01",
+      "status": "Complementada; aguardando Toca",
+      "detalhe": "Documento recebido identifica versões, linguagem, USB inicial e atualização I²C. Restam manifestos/hashes e registros de gravação da configuração apresentada.",
+      "aviso_removido": false
+    },
+    {
+      "numero": 7,
+      "id": "BE05-IMPLANTACAO",
+      "status": "Verificada; não comprovada",
+      "detalhe": "No fonte atual, corresponde a BE05-IMPLANTACAO: incorporação do hot patch em imagem/commit. A transcrição TCC1 foi consultada e não comprova essa implantação posterior; aviso mantido. A operação local/RTC, tratada em outro contexto, foi atualizada com os retestes disponíveis.",
+      "aviso_removido": false
+    },
+    {
+      "numero": 8,
+      "id": "BE03-SEGURANCA",
+      "status": "Retirada por decisão de escopo",
+      "detalhe": "No fonte atual, corresponde a BE03-SEGURANCA. Aviso removido conforme pedido; limitações de segurança permanecem na narrativa. Não houve rotação de chaves ou alteração de serviços.",
+      "aviso_removido": true
+    },
+    {
+      "numero": 9,
+      "id": "APP01",
+      "status": "Complementada; parcialmente aberta",
+      "detalhe": "Duas capturas reais inseridas: formato inválido de e-mail e login recusado. Restam versão publicada, sessão válida e expiração; não se presume auditoria integral de autorização.",
+      "aviso_removido": false
+    },
+    {
+      "numero": 10,
+      "id": "APP04",
+      "status": "Encerrada por confirmação",
+      "detalhe": "APP04 retirado conforme relato de resolução. Contagens históricas preservadas, sem criar um novo resultado de suíte.",
+      "aviso_removido": true
+    },
+    {
+      "numero": 11,
+      "id": "VIS02",
+      "status": "Aguardando Vineco",
+      "detalhe": "Capturas finais do algoritmo de visão solicitadas; aviso VIS02 mantido.",
+      "aviso_removido": false
+    },
+    {
+      "numero": 12,
+      "id": "VIS01",
+      "status": "Retirada por decisão de apresentação",
+      "detalhe": "VIS01 removido conforme decisão de incluir códigos no apêndice. Não foram fabricados códigos-fonte nem afirmada sua inclusão integral: os arquivos das implementações não foram fornecidos nesta revisão.",
+      "aviso_removido": true
+    },
+    {
+      "numero": 13,
+      "id": "VIS05",
+      "status": "Aguardando Vineco",
+      "detalhe": "Avaliação independente da visão, sequências rotuladas e métricas ainda não fornecidas; VIS05 mantido.",
+      "aviso_removido": false
+    },
+    {
+      "numero": 14,
+      "id": "AG01",
+      "status": "Encerrada por confirmação",
+      "detalhe": "AG01 retirado conforme informação de que já foi feito. Registros antigos de versão/relay tratados como históricos, sem inventar versão atual ou reteste novo.",
+      "aviso_removido": true
+    },
+    {
+      "numero": 15,
+      "id": "AG03",
+      "status": "Aguardando Thi",
+      "detalhe": "Compatibilidade do manual, voz ponta a ponta e limpeza: AG03 mantido.",
+      "aviso_removido": false
+    },
+    {
+      "numero": 16,
+      "id": "TST01",
+      "status": "Aguardando retorno",
+      "detalhe": "TST01 mantido para protocolo final, instrumentos, condições de parada e aprovação dos critérios.",
+      "aviso_removido": false
+    },
+    {
+      "numero": 17,
+      "id": "RES01",
+      "status": "Atualizada nesta revisão",
+      "detalhe": "Caixa branca/caixa preta separados de simulação/hardware e contagem física; dados de 29/11 efetivamente incluídos em resultados; RES01 removido.",
+      "aviso_removido": true
+    },
+    {
+      "numero": 18,
+      "id": "DIS01",
+      "status": "Atualizada nesta revisão",
+      "detalhe": "Discussão revisada para rede, contagem física, correções por versão, leitura estática de 5 V, contraste, fabricação e limitações; DIS01 removido.",
+      "aviso_removido": true
+    },
+    {
+      "numero": 19,
+      "id": "CON01",
+      "status": "Atualizada nesta revisão",
+      "detalhe": "Coerência revista em metodologia, fabricação, embarcados, resultados, discussão, conclusão, resumo e abstract; CON01 removido. PDF visual não verificado.",
+      "aviso_removido": true
+    },
+    {
+      "numero": 20,
+      "id": "TST05",
+      "status": "Atualizada nesta revisão",
+      "detalhe": "Matriz com os 25 requisitos originais e casos T01--T25, evidência, situação e limite; CSV incluído. TST05 removido como tarefa editorial, sem declarar aceite da orientação.",
+      "aviso_removido": true
+    },
+    {
+      "numero": 21,
+      "id": "BOM01",
+      "status": "Aguardando Toca",
+      "detalhe": "Inventário instalado e quantidades reais continuam abertos. Quantidades da aquisição não foram convertidas em uso físico; BOM01 mantido.",
+      "aviso_removido": false
+    },
+    {
+      "numero": 22,
+      "id": "AP-V75",
+      "status": "Atualizada nesta revisão",
+      "detalhe": "PLA confirmado na lista e no relato; texto mecânico e apresentação das pranchas V75 corrigidos. AP-V75 removido. Parâmetros, tolerâncias e consumo não foram presumidos.",
+      "aviso_removido": true
+    }
+  ]
+}

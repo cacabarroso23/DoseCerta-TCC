@@ -58,8 +58,30 @@ def active_texts():
             if '#' not in child:visit(child)
     visit('main.tex');return found
 
+def bibliography_files():
+    paths=[]
+    for _,text in active_texts():
+        for names in re.findall(r'\\bibliography\{([^}]+)\}',text):
+            for name in names.split(','):
+                p=ROOT/name.strip()
+                if p.suffix!='.bib':p=p.with_suffix('.bib')
+                if p not in paths:paths.append(p)
+    return paths
+
+def avaliar_padroes_editoriais(file,text):
+    errors=[]
+    if not file.startswith(('Capitulos/','PosTextual/','PreTextual/')):return errors
+    if re.search(r'\.[ \t]*(?:\n[ \t]*)?\\cite(?:\[[^]]*\])?\{',text):errors.append('Citação solta após ponto: '+file)
+    if re.search(r'(?m)^\s*\\cite(?:\[[^]]*\])?\{',text):errors.append('Chamada parentética isolada no início da linha: '+file)
+    if re.search(r'Instituto Brasileiro de Geografia e Estatística\s*\\cite(?:online)?\{IBGE2023\}',text):errors.append('Autor institucional repetido: '+file)
+    if '<cite>' in text or 'citation_' in text:errors.append('Marcador de pesquisa vazou para o LaTeX: '+file)
+    if r'\citeyearpar{' in text:errors.append('Comando citeyearpar incompatível com o pacote utilizado: '+file)
+    return errors
+
 def audit():
-    errors=[];entries=parse_bib((ROOT/'FEI-bib/dosecerta-referencias.bib').read_text());bykey={e['key']:e for e in entries}
+    errors=[];entries=[]
+    for p in bibliography_files():entries.extend(parse_bib(p.read_text(encoding='utf-8')))
+    bykey={e['key']:e for e in entries}
     for key,n in Counter(e['key'] for e in entries).items():
         if n>1:errors.append('Chave duplicada: '+key)
     cites=[];narrative=0;parenthetical=0
@@ -68,10 +90,7 @@ def audit():
             if '#' in m[2]:continue
             cites += [{'arquivo':file,'comando':m[1],'chave':key.strip()} for key in m[2].split(',')]
             narrative+=m[1]=='citeonline';parenthetical+=m[1]=='cite'
-        if file.startswith(('Capitulos/','PosTextual/','PreTextual/')):
-            if re.search(r'\.[ \t]*(?:\n[ \t]*)?\\cite(?:\[[^]]*\])?\{',text):errors.append('Citação solta após ponto: '+file)
-            if re.search(r'(?m)^\s*\\cite(?:\[[^]]*\])?\{',text):errors.append('Chamada parentética isolada no início da linha: '+file)
-            if '<cite>' in text or 'citation_' in text:errors.append('Marcador de pesquisa vazou para o LaTeX: '+file)
+        errors.extend(avaliar_padroes_editoriais(file,text))
     for key in sorted({c['chave'] for c in cites}):
         if key not in bykey:errors.append('Chave sem referência: '+key);continue
         e=bykey[key];f=e['fields']
@@ -85,7 +104,8 @@ def audit():
     bst=(ROOT/'classe/abntex2-alf-USPSC.bst').read_text()
     if not re.search(r"#1\s+'abnt\.cite\.style\s*:=\s*%default norm version for NBR10520\s*:\s*2023",bst):errors.append('Estilo autor-data NBR 10520:2023 não explícito no BST institucional')
     report={'tipo':'auditoria_estatica_citacoes_abnt','entradas_bibtex':len(entries),'chaves_citadas':len({c['chave'] for c in cites}),'chamadas_narrativas':narrative,'chamadas_parenteticas':parenthetical,'erros':errors,'compilacao_executada':False,'limites':['Não executa LaTeX/BibTeX nem inspeciona PDF.','Não equivale a revisão independente de todas as fontes e dos dados experimentais.','Datas e informações ausentes não são inventadas; material sem data identificada é explicitado.'],'chamadas':cites}
-    (ROOT/'REVISAO/auditoria_citacoes_abnt.json').write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n')
+    (ROOT/'REVISAO/correcao_20261130').mkdir(parents=True,exist_ok=True)
+    (ROOT/'REVISAO/correcao_20261130/auditoria_citacoes_abnt.json').write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n')
     print(json.dumps({k:v for k,v in report.items() if k!='chamadas'},ensure_ascii=False,indent=2))
     return bool(errors)
 if __name__=='__main__':sys.exit(audit())
