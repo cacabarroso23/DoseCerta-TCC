@@ -1,0 +1,14 @@
+Integridade do pacote e compatibilidade dos arquivos a atualizar: OK.
+Isto não comprova completude de todos os recursos originais nem compilação do PDF.
+Nada alterado. Para criar a nova cópia, repita acrescentando --aplicar.
+
+Integridade do pacote e compatibilidade dos arquivos a atualizar: OK.
+Isto não comprova completude de todos os recursos originais nem compilação do PDF.
+Nova cópia corrigida criada em: /home/user/work/teste_pacote_destino
+Origem preservada. Nenhum upload, commit ou exclusão foi executado.
+Compile main.tex em pdfLaTeX e revise visualmente o PDF antes de entregar.
+
+Conflito detectado e aplicação bloqueada: OK.
+Arquivo diverge da base conferida; integração manual necessária: Capitulos/02d_armazenamento.tex
+
+Preservação da origem e hashes do destino: OK.

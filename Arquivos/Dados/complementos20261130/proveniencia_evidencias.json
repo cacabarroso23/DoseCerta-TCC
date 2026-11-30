@@ -1,0 +1,72 @@
+[
+  {
+    "id": "E01",
+    "arquivo": "Capitulos/15_resultados.tex",
+    "alcance": "Histórico de ensaios e resultados; não é a configuração final única.",
+    "sha256": "1f7b1e833e3dd1374d5dbfc06d82401e24e0afc85f16a8b9c440be10da144803",
+    "tipo": "arquivo"
+  },
+  {
+    "id": "E01",
+    "arquivo": "Dados/validacao_20261126",
+    "alcance": "Histórico de ensaios e resultados; não é a configuração final única.",
+    "sha256": null,
+    "tipo": "diretorio"
+  },
+  {
+    "id": "E02",
+    "arquivo": "Dados/validacao20261130/eficacia_doses_28-29_11.csv",
+    "alcance": "Complemento de reteste mais recente: separar versões e distinguir início local, saída física e sincronização. Contagens no copo foram feitas em etapas.",
+    "sha256": "5de9b92c8277697bc97c671c4b08d65e69500e76f146af933bb2ac3ba7ddaace",
+    "tipo": "arquivo"
+  },
+  {
+    "id": "E02",
+    "arquivo": "Dados/validacao20261130/matriz_testes_caixa_branca_preta.csv",
+    "alcance": "Complemento de reteste mais recente: separar versões e distinguir início local, saída física e sincronização. Contagens no copo foram feitas em etapas.",
+    "sha256": "47e046e10caa511e6458ac5442a9bbfecc24b9130d7182167ee2e17b2f0ad96e",
+    "tipo": "arquivo"
+  },
+  {
+    "id": "E02",
+    "arquivo": "Dados/validacao20261130/RETESTE_E_EFICACIA_2026-11-29.pdf",
+    "alcance": "Complemento de reteste mais recente: separar versões e distinguir início local, saída física e sincronização. Contagens no copo foram feitas em etapas.",
+    "sha256": "d3376bfe4e95536da9cdf1d14742ac017ea244c066a1c606da16f5867792cc4b",
+    "tipo": "arquivo"
+  },
+  {
+    "id": "E03",
+    "arquivo": "Dados/complementos20261130/RELATO_DA_EQUIPE.txt",
+    "alcance": "Relato da equipe. A menção a PLA é confrontada com a lista de aquisição; não certifica lote por peça.",
+    "sha256": "f92f2f7656a393e362104a2a3a12f03104bdf95bdb384321054e046a11041c78",
+    "tipo": "arquivo"
+  },
+  {
+    "id": "E04",
+    "arquivo": "Figuras/complementos20261130/acesso_negado_email.png",
+    "alcance": "Mensagens visíveis de validação de e-mail e falha no login; não comprovam HTTP 403, autorização por paciente nem isolamento entre perfis.",
+    "sha256": "6b4ff689513d4af625d0c529397a2f5e830b5bc1f493c875728b69434ef2394e",
+    "tipo": "arquivo"
+  },
+  {
+    "id": "E04",
+    "arquivo": "Figuras/complementos20261130/acesso_negado_login.png",
+    "alcance": "Mensagens visíveis de validação de e-mail e falha no login; não comprovam HTTP 403, autorização por paciente nem isolamento entre perfis.",
+    "sha256": "27802a335267613264a633a6dff88d3e3a1acb6af2e80c19d039f43b7ff6f215",
+    "tipo": "arquivo"
+  },
+  {
+    "id": "E05",
+    "arquivo": "Dados/complementos20261130/DoseCerta_Software_e_Firmware.docx",
+    "alcance": "Inventário e procedimento informados pela equipe em 30/11; não substituem testes de falha e não validam a USB traseira.",
+    "sha256": "bf3e29e26bcf4b51457f58cfa40b280b1e7011c311e819e0fba9fc2acbf09407",
+    "tipo": "arquivo"
+  },
+  {
+    "id": "E06",
+    "arquivo": "Dados/complementos20261130/Lista_de_materiais.xlsx",
+    "alcance": "Plan1: linha 20, fonte prevista 5 V/10 A; linha 21, filamento previsto PLA branco 1 kg. Não certifica instalação, consumo ou massa empregada.",
+    "sha256": "bfbe2d59ceecd3d89d1ffa06d98f62c7e05626460392991ff4ca6df18f6371a0",
+    "tipo": "arquivo"
+  }
+]

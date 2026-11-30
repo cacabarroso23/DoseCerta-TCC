@@ -1,0 +1,71 @@
+DOSECERTA — ZIP DE ATUALIZAÇÃO DOS FONTES — 30/11/2026
+
+IMPORTANTE: ESTE NÃO É UM PROJETO AUTÔNOMO NEM UM ZIP COMPLETO DO REPOSITÓRIO.
+Use sobre uma cópia do projeto original. O pacote contém os arquivos alterados,
+as duas capturas, evidências documentais e controles. Não inclui PDF recompilado.
+A ausência das outras figuras neste ZIP NÃO é instrução para excluí-las.
+
+BASE CONFERIDA
+Repositório: cacabarroso23/DoseCerta-TCC
+Commit: fd17fa01c2cdc931feedee703f0bc7073aa0e754 (v103).
+Árvore: 35072f8c49a966497541492b6d1ae37c1cdb2920.
+Se sua cópia já avançou, não substitua diferenças sem revisar. O aplicador aborta
+se algum arquivo a atualizar divergir da base ou da própria versão corrigida.
+
+O QUE FOI REVISADO
+* Matriz: 25 requisitos, casos de verificação, caminhos de evidência e limites.
+* Inventário de software/firmware e distinção de versões por ensaio.
+* Duas capturas no capítulo do aplicativo: validação de e-mail e falha no login.
+  As telas não são apresentadas como prova de HTTP 403 ou isolamento por paciente.
+* Materiais: PLA branco previsto na aquisição não comprova polímero/lote por peça;
+  embalagem de 1 kg não é massa consumida. A medição de 5 V não mede corrente.
+* Reclassificação de 10 estruturas descritivas como quadros, larguras e referências.
+* Distinção entre início local, sincronização, saída física e contagem humana.
+As limitações sem evidência não foram convertidas em aprovação de requisitos.
+Não foram executados novos ensaios físicos nem a suíte dos produtos embarcados.
+
+OPÇÃO 1 — APLICAR SEM PROGRAMAR
+1. Faça uma NOVA cópia da pasta completa do projeto original.
+2. Copie TODO o conteúdo da pasta Arquivos deste pacote para a raiz dessa cópia,
+   onde está main.tex. Mescle as pastas e substitua somente os arquivos de mesmo
+   nome. Não apague as outras figuras, fontes, bibliografia ou configurações.
+3. Se a sua versão tiver alterações posteriores à base acima, use a opção 2 ou
+   compare antes de substituir; a cópia manual não detecta conflitos.
+4. No Overleaf, trabalhe em uma cópia do projeto, envie os arquivos de Arquivos
+   mantendo os caminhos e defina main.tex como principal. Não importe este ZIP
+   sozinho como projeto novo: faltariam as figuras e demais arquivos originais.
+5. Recompile do zero em pdfLaTeX e confira paginação, margens, listas, referências,
+   tabelas/quadros, legibilidade e avisos do log.
+
+OPÇÃO 2 — APLICADOR COM CHECAGEM (PYTHON 3.9 OU MAIS RECENTE)
+Extraia este pacote FORA da pasta original. No terminal, nesta pasta, execute:
+
+python APLICAR_EM_COPIA.py --origem "CAMINHO/PROJETO_ORIGINAL" --destino "CAMINHO/PROJETO_CORRIGIDO"
+
+O comando acima apenas confere. Para criar a cópia, acrescente --aplicar:
+
+python APLICAR_EM_COPIA.py --origem "CAMINHO/PROJETO_ORIGINAL" --destino "CAMINHO/PROJETO_CORRIGIDO" --aplicar
+
+A pasta de destino NÃO pode existir. O script nunca altera a origem, não publica
+no GitHub/SharePoint e não apaga arquivos. Conflitos interrompem a aplicação.
+
+VALIDAÇÕES DOCUMENTAIS
+No projeto completo já corrigido:
+python verificar_complementos_20261130.py
+python testar_revisao.py
+python verificar_fontes.py
+
+No ambiente desta revisão, parte das figuras/PDFs grandes do GitHub não pôde ser
+recuperada por limite de tamanho. A checagem estática foi executada COM inventário
+Git: os caminhos desses recursos foram conferidos na árvore do commit, não pelos
+bytes nem por renderização. Por isso, não atesta que este ZIP seja compilável
+sozinho. Os arquivos originais precisam permanecer no projeto.
+
+A saída da checagem e dos testes está em Validacao. Não há LaTeX instalado no
+ambiente desta revisão; nenhuma compilação nem inspeção do PDF foi concluída.
+Relatórios de rodadas antigas que já existem no projeto são históricos; esta
+entrega acrescenta os controles atuais sem reescrever esses históricos.
+
+INTEGRIDADE
+MANIFESTO.json identifica arquivos, hashes SHA-256 e blobs originais da base.
+Nenhuma alteração foi publicada no GitHub ou no SharePoint.

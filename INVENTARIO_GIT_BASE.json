@@ -1,0 +1,3932 @@
+{
+  "sha": "35072f8c49a966497541492b6d1ae37c1cdb2920",
+  "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/trees/35072f8c49a966497541492b6d1ae37c1cdb2920",
+  "tree": [
+    {
+      "path": ".gitignore",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1d34ab2d11ab53e4ca0754d60e37850b43250d21",
+      "size": 103,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/1d34ab2d11ab53e4ca0754d60e37850b43250d21"
+    },
+    {
+      "path": ".latexmkrc",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ed9caac2b99f46a3dc84a13d354686048fd753d8",
+      "size": 136,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/ed9caac2b99f46a3dc84a13d354686048fd753d8"
+    },
+    {
+      "path": ".vscode",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "331238624dc77057818ff832f5a1743e5e3f0b1c",
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/trees/331238624dc77057818ff832f5a1743e5e3f0b1c"
+    },
+    {
+      "path": ".vscode/settings.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a9efa03d876f9b2c89aa7aec62bdc92479058a83",
+      "size": 508,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/a9efa03d876f9b2c89aa7aec62bdc92479058a83"
+    },
+    {
+      "path": "00_LEIA_PRIMEIRO.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "142d143c4d16c0add536bb6958c39f159a56cb19",
+      "size": 7891,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/142d143c4d16c0add536bb6958c39f159a56cb19"
+    },
+    {
+      "path": "Apendices",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "eacfb919bbdbf07fce39c1fd486ed716950d8722",
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/trees/eacfb919bbdbf07fce39c1fd486ed716950d8722"
+    },
+    {
+      "path": "Apendices/DC-V75_desenhos.pdf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6cf6766446ccde0972e458ac83a14fb86079546e",
+      "size": 3380020,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/6cf6766446ccde0972e458ac83a14fb86079546e"
+    },
+    {
+      "path": "COMPILAR_E_CONFERIR.ps1",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "dd216cac486b51dc1f688043d058771c1d9e2fc9",
+      "size": 6487,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/dd216cac486b51dc1f688043d058771c1d9e2fc9"
+    },
+    {
+      "path": "CONCILIACAO_ENTREGA_NICOLAS_20261127.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7abf8c411fb511b996b1916a0e5438752c14634c",
+      "size": 6502,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/7abf8c411fb511b996b1916a0e5438752c14634c"
+    },
+    {
+      "path": "CONFERENCIA_SHAREPOINT_REFERENCIA.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cac991cd6cf9ea75b08603ab09083612aaa03088",
+      "size": 12982,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/cac991cd6cf9ea75b08603ab09083612aaa03088"
+    },
+    {
+      "path": "Capitulos",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "1ad7de34c5c2d3ced105029aa59367b6000f458e",
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/trees/1ad7de34c5c2d3ced105029aa59367b6000f458e"
+    },
+    {
+      "path": "Capitulos/01_introducao.tex",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2a327e24d3cfbf345a1541fc9ab242b5149557c6",
+      "size": 7261,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/2a327e24d3cfbf345a1541fc9ab242b5149557c6"
+    },
+    {
+      "path": "Capitulos/02_base_teorica.tex",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "004bcefb02f84ed7388dac53ee1a597bd07708cd",
+      "size": 615,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/004bcefb02f84ed7388dac53ee1a597bd07708cd"
+    },
+    {
+      "path": "Capitulos/02_fundamentacao.tex",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7865934b65bad0daf3f61cc615eabad51434c17f",
+      "size": 19197,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/7865934b65bad0daf3f61cc615eabad51434c17f"
+    },
+    {
+      "path": "Capitulos/02a_problematica.tex",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "19cc30caad83da5ce15ca8c8e9cc44a51e183837",
+      "size": 5522,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/19cc30caad83da5ce15ca8c8e9cc44a51e183837"
+    },
+    {
+      "path": "Capitulos/02c_diretrizes.tex",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b2fa5554a1d28b5d12adc5c482c24b8f24d30c7a",
+      "size": 2451,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/b2fa5554a1d28b5d12adc5c482c24b8f24d30c7a"
+    },
+    {
+      "path": "Capitulos/02d_armazenamento.tex",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6b7cb1b616e5d1d5ab69d5c37bb7088b87084ba7",
+      "size": 12319,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/6b7cb1b616e5d1d5ab69d5c37bb7088b87084ba7"
+    },
+    {
+      "path": "Capitulos/03_estado_da_arte.tex",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b2b709c01ea8ba76399bc7c5c986d6cbff3ede72",
+      "size": 14986,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/b2b709c01ea8ba76399bc7c5c986d6cbff3ede72"
+    },
+    {
+      "path": "Capitulos/03_metodo_integrado.tex",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3b7812cf3a1688fc459dd8aff40e14e4cdd9205d",
+      "size": 765,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/3b7812cf3a1688fc459dd8aff40e14e4cdd9205d"
+    },
+    {
+      "path": "Capitulos/04_metodologia.tex",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "14f8337c35b3fbcabc6f9ad385f4da8f643aa064",
+      "size": 11190,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/14f8337c35b3fbcabc6f9ad385f4da8f643aa064"
+    },
+    {
+      "path": "Capitulos/04_resultados_discussao.tex",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e396359ded2c9e30a9759f8d7eff2b23f45bd7f4",
+      "size": 424,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/e396359ded2c9e30a9759f8d7eff2b23f45bd7f4"
+    },
+    {
+      "path": "Capitulos/05_consideracoes_finais.tex",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "65eb6c9d6fbe54f09637e636c0ba4e39003d0118",
+      "size": 3068,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/65eb6c9d6fbe54f09637e636c0ba4e39003d0118"
+    },
+    {
+      "path": "Capitulos/05_requisitos.tex",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2c8c24a21f39abc1156a94031e2a60326d7ea070",
+      "size": 8551,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/2c8c24a21f39abc1156a94031e2a60326d7ea070"
+    },
+    {
+      "path": "Capitulos/06_arquitetura.tex",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e2eefe1a7f509b90b96a6e9677fb0c55ca7dccdf",
+      "size": 7579,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/e2eefe1a7f509b90b96a6e9677fb0c55ca7dccdf"
+    },
+    {
+      "path": "Capitulos/07_projeto_mecanico.tex",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2184c450fc50dee7d44c897cd65371ed3be8e8c3",
+      "size": 13348,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/2184c450fc50dee7d44c897cd65371ed3be8e8c3"
+    },
+    {
+      "path": "Capitulos/07a_proposta_armazenamento.tex",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cfe2cda67787ceff983c60aa49dd80cc2cc62df6",
+      "size": 5720,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/cfe2cda67787ceff983c60aa49dd80cc2cc62df6"
+    },
+    {
+      "path": "Capitulos/08_projeto_eletronico.tex",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "942af54f8926bce08fff8ff7161d7a76154e86c1",
+      "size": 2122,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/942af54f8926bce08fff8ff7161d7a76154e86c1"
+    },
+    {
+      "path": "Capitulos/09_embarcados.tex",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "966379392eb1a633f1a790667afe345127d5b04e",
+      "size": 11210,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/966379392eb1a633f1a790667afe345127d5b04e"
+    },
+    {
+      "path": "Capitulos/10_backend.tex",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2f155ddb08d738711e5cad9b9aeee6c7d185b134",
+      "size": 11693,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/2f155ddb08d738711e5cad9b9aeee6c7d185b134"
+    },
+    {
+      "path": "Capitulos/10b_dados_rastreabilidade.tex",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7d6465234d5e1c2b8fe3ec293dbf70bc46cedf65",
+      "size": 10189,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/7d6465234d5e1c2b8fe3ec293dbf70bc46cedf65"
+    },
+    {
+      "path": "Capitulos/11_aplicativo.tex",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "baa13cb3bc4bcd7f1388cedb69c91a6b834644a2",
+      "size": 19377,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/baa13cb3bc4bcd7f1388cedb69c91a6b834644a2"
+    },
+    {
+      "path": "Capitulos/11a_concepcao_visual.tex",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "518e1212ed57f4527da302f3a09cfe43046efb41",
+      "size": 11381,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/518e1212ed57f4527da302f3a09cfe43046efb41"
+    },
+    {
+      "path": "Capitulos/11b_rotina_usuario.tex",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d51b7645b637eca27cc761ad5b8c56d6ae0d730a",
+      "size": 16975,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/d51b7645b637eca27cc761ad5b8c56d6ae0d730a"
+    },
+    {
+      "path": "Capitulos/12_visao_computacional.tex",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "632387d423ff97c5b545d9b79938ffa20ede0457",
+      "size": 11020,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/632387d423ff97c5b545d9b79938ffa20ede0457"
+    },
+    {
+      "path": "Capitulos/13_agente_ia.tex",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "550de21a1bd83175a77c6930017a2ca6d3325a42",
+      "size": 12566,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/550de21a1bd83175a77c6930017a2ca6d3325a42"
+    },
+    {
+      "path": "Capitulos/14_testes.tex",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "697ec0fe9cabe544880a11687ec3eff0ca050efe",
+      "size": 13132,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/697ec0fe9cabe544880a11687ec3eff0ca050efe"
+    },
+    {
+      "path": "Capitulos/14b_metodo_app.tex",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2d6f5b6c0387a01a33f76e2a9218d5fd4ce31acc",
+      "size": 4155,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/2d6f5b6c0387a01a33f76e2a9218d5fd4ce31acc"
+    },
+    {
+      "path": "Capitulos/15_resultados.tex",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2d462afdb2680c71a985bcfa193bec2e8832f482",
+      "size": 31191,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/2d462afdb2680c71a985bcfa193bec2e8832f482"
+    },
+    {
+      "path": "Capitulos/15b_reteste_rede_20261129.tex",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c4ca35aeccb8e856e3160f7006b8c7ea6b73bb74",
+      "size": 2724,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/c4ca35aeccb8e856e3160f7006b8c7ea6b73bb74"
+    },
+    {
+      "path": "Capitulos/15c_resultados_app.tex",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1e923c1d521a727570046a487fdd8baa1229ad31",
+      "size": 14101,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/1e923c1d521a727570046a487fdd8baa1229ad31"
+    },
+    {
+      "path": "Capitulos/16_discussao.tex",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1d513dc5005939de0b2a7360da8bc74a440702ca",
+      "size": 9228,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/1d513dc5005939de0b2a7360da8bc74a440702ca"
+    },
+    {
+      "path": "Capitulos/17_conclusao.tex",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9eaec29e155dd88755a7eab93d8fff5a21812a55",
+      "size": 4855,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/9eaec29e155dd88755a7eab93d8fff5a21812a55"
+    },
+    {
+      "path": "Capitulos/17a_validacao_armazenamento.tex",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "02ba0191a2f19dea95979bba85aab64e4dfc203c",
+      "size": 2740,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/02ba0191a2f19dea95979bba85aab64e4dfc203c"
+    },
+    {
+      "path": "Capitulos/18_atualizacoes_demo.tex",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "76f5a2e1679bc0f3bff83152cea798904a10df75",
+      "size": 7849,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/76f5a2e1679bc0f3bff83152cea798904a10df75"
+    },
+    {
+      "path": "Capitulos/Geral.gitignore",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "Capitulos/tabela_ensaios.tex",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0ca073feece9a44e85b1cef2364ff65503f4870b",
+      "size": 3417,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/0ca073feece9a44e85b1cef2364ff65503f4870b"
+    },
+    {
+      "path": "Capitulos/tabela_ensaios_simulado.tex",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a79bcf95f80b16c64e8967938385de1fbd636c8d",
+      "size": 1730,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/a79bcf95f80b16c64e8967938385de1fbd636c8d"
+    },
+    {
+      "path": "Dados",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "ba50bf94fecde327dc849432ae4b6f58378db8d9",
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/trees/ba50bf94fecde327dc849432ae4b6f58378db8d9"
+    },
+    {
+      "path": "Dados/atualizacao_20261128.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "58a4c9ba9ab13d9986bf18ed196e24c7c158aad9",
+      "size": 716,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/58a4c9ba9ab13d9986bf18ed196e24c7c158aad9"
+    },
+    {
+      "path": "Dados/atualizacoes_firmware_i2c.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d01d6ebe95a5d19f3bffb87db78d38812f5022b4",
+      "size": 5123,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/d01d6ebe95a5d19f3bffb87db78d38812f5022b4"
+    },
+    {
+      "path": "Dados/calibracoes_do_disco.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "89e6dc9ce0830b1b46c576cd94441b0eab6ac21e",
+      "size": 385,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/89e6dc9ce0830b1b46c576cd94441b0eab6ac21e"
+    },
+    {
+      "path": "Dados/comandos_ledger_dc1.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1e79e153ef6bda2e3865791c6e9c6eff2602752b",
+      "size": 18837,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/1e79e153ef6bda2e3865791c6e9c6eff2602752b"
+    },
+    {
+      "path": "Dados/complementos20261130",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "6886fcdfb886cdafb9fc006d7e2727b7d5c2601f",
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/trees/6886fcdfb886cdafb9fc006d7e2727b7d5c2601f"
+    },
+    {
+      "path": "Dados/complementos20261130/DoseCerta_Software_e_Firmware.docx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2fc55464e32b7377b8bb78fdd8d0b3fb0a6885d0",
+      "size": 38639,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/2fc55464e32b7377b8bb78fdd8d0b3fb0a6885d0"
+    },
+    {
+      "path": "Dados/complementos20261130/Lista_de_materiais.xlsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "20900d96065197fd33c47da2671ff55092deed46",
+      "size": 35180,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/20900d96065197fd33c47da2671ff55092deed46"
+    },
+    {
+      "path": "Dados/complementos20261130/RELATO_DA_EQUIPE.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5aab4e66dc85be9850efe30764c6d3e78f288e98",
+      "size": 1351,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/5aab4e66dc85be9850efe30764c6d3e78f288e98"
+    },
+    {
+      "path": "Dados/complementos20261130/catalogo_evidencias.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5977d2761a0c37c41558cb971a8395a28997a0cc",
+      "size": 680,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/5977d2761a0c37c41558cb971a8395a28997a0cc"
+    },
+    {
+      "path": "Dados/complementos20261130/matriz_requisito_teste_evidencia.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "56a067a5901a066db39dccee76dea40bc2cfa4aa",
+      "size": 5059,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/56a067a5901a066db39dccee76dea40bc2cfa4aa"
+    },
+    {
+      "path": "Dados/dispensacao_ciclos_por_bolso.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "70fc55d6ae4e77fa84639135541743866d0df344",
+      "size": 1772,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/70fc55d6ae4e77fa84639135541743866d0df344"
+    },
+    {
+      "path": "Dados/entrega_Nicolas_20261127",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "85dbd80d533f83bf57e4787c92dcc18187ee9e9b",
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/trees/85dbd80d533f83bf57e4787c92dcc18187ee9e9b"
+    },
+    {
+      "path": "Dados/entrega_Nicolas_20261127/LEIA-ME.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6096c40c5023f677b1eae4e0c7127822fb51d225",
+      "size": 5717,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/6096c40c5023f677b1eae4e0c7127822fb51d225"
+    },
+    {
+      "path": "Dados/entrega_Nicolas_20261127/MENSAGEM_PARA_CAROL.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5ec81ef650686021050d7b3ad68cec509b29a9b7",
+      "size": 2118,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/5ec81ef650686021050d7b3ad68cec509b29a9b7"
+    },
+    {
+      "path": "Dados/entrega_Nicolas_20261127/PROTOCOLO_CAMPANHA.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e65c310f013750c73c8e322b12bc79c39f5a09d1",
+      "size": 5670,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/e65c310f013750c73c8e322b12bc79c39f5a09d1"
+    },
+    {
+      "path": "Dados/entrega_Nicolas_20261127/SEGURANCA_E_ARMAZENAMENTO.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ff6710d7fa9abb329d6fe3a3f4ec1ba99f214a29",
+      "size": 4281,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/ff6710d7fa9abb329d6fe3a3f4ec1ba99f214a29"
+    },
+    {
+      "path": "Dados/entrega_Nicolas_20261127/ensaios_dispensacao.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0140111273d182a603f7e07bcf33fe3b335d61a2",
+      "size": 1789,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/0140111273d182a603f7e07bcf33fe3b335d61a2"
+    },
+    {
+      "path": "Dados/entrega_Nicolas_20261127/ensaios_dispensacao_simulado.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a6a9573e133015f4baba45d8b474a609ab8ada6b",
+      "size": 1514,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/a6a9573e133015f4baba45d8b474a609ab8ada6b"
+    },
+    {
+      "path": "Dados/entrega_Nicolas_20261127/ficha_ensaio.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "280e891006c380d754b2b3228028d8e0b137600a",
+      "size": 368,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/280e891006c380d754b2b3228028d8e0b137600a"
+    },
+    {
+      "path": "Dados/instalacoes_runtime_raspberry.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ec50f9c9968c838f60dc3fc2268bdfd574695487",
+      "size": 13934,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/ec50f9c9968c838f60dc3fc2268bdfd574695487"
+    },
+    {
+      "path": "Dados/intervalos_entre_cavidades.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "016fa29d5ec99f520f24983787ee463b04484a98",
+      "size": 7742,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/016fa29d5ec99f520f24983787ee463b04484a98"
+    },
+    {
+      "path": "Dados/ledger_dc1_comandos_por_tipo.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b281f4e5ffed0ca27cdc4c9fc790f695cbc8094a",
+      "size": 620,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/b281f4e5ffed0ca27cdc4c9fc790f695cbc8094a"
+    },
+    {
+      "path": "Dados/ledger_dc1_por_dia.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a694c3e5efa64aead50db9c5247e85710ff9d207",
+      "size": 392,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/a694c3e5efa64aead50db9c5247e85710ff9d207"
+    },
+    {
+      "path": "Dados/observacoes_bancada.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b02ddae92124b9eeceb9454d256af05850c9ef14",
+      "size": 13344,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/b02ddae92124b9eeceb9454d256af05850c9ef14"
+    },
+    {
+      "path": "Dados/ocorrencias_e_correcoes.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d5c26e22c17dcf696c82f9d68f58931462bc5fd0",
+      "size": 16883,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/d5c26e22c17dcf696c82f9d68f58931462bc5fd0"
+    },
+    {
+      "path": "Dados/releases_instaladas_raspberry.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a524380ea07156108ad610b77444a38e1156b491",
+      "size": 1717,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/a524380ea07156108ad610b77444a38e1156b491"
+    },
+    {
+      "path": "Dados/servidor_oficial_comandos_ao_aparelho.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7f89f8c22a6e131ee51cd626eba9821a85523ca8",
+      "size": 529,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/7f89f8c22a6e131ee51cd626eba9821a85523ca8"
+    },
+    {
+      "path": "Dados/servidor_oficial_comandos_de_motor_por_acao.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "db58c26f496b7600a89ecefb497cd7ee840c4108",
+      "size": 469,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/db58c26f496b7600a89ecefb497cd7ee840c4108"
+    },
+    {
+      "path": "Dados/servidor_oficial_disponibilidade_do_enlace.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "efe2429d7a86c58b4ae5e49303ac854675281a9a",
+      "size": 119,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/efe2429d7a86c58b4ae5e49303ac854675281a9a"
+    },
+    {
+      "path": "Dados/servidor_oficial_maiores_lacunas.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "73375f5b21651c798e95ba7b1a5a17da9e0e09e7",
+      "size": 219,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/73375f5b21651c798e95ba7b1a5a17da9e0e09e7"
+    },
+    {
+      "path": "Dados/servidor_oficial_motivos_de_falha_dos_comandos.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "25fd65dfd58d23015a5d962a3df149366da27550",
+      "size": 775,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/25fd65dfd58d23015a5d962a3df149366da27550"
+    },
+    {
+      "path": "Dados/servidor_oficial_registros_de_tomada.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7b71ceec4f5485fd993285bd883b57df34bda65a",
+      "size": 76,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/7b71ceec4f5485fd993285bd883b57df34bda65a"
+    },
+    {
+      "path": "Dados/servidor_oficial_relatorios_de_estado_por_dia.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "85e0638a27b06eca3848041885ac4b5587132092",
+      "size": 4122,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/85e0638a27b06eca3848041885ac4b5587132092"
+    },
+    {
+      "path": "Dados/servidor_simulado_comandos_ao_aparelho.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3bb5636e8ea4a4cc598a52278a6756fa6b8af89a",
+      "size": 432,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/3bb5636e8ea4a4cc598a52278a6756fa6b8af89a"
+    },
+    {
+      "path": "Dados/servidor_simulado_comandos_de_motor_por_acao.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "15f21ad54f96c2d42e30b2d1965f496dd9904d47",
+      "size": 247,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/15f21ad54f96c2d42e30b2d1965f496dd9904d47"
+    },
+    {
+      "path": "Dados/servidor_simulado_disponibilidade_do_enlace.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2455342a7b14d70ee4bb40f8cdefb41b7c054661",
+      "size": 115,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/2455342a7b14d70ee4bb40f8cdefb41b7c054661"
+    },
+    {
+      "path": "Dados/servidor_simulado_maiores_lacunas.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8bc1ff322ee35db014e19b19545d385ecee8be7e",
+      "size": 210,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/8bc1ff322ee35db014e19b19545d385ecee8be7e"
+    },
+    {
+      "path": "Dados/servidor_simulado_relatorios_de_estado_por_dia.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "62db93488f39babbab6f27826adb370a44059c07",
+      "size": 949,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/62db93488f39babbab6f27826adb370a44059c07"
+    },
+    {
+      "path": "Dados/sessoes_disco_calibracao_localizacao.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "12bad6e262cc7b5abb15bab4a6ad2546ee5a9e5c",
+      "size": 19807,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/12bad6e262cc7b5abb15bab4a6ad2546ee5a9e5c"
+    },
+    {
+      "path": "Dados/sessoes_do_disco.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9ff500a24ad30ba88c8c3b3e4c07c37b508fbd85",
+      "size": 9270,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/9ff500a24ad30ba88c8c3b3e4c07c37b508fbd85"
+    },
+    {
+      "path": "Dados/sessoes_do_disco_motivos_de_falha.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b714f1a7af9810692c2d0ffb16d7defbab12bce1",
+      "size": 1049,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/b714f1a7af9810692c2d0ffb16d7defbab12bce1"
+    },
+    {
+      "path": "Dados/sessoes_do_disco_por_fase.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "eaa86fbd4dad353eeb294601a019a75d6303c6dc",
+      "size": 1048,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/eaa86fbd4dad353eeb294601a019a75d6303c6dc"
+    },
+    {
+      "path": "Dados/testes_software_por_rodada.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6f790554dcba95c16dab8e1c611940b8f305a9cb",
+      "size": 32811,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/6f790554dcba95c16dab8e1c611940b8f305a9cb"
+    },
+    {
+      "path": "Dados/validacao20261129",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "94a6c450a40e10371a2a67ad83e076a20ede0fbd",
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/trees/94a6c450a40e10371a2a67ad83e076a20ede0fbd"
+    },
+    {
+      "path": "Dados/validacao20261129/ENSAIO_PERDA_DE_REDE.pdf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b77aa9237a4fcc7ea6f230de3c01774cdf5ff3b2",
+      "size": 817053,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/b77aa9237a4fcc7ea6f230de3c01774cdf5ff3b2"
+    },
+    {
+      "path": "Dados/validacao20261129/LEIA-ME.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "721879cbb36f18f31e87fcfa085bbf61413b6661",
+      "size": 4301,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/721879cbb36f18f31e87fcfa085bbf61413b6661"
+    },
+    {
+      "path": "Dados/validacao20261129/RESULTADOS_ENSAIOS_CAIXA_BRANCA_E_PRETA.pdf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0e3590fde28761d2659cc5e7f3e721d7ff00183c",
+      "size": 200703,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/0e3590fde28761d2659cc5e7f3e721d7ff00183c"
+    },
+    {
+      "path": "Dados/validacao20261129/RETESTE_E_EFICACIA_2026-11-29.pdf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bab45109edaf694feb26ff3d951008feaad61dab",
+      "size": 242493,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/bab45109edaf694feb26ff3d951008feaad61dab"
+    },
+    {
+      "path": "Dados/validacao20261129/eficacia_doses_28-29_11.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c769aa3e3a321df4c8f162660e94994616c4b419",
+      "size": 2213,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/c769aa3e3a321df4c8f162660e94994616c4b419"
+    },
+    {
+      "path": "Dados/validacao20261129/ensaios_caixa_preta_27-29_11.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "423a4a09b3ba8152756ffc8f8aa5578b10406006",
+      "size": 7717,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/423a4a09b3ba8152756ffc8f8aa5578b10406006"
+    },
+    {
+      "path": "Dados/validacao20261129/matriz_testes_caixa_branca_preta.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3c0e533d79295704b4c2fa825ea055b105a8401a",
+      "size": 3431,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/3c0e533d79295704b4c2fa825ea055b105a8401a"
+    },
+    {
+      "path": "Dados/validacao20261129/testes_caixa_branca_27-29_11.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e7e224963cf8b13baff6c9f36d49a158ce7331bb",
+      "size": 3685,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/e7e224963cf8b13baff6c9f36d49a158ce7331bb"
+    },
+    {
+      "path": "Dados/validacao20261130",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "3cb8ce3f361f64733faa113ca8988a405b2ef8fc",
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/trees/3cb8ce3f361f64733faa113ca8988a405b2ef8fc"
+    },
+    {
+      "path": "Dados/validacao20261130/ENSAIO_PERDA_DE_REDE.pdf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b77aa9237a4fcc7ea6f230de3c01774cdf5ff3b2",
+      "size": 817053,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/b77aa9237a4fcc7ea6f230de3c01774cdf5ff3b2"
+    },
+    {
+      "path": "Dados/validacao20261130/LEIA-ME.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3ac8c9b4cfa48bc7d63c4524a71cddb073643d24",
+      "size": 4658,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/3ac8c9b4cfa48bc7d63c4524a71cddb073643d24"
+    },
+    {
+      "path": "Dados/validacao20261130/RESULTADOS_ENSAIOS_CAIXA_BRANCA_E_PRETA.pdf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0e3590fde28761d2659cc5e7f3e721d7ff00183c",
+      "size": 200703,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/0e3590fde28761d2659cc5e7f3e721d7ff00183c"
+    },
+    {
+      "path": "Dados/validacao20261130/RETESTE_E_EFICACIA_2026-11-29.pdf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3961e755fe7d30b7d1d1c46478f2e25e7b014b25",
+      "size": 335011,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/3961e755fe7d30b7d1d1c46478f2e25e7b014b25"
+    },
+    {
+      "path": "Dados/validacao20261130/app",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "a82adb77984aba34e729b11d22bb62267b68ae8f",
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/trees/a82adb77984aba34e729b11d22bb62267b68ae8f"
+    },
+    {
+      "path": "Dados/validacao20261130/app/lighthouse",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "63c5a239110f76a5cefeb962efe65333b3e4f4f7",
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/trees/63c5a239110f76a5cefeb962efe65333b3e4f4f7"
+    },
+    {
+      "path": "Dados/validacao20261130/app/lighthouse/lh_demo_desktop.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a3b1c62f2d33040596ef7ad342484f48d9f0a6ae",
+      "size": 441483,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/a3b1c62f2d33040596ef7ad342484f48d9f0a6ae"
+    },
+    {
+      "path": "Dados/validacao20261130/app/lighthouse/lh_demo_mobile.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ee52398347a5274c7bda200a5bec54f02f6288d7",
+      "size": 505204,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/ee52398347a5274c7bda200a5bec54f02f6288d7"
+    },
+    {
+      "path": "Dados/validacao20261130/app/lighthouse/lh_login_desktop.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "068191b4159a778b4917c9c3cbd53b80fe4ccef1",
+      "size": 406505,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/068191b4159a778b4917c9c3cbd53b80fe4ccef1"
+    },
+    {
+      "path": "Dados/validacao20261130/app/lighthouse/lh_login_mobile.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "634f5b1c88b33ba810de7a8f89f47342e6065fb9",
+      "size": 424049,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/634f5b1c88b33ba810de7a8f89f47342e6065fb9"
+    },
+    {
+      "path": "Dados/validacao20261130/app/roteiro_ponta_a_ponta",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "1a532a4ab9286ec8283ac9bb224c014e89c362fc",
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/trees/1a532a4ab9286ec8283ac9bb224c014e89c362fc"
+    },
+    {
+      "path": "Dados/validacao20261130/app/roteiro_ponta_a_ponta/e2e_1.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e26d8bbe32c0df68fc38cd15533173f41263af1d",
+      "size": 8661,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/e26d8bbe32c0df68fc38cd15533173f41263af1d"
+    },
+    {
+      "path": "Dados/validacao20261130/app/roteiro_ponta_a_ponta/e2e_2.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2c5eacaf3327b785afdddae677db53d01deaa3b8",
+      "size": 8660,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/2c5eacaf3327b785afdddae677db53d01deaa3b8"
+    },
+    {
+      "path": "Dados/validacao20261130/app/roteiro_ponta_a_ponta/e2e_3.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7ce24315a62eded6d5fa4695361d8cd41db1acd5",
+      "size": 8660,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/7ce24315a62eded6d5fa4695361d8cd41db1acd5"
+    },
+    {
+      "path": "Dados/validacao20261130/app/suites_unitarias",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "093be075cda3413b38e6ebaf478ca8aec4590c59",
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/trees/093be075cda3413b38e6ebaf478ca8aec4590c59"
+    },
+    {
+      "path": "Dados/validacao20261130/app/suites_unitarias/care.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9fb2cbec718e05c6d5ed592f61ab42ebcb42e987",
+      "size": 180013,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/9fb2cbec718e05c6d5ed592f61ab42ebcb42e987"
+    },
+    {
+      "path": "Dados/validacao20261130/app/suites_unitarias/geral.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "280541dde5ccd193354df766808d82911b52b969",
+      "size": 134013,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/280541dde5ccd193354df766808d82911b52b969"
+    },
+    {
+      "path": "Dados/validacao20261130/eficacia_doses_28-29_11.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "457038744f1de074c8e7d0dc18f09654ac18ccc1",
+      "size": 4597,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/457038744f1de074c8e7d0dc18f09654ac18ccc1"
+    },
+    {
+      "path": "Dados/validacao20261130/ensaios_caixa_preta_27-29_11.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "423a4a09b3ba8152756ffc8f8aa5578b10406006",
+      "size": 7717,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/423a4a09b3ba8152756ffc8f8aa5578b10406006"
+    },
+    {
+      "path": "Dados/validacao20261130/matriz_testes_caixa_branca_preta.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c759910ed9deaf07af14ac0d62f3d6035bd7d969",
+      "size": 3657,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/c759910ed9deaf07af14ac0d62f3d6035bd7d969"
+    },
+    {
+      "path": "Dados/validacao20261130/testes_caixa_branca_27-29_11.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e7e224963cf8b13baff6c9f36d49a158ce7331bb",
+      "size": 3685,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/e7e224963cf8b13baff6c9f36d49a158ce7331bb"
+    },
+    {
+      "path": "Dados/validacao_20261126",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "a763db4f7cc16a01e72326b10249f8b2bb26a168",
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/trees/a763db4f7cc16a01e72326b10249f8b2bb26a168"
+    },
+    {
+      "path": "Dados/validacao_20261126/CATALOGO_FOTOS.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4ffd4b97383d93deb01d79065738fa5291dcd270",
+      "size": 50271,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/4ffd4b97383d93deb01d79065738fa5291dcd270"
+    },
+    {
+      "path": "Dados/validacao_20261126/PROVENIENCIA_DADOS.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "94e7009effaa82d8ae2272485a72be35ca515118",
+      "size": 3423,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/94e7009effaa82d8ae2272485a72be35ca515118"
+    },
+    {
+      "path": "Dados/validacao_20261126/RELATORIO_FONTE.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5ac756ce1efbbff4e8e47dcc9f2dce612961a954",
+      "size": 34420,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/5ac756ce1efbbff4e8e47dcc9f2dce612961a954"
+    },
+    {
+      "path": "Dados/validacao_20261126/VISAO_MEMORIAL_TEXTO_E_EQUACOES.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1031bf8331931498530617f6bc3c319ff238c86f",
+      "size": 53365,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/1031bf8331931498530617f6bc3c319ff238c86f"
+    },
+    {
+      "path": "Dados/validacao_20261126/atualizacoes_firmware_i2c.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "46986b3852fec73979ed419b04c9b871225d13b7",
+      "size": 5126,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/46986b3852fec73979ed419b04c9b871225d13b7"
+    },
+    {
+      "path": "Dados/validacao_20261126/calibracoes_do_disco.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9b35418b546155e2e0f6e8b063a7dd05be6aa1aa",
+      "size": 388,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/9b35418b546155e2e0f6e8b063a7dd05be6aa1aa"
+    },
+    {
+      "path": "Dados/validacao_20261126/dispensacao_ciclos_por_bolso.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ff3059c4694c821a043ad5bc1ae8735b10cf2ee7",
+      "size": 1775,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/ff3059c4694c821a043ad5bc1ae8735b10cf2ee7"
+    },
+    {
+      "path": "Dados/validacao_20261126/ledger_dc1_comandos_por_tipo.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3862adfa57c4cbe79d854fad0e0da829e254abe6",
+      "size": 623,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/3862adfa57c4cbe79d854fad0e0da829e254abe6"
+    },
+    {
+      "path": "Dados/validacao_20261126/ledger_dc1_por_dia.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4baa4b4ed9cac0c969a9d4a4519df21d45a4a6c0",
+      "size": 395,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/4baa4b4ed9cac0c969a9d4a4519df21d45a4a6c0"
+    },
+    {
+      "path": "Dados/validacao_20261126/releases_instaladas_raspberry.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fb4d03ffec7a64fdf4a3ef5e98bba0626b2c2eb8",
+      "size": 1720,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/fb4d03ffec7a64fdf4a3ef5e98bba0626b2c2eb8"
+    },
+    {
+      "path": "Dados/validacao_20261126/servidor_oficial_comandos_ao_aparelho.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "24406e00cbb3f0074864fa1c768762823d983edd",
+      "size": 532,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/24406e00cbb3f0074864fa1c768762823d983edd"
+    },
+    {
+      "path": "Dados/validacao_20261126/servidor_oficial_comandos_de_motor_por_acao.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "063001dbcd7cc0d38409ec07025fa18f8f0e5998",
+      "size": 472,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/063001dbcd7cc0d38409ec07025fa18f8f0e5998"
+    },
+    {
+      "path": "Dados/validacao_20261126/servidor_oficial_disponibilidade_do_enlace.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f73cc6c1cc0ca39903f015cf43776f2d5d8c8098",
+      "size": 122,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/f73cc6c1cc0ca39903f015cf43776f2d5d8c8098"
+    },
+    {
+      "path": "Dados/validacao_20261126/servidor_oficial_maiores_lacunas.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e0bf2a7268aeb1905d4256892a7dc4436a2b09ad",
+      "size": 222,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/e0bf2a7268aeb1905d4256892a7dc4436a2b09ad"
+    },
+    {
+      "path": "Dados/validacao_20261126/servidor_oficial_motivos_de_falha_dos_comandos.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f2360f9d882bab0561fb7537d30c73c9df7c38c0",
+      "size": 778,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/f2360f9d882bab0561fb7537d30c73c9df7c38c0"
+    },
+    {
+      "path": "Dados/validacao_20261126/servidor_oficial_registros_de_tomada.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ccd7a62d5e40cc3db050cf385c3c80deb96a2509",
+      "size": 79,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/ccd7a62d5e40cc3db050cf385c3c80deb96a2509"
+    },
+    {
+      "path": "Dados/validacao_20261126/servidor_oficial_relatorios_de_estado_por_dia.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3834936dcd0662c84990dc70642b001bfed51a51",
+      "size": 4125,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/3834936dcd0662c84990dc70642b001bfed51a51"
+    },
+    {
+      "path": "Dados/validacao_20261126/servidor_simulado_comandos_ao_aparelho.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "908d7e1e1ba52c8180909f0a47d99cf72dad5deb",
+      "size": 435,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/908d7e1e1ba52c8180909f0a47d99cf72dad5deb"
+    },
+    {
+      "path": "Dados/validacao_20261126/servidor_simulado_comandos_de_motor_por_acao.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "459976d06c9e1c8c176b1d85d924adfdaf677c32",
+      "size": 250,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/459976d06c9e1c8c176b1d85d924adfdaf677c32"
+    },
+    {
+      "path": "Dados/validacao_20261126/servidor_simulado_disponibilidade_do_enlace.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9df4112c37d26546111cdfe3ce194a93e42230e4",
+      "size": 118,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/9df4112c37d26546111cdfe3ce194a93e42230e4"
+    },
+    {
+      "path": "Dados/validacao_20261126/servidor_simulado_maiores_lacunas.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "04f1281551ffa83953e64164e944376642ca088c",
+      "size": 213,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/04f1281551ffa83953e64164e944376642ca088c"
+    },
+    {
+      "path": "Dados/validacao_20261126/servidor_simulado_relatorios_de_estado_por_dia.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "546bbe56accc6941812c4535b255578d35677e1d",
+      "size": 952,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/546bbe56accc6941812c4535b255578d35677e1d"
+    },
+    {
+      "path": "Dados/validacao_20261126/sessoes_do_disco.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f5b1a949b476d78ddbf344a48b4573b4d51d91df",
+      "size": 9273,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/f5b1a949b476d78ddbf344a48b4573b4d51d91df"
+    },
+    {
+      "path": "Dados/validacao_20261126/sessoes_do_disco_motivos_de_falha.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8bf98aa273860942210d1575c7bc94aa8be779c8",
+      "size": 1052,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/8bf98aa273860942210d1575c7bc94aa8be779c8"
+    },
+    {
+      "path": "Dados/validacao_20261126/sessoes_do_disco_por_fase.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "68dfa8f4f9b11963801c1bf7fab918597d39ba06",
+      "size": 1051,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/68dfa8f4f9b11963801c1bf7fab918597d39ba06"
+    },
+    {
+      "path": "Dados/validacao_20261126/telemetria_i2c_amostras.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e78d9593b0cef5d49606e0b9a0fc43a9fdc295b9",
+      "size": 171295,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/e78d9593b0cef5d49606e0b9a0fc43a9fdc295b9"
+    },
+    {
+      "path": "Dados/validacao_20261126/telemetria_i2c_resumo.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6fcf3d2215aceeb6d62022b99cfb86844dd41ec7",
+      "size": 1035,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/6fcf3d2215aceeb6d62022b99cfb86844dd41ec7"
+    },
+    {
+      "path": "Dados/validacao_20261126/testes_software_por_rodada.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b673b3e822ffd6442cdb7bca8cd7efc2453b3145",
+      "size": 32814,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/b673b3e822ffd6442cdb7bca8cd7efc2453b3145"
+    },
+    {
+      "path": "Documentacao",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "cf482fcbc22239ecb3b58e594865f03830b4c0e0",
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/trees/cf482fcbc22239ecb3b58e594865f03830b4c0e0"
+    },
+    {
+      "path": "Documentacao/DC-V75_desenhos.pdf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6cf6766446ccde0972e458ac83a14fb86079546e",
+      "size": 3380020,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/6cf6766446ccde0972e458ac83a14fb86079546e"
+    },
+    {
+      "path": "Documentacao/FICHA_TECNICA_V75.pdf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4454292dc4e618a95872d1330767d006aa2c5a11",
+      "size": 203158,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/4454292dc4e618a95872d1330767d006aa2c5a11"
+    },
+    {
+      "path": "FEI-bib",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "124e5d0efc06f655ad7c138db215d5bee75cbe80",
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/trees/124e5d0efc06f655ad7c138db215d5bee75cbe80"
+    },
+    {
+      "path": "FEI-bib/dosecerta-referencias.bib",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8839f805495bd49a31bff35d2e3cfd6b0ed1cbc9",
+      "size": 27171,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/8839f805495bd49a31bff35d2e3cfd6b0ed1cbc9"
+    },
+    {
+      "path": "FEI-bib/dosecerta_adicionais.bib",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "44c4b48a1840aa99e630a8de947e11ae78172f48",
+      "size": 4311,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/44c4b48a1840aa99e630a8de947e11ae78172f48"
+    },
+    {
+      "path": "FEI-bib/dosecerta_complemento_20261130.bib",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "325e2d9feec3166d786f399f68f7205f7a713690",
+      "size": 2349,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/325e2d9feec3166d786f399f68f7205f7a713690"
+    },
+    {
+      "path": "FEI-bib/fontes_imagens_conferidas.bib",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "87607460dd5675bca9d3896eeea32ed8e8591d07",
+      "size": 1382,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/87607460dd5675bca9d3896eeea32ed8e8591d07"
+    },
+    {
+      "path": "FEI-bib/modelo-references.bib",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b0545db8d457eb667f603d162cfa914768fb5412",
+      "size": 93339,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/b0545db8d457eb667f603d162cfa914768fb5412"
+    },
+    {
+      "path": "FEI-pre-textual.tex",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "77b423ec8272242b79767f1f7d308b9cb9cce2dd",
+      "size": 880,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/77b423ec8272242b79767f1f7d308b9cb9cce2dd"
+    },
+    {
+      "path": "Figuras",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "018d23fd0e6fcddde1256aafe8548b368223b592",
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/trees/018d23fd0e6fcddde1256aafe8548b368223b592"
+    },
+    {
+      "path": "Figuras/App",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "b33671dcab6ff6005cc44382ca7ce8bb6cae6d65",
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/trees/b33671dcab6ff6005cc44382ca7ce8bb6cae6d65"
+    },
+    {
+      "path": "Figuras/App/00_login.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b587cc064fb7bcdcad285a59b5382ee18c3e160e",
+      "size": 61181,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/b587cc064fb7bcdcad285a59b5382ee18c3e160e"
+    },
+    {
+      "path": "Figuras/App/01_guia_primeiro_acesso.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "aa87ae5c5c2276b94aee7fea5025796681ec2852",
+      "size": 69615,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/aa87ae5c5c2276b94aee7fea5025796681ec2852"
+    },
+    {
+      "path": "Figuras/App/02_painel.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8fcf25ec7f5feead8a65533978aa3a364457b3dc",
+      "size": 76289,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/8fcf25ec7f5feead8a65533978aa3a364457b3dc"
+    },
+    {
+      "path": "Figuras/App/03_rotinas_medicamentos.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fcb3c1e33c40e51c2db9e536c6873573aa0268dc",
+      "size": 64016,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/fcb3c1e33c40e51c2db9e536c6873573aa0268dc"
+    },
+    {
+      "path": "Figuras/App/04_rotinas_dia_a_dia.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7a8ed61faa0c1dcba9f1f68cacfaeee5c2889163",
+      "size": 67989,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/7a8ed61faa0c1dcba9f1f68cacfaeee5c2889163"
+    },
+    {
+      "path": "Figuras/App/05_observacoes.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "beb85b974bedf94c1b411eb33b461c2c16e3b8d5",
+      "size": 70434,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/beb85b974bedf94c1b411eb33b461c2c16e3b8d5"
+    },
+    {
+      "path": "Figuras/App/06_manual_3d.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "91604c71a656294d377f8e7a953ca2b0f5f4ab2f",
+      "size": 62213,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/91604c71a656294d377f8e7a953ca2b0f5f4ab2f"
+    },
+    {
+      "path": "Figuras/App/07_aparelho.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3d75d980f3fbd67cf03f61316ec0e304bde4b7c5",
+      "size": 39198,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/3d75d980f3fbd67cf03f61316ec0e304bde4b7c5"
+    },
+    {
+      "path": "Figuras/App/08_estoque_reposicao.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7763e2619eccebbe25095ba2b1fec59c0f76e921",
+      "size": 49345,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/7763e2619eccebbe25095ba2b1fec59c0f76e921"
+    },
+    {
+      "path": "Figuras/App/09_notificacoes.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "18017d9680952c7489663b068e8127931122e58a",
+      "size": 36310,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/18017d9680952c7489663b068e8127931122e58a"
+    },
+    {
+      "path": "Figuras/App/10_assistente_conversa.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1b829d9e7f5dc6509c34ce21e9243fa51d44961c",
+      "size": 59125,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/1b829d9e7f5dc6509c34ce21e9243fa51d44961c"
+    },
+    {
+      "path": "Figuras/App/11_assistente_menu_anexo.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "91a48c6fc82d4199e8b68c511c943e77ca6a1a50",
+      "size": 46905,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/91a48c6fc82d4199e8b68c511c943e77ca6a1a50"
+    },
+    {
+      "path": "Figuras/App/12_assistente_receita.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ed7d13784fc821ce38cd27a663c52ae5b8abe6ba",
+      "size": 70264,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/ed7d13784fc821ce38cd27a663c52ae5b8abe6ba"
+    },
+    {
+      "path": "Figuras/App/13_visoes_cuidador_familiar_paciente.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "843bf94cc9e811cf4056e2b5099f7e3ad570f50c",
+      "size": 60995,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/843bf94cc9e811cf4056e2b5099f7e3ad570f50c"
+    },
+    {
+      "path": "Figuras/App/14_painel_visao_paciente.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ab9cfde599ed95cf6241e5ff8199cd21238af34f",
+      "size": 72828,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/ab9cfde599ed95cf6241e5ff8199cd21238af34f"
+    },
+    {
+      "path": "Figuras/App/15_painel_desktop.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bcea2ecc4efec9fc9a8f19b88491e21bed133e48",
+      "size": 31668,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/bcea2ecc4efec9fc9a8f19b88491e21bed133e48"
+    },
+    {
+      "path": "Figuras/App/18_validacao_email_invalido.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "39acd059da1e52a19eefccbce4838c177d9cf27a",
+      "size": 70820,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/39acd059da1e52a19eefccbce4838c177d9cf27a"
+    },
+    {
+      "path": "Figuras/App/19_login_recusado.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7fc4eacf765b39e08e1cef61c1791af7cc0d4d67",
+      "size": 72593,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/7fc4eacf765b39e08e1cef61c1791af7cc0d4d67"
+    },
+    {
+      "path": "Figuras/AppDesenvolvimento20261130",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "f01bdc81b1dfea4e9b7ce57c0a1284d2cfc9328b",
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/trees/f01bdc81b1dfea4e9b7ce57c0a1284d2cfc9328b"
+    },
+    {
+      "path": "Figuras/AppDesenvolvimento20261130/abril-maio.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4e86549e4afdb9d294d202222c0d52c4d5a61aa6",
+      "size": 764902,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/4e86549e4afdb9d294d202222c0d52c4d5a61aa6"
+    },
+    {
+      "path": "Figuras/AppDesenvolvimento20261130/ai-historico.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b269916b4bc8ed16da2699602ce93ee43bfb0c89",
+      "size": 469459,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/b269916b4bc8ed16da2699602ce93ee43bfb0c89"
+    },
+    {
+      "path": "Figuras/AppDesenvolvimento20261130/ai-painel.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5961e01fc14698ca4e3c000daf31c1ca7154423f",
+      "size": 433591,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/5961e01fc14698ca4e3c000daf31c1ca7154423f"
+    },
+    {
+      "path": "Figuras/AppDesenvolvimento20261130/identidade.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "60056c5c6b46de8571acf42e213ec89cffb6c150",
+      "size": 1191680,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/60056c5c6b46de8571acf42e213ec89cffb6c150"
+    },
+    {
+      "path": "Figuras/AppDesenvolvimento20261130/rotinas.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9b9ffdd690a10d7a0c8b75f45d91d85842468f50",
+      "size": 933270,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/9b9ffdd690a10d7a0c8b75f45d91d85842468f50"
+    },
+    {
+      "path": "Figuras/AppDesenvolvimento20261130/setembro-outubro.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fd584872f6e44723d67980a75e30415e70ed3588",
+      "size": 890517,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/fd584872f6e44723d67980a75e30415e70ed3588"
+    },
+    {
+      "path": "Figuras/AppDesenvolvimento20261130/stitch-chats.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "980725059283ea3f5b0f273b45a7f9d7a3115356",
+      "size": 820580,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/980725059283ea3f5b0f273b45a7f9d7a3115356"
+    },
+    {
+      "path": "Figuras/AppDesenvolvimento20261130/stitch-paineis.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "41bbfc6a1cdd8b9f44c3b7a2145ca660448f80fe",
+      "size": 1043191,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/41bbfc6a1cdd8b9f44c3b7a2145ca660448f80fe"
+    },
+    {
+      "path": "Figuras/Artigo",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "199c40c5c00196895487b6741f938cf32365d4e7",
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/trees/199c40c5c00196895487b6741f938cf32365d4e7"
+    },
+    {
+      "path": "Figuras/Artigo/agente_conceitual_historico.jpeg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b5671b9514ae1e6a0c7264abade48321d91e822d",
+      "size": 167187,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/b5671b9514ae1e6a0c7264abade48321d91e822d"
+    },
+    {
+      "path": "Figuras/Artigo/arquitetura_artigo.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b469bda1554395834872eb8f26b47c04c96aa1eb",
+      "size": 1618430,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/b469bda1554395834872eb8f26b47c04c96aa1eb"
+    },
+    {
+      "path": "Figuras/Artigo/cad_base_artigo.jpeg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "32787783f3617c3be7ae7dd734522f60299f4955",
+      "size": 29400,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/32787783f3617c3be7ae7dd734522f60299f4955"
+    },
+    {
+      "path": "Figuras/Artigo/cad_funil_artigo.jpeg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8a817134cc4b887008355123894c3ce0a4e13c70",
+      "size": 30527,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/8a817134cc4b887008355123894c3ce0a4e13c70"
+    },
+    {
+      "path": "Figuras/Artigo/cad_modulo_artigo.jpeg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "041c976b78fa6c0ae558ac3a864e65b5aa9bcfe6",
+      "size": 31929,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/041c976b78fa6c0ae558ac3a864e65b5aa9bcfe6"
+    },
+    {
+      "path": "Figuras/Artigo/conjunto_completo_artigo.jpeg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fa26d78be9583566df38b50ff4df0a5e1165df2f",
+      "size": 48706,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/fa26d78be9583566df38b50ff4df0a5e1165df2f"
+    },
+    {
+      "path": "Figuras/Artigo/submodulo_superior_artigo.jpeg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "18a849279d38aa81e9e08ea001ed95f4a12130ed",
+      "size": 33111,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/18a849279d38aa81e9e08ea001ed95f4a12130ed"
+    },
+    {
+      "path": "Figuras/FotosRecortadas",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "5cfb918e4390b0af3d196d35d9f1885aa11a9914",
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/trees/5cfb918e4390b0af3d196d35d9f1885aa11a9914"
+    },
+    {
+      "path": "Figuras/FotosRecortadas/01_conjunto_frente.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5537c55eb92071f7663c4dfa1fa904c04138a2af",
+      "size": 156920,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/5537c55eb92071f7663c4dfa1fa904c04138a2af"
+    },
+    {
+      "path": "Figuras/FotosRecortadas/02_conjunto_tres_quartos_esquerda.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f3f1c1bca34e8ece45ef83761355f825ca3697e6",
+      "size": 170841,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/f3f1c1bca34e8ece45ef83761355f825ca3697e6"
+    },
+    {
+      "path": "Figuras/FotosRecortadas/03_conjunto_sem_tampa_sub_encaixado.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d6f6b05d60a247eeef91601d3622d6831988e5f8",
+      "size": 144590,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/d6f6b05d60a247eeef91601d3622d6831988e5f8"
+    },
+    {
+      "path": "Figuras/FotosRecortadas/10_central_tres_quartos_frente.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e7270b086de04a0a533276d516918be884526ca0",
+      "size": 154484,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/e7270b086de04a0a533276d516918be884526ca0"
+    },
+    {
+      "path": "Figuras/FotosRecortadas/11_central_retirando_copinho.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "772db073c4e28ae47c8cc3b3e75157cacac16697",
+      "size": 181978,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/772db073c4e28ae47c8cc3b3e75157cacac16697"
+    },
+    {
+      "path": "Figuras/FotosRecortadas/12_central_copinho_removido.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "651937cfd5105692074f4fa308d67da8d78d497d",
+      "size": 172350,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/651937cfd5105692074f4fa308d67da8d78d497d"
+    },
+    {
+      "path": "Figuras/FotosRecortadas/13_central_face_superior_contatos.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "44ac8450637cff7e0ab5fdebc61081645e05477a",
+      "size": 153922,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/44ac8450637cff7e0ab5fdebc61081645e05477a"
+    },
+    {
+      "path": "Figuras/FotosRecortadas/14_central_traseira_usb.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "31d5667b49be96ebfcfa80971f9435eb81a37463",
+      "size": 117133,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/31d5667b49be96ebfcfa80971f9435eb81a37463"
+    },
+    {
+      "path": "Figuras/FotosRecortadas/15_central_invertida_tampa_inferior.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5a23da4a397853587d8197de3d3c9f8ece3585a7",
+      "size": 167215,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/5a23da4a397853587d8197de3d3c9f8ece3585a7"
+    },
+    {
+      "path": "Figuras/FotosRecortadas/16_central_aberta_raspberry_rtc.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ce572b546126059dffec03c3873715939f4c48d4",
+      "size": 217831,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/ce572b546126059dffec03c3873715939f4c48d4"
+    },
+    {
+      "path": "Figuras/FotosRecortadas/17_central_raspberry_detalhe.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "dba506527d8b2741d68bf71607a72852699b4e56",
+      "size": 169402,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/dba506527d8b2741d68bf71607a72852699b4e56"
+    },
+    {
+      "path": "Figuras/FotosRecortadas/18_central_cabo_camera.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7defdcde14b1693a65b00393bd2e06d5517157d1",
+      "size": 156560,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/7defdcde14b1693a65b00393bd2e06d5517157d1"
+    },
+    {
+      "path": "Figuras/FotosRecortadas/19_central_rtc_usb_contato.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4bbba1b4ad66ebbedee22c0754a2514d60f30442",
+      "size": 137134,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/4bbba1b4ad66ebbedee22c0754a2514d60f30442"
+    },
+    {
+      "path": "Figuras/FotosRecortadas/20_intermediario_sem_tampa_encaixes.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "109ad6d8a012641bec934b1f6c7fd08b45190100",
+      "size": 141132,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/109ad6d8a012641bec934b1f6c7fd08b45190100"
+    },
+    {
+      "path": "Figuras/FotosRecortadas/21_intermediario_vista_superior_contatos.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "637010a028cbd332e245c65813d8139a19e567b3",
+      "size": 129369,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/637010a028cbd332e245c65813d8139a19e567b3"
+    },
+    {
+      "path": "Figuras/FotosRecortadas/22_intermediario_leds_verdes.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9d115aa16dd3872cf97d05ab56083b06265ed421",
+      "size": 126137,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/9d115aa16dd3872cf97d05ab56083b06265ed421"
+    },
+    {
+      "path": "Figuras/FotosRecortadas/23_intermediario_sub_encaixado_leds_azuis.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9f31aed62cd82d963b71aea77615dff1679c94a0",
+      "size": 178083,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/9f31aed62cd82d963b71aea77615dff1679c94a0"
+    },
+    {
+      "path": "Figuras/FotosRecortadas/24_intermediario_sub_aberto_no_encaixe.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "48ff3e315e6a04faea5d3ed2555d6e57c9e8d055",
+      "size": 164683,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/48ff3e315e6a04faea5d3ed2555d6e57c9e8d055"
+    },
+    {
+      "path": "Figuras/FotosRecortadas/25_intermediario_aberto_chicote.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f98ff1a7fc18d16f4547487b3a1670b3b678017d",
+      "size": 210054,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/f98ff1a7fc18d16f4547487b3a1670b3b678017d"
+    },
+    {
+      "path": "Figuras/FotosRecortadas/26_intermediario_tampa_inferior_pogo_fios.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d6c5892db38e86b47546060af73aa3b3db1b2ed8",
+      "size": 214605,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/d6c5892db38e86b47546060af73aa3b3db1b2ed8"
+    },
+    {
+      "path": "Figuras/FotosRecortadas/30_submodulo_frente.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9e066c3c4262c9093799e9d9321fc052e8afdaaf",
+      "size": 155291,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/9e066c3c4262c9093799e9d9321fc052e8afdaaf"
+    },
+    {
+      "path": "Figuras/FotosRecortadas/31_submodulo_lateral.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "798d78f87f34de4bd80fc581dd8215c4dec26897",
+      "size": 140766,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/798d78f87f34de4bd80fc581dd8215c4dec26897"
+    },
+    {
+      "path": "Figuras/FotosRecortadas/32_submodulo_reservatorio_comprimidos.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a98d98fcd92a4e54280e330d04a2c4aa32ae3f9b",
+      "size": 170210,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/a98d98fcd92a4e54280e330d04a2c4aa32ae3f9b"
+    },
+    {
+      "path": "Figuras/FotosRecortadas/33_submodulo_disco_vista_superior.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "59c28eb1bb8bdf38660970a5f2dca87ec0b8ce0f",
+      "size": 163530,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/59c28eb1bb8bdf38660970a5f2dca87ec0b8ce0f"
+    },
+    {
+      "path": "Figuras/FotosRecortadas/34_submodulo_sem_disco_lateral.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9c72ba30f516dd7ab6f535fd1a04381204ea80c4",
+      "size": 205401,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/9c72ba30f516dd7ab6f535fd1a04381204ea80c4"
+    },
+    {
+      "path": "Figuras/FotosRecortadas/35_submodulo_vista_explodida.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8f2d104714d3a1d5674f95a2fe9174424a04d973",
+      "size": 216655,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/8f2d104714d3a1d5674f95a2fe9174424a04d973"
+    },
+    {
+      "path": "Figuras/FotosRecortadas/36_submodulo_vista_explodida_b.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d7589825eece926847b66e4d2650edbf55d05bb2",
+      "size": 220586,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/d7589825eece926847b66e4d2650edbf55d05bb2"
+    },
+    {
+      "path": "Figuras/FotosRecortadas/37_submodulo_invertido_conector.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fc450d4edc53de81b973127d1ed0e47eb8e5a09e",
+      "size": 158239,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/fc450d4edc53de81b973127d1ed0e47eb8e5a09e"
+    },
+    {
+      "path": "Figuras/FotosRecortadas/38_submodulo_aberto_motor_driver.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "89cfa8db6d5263539d3645edf39ccd6a59951efe",
+      "size": 194351,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/89cfa8db6d5263539d3645edf39ccd6a59951efe"
+    },
+    {
+      "path": "Figuras/FotosRecortadas/39_submodulo_aberto_esp32.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9ec3b0791ed33d1e1b3967201fe1ab564e2f6835",
+      "size": 171820,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/9ec3b0791ed33d1e1b3967201fe1ab564e2f6835"
+    },
+    {
+      "path": "Figuras/FotosRecortadas/40_detalhe_disco_cavidades_sensor.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0088fbc822da445bc844377f21def1cf15a89b77",
+      "size": 152311,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/0088fbc822da445bc844377f21def1cf15a89b77"
+    },
+    {
+      "path": "Figuras/FotosRecortadas/41_detalhe_placa_apoio_eixo_sensor_saida.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8e27b4ed18e235e7040211419886f026879086e4",
+      "size": 158097,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/8e27b4ed18e235e7040211419886f026879086e4"
+    },
+    {
+      "path": "Figuras/FotosRecortadas/42_detalhe_motor_28byj48_driver.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8c50eef4fc18e8a1fe0aa0bf54b14975f5f72ec6",
+      "size": 177714,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/8c50eef4fc18e8a1fe0aa0bf54b14975f5f72ec6"
+    },
+    {
+      "path": "Figuras/FotosRecortadas/43_detalhe_fixacao_motor.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0cff0e3f3b6150ff017aa95611f4a3056be57549",
+      "size": 170334,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/0cff0e3f3b6150ff017aa95611f4a3056be57549"
+    },
+    {
+      "path": "Figuras/FotosRecortadas/44_detalhe_conector_submodulo.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e6313367c4c934aa64c7848e0867f0a2f2ead380",
+      "size": 223294,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/e6313367c4c934aa64c7848e0867f0a2f2ead380"
+    },
+    {
+      "path": "Figuras/RotinaUsuario20261130",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "34b3eedff37df42c48e2d39ad592c1c7cdaa23c9",
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/trees/34b3eedff37df42c48e2d39ad592c1c7cdaa23c9"
+    },
+    {
+      "path": "Figuras/RotinaUsuario20261130/guia_app_01.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6240aeff9dbdc7dcb87584ef1dc520e769982127",
+      "size": 198291,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/6240aeff9dbdc7dcb87584ef1dc520e769982127"
+    },
+    {
+      "path": "Figuras/RotinaUsuario20261130/guia_app_02.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1d8fecd7f5e3d4ecf10dc8b0a1e3f6a926fcd973",
+      "size": 189948,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/1d8fecd7f5e3d4ecf10dc8b0a1e3f6a926fcd973"
+    },
+    {
+      "path": "Figuras/RotinaUsuario20261130/guia_app_03.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0da4fcb3bb85647e28ac40d59f951367743def3c",
+      "size": 191886,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/0da4fcb3bb85647e28ac40d59f951367743def3c"
+    },
+    {
+      "path": "Figuras/RotinaUsuario20261130/guia_app_04.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c49247ab0c797f2ff3439253245c6b9daebd4657",
+      "size": 200301,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/c49247ab0c797f2ff3439253245c6b9daebd4657"
+    },
+    {
+      "path": "Figuras/RotinaUsuario20261130/guia_app_05.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "be30b16d3e1f8f3de7f3db8435f9fbe29213fd13",
+      "size": 215134,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/be30b16d3e1f8f3de7f3db8435f9fbe29213fd13"
+    },
+    {
+      "path": "Figuras/RotinaUsuario20261130/tela_25.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5696a235e1f8aee63ebd7bde39e06459d99a6a60",
+      "size": 187371,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/5696a235e1f8aee63ebd7bde39e06459d99a6a60"
+    },
+    {
+      "path": "Figuras/RotinaUsuario20261130/tela_26.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "51a0e5ac1ebbb4eb3a6b6865eedf9e53910af3e9",
+      "size": 198418,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/51a0e5ac1ebbb4eb3a6b6865eedf9e53910af3e9"
+    },
+    {
+      "path": "Figuras/RotinaUsuario20261130/tela_28.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "669e297c1cae6a4a536e16aa9553cf3b88f1afd5",
+      "size": 154555,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/669e297c1cae6a4a536e16aa9553cf3b88f1afd5"
+    },
+    {
+      "path": "Figuras/RotinaUsuario20261130/tela_29.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "da51423c8c7e5a239807045823311dbd22dee9bc",
+      "size": 202872,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/da51423c8c7e5a239807045823311dbd22dee9bc"
+    },
+    {
+      "path": "Figuras/RotinaUsuario20261130/tela_31.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b1967067772b5803c1ae95a375eb10aa3bacfedc",
+      "size": 267576,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/b1967067772b5803c1ae95a375eb10aa3bacfedc"
+    },
+    {
+      "path": "Figuras/RotinaUsuario20261130/tela_32.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "712e4d0b284c3bfe0c4a80c1b5cb2ab06e1820bd",
+      "size": 269552,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/712e4d0b284c3bfe0c4a80c1b5cb2ab06e1820bd"
+    },
+    {
+      "path": "Figuras/RotinaUsuario20261130/tela_34.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3d344854abac9b2e390f9df9becb12cacc81bafc",
+      "size": 59344,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/3d344854abac9b2e390f9df9becb12cacc81bafc"
+    },
+    {
+      "path": "Figuras/RotinaUsuario20261130/tela_35.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a842ba89dbf49627fb0179cd8f41eaed928c03b3",
+      "size": 55021,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/a842ba89dbf49627fb0179cd8f41eaed928c03b3"
+    },
+    {
+      "path": "Figuras/RotinaUsuario20261130/tela_37.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ee01e878df7097133c422f60d42097902a8a11c3",
+      "size": 111135,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/ee01e878df7097133c422f60d42097902a8a11c3"
+    },
+    {
+      "path": "Figuras/RotinaUsuario20261130/tela_38.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "781d85c192ec7d004c47cc12ec99fadbf0cd1001",
+      "size": 188824,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/781d85c192ec7d004c47cc12ec99fadbf0cd1001"
+    },
+    {
+      "path": "Figuras/RotinaUsuario20261130/tela_39.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9c00336a75249e77e15c77f014f0b0e3b0d8c737",
+      "size": 108684,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/9c00336a75249e77e15c77f014f0b0e3b0d8c737"
+    },
+    {
+      "path": "Figuras/RotinaUsuario20261130/tela_40.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "991ce6d16f966144e9d15200b710df00ebcbaf1e",
+      "size": 163346,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/991ce6d16f966144e9d15200b710df00ebcbaf1e"
+    },
+    {
+      "path": "Figuras/RotinaUsuario20261130/tela_41.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e91e1853671b12223021d3294f5fd879c911cc35",
+      "size": 162686,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/e91e1853671b12223021d3294f5fd879c911cc35"
+    },
+    {
+      "path": "Figuras/RotinaUsuario20261130/tela_42.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d95269e1b54e621c3a70183f002df3a514738d1f",
+      "size": 154481,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/d95269e1b54e621c3a70183f002df3a514738d1f"
+    },
+    {
+      "path": "Figuras/RotinaUsuario20261130/tela_43.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bc282015b54d66f6dc4bbe4b94547972e4c21ead",
+      "size": 291613,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/bc282015b54d66f6dc4bbe4b94547972e4c21ead"
+    },
+    {
+      "path": "Figuras/RotinaUsuario20261130/tela_44.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "61f8bce5db463874fa86f41f39c62540199e0222",
+      "size": 211563,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/61f8bce5db463874fa86f41f39c62540199e0222"
+    },
+    {
+      "path": "Figuras/RotinaUsuario20261130/tela_45.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "40e0fe4524ff2c775ba1586c2fe4020081060250",
+      "size": 282583,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/40e0fe4524ff2c775ba1586c2fe4020081060250"
+    },
+    {
+      "path": "Figuras/RotinaUsuario20261130/tela_46.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9fc8a6f6083479bd8115d16449aafdf20b119e65",
+      "size": 243119,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/9fc8a6f6083479bd8115d16449aafdf20b119e65"
+    },
+    {
+      "path": "Figuras/RotinaUsuario20261130/tela_47.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "833ec3ffbe7711827f9800e283a4bfbaaffa53fa",
+      "size": 212526,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/833ec3ffbe7711827f9800e283a4bfbaaffa53fa"
+    },
+    {
+      "path": "Figuras/RotinaUsuario20261130/tela_48.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e51d51eba60566d9a8496d14ba0a4498febe6689",
+      "size": 201090,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/e51d51eba60566d9a8496d14ba0a4498febe6689"
+    },
+    {
+      "path": "Figuras/RotinaUsuario20261130/tela_49.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ac695b35d45613af1fd505b5f3ae9243b79b1efc",
+      "size": 231366,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/ac695b35d45613af1fd505b5f3ae9243b79b1efc"
+    },
+    {
+      "path": "Figuras/RotinaUsuario20261130/tela_50.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c01c8b741af7b2c49443462e7289e77ba64146d8",
+      "size": 159292,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/c01c8b741af7b2c49443462e7289e77ba64146d8"
+    },
+    {
+      "path": "Figuras/RotinaUsuario20261130/tela_51.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "02f8a94e7d69d7bdb34ad0632c7567127d2cefd8",
+      "size": 120807,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/02f8a94e7d69d7bdb34ad0632c7567127d2cefd8"
+    },
+    {
+      "path": "Figuras/RotinaUsuario20261130/tela_52.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4e91f7968273af93ed68e60ef9c9ef5e326cf490",
+      "size": 219807,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/4e91f7968273af93ed68e60ef9c9ef5e326cf490"
+    },
+    {
+      "path": "Figuras/SharePoint",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "636b6e5a83eb7c6b98b96a6d093380c1cddb42da",
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/trees/636b6e5a83eb7c6b98b96a6d093380c1cddb42da"
+    },
+    {
+      "path": "Figuras/SharePoint/agente_aprovacao.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1a78a85b564df8c6e6cd5285fce0ece531dd5f24",
+      "size": 1243211,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/1a78a85b564df8c6e6cd5285fce0ece531dd5f24"
+    },
+    {
+      "path": "Figuras/SharePoint/agente_arquitetura.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "45b6080ef903f5dfa0aa2e24d42d6ef088177f76",
+      "size": 1249466,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/45b6080ef903f5dfa0aa2e24d42d6ef088177f76"
+    },
+    {
+      "path": "Figuras/SharePoint/app_camadas.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d85518186f9e53ce59aa83fd30e631930066d84f",
+      "size": 67102,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/d85518186f9e53ce59aa83fd30e631930066d84f"
+    },
+    {
+      "path": "Figuras/SharePoint/app_dados.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "142a6122ebea8a931dda904a3387fe090d44ed2d",
+      "size": 49996,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/142a6122ebea8a931dda904a3387fe090d44ed2d"
+    },
+    {
+      "path": "Figuras/SharePoint/app_etapas.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "30ca0c6bf566109e3cda83db92c350ada7a6f136",
+      "size": 18356,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/30ca0c6bf566109e3cda83db92c350ada7a6f136"
+    },
+    {
+      "path": "Figuras/SharePoint/app_evolucao.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f8a15ee18f161b212eff9583ba3ffdab04b9796a",
+      "size": 948815,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/f8a15ee18f161b212eff9583ba3ffdab04b9796a"
+    },
+    {
+      "path": "Figuras/SharePoint/app_manual_assistente.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "07c684adef24afb65e7d9d9bfcfdaf80162769ec",
+      "size": 589601,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/07c684adef24afb65e7d9d9bfcfdaf80162769ec"
+    },
+    {
+      "path": "Figuras/SharePoint/app_piloto.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d5a715877431af12bb3be1a62f9d6e34686fb78a",
+      "size": 507537,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/d5a715877431af12bb3be1a62f9d6e34686fb78a"
+    },
+    {
+      "path": "Figuras/SharePoint/app_rotina_historico.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f4a21f9fc6054fc0ea5540ada88d31f2b90a9195",
+      "size": 1014209,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/f4a21f9fc6054fc0ea5540ada88d31f2b90a9195"
+    },
+    {
+      "path": "Figuras/SharePoint/app_stitch.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d77b70b4a3cdf97cbdcf619a21253015798bb4bf",
+      "size": 141195,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/d77b70b4a3cdf97cbdcf619a21253015798bb4bf"
+    },
+    {
+      "path": "Figuras/SharePoint/arquitetura_borda_nuvem.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a3f522ae4d5ea967567b745526d5aa3f99e14bce",
+      "size": 147434,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/a3f522ae4d5ea967567b745526d5aa3f99e14bce"
+    },
+    {
+      "path": "Figuras/SharePoint/barramento_compartilhado.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b120eec5f2fad5a33c8183d3bca56804a79a5975",
+      "size": 148599,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/b120eec5f2fad5a33c8183d3bca56804a79a5975"
+    },
+    {
+      "path": "Figuras/SharePoint/blocos_fisicos.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d68829cc4c346ed8db383992e131cd2c6af06b5a",
+      "size": 184364,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/d68829cc4c346ed8db383992e131cd2c6af06b5a"
+    },
+    {
+      "path": "Figuras/SharePoint/buzzer.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "088d5204f654fb7d94aec5c10b4c25421bceaea6",
+      "size": 208517,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/088d5204f654fb7d94aec5c10b4c25421bceaea6"
+    },
+    {
+      "path": "Figuras/SharePoint/cad_v75.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "212f4b9341648afea873f61076fd0e21a66ab609",
+      "size": 384961,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/212f4b9341648afea873f61076fd0e21a66ab609"
+    },
+    {
+      "path": "Figuras/SharePoint/circuito_central.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2e4c6b065a66b27eed0df102ead45872ddb90d2b",
+      "size": 504986,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/2e4c6b065a66b27eed0df102ead45872ddb90d2b"
+    },
+    {
+      "path": "Figuras/SharePoint/circuito_intermediario.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c435ff23a3e660b7e051c237828fc17f2ec8ab27",
+      "size": 317885,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/c435ff23a3e660b7e051c237828fc17f2ec8ab27"
+    },
+    {
+      "path": "Figuras/SharePoint/circuito_submodulo.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4136bf5c8d73a79c780e13871199c6fea914c5fb",
+      "size": 230216,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/4136bf5c8d73a79c780e13871199c6fea914c5fb"
+    },
+    {
+      "path": "Figuras/SharePoint/comando_ponta_a_ponta.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cfee65518b70885ac529c3a8ad0a5d164a29eed9",
+      "size": 172678,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/cfee65518b70885ac529c3a8ad0a5d164a29eed9"
+    },
+    {
+      "path": "Figuras/SharePoint/consulta_adc.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3e782993183b5b0bb4d52f80c971f93a473670fa",
+      "size": 169824,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/3e782993183b5b0bb4d52f80c971f93a473670fa"
+    },
+    {
+      "path": "Figuras/SharePoint/distribuicao_alimentacao.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "163cc6f23cae21c3180370a5b8299c0202f5ecb5",
+      "size": 165787,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/163cc6f23cae21c3180370a5b8299c0202f5ecb5"
+    },
+    {
+      "path": "Figuras/SharePoint/dosador_explodido.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1292fbbcac12a1ed4f57481c771490d1ddf48c19",
+      "size": 320529,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/1292fbbcac12a1ed4f57481c771490d1ddf48c19"
+    },
+    {
+      "path": "Figuras/SharePoint/encaixes_intermediario.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e7d82104e6f87c4c6d3df25f1060001acd1b803c",
+      "size": 106922,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/e7d82104e6f87c4c6d3df25f1060001acd1b803c"
+    },
+    {
+      "path": "Figuras/SharePoint/estados_comando.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1d18c7d89908c6b31c65e4e9bc1e568bc8a932df",
+      "size": 131132,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/1d18c7d89908c6b31c65e4e9bc1e568bc8a932df"
+    },
+    {
+      "path": "Figuras/SharePoint/estados_motor.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "750a042af74159884d171cb72a1910ef89176baa",
+      "size": 120337,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/750a042af74159884d171cb72a1910ef89176baa"
+    },
+    {
+      "path": "Figuras/SharePoint/firmware_estrutura.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "422722b93032c85bcc6f14a6da3b3081f738f2a4",
+      "size": 223196,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/422722b93032c85bcc6f14a6da3b3081f738f2a4"
+    },
+    {
+      "path": "Figuras/SharePoint/fluxo_desenvolvimento.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "40d606aafa01cb85e2ccf83476dab3e9dcf3c485",
+      "size": 192522,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/40d606aafa01cb85e2ccf83476dab3e9dcf3c485"
+    },
+    {
+      "path": "Figuras/SharePoint/i2c_dreno_aberto.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "08eab980262a8c28c4814554398550aa79b62447",
+      "size": 79970,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/08eab980262a8c28c4814554398550aa79b62447"
+    },
+    {
+      "path": "Figuras/SharePoint/i2c_temporizacao.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "792e4a16c06be686f4b4231e5bcebdec1316aa29",
+      "size": 118891,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/792e4a16c06be686f4b4231e5bcebdec1316aa29"
+    },
+    {
+      "path": "Figuras/SharePoint/implantacao_servidor.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "825d984ffb5bfec357bf356ed96428355e780b16",
+      "size": 181895,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/825d984ffb5bfec357bf356ed96428355e780b16"
+    },
+    {
+      "path": "Figuras/SharePoint/ota_blocos.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "869a347586861c99f5199bdd942225f53d63918c",
+      "size": 199022,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/869a347586861c99f5199bdd942225f53d63918c"
+    },
+    {
+      "path": "Figuras/SharePoint/ota_sequencia.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0b77650071b3784be3d8434740a5cefe20dac565",
+      "size": 345432,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/0b77650071b3784be3d8434740a5cefe20dac565"
+    },
+    {
+      "path": "Figuras/SharePoint/prototipo_montado.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3cac0ae9182026e07814808fff946d036c933099",
+      "size": 288253,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/3cac0ae9182026e07814808fff946d036c933099"
+    },
+    {
+      "path": "Figuras/SharePoint/provisionamento_ble.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8a15b169ead779297bbfa938251acdd1883e2408",
+      "size": 247927,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/8a15b169ead779297bbfa938251acdd1883e2408"
+    },
+    {
+      "path": "Figuras/SharePoint/runtime_processos.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5aa3a02dcdb5f84a569bf34de1fce26f7e04175a",
+      "size": 265270,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/5aa3a02dcdb5f84a569bf34de1fce26f7e04175a"
+    },
+    {
+      "path": "Figuras/SharePoint/sinalizacao_posicao.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0f94fcc41becd7d05cd7fce6ac3eb5ab35b3a325",
+      "size": 113631,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/0f94fcc41becd7d05cd7fce6ac3eb5ab35b3a325"
+    },
+    {
+      "path": "Figuras/SharePoint/transacao_dc1.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e5a0615ac29d0e4d881b7c99faa3f598622c98fe",
+      "size": 215123,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/e5a0615ac29d0e4d881b7c99faa3f598622c98fe"
+    },
+    {
+      "path": "Figuras/SolucoesExistentes",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "5fe777acf2851ffcb604e5290cc6107c21343171",
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/trees/5fe777acf2851ffcb604e5290cc6107c21343171"
+    },
+    {
+      "path": "Figuras/SolucoesExistentes/aicure_funcional.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e8ced25839766174400c1e3aee47436d31d645d1",
+      "size": 98098,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/e8ced25839766174400c1e3aee47436d31d645d1"
+    },
+    {
+      "path": "Figuras/SolucoesExistentes/aicure_observacao.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "69c345b658088223ead1f78adf55c350938e2583",
+      "size": 134691,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/69c345b658088223ead1f78adf55c350938e2583"
+    },
+    {
+      "path": "Figuras/SolucoesExistentes/hero_aplicativo.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7daa9d7ad6b7355734c0f2f4bcb83230f6062cef",
+      "size": 421880,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/7daa9d7ad6b7355734c0f2f4bcb83230f6062cef"
+    },
+    {
+      "path": "Figuras/SolucoesExistentes/hero_equipamento.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cea406a34d81c94e6007b785bc54db19a50eda58",
+      "size": 165585,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/cea406a34d81c94e6007b785bc54db19a50eda58"
+    },
+    {
+      "path": "Figuras/SolucoesExistentes/hero_funcional.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3c25cace2daef53e80481d0867edd26ebb17266f",
+      "size": 98970,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/3c25cace2daef53e80481d0867edd26ebb17266f"
+    },
+    {
+      "path": "Figuras/SolucoesExistentes/medacube_abastecimento.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "eab7381e1d592374442853d314f6afe3d4a5e99b",
+      "size": 201065,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/eab7381e1d592374442853d314f6afe3d4a5e99b"
+    },
+    {
+      "path": "Figuras/SolucoesExistentes/medacube_equipamento.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "dd6d2c0bc53cb2655704fca157a06fd7cf2fe9a9",
+      "size": 93488,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/dd6d2c0bc53cb2655704fca157a06fd7cf2fe9a9"
+    },
+    {
+      "path": "Figuras/SolucoesExistentes/medacube_funcional.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3237d4210e95323ab2653f261fe232bb22133bdd",
+      "size": 113186,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/3237d4210e95323ab2653f261fe232bb22133bdd"
+    },
+    {
+      "path": "Figuras/SolucoesExistentes/medacube_retirada.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "16789de7746cec0d7c890c4836cbd04aedb35854",
+      "size": 242049,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/16789de7746cec0d7c890c4836cbd04aedb35854"
+    },
+    {
+      "path": "Figuras/SolucoesExistentes/pivotell_bandeja.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c114838b0a1d149a1032e5dbcdd8321034350205",
+      "size": 142045,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/c114838b0a1d149a1032e5dbcdd8321034350205"
+    },
+    {
+      "path": "Figuras/SolucoesExistentes/pivotell_funcional.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "49b3fa5edd39ad35dcb3b3d2b346923c09ebd7b3",
+      "size": 138788,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/49b3fa5edd39ad35dcb3b3d2b346923c09ebd7b3"
+    },
+    {
+      "path": "Figuras/SolucoesExistentes/pivotell_retirada.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e13f387172be68b7719d3dc6d8dee9a9323fef98",
+      "size": 137551,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/e13f387172be68b7719d3dc6d8dee9a9323fef98"
+    },
+    {
+      "path": "Figuras/Validacao20261126",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "0a3259903b323362f2bf1606a111f04e5b0ee986",
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/trees/0a3259903b323362f2bf1606a111f04e5b0ee986"
+    },
+    {
+      "path": "Figuras/Validacao20261126/central_eletronica.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ce572b546126059dffec03c3873715939f4c48d4",
+      "size": 217831,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/ce572b546126059dffec03c3873715939f4c48d4"
+    },
+    {
+      "path": "Figuras/Validacao20261126/central_externa.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e7270b086de04a0a533276d516918be884526ca0",
+      "size": 154484,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/e7270b086de04a0a533276d516918be884526ca0"
+    },
+    {
+      "path": "Figuras/Validacao20261126/conjunto.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5537c55eb92071f7663c4dfa1fa904c04138a2af",
+      "size": 156920,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/5537c55eb92071f7663c4dfa1fa904c04138a2af"
+    },
+    {
+      "path": "Figuras/Validacao20261126/desfechos_ciclos.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4d2d59874f272f72ba1486c43167effd1d667d78",
+      "size": 46374,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/4d2d59874f272f72ba1486c43167effd1d667d78"
+    },
+    {
+      "path": "Figuras/Validacao20261126/faixas_calibracao.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f7f7e9e62e60fb1428961a8d8ba5c0adee71a8c6",
+      "size": 117025,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/f7f7e9e62e60fb1428961a8d8ba5c0adee71a8c6"
+    },
+    {
+      "path": "Figuras/Validacao20261126/intermediario.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "109ad6d8a012641bec934b1f6c7fd08b45190100",
+      "size": 141132,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/109ad6d8a012641bec934b1f6c7fd08b45190100"
+    },
+    {
+      "path": "Figuras/Validacao20261126/intermediario_chicote.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f98ff1a7fc18d16f4547487b3a1670b3b678017d",
+      "size": 210054,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/f98ff1a7fc18d16f4547487b3a1670b3b678017d"
+    },
+    {
+      "path": "Figuras/Validacao20261126/mecanismo.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0088fbc822da445bc844377f21def1cf15a89b77",
+      "size": 152311,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/0088fbc822da445bc844377f21def1cf15a89b77"
+    },
+    {
+      "path": "Figuras/Validacao20261126/sub_eletronica.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "89cfa8db6d5263539d3645edf39ccd6a59951efe",
+      "size": 194351,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/89cfa8db6d5263539d3645edf39ccd6a59951efe"
+    },
+    {
+      "path": "Figuras/Validacao20261126/submodulo.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9e066c3c4262c9093799e9d9321fc052e8afdaaf",
+      "size": 155291,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/9e066c3c4262c9093799e9d9321fc052e8afdaaf"
+    },
+    {
+      "path": "Figuras/agent_01_arquitetura_conexoes.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "45b6080ef903f5dfa0aa2e24d42d6ef088177f76",
+      "size": 1249466,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/45b6080ef903f5dfa0aa2e24d42d6ef088177f76"
+    },
+    {
+      "path": "Figuras/agent_02_fluxo_escrita_aprovacao.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1a78a85b564df8c6e6cd5285fce0ece531dd5f24",
+      "size": 1243211,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/1a78a85b564df8c6e6cd5285fce0ece531dd5f24"
+    },
+    {
+      "path": "Figuras/comp1_camadas_seguranca_agente_2d293b60191f4cf4bc9ab4a0c005b9e3.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4a48544855f4c7ce8b3674c16c00760142810e68",
+      "size": 1326633,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/4a48544855f4c7ce8b3674c16c00760142810e68"
+    },
+    {
+      "path": "Figuras/comp1_fluxos_dosecerta_independentes_3a025993e5504fae9cfa61fd121d383b.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "96958e5f5551bb9661c18443c5bb440e58190b13",
+      "size": 1434320,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/96958e5f5551bb9661c18443c5bb440e58190b13"
+    },
+    {
+      "path": "Figuras/comp1_mapa_ferramentas_dosecerta_f5c1108d440249b5b00e34cd4968942a.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8bacd379304a438fbbb77dd3b9291bc701eaa336",
+      "size": 1421244,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/8bacd379304a438fbbb77dd3b9291bc701eaa336"
+    },
+    {
+      "path": "Figuras/comp1_protocolo_avaliacao_agente_4f9189241f134667810b358d262b14ff.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "157a7ef27a33a4f2d33287c67bf80064e7f65f2a",
+      "size": 1471732,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/157a7ef27a33a4f2d33287c67bf80064e7f65f2a"
+    },
+    {
+      "path": "Figuras/comp1_validacao_agente_evidencias_b0b716c080ee4de3b90586d845eae219.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8ab6b176887b0415aba27200d35cd69a85a0208d",
+      "size": 1447700,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/8ab6b176887b0415aba27200d35cd69a85a0208d"
+    },
+    {
+      "path": "Figuras/fig_arquitetura_dosecerta_2d9b511c35134b6f93e0d5c6b8120788.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f4f59f5fe57cbafc5f9245cf795ac251ce696673",
+      "size": 1419816,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/f4f59f5fe57cbafc5f9245cf795ac251ce696673"
+    },
+    {
+      "path": "Figuras/fig_dosecerta_validacao_4b66140c8fc44c7a8a69679bb95582a3.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "72a0de918305ff3f0617bfa3c575ca6ab3c2e1e5",
+      "size": 1576402,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/72a0de918305ff3f0617bfa3c575ca6ab3c2e1e5"
+    },
+    {
+      "path": "Figuras/img_02_tela_app_artigo.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9c63257eac1d3ec6d0857c39757c56bdc4da51d1",
+      "size": 147823,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/9c63257eac1d3ec6d0857c39757c56bdc4da51d1"
+    },
+    {
+      "path": "Figuras/img_03_tela_app_artigo.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "aab12aec5a8a084c717570adfaa9226c0a7d0bf9",
+      "size": 122649,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/aab12aec5a8a084c717570adfaa9226c0a7d0bf9"
+    },
+    {
+      "path": "Figuras/img_04_tela_app_artigo.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f88c6559d92c111b9648ad0a3548305cae4c7cf6",
+      "size": 154651,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/f88c6559d92c111b9648ad0a3548305cae4c7cf6"
+    },
+    {
+      "path": "Figuras/img_05_tela_app_artigo.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8262ffd9654dd4bc4d83026db10dbe7c403fb8c7",
+      "size": 102578,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/8262ffd9654dd4bc4d83026db10dbe7c403fb8c7"
+    },
+    {
+      "path": "Figuras/img_medication_system_diagram_a4c95dbdcf6b4824b79d18047235e7c7.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e38a68892dc5c969e101c463b79527586b735c04",
+      "size": 1236370,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/e38a68892dc5c969e101c463b79527586b735c04"
+    },
+    {
+      "path": "LEIA-ME_ATUALIZACAO_ROTINA.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "dc66b892173b7c126b828c120d97722f198d6cdd",
+      "size": 5098,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/dc66b892173b7c126b828c120d97722f198d6cdd"
+    },
+    {
+      "path": "LEIA-ME_CORRECAO.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "64276d3e3ddc83ebc345e872b0fd8ea26658d368",
+      "size": 3802,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/64276d3e3ddc83ebc345e872b0fd8ea26658d368"
+    },
+    {
+      "path": "LEIA-ME_REVISAO.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b54856ec7b246b466e53c9c1855557e6fd590a00",
+      "size": 9256,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/b54856ec7b246b466e53c9c1855557e6fd590a00"
+    },
+    {
+      "path": "MANIFESTO_SHA256.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a8085f8aaaea4b39a5ed93721a5416ea15025057",
+      "size": 22717,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/a8085f8aaaea4b39a5ed93721a5416ea15025057"
+    },
+    {
+      "path": "PENDENCIAS_ABERTAS.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fe51488c7066f6687ef680d6bfaa4f7768ef205c",
+      "size": 3,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/fe51488c7066f6687ef680d6bfaa4f7768ef205c"
+    },
+    {
+      "path": "PENDENCIAS_ABERTAS.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c8e3b36bc16e438978e9b7b4c754819d6fe060dc",
+      "size": 254,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/c8e3b36bc16e438978e9b7b4c754819d6fe060dc"
+    },
+    {
+      "path": "PENDENCIAS_ENCERRADAS.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "08ef9325fada0437415d3e9d3ee0ffb9b0249b32",
+      "size": 967,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/08ef9325fada0437415d3e9d3ee0ffb9b0249b32"
+    },
+    {
+      "path": "PosTextual",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "09f4cf9bdae830d63a206a18b196358b8017f517",
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/trees/09f4cf9bdae830d63a206a18b196358b8017f517"
+    },
+    {
+      "path": "PosTextual/anexos.tex",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2b1f88cfe75612323ec93dc65455e8c852ce8daa",
+      "size": 3399,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/2b1f88cfe75612323ec93dc65455e8c852ce8daa"
+    },
+    {
+      "path": "PosTextual/apendices.tex",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c4d82c9f86c8d9837e00de620b5b10257ee9b10f",
+      "size": 10521,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/c4d82c9f86c8d9837e00de620b5b10257ee9b10f"
+    },
+    {
+      "path": "PosTextual/desenhos_v75.tex",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5c64a5ee31b4c95fc8b2017c122c0f0085b479a6",
+      "size": 438,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/5c64a5ee31b4c95fc8b2017c122c0f0085b479a6"
+    },
+    {
+      "path": "PosTextual/eletrica_detalhada.tex",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "252e27839f71dcd0e50f26061ea38e39fc2001e7",
+      "size": 13802,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/252e27839f71dcd0e50f26061ea38e39fc2001e7"
+    },
+    {
+      "path": "PosTextual/esquema_documental.tex",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3bcd96b6325f922b286eb0ff1dac73cb276b114a",
+      "size": 4328,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/3bcd96b6325f922b286eb0ff1dac73cb276b114a"
+    },
+    {
+      "path": "PosTextual/roteiro_visual_usuario.tex",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "87b42f269d6d589e8b8c19fadb470ebe895039bb",
+      "size": 8104,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/87b42f269d6d589e8b8c19fadb470ebe895039bb"
+    },
+    {
+      "path": "PreTextual",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "067c1a6226b93fc5ddfaa422496826366ff01872",
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/trees/067c1a6226b93fc5ddfaa422496826366ff01872"
+    },
+    {
+      "path": "PreTextual/abreviaturas_siglas.tex",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e02fb5c1c34b93f170b3c6efab4f3172b6e2be41",
+      "size": 3917,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/e02fb5c1c34b93f170b3c6efab4f3172b6e2be41"
+    },
+    {
+      "path": "PreTextual/abstract.tex",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "22162875c61ba6abaa8cf9a42c1589b094e1cdeb",
+      "size": 2559,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/22162875c61ba6abaa8cf9a42c1589b094e1cdeb"
+    },
+    {
+      "path": "PreTextual/agradecimentos.tex",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c8fef232ed92dd71fffd4757927e9c8fec42a7b9",
+      "size": 2332,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/c8fef232ed92dd71fffd4757927e9c8fec42a7b9"
+    },
+    {
+      "path": "PreTextual/dedicatoria.tex",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b526789311297b8f3aa5da8270cb259b4fab0bde",
+      "size": 499,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/b526789311297b8f3aa5da8270cb259b4fab0bde"
+    },
+    {
+      "path": "PreTextual/epigrafe.tex",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "736c939484e50145203998794342d729c744c035",
+      "size": 735,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/736c939484e50145203998794342d729c744c035"
+    },
+    {
+      "path": "PreTextual/fichacatalografica.tex",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a37d6ed1fcf201e27b97d482013866f813fe2fd3",
+      "size": 81,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/a37d6ed1fcf201e27b97d482013866f813fe2fd3"
+    },
+    {
+      "path": "PreTextual/folhadeaprovacao.tex",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "85ae7dd8cb0c78576686cccd2a704da1d888ab9d",
+      "size": 1758,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/85ae7dd8cb0c78576686cccd2a704da1d888ab9d"
+    },
+    {
+      "path": "PreTextual/pendencias_revisao.tex",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "182c6a979db502edebf840f83fba93de0e711029",
+      "size": 156,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/182c6a979db502edebf840f83fba93de0e711029"
+    },
+    {
+      "path": "PreTextual/resumo.tex",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "489d63257669b06e73f54d83a1db2b790fff74c6",
+      "size": 2573,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/489d63257669b06e73f54d83a1db2b790fff74c6"
+    },
+    {
+      "path": "PreTextual/simbolos.tex",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b6fb124d6f835e363f9092118a5a89c20b846d75",
+      "size": 219,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/b6fb124d6f835e363f9092118a5a89c20b846d75"
+    },
+    {
+      "path": "README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "30c2d8ce9fe45d82e480380ca47f4e739036273d",
+      "size": 6293,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/30c2d8ce9fe45d82e480380ca47f4e739036273d"
+    },
+    {
+      "path": "RECORTES_FOTOGRAFIAS.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c5ff4f6ec863db73dcdab6df91d7593fb9f39b0d",
+      "size": 715,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/c5ff4f6ec863db73dcdab6df91d7593fb9f39b0d"
+    },
+    {
+      "path": "REVISAO",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "da9e2a3ceb39b9fe0a8635fafd87a0d6beb275b3",
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/trees/da9e2a3ceb39b9fe0a8635fafd87a0d6beb275b3"
+    },
+    {
+      "path": "REVISAO/CORRECOES_22_PENDENCIAS_20261130.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9e4090fce12cbc8823cc13d1745daf4fafd7f278",
+      "size": 10924,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/9e4090fce12cbc8823cc13d1745daf4fafd7f278"
+    },
+    {
+      "path": "REVISAO/ajuste_entidades_e_modalidades_citacao.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5b27a4a95bb76a8a3ee1090f1d1aa0f46f9ae81b",
+      "size": 5716,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/5b27a4a95bb76a8a3ee1090f1d1aa0f46f9ae81b"
+    },
+    {
+      "path": "REVISAO/ajuste_entidades_e_modalidades_citacao.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "928335c687f3e558c8cbc6e97541e51a93592ba8",
+      "size": 33970,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/928335c687f3e558c8cbc6e97541e51a93592ba8"
+    },
+    {
+      "path": "REVISAO/alteracoes_README01.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3260fd57932446d72299e0b8c9695e9f437d5633",
+      "size": 22362,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/3260fd57932446d72299e0b8c9695e9f437d5633"
+    },
+    {
+      "path": "REVISAO/alteracoes_atualizacao_20261128.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4e6c57fee8fcd1c84780348d17115767c31dc76c",
+      "size": 77707,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/4e6c57fee8fcd1c84780348d17115767c31dc76c"
+    },
+    {
+      "path": "REVISAO/alteracoes_textuais.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "25173f4a6e98deec48ddee47e88c3655e339a9cd",
+      "size": 189718,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/25173f4a6e98deec48ddee47e88c3655e339a9cd"
+    },
+    {
+      "path": "REVISAO/arquivos_alterados_anterior.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f4d84f28c6146e959dfcf16f2fb2b98d2fdd4462",
+      "size": 24329,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/f4d84f28c6146e959dfcf16f2fb2b98d2fdd4462"
+    },
+    {
+      "path": "REVISAO/arquivos_atualizacao_20261128.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c9a5465d5df533822cbb8a0e70709392591896bf",
+      "size": 8876,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/c9a5465d5df533822cbb8a0e70709392591896bf"
+    },
+    {
+      "path": "REVISAO/arquivos_correcao_FEI.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c046ad92f59f02828d6b276278de282ab40403cc",
+      "size": 3522,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/c046ad92f59f02828d6b276278de282ab40403cc"
+    },
+    {
+      "path": "REVISAO/arquivos_corrigidos.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ffa218ce18e8cb34c72d17db074d43576632d9a9",
+      "size": 1905,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/ffa218ce18e8cb34c72d17db074d43576632d9a9"
+    },
+    {
+      "path": "REVISAO/arquivos_editados_20261130.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "eeef28e3a0e706530f71ac977e38b4415777e5a1",
+      "size": 864,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/eeef28e3a0e706530f71ac977e38b4415777e5a1"
+    },
+    {
+      "path": "REVISAO/auditoria_citacoes_abnt.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "afae43f2ac7760f9b13203ab1588f79f4bfaf1d1",
+      "size": 16668,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/afae43f2ac7760f9b13203ab1588f79f4bfaf1d1"
+    },
+    {
+      "path": "REVISAO/avisos_revisao_restaurados.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "879e750d194bbdf738bc717ff85d381072948e14",
+      "size": 255,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/879e750d194bbdf738bc717ff85d381072948e14"
+    },
+    {
+      "path": "REVISAO/candidatos_limpeza.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d951d706d48ca7d4d9e814bff0aa397b8f293765",
+      "size": 5426,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/d951d706d48ca7d4d9e814bff0aa397b8f293765"
+    },
+    {
+      "path": "REVISAO/checagem_entrega_20261130.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "028ec263f7383389e155ae6e6ef0822bb513c4b0",
+      "size": 1031,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/028ec263f7383389e155ae6e6ef0822bb513c4b0"
+    },
+    {
+      "path": "REVISAO/checagem_estatica.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "167c8816e30d5729c361da49fe1b817176c1296b",
+      "size": 5002,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/167c8816e30d5729c361da49fe1b817176c1296b"
+    },
+    {
+      "path": "REVISAO/conferencia_final_sem_compilar.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "18e80b5bea324a8468d00f4bc912bb1ed70c7718",
+      "size": 3617,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/18e80b5bea324a8468d00f4bc912bb1ed70c7718"
+    },
+    {
+      "path": "REVISAO/conferencia_recortes.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0cf048b7030f3651eb7b849f8fd92dbd5aa00a27",
+      "size": 359035,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/0cf048b7030f3651eb7b849f8fd92dbd5aa00a27"
+    },
+    {
+      "path": "REVISAO/correcao_20261130",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "c5c89bf25640148d8d398c34c398377de8352c1f",
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/trees/c5c89bf25640148d8d398c34c398377de8352c1f"
+    },
+    {
+      "path": "REVISAO/correcao_20261130/AUDITORIA_ALTERACOES.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "097e22a43215f2fd2a27cb2626e4f68fc9f1d090",
+      "size": 11926,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/097e22a43215f2fd2a27cb2626e4f68fc9f1d090"
+    },
+    {
+      "path": "REVISAO/correcao_20261130/HISTORICO_PRESERVADO.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "33688019c8a2922b0458f50ff0a57f106e7ebcd4",
+      "size": 451514,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/33688019c8a2922b0458f50ff0a57f106e7ebcd4"
+    },
+    {
+      "path": "REVISAO/correcao_20261130/SHA256_ARQUIVOS_ENTREGUES.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d39ec945f3986f3296d6621bfb48bae20a3c9194",
+      "size": 4609,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/d39ec945f3986f3296d6621bfb48bae20a3c9194"
+    },
+    {
+      "path": "REVISAO/correcao_20261130/auditoria_citacoes_abnt.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d6573283ec4dd253474310c79eff913ee3e1b324",
+      "size": 17628,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/d6573283ec4dd253474310c79eff913ee3e1b324"
+    },
+    {
+      "path": "REVISAO/correcao_20261130/checagem_estatica.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "94c70bdbafa4dacf80f37ecccfacaeb77ad59d22",
+      "size": 2559,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/94c70bdbafa4dacf80f37ecccfacaeb77ad59d22"
+    },
+    {
+      "path": "REVISAO/correcao_20261130/testes_regressao.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "938751f71b02d292d28b8206a8efb6b5ea950d7e",
+      "size": 2031,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/938751f71b02d292d28b8206a8efb6b5ea950d7e"
+    },
+    {
+      "path": "REVISAO/correcao_citacoes_abnt.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7d800aa5a3ced0eb601b3e8ace5d3769df4ca645",
+      "size": 108121,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/7d800aa5a3ced0eb601b3e8ace5d3769df4ca645"
+    },
+    {
+      "path": "REVISAO/correcao_citacoes_redacao.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5497aa276983685dc45234c077ce29a0e1b96e80",
+      "size": 9473,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/5497aa276983685dc45234c077ce29a0e1b96e80"
+    },
+    {
+      "path": "REVISAO/correcao_formatacao_FEI.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ef2bdb1ba7c2cba59655299e069a892ab3ff0cc7",
+      "size": 1677,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/ef2bdb1ba7c2cba59655299e069a892ab3ff0cc7"
+    },
+    {
+      "path": "REVISAO/correcao_formatacao_FEI.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cd880d352f97bcae0f1a21d9f6723c871451f804",
+      "size": 24862,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/cd880d352f97bcae0f1a21d9f6723c871451f804"
+    },
+    {
+      "path": "REVISAO/correcao_metadados_bibtex.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5c1481d551f7c4696b5d51375cfb36eb94a6706d",
+      "size": 47588,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/5c1481d551f7c4696b5d51375cfb36eb94a6706d"
+    },
+    {
+      "path": "REVISAO/correcoes.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e935b7b14c6917d8397d2765e7e407f4070df73f",
+      "size": 25636,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/e935b7b14c6917d8397d2765e7e407f4070df73f"
+    },
+    {
+      "path": "REVISAO/criterios_citacoes.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cb4db0d3943d127e7f2df9c19158589e5a31f549",
+      "size": 2246,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/cb4db0d3943d127e7f2df9c19158589e5a31f549"
+    },
+    {
+      "path": "REVISAO/entrega_citacoes_abnt.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "599d485a62a5c8caebf40f9e3a7fceb61e90f43b",
+      "size": 1377,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/599d485a62a5c8caebf40f9e3a7fceb61e90f43b"
+    },
+    {
+      "path": "REVISAO/fontes_armazenamento",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "9ab01e39dd8d65d74edc6fea2a4adea22107f779",
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/trees/9ab01e39dd8d65d74edc6fea2a4adea22107f779"
+    },
+    {
+      "path": "REVISAO/fontes_armazenamento/01_Texto_adicional.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "389d3541d4eee346a97f9fe552f3c2fa15028414",
+      "size": 44897,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/389d3541d4eee346a97f9fe552f3c2fa15028414"
+    },
+    {
+      "path": "REVISAO/fontes_armazenamento/04_Referencias_armazenamento.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "440708bd9a30b83bad90180103ba17c10fad5d44",
+      "size": 10701,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/440708bd9a30b83bad90180103ba17c10fad5d44"
+    },
+    {
+      "path": "REVISAO/fontes_armazenamento/05_Pesquisa_armazenamento_completa.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "18c2c132e2f2322f0f3b11075b7b38336973a36c",
+      "size": 83701,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/18c2c132e2f2322f0f3b11075b7b38336973a36c"
+    },
+    {
+      "path": "REVISAO/fontes_armazenamento/fig_armazenamento_original.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8e31018930f13ac091c24716bba1e4982492662d",
+      "size": 306272,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/8e31018930f13ac091c24716bba1e4982492662d"
+    },
+    {
+      "path": "REVISAO/fontes_atualizacao_20261128.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "03cc3754f1084ba6cc7f8d581c72e71181fa1641",
+      "size": 1737,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/03cc3754f1084ba6cc7f8d581c72e71181fa1641"
+    },
+    {
+      "path": "REVISAO/fontes_visao",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "b232ecf6abb275973b50e3f23d251649dfe0fd7d",
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/trees/b232ecf6abb275973b50e3f23d251649dfe0fd7d"
+    },
+    {
+      "path": "REVISAO/fontes_visao/DoseCerta_Visao_Computacional.docx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "06653e8bdf5509c68162d52ff31552ee738baa42",
+      "size": 40027,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/06653e8bdf5509c68162d52ff31552ee738baa42"
+    },
+    {
+      "path": "REVISAO/historico_pre_respostas_20261130",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "80e63ad81d919dd9396fea5c7355b3fdff81e8a0",
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/trees/80e63ad81d919dd9396fea5c7355b3fdff81e8a0"
+    },
+    {
+      "path": "REVISAO/historico_pre_respostas_20261130/MANIFESTO_SHA256.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a8085f8aaaea4b39a5ed93721a5416ea15025057",
+      "size": 22717,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/a8085f8aaaea4b39a5ed93721a5416ea15025057"
+    },
+    {
+      "path": "REVISAO/historico_pre_respostas_20261130/PENDENCIAS_ABERTAS.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ea5985d07d9d4e85833bccb81d479914c19f13c2",
+      "size": 28195,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/ea5985d07d9d4e85833bccb81d479914c19f13c2"
+    },
+    {
+      "path": "REVISAO/historico_pre_respostas_20261130/README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8e82ba85888bff194f01fa5e2401fd58c8963701",
+      "size": 14646,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/8e82ba85888bff194f01fa5e2401fd58c8963701"
+    },
+    {
+      "path": "REVISAO/historico_pre_respostas_20261130/avisos_revisao_restaurados.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5ba8e5ee75cebf09be166a7f162a112ec6b9d238",
+      "size": 10782,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/5ba8e5ee75cebf09be166a7f162a112ec6b9d238"
+    },
+    {
+      "path": "REVISAO/historico_pre_respostas_20261130/pendencias.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c7ac98e67406623b81085558c24ee48de9328fa8",
+      "size": 26362,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/c7ac98e67406623b81085558c24ee48de9328fa8"
+    },
+    {
+      "path": "REVISAO/imagens_reais_incorporadas.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "dd828be0aa900c2038b0b603fd2846fb46491f8e",
+      "size": 4083,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/dd828be0aa900c2038b0b603fd2846fb46491f8e"
+    },
+    {
+      "path": "REVISAO/manifesto_pacote.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9eb219e98b340f738000d22045d0af79a72ef416",
+      "size": 12269,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/9eb219e98b340f738000d22045d0af79a72ef416"
+    },
+    {
+      "path": "REVISAO/manifesto_pre_edicao.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d9d2699109640d89e98090f98d140b209b2b61c1",
+      "size": 18022,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/d9d2699109640d89e98090f98d140b209b2b61c1"
+    },
+    {
+      "path": "REVISAO/manifesto_recortes.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "39ca3e87ad1d57cfc60e29cb49b6340c0ae1be26",
+      "size": 15683,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/39ca3e87ad1d57cfc60e29cb49b6340c0ae1be26"
+    },
+    {
+      "path": "REVISAO/metadados_preservados.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4ede46320b6962beb2dc743727dac2b8f17f84a5",
+      "size": 430,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/4ede46320b6962beb2dc743727dac2b8f17f84a5"
+    },
+    {
+      "path": "REVISAO/normalizacao_datas_nao_identificadas.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a8531af5323834157c165a41ca5fc7536c4edcac",
+      "size": 4582,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/a8531af5323834157c165a41ca5fc7536c4edcac"
+    },
+    {
+      "path": "REVISAO/pendencias_originais.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "90b5fa198381dbfe63f0426c5dd718d54497d345",
+      "size": 25635,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/90b5fa198381dbfe63f0426c5dd718d54497d345"
+    },
+    {
+      "path": "REVISAO/proveniencia_pacote_20261130.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "52780c5a741083d5ff71cce032e9b3e5b7955a1b",
+      "size": 803,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/52780c5a741083d5ff71cce032e9b3e5b7955a1b"
+    },
+    {
+      "path": "REVISAO/recuperacao_coesao.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4f48acd4249deb89a9c1844a29a748b3b332f5c1",
+      "size": 1462,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/4f48acd4249deb89a9c1844a29a748b3b332f5c1"
+    },
+    {
+      "path": "REVISAO/respostas_22_pendencias_20261130.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cbc85773d42984e51acdbb5691bd9a23d45f761e",
+      "size": 6976,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/cbc85773d42984e51acdbb5691bd9a23d45f761e"
+    },
+    {
+      "path": "REVISAO/restauracao_avisos.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "880efba14d2864203e729d4819d0716a1e193859",
+      "size": 42672,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/880efba14d2864203e729d4819d0716a1e193859"
+    },
+    {
+      "path": "REVISAO/resultado_estatico_atual.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cc3246888106932f350a073b2c088cee19aff1f7",
+      "size": 2355,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/cc3246888106932f350a073b2c088cee19aff1f7"
+    },
+    {
+      "path": "REVISAO/saida_checagem_estatica.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "11a900e51913d13d2e383cc06b019097411363b7",
+      "size": 542,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/11a900e51913d13d2e383cc06b019097411363b7"
+    },
+    {
+      "path": "REVISAO/saida_compilacao_atualizacao.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f339414696047bd3fd71fc9f4cedf0e4ac630f9a",
+      "size": 626,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/f339414696047bd3fd71fc9f4cedf0e4ac630f9a"
+    },
+    {
+      "path": "REVISAO/saida_compilacao_correcao_FEI.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f339414696047bd3fd71fc9f4cedf0e4ac630f9a",
+      "size": 626,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/f339414696047bd3fd71fc9f4cedf0e4ac630f9a"
+    },
+    {
+      "path": "REVISAO/template_FEI_texto_indexado.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e51b0641f920524109ec20912d701849e1500f9d",
+      "size": 10604,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/e51b0641f920524109ec20912d701849e1500f9d"
+    },
+    {
+      "path": "REVISAO/testes_atualizacao_20261128.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1616324f814656a9b5cd0f21933fe34c36c2acf9",
+      "size": 2583,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/1616324f814656a9b5cd0f21933fe34c36c2acf9"
+    },
+    {
+      "path": "REVISAO/testes_correcao_FEI.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "21b8a635d1740b343023d0381913c2015da22750",
+      "size": 3493,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/21b8a635d1740b343023d0381913c2015da22750"
+    },
+    {
+      "path": "REVISAO/testes_executados.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c31aab61588053e211d96943b3a57bfb1e8a069e",
+      "size": 401,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/c31aab61588053e211d96943b3a57bfb1e8a069e"
+    },
+    {
+      "path": "REVISAO/testes_finais_citacoes_abnt.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e17b67a7462e0a4ed0b3f3063e89f82b0da812e7",
+      "size": 3732,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/e17b67a7462e0a4ed0b3f3063e89f82b0da812e7"
+    },
+    {
+      "path": "REVISAO/testes_restauracao_avisos.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "77f78bd3b8ff2432c007972e3eadc8cab65cb734",
+      "size": 388,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/77f78bd3b8ff2432c007972e3eadc8cab65cb734"
+    },
+    {
+      "path": "REVISAO/verificacao_README01.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "06ff1accc7fb2010e887c8948184789f11d4483d",
+      "size": 6484,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/06ff1accc7fb2010e887c8948184789f11d4483d"
+    },
+    {
+      "path": "REVISAO/verificacao_local.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "68152470ee27a9f485f9909af9525798f6c46fe8",
+      "size": 252,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/68152470ee27a9f485f9909af9525798f6c46fe8"
+    },
+    {
+      "path": "REVISAO/verificar_entrega_20261130.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "404951953bba58ee3991352e4f1e71fce0dcdd55",
+      "size": 7488,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/404951953bba58ee3991352e4f1e71fce0dcdd55"
+    },
+    {
+      "path": "REVISAO_20261130",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "072d75bb187ace96810e248ac9b73feb0e807208",
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/trees/072d75bb187ace96810e248ac9b73feb0e807208"
+    },
+    {
+      "path": "REVISAO_20261130/LEIA-ME.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a97e76869f97d242bdca06910d269444ebb9e809",
+      "size": 3929,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/a97e76869f97d242bdca06910d269444ebb9e809"
+    },
+    {
+      "path": "REVISAO_20261130/MANIFESTO_SHA256.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6f72b7ccf83b59dfd7d717b02f0380695d98a6a1",
+      "size": 5478,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/6f72b7ccf83b59dfd7d717b02f0380695d98a6a1"
+    },
+    {
+      "path": "REVISAO_20261130/VERIFICACAO.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a9706f4fa1bec8b83672b413980139d64afd68a3",
+      "size": 2031,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/a9706f4fa1bec8b83672b413980139d64afd68a3"
+    },
+    {
+      "path": "REVISAO_20261130/alteracoes.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bb5faba33a5e1fda82ac7e56cd375df94838f220",
+      "size": 10014,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/bb5faba33a5e1fda82ac7e56cd375df94838f220"
+    },
+    {
+      "path": "REVISAO_20261130/verificacao_estatica.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e37040795b8e161d45bbfb6defe519ba3bde5837",
+      "size": 3904,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/e37040795b8e161d45bbfb6defe519ba3bde5837"
+    },
+    {
+      "path": "REVISAO_20261130_ROTINA",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "8852b0ba5217c5ef91deaf6ba4aec8aac32b6b44",
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/trees/8852b0ba5217c5ef91deaf6ba4aec8aac32b6b44"
+    },
+    {
+      "path": "REVISAO_20261130_ROTINA/MANIFESTO_SHA256.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "61de0e9b55fd8715db64ea4328922451bf52d998",
+      "size": 10418,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/61de0e9b55fd8715db64ea4328922451bf52d998"
+    },
+    {
+      "path": "REVISAO_20261130_ROTINA/VERIFICACAO_ATUAL.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8d5378a05892a9af6d0eab463457b7c260a0ae18",
+      "size": 1220,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/8d5378a05892a9af6d0eab463457b7c260a0ae18"
+    },
+    {
+      "path": "REVISAO_20261130_ROTINA/audit_report.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5882b320d56e7679868ab3039af2a44ca1c2e640",
+      "size": 315,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/5882b320d56e7679868ab3039af2a44ca1c2e640"
+    },
+    {
+      "path": "REVISAO_20261130_ROTINA/capturas_manifesto.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "115d5bda35ba7010eb76c378ad630588a08bd7e5",
+      "size": 4896,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/115d5bda35ba7010eb76c378ad630588a08bd7e5"
+    },
+    {
+      "path": "REVISAO_20261130_ROTINA/classificacao.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7d9ce15a1929cc6066d591dfd21bd527865ccb29",
+      "size": 11510,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/7d9ce15a1929cc6066d591dfd21bd527865ccb29"
+    },
+    {
+      "path": "REVISAO_20261130_ROTINA/historico_atualizacao_anterior",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "b1d3970397dd4b5374576bc96d24ed00f30bdd0b",
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/trees/b1d3970397dd4b5374576bc96d24ed00f30bdd0b"
+    },
+    {
+      "path": "REVISAO_20261130_ROTINA/historico_atualizacao_anterior/LEIA-ME.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a97e76869f97d242bdca06910d269444ebb9e809",
+      "size": 3929,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/a97e76869f97d242bdca06910d269444ebb9e809"
+    },
+    {
+      "path": "REVISAO_20261130_ROTINA/historico_atualizacao_anterior/MANIFESTO_SHA256.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6f72b7ccf83b59dfd7d717b02f0380695d98a6a1",
+      "size": 5478,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/6f72b7ccf83b59dfd7d717b02f0380695d98a6a1"
+    },
+    {
+      "path": "REVISAO_20261130_ROTINA/historico_atualizacao_anterior/VERIFICACAO.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a9706f4fa1bec8b83672b413980139d64afd68a3",
+      "size": 2031,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/a9706f4fa1bec8b83672b413980139d64afd68a3"
+    },
+    {
+      "path": "VALIDACAO_E_COMPILACAO.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b145f921940582dd3c6e489c67cd880ed214c87f",
+      "size": 3746,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/b145f921940582dd3c6e489c67cd880ed214c87f"
+    },
+    {
+      "path": "aplicar_em_copia.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ddfc411cb33b052620f5bac37583d0a737b0ccd2",
+      "size": 5870,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/ddfc411cb33b052620f5bac37583d0a737b0ccd2"
+    },
+    {
+      "path": "auditar_citacoes.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2fd9a5a69f712248d404e9eb38897d81b94f0c4a",
+      "size": 6307,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/2fd9a5a69f712248d404e9eb38897d81b94f0c4a"
+    },
+    {
+      "path": "bibliografia.bib",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "classe",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "2d717061d7bd1049530f039d3277ff7206b97c81",
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/trees/2d717061d7bd1049530f039d3277ff7206b97c81"
+    },
+    {
+      "path": "classe/ABNT6023-10520.sty",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "58f87249f8414fdc75698eb592cf205f0565dd6a",
+      "size": 758,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/58f87249f8414fdc75698eb592cf205f0565dd6a"
+    },
+    {
+      "path": "classe/USPSC.cls",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0cc1b07bd97688b2ed1978786541e984a527ce1d",
+      "size": 51728,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/0cc1b07bd97688b2ed1978786541e984a527ce1d"
+    },
+    {
+      "path": "classe/abntex2-alf-USPSC.bst",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2674ebf175db2080ccd1b33453b1e9378128b2e8",
+      "size": 60761,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/2674ebf175db2080ccd1b33453b1e9378128b2e8"
+    },
+    {
+      "path": "classe/abntex2-alfeng-USPSC.bst",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c2814dc8eaed4950ba908f80f0864a0f4d2f77c7",
+      "size": 60674,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/c2814dc8eaed4950ba908f80f0864a0f4d2f77c7"
+    },
+    {
+      "path": "classe/abntex2-num-USPSC.bst",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3ea54ac87bf310b8705ceff8dc76331d1d92dc71",
+      "size": 60318,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/3ea54ac87bf310b8705ceff8dc76331d1d92dc71"
+    },
+    {
+      "path": "classe/abntex2-numeng-USPSC.bst",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8bf5ae120eaed20ab3a8459ad7daa48ecbd66c24",
+      "size": 60314,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/8bf5ae120eaed20ab3a8459ad7daa48ecbd66c24"
+    },
+    {
+      "path": "compilar.sh",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "961dbf6d199f333c3e517648d9556ff801ecbadc",
+      "size": 144,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/961dbf6d199f333c3e517648d9556ff801ecbadc"
+    },
+    {
+      "path": "compilar_banca.bat",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e60410d109e8194a4649931f6e4a43c35d3bf25d",
+      "size": 236,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/e60410d109e8194a4649931f6e4a43c35d3bf25d"
+    },
+    {
+      "path": "compilar_banca.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f2f99924bb60b6a62bd7b292461b34f677d52670",
+      "size": 5323,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/f2f99924bb60b6a62bd7b292461b34f677d52670"
+    },
+    {
+      "path": "compilar_banca.sh",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d76a030ce2586cbe92f53f271b4294ca9811ca70",
+      "size": 67,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/d76a030ce2586cbe92f53f271b4294ca9811ca70"
+    },
+    {
+      "path": "dosecerta_estrutura_capitulos.tex",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1ffafde3fe81ba5d6d240372fca4274000402b2d",
+      "size": 190,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/1ffafde3fe81ba5d6d240372fca4274000402b2d"
+    },
+    {
+      "path": "dosecerta_pedidos_finais_grupo.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d194ee553c4ac6b792fcead7058e62abcc7be204",
+      "size": 1210,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/d194ee553c4ac6b792fcead7058e62abcc7be204"
+    },
+    {
+      "path": "gerar_referencias.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "356cab16ada19333da22e98b80f3054e1536ccc5",
+      "size": 4899,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/356cab16ada19333da22e98b80f3054e1536ccc5"
+    },
+    {
+      "path": "main.bbl.backup-20261129-175938",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1c53154ee9103f14fadaa15ef6a41eeada5cdbbe",
+      "size": 25279,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/1c53154ee9103f14fadaa15ef6a41eeada5cdbbe"
+    },
+    {
+      "path": "main.bbl.backup-20261129-180555",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "39f6a06211d3002b9be9cb77d8de0b66421d3b7c",
+      "size": 25098,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/39f6a06211d3002b9be9cb77d8de0b66421d3b7c"
+    },
+    {
+      "path": "main.bbl.backup-20261129-180622",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "39f6a06211d3002b9be9cb77d8de0b66421d3b7c",
+      "size": 25098,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/39f6a06211d3002b9be9cb77d8de0b66421d3b7c"
+    },
+    {
+      "path": "main.bbl.backup-20261129-180857",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "39f6a06211d3002b9be9cb77d8de0b66421d3b7c",
+      "size": 25098,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/39f6a06211d3002b9be9cb77d8de0b66421d3b7c"
+    },
+    {
+      "path": "main.bbl.backup-20261129-205254715",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "39f6a06211d3002b9be9cb77d8de0b66421d3b7c",
+      "size": 25098,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/39f6a06211d3002b9be9cb77d8de0b66421d3b7c"
+    },
+    {
+      "path": "main.bbl.backup-20261130-131329384",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6377435d8e338cfb98b6c008615b2d9b0330df0a",
+      "size": 25553,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/6377435d8e338cfb98b6c008615b2d9b0330df0a"
+    },
+    {
+      "path": "main.bbl.backup-20261130-135835706",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6a61887be132925358b1563ba303331d19d7c7d7",
+      "size": 25689,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/6a61887be132925358b1563ba303331d19d7c7d7"
+    },
+    {
+      "path": "main.bbl.backup-20261130-140603696",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8de7c623185d991609cf276b18f002d905d00f0d",
+      "size": 27640,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/8de7c623185d991609cf276b18f002d905d00f0d"
+    },
+    {
+      "path": "main.idx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "main.ilg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c0c95cdc1091f7b2a0d50a84cacb212210eee29b",
+      "size": 178,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/c0c95cdc1091f7b2a0d50a84cacb212210eee29b"
+    },
+    {
+      "path": "main.ind",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "main.loq",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3151045ab3136cbd46aca7e9d0a93c9742468a33",
+      "size": 1723,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/3151045ab3136cbd46aca7e9d0a93c9742468a33"
+    },
+    {
+      "path": "main.pdf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "158943d3ef6027dc60ca1b33336e17f44d510581",
+      "size": 27140766,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/158943d3ef6027dc60ca1b33336e17f44d510581"
+    },
+    {
+      "path": "main.tex",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "70f9b791485c65f0de0d056df3c6367a0563f205",
+      "size": 5674,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/70f9b791485c65f0de0d056df3c6367a0563f205"
+    },
+    {
+      "path": "mapa_fotos_20261126.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "003269b4fa2ca197854beec54d693f9cda5e2aea",
+      "size": 6640,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/003269b4fa2ca197854beec54d693f9cda5e2aea"
+    },
+    {
+      "path": "pendencias.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fe51488c7066f6687ef680d6bfaa4f7768ef205c",
+      "size": 3,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/fe51488c7066f6687ef680d6bfaa4f7768ef205c"
+    },
+    {
+      "path": "pendencias_dosecerta.tex",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0622fd2a9d728a23134d1f77cf4ad0c2930bc298",
+      "size": 352,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/0622fd2a9d728a23134d1f77cf4ad0c2930bc298"
+    },
+    {
+      "path": "referencias.tex",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ece43b52ad852907be6660486da70ccf5fecc16c",
+      "size": 167,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/ece43b52ad852907be6660486da70ccf5fecc16c"
+    },
+    {
+      "path": "testar_revisao.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2216e69516d4b6b821b3ae5bccb8dc8b255e8e6e",
+      "size": 7080,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/2216e69516d4b6b821b3ae5bccb8dc8b255e8e6e"
+    },
+    {
+      "path": "validar_integracao.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0b54a59ef336201a01bfce40e5559b07b692fc8b",
+      "size": 4880,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/0b54a59ef336201a01bfce40e5559b07b692fc8b"
+    },
+    {
+      "path": "verificar_compilacao.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "60345557308dd1af7046935335610671ce575fba",
+      "size": 2916,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/60345557308dd1af7046935335610671ce575fba"
+    },
+    {
+      "path": "verificar_fontes.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "25373504a908c6ae5b1475432224764661f0c02b",
+      "size": 6019,
+      "url": "https://api.github.com/repos/cacabarroso23/DoseCerta-TCC/git/blobs/25373504a908c6ae5b1475432224764661f0c02b"
+    }
+  ],
+  "truncated": false
+}

@@ -1,0 +1,166 @@
+{
+  "tipo": "atualizacao_incremental_nao_autonoma",
+  "repositorio": "https://github.com/cacabarroso23/DoseCerta-TCC",
+  "commit_base": "fd17fa01c2cdc931feedee703f0bc7073aa0e754",
+  "arvore_base": "35072f8c49a966497541492b6d1ae37c1cdb2920",
+  "compilacao_executada": false,
+  "revisao_visual_pdf": false,
+  "arquivos": [
+    {
+      "arquivo": "Capitulos/02d_armazenamento.tex",
+      "operacao": "substituir",
+      "git_blob_sha1_original": "6b7cb1b616e5d1d5ab69d5c37bb7088b87084ba7",
+      "sha256_entregue": "9207c7cbb580587a1ab8929c2a819766602f3a8373c9c7db48c24446a67a78fc"
+    },
+    {
+      "arquivo": "Capitulos/03_estado_da_arte.tex",
+      "operacao": "substituir",
+      "git_blob_sha1_original": "b2b709c01ea8ba76399bc7c5c986d6cbff3ede72",
+      "sha256_entregue": "0fe2520f2ce946bb8f895e76f3b9ec880f872ba4ef9692aa9d38b30273194dab"
+    },
+    {
+      "arquivo": "Capitulos/04_metodologia.tex",
+      "operacao": "substituir",
+      "git_blob_sha1_original": "14f8337c35b3fbcabc6f9ad385f4da8f643aa064",
+      "sha256_entregue": "2f7d1b1810e7267fa4f4464d230cd9d4c1e5c42dd092d2880c34581d7acdf5f9"
+    },
+    {
+      "arquivo": "Capitulos/05_requisitos.tex",
+      "operacao": "substituir",
+      "git_blob_sha1_original": "2c8c24a21f39abc1156a94031e2a60326d7ea070",
+      "sha256_entregue": "6550f01e1151697f921c1137c0577fc1f0c724657530e8b78af76b3939dc329d"
+    },
+    {
+      "arquivo": "Capitulos/07_projeto_mecanico.tex",
+      "operacao": "substituir",
+      "git_blob_sha1_original": "2184c450fc50dee7d44c897cd65371ed3be8e8c3",
+      "sha256_entregue": "4d0c6e9de4d37adc0bca43dac213b89db9167a17b7860033987a1e9dce4f6d85"
+    },
+    {
+      "arquivo": "Capitulos/07a_proposta_armazenamento.tex",
+      "operacao": "substituir",
+      "git_blob_sha1_original": "cfe2cda67787ceff983c60aa49dd80cc2cc62df6",
+      "sha256_entregue": "a5243d474209ae4649f46c0ba12a8ba2bdce08ac0b3b3a654786f2b6f89efdd1"
+    },
+    {
+      "arquivo": "Capitulos/09_embarcados.tex",
+      "operacao": "substituir",
+      "git_blob_sha1_original": "966379392eb1a633f1a790667afe345127d5b04e",
+      "sha256_entregue": "8f4a5822bf95417f775319699cdcdb666abf0030bb82032cd293d93b6dcd6386"
+    },
+    {
+      "arquivo": "Capitulos/11_aplicativo.tex",
+      "operacao": "substituir",
+      "git_blob_sha1_original": "baa13cb3bc4bcd7f1388cedb69c91a6b834644a2",
+      "sha256_entregue": "04a719d12460e0b65084149a4e2ef2dcbd845ea5d6fc8556779681c0d8739dda"
+    },
+    {
+      "arquivo": "Capitulos/15b_reteste_rede_20261129.tex",
+      "operacao": "substituir",
+      "git_blob_sha1_original": "c4ca35aeccb8e856e3160f7006b8c7ea6b73bb74",
+      "sha256_entregue": "c4ac440c7c89de31f2a0ca64e1cf0d533b5433cdd8f17cb19380cfd2c5c55341"
+    },
+    {
+      "arquivo": "Capitulos/18_atualizacoes_demo.tex",
+      "operacao": "substituir",
+      "git_blob_sha1_original": "76f5a2e1679bc0f3bff83152cea798904a10df75",
+      "sha256_entregue": "25e38282b4e455e1b9cae7183d79528314f96c2d6e4e1136ce8fd06456453992"
+    },
+    {
+      "arquivo": "Dados/complementos20261130/DoseCerta_Software_e_Firmware.docx",
+      "operacao": "evidencia_inalterada",
+      "git_blob_sha1_original": "2fc55464e32b7377b8bb78fdd8d0b3fb0a6885d0",
+      "sha256_entregue": "bf3e29e26bcf4b51457f58cfa40b280b1e7011c311e819e0fba9fc2acbf09407"
+    },
+    {
+      "arquivo": "Dados/complementos20261130/Lista_de_materiais.xlsx",
+      "operacao": "evidencia_inalterada",
+      "git_blob_sha1_original": "20900d96065197fd33c47da2671ff55092deed46",
+      "sha256_entregue": "bfbe2d59ceecd3d89d1ffa06d98f62c7e05626460392991ff4ca6df18f6371a0"
+    },
+    {
+      "arquivo": "Dados/complementos20261130/catalogo_evidencias.json",
+      "operacao": "substituir",
+      "git_blob_sha1_original": "5977d2761a0c37c41558cb971a8395a28997a0cc",
+      "sha256_entregue": "13382a01d33f984384f41be6bfef51f9ae4019f33e971eea17c77da78ca468ef"
+    },
+    {
+      "arquivo": "Dados/complementos20261130/matriz_requisito_teste_evidencia.csv",
+      "operacao": "substituir",
+      "git_blob_sha1_original": "56a067a5901a066db39dccee76dea40bc2cfa4aa",
+      "sha256_entregue": "1f04beb04209746885060bea5d81f8fb6b0e9b8499f86078152197637d25d41a"
+    },
+    {
+      "arquivo": "Dados/complementos20261130/proveniencia_evidencias.json",
+      "operacao": "adicionar",
+      "git_blob_sha1_original": null,
+      "sha256_entregue": "d427342b01c6c0b03a146c0c2872dc5dbe91e896c94c2ce4a688117ca2574e0b"
+    },
+    {
+      "arquivo": "Figuras/SharePoint/firmware_estrutura.png",
+      "operacao": "evidencia_inalterada",
+      "git_blob_sha1_original": "422722b93032c85bcc6f14a6da3b3081f738f2a4",
+      "sha256_entregue": "678768b860b36cf824e1290e78ab206adeb33bf4f0b132220eb4bca34e7ebcdc"
+    },
+    {
+      "arquivo": "Figuras/complementos20261130/acesso_negado_email.png",
+      "operacao": "adicionar",
+      "git_blob_sha1_original": null,
+      "sha256_entregue": "6b4ff689513d4af625d0c529397a2f5e830b5bc1f493c875728b69434ef2394e"
+    },
+    {
+      "arquivo": "Figuras/complementos20261130/acesso_negado_login.png",
+      "operacao": "adicionar",
+      "git_blob_sha1_original": null,
+      "sha256_entregue": "27802a335267613264a633a6dff88d3e3a1acb6af2e80c19d039f43b7ff6f215"
+    },
+    {
+      "arquivo": "PosTextual/anexos.tex",
+      "operacao": "substituir",
+      "git_blob_sha1_original": "2b1f88cfe75612323ec93dc65455e8c852ce8daa",
+      "sha256_entregue": "151bb4604d2dd219ec419f101414bb062ae631d737d04f2c9a96b541dade659a"
+    },
+    {
+      "arquivo": "PosTextual/apendices.tex",
+      "operacao": "substituir",
+      "git_blob_sha1_original": "c4d82c9f86c8d9837e00de620b5b10257ee9b10f",
+      "sha256_entregue": "1828857a62ce604286951e0f592b6c7fed6e0206af85a2c5740cec50a3006ac7"
+    },
+    {
+      "arquivo": "PosTextual/eletrica_detalhada.tex",
+      "operacao": "substituir",
+      "git_blob_sha1_original": "252e27839f71dcd0e50f26061ea38e39fc2001e7",
+      "sha256_entregue": "71c7cf4b5fe0711860cc1d1531018caf1bcb26dd91144843d2dcc46de80566cd"
+    },
+    {
+      "arquivo": "PosTextual/esquema_documental.tex",
+      "operacao": "substituir",
+      "git_blob_sha1_original": "3bcd96b6325f922b286eb0ff1dac73cb276b114a",
+      "sha256_entregue": "81342d6f82c5eb875090600c10acb97a2aa05160b48891340f3f956d005cd5af"
+    },
+    {
+      "arquivo": "verificar_complementos_20261130.py",
+      "operacao": "adicionar",
+      "git_blob_sha1_original": null,
+      "sha256_entregue": "e4a284d849da035cf4c6f5b8c1c7525c0e7d83a70f3d98e5b5e7b30a547cd9e7"
+    },
+    {
+      "arquivo": "testar_revisao.py",
+      "operacao": "evidencia_inalterada",
+      "git_blob_sha1_original": "2216e69516d4b6b821b3ae5bccb8dc8b255e8e6e",
+      "sha256_entregue": "c2321e49810ec652ffbec1993022ef2a8d5427a365472e35613e965455ccce4a"
+    },
+    {
+      "arquivo": "verificar_fontes.py",
+      "operacao": "evidencia_inalterada",
+      "git_blob_sha1_original": "25373504a908c6ae5b1475432224764661f0c02b",
+      "sha256_entregue": "55f4fbcd18cf5c1993ebd5662906d931cf43607b68c691e4a389b6af89e975a0"
+    },
+    {
+      "arquivo": "auditar_citacoes.py",
+      "operacao": "evidencia_inalterada",
+      "git_blob_sha1_original": "2fd9a5a69f712248d404e9eb38897d81b94f0c4a",
+      "sha256_entregue": "68bef701777744adf20654dacd3d58b80053fd06fdee5ace31bd0d06f34606ac"
+    }
+  ]
+}

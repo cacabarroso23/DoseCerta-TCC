@@ -1,0 +1,22 @@
+test_captura_nao_prova_http (__main__.Complementos.test_captura_nao_prova_http) ... ok
+test_capturas_originais_intactas (__main__.Complementos.test_capturas_originais_intactas) ... ok
+test_casos_unicos_no_apendice (__main__.Complementos.test_casos_unicos_no_apendice) ... ok
+test_catalogo_e_hashes (__main__.Complementos.test_catalogo_e_hashes) ... ok
+test_doses_denominadores_por_versao (__main__.Complementos.test_doses_denominadores_por_versao) ... ok
+test_evidencias_existem (__main__.Complementos.test_evidencias_existem) ... ok
+test_filamento_compra_nao_e_lote (__main__.Complementos.test_filamento_compra_nao_e_lote) ... ok
+test_firmware_documento_original (__main__.Complementos.test_firmware_documento_original) ... ok
+test_matriz_vinte_cinco_requisitos (__main__.Complementos.test_matriz_vinte_cinco_requisitos) ... ok
+test_nao_cria_avisos_editoriais (__main__.Complementos.test_nao_cria_avisos_editoriais) ... ok
+test_referencia_gpio_corrigida (__main__.Complementos.test_referencia_gpio_corrigida) ... ok
+test_separadores_de_quadro_validos (__main__.Complementos.test_separadores_de_quadro_validos) ... ok
+test_silo_vazio_e_parada_nao_entram_como_doses (__main__.Complementos.test_silo_vazio_e_parada_nao_entram_como_doses) ... ok
+test_tabela_nao_mistura_contagem_individual (__main__.Complementos.test_tabela_nao_mistura_contagem_individual) ... ok
+test_usb_traseira_sem_promessa_de_validacao (__main__.Complementos.test_usb_traseira_sem_promessa_de_validacao) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 0.065s
+
+OK
+
+Código de saída: 0

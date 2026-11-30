@@ -1,0 +1,21 @@
+{
+  "tipo": "integridade_estatica",
+  "arquivos_tex_ativos": 52,
+  "rotulos": 189,
+  "chamadas_de_referencia": 208,
+  "figuras_incluidas": 103,
+  "pdfs_incluidos": 1,
+  "chaves_citadas": 72,
+  "entradas_bibtex": 79,
+  "avisos_editoriais_ativos": 0,
+  "erros": [],
+  "compilacao_executada": false,
+  "revisao_visual_do_pdf": false,
+  "recursos_verificados_por": "caminhos no commit Git de referência (sem leitura dos bytes)",
+  "limites": [
+    "Não executa LaTeX/BibTeX nem inspeciona paginação ou o conteúdo visual de imagens.",
+    "Não valida ensaios, medições ou segurança clínica."
+  ]
+}
+
+Código de saída: 0
