@@ -1,0 +1,105 @@
+% Resultados da verificação do aplicativo Care (execução de 29/11/2026).
+% Inserir em Capitulos/15_resultados.tex com \input{Capitulos/15c_resultados_app},
+% logo antes de "\subsection{Avaliação do agente e do MCP}".
+\subsection{Verificação do aplicativo Care}\label{sec:result-app}
+Esta seção apresenta os resultados do método da Seção~\ref{sec:metodo-app}, executado em 29/11/2026 sobre o código do aplicativo publicado em 18/11/2026.
+
+Os resultados desta seção provêm do pacote de testes fornecido pela equipe \cite{DOSECERTA_APP_TESTES_20261129}.
+\subsubsection{Testes de unidade e verificação de tipos}
+A Tabela~\ref{tab:app-suites} resume as execuções isoladas. Na configuração do Care, 341 dos 359 casos foram aprovados, e 24 dos 27 arquivos de teste não apresentaram falha. O compilador TypeScript não registrou erros na configuração do Care; os cinco erros encontrados pertencem a um único arquivo do piloto anterior.
+
+{\small\setlength{\tabcolsep}{3pt}\begin{longtable}{p{\dimexpr0.34\linewidth-2\tabcolsep\relax}p{\dimexpr0.12\linewidth-2\tabcolsep\relax}p{\dimexpr0.11\linewidth-2\tabcolsep\relax}p{\dimexpr0.13\linewidth-2\tabcolsep\relax}p{\dimexpr0.15\linewidth-2\tabcolsep\relax}p{\dimexpr0.15\linewidth-2\tabcolsep\relax}}
+\caption{Testes de unidade, de componentes e verificação de tipos do aplicativo}\label{tab:app-suites}\\
+\hline\textbf{Configuração} & \textbf{Arquivos} & \textbf{Casos} & \textbf{Aprovados} & \textbf{Falhas} & \textbf{Ignorados}\\\hline\endfirsthead
+\hline\textbf{Configuração} & \textbf{Arquivos} & \textbf{Casos} & \textbf{Aprovados} & \textbf{Falhas} & \textbf{Ignorados}\\\hline\endhead
+Care (aplicativo publicado) & 27 & 359 & 341 & 14 & 4\\\hline
+Geral (piloto e componentes) & 43 & 240 & 224 & 16 & 0\\\hline
+Tipos: configuração do Care & -- & -- & -- & 0 erros & --\\\hline
+Tipos: configuração do piloto & 1 & -- & -- & 5 erros & --\\\hline
+\end{longtable}\noindent Fonte: Elaboração própria.\par}
+
+A Tabela~\ref{tab:app-falhas} classifica as falhas pela causa. Nenhuma delas corresponde a falha observada nos fluxos do roteiro de ponta a ponta. Duas decorrem do ambiente de teste, que não permite substituir o método de abertura de diálogos do navegador; as falhas da configuração geral no anexo de receitas decorrem de uma constante de perfil que só é definida na configuração do Care, onde o mesmo arquivo é aprovado. As demais indicam testes cujas expectativas não acompanharam alterações de textos, opções ou chamadas da interface e exigem revisão caso a caso.
+
+{\small\setlength{\tabcolsep}{3pt}\begin{longtable}{p{\dimexpr0.30\linewidth-2\tabcolsep\relax}p{\dimexpr0.10\linewidth-2\tabcolsep\relax}p{\dimexpr0.36\linewidth-2\tabcolsep\relax}p{\dimexpr0.24\linewidth-2\tabcolsep\relax}}
+\caption{Classificação das falhas das suítes do aplicativo}\label{tab:app-falhas}\\
+\hline\textbf{Arquivo de teste} & \textbf{Falhas} & \textbf{Sintoma} & \textbf{Causa}\\\hline\endfirsthead
+\hline\textbf{Arquivo de teste} & \textbf{Falhas} & \textbf{Sintoma} & \textbf{Causa}\\\hline\endhead
+\multicolumn{4}{l}{\textit{Configuração do Care}}\\\hline
+CareApp & 10 & Número de chamadas e opção de visão esperados diferentes dos atuais & Teste divergente da interface\\\hline
+DeviceCamera & 2 & Ambiente não permite simular a abertura de diálogo & Ambiente de teste\\\hline
+SubmoduleBinding & 2 & Texto e argumentos esperados diferentes dos atuais & Teste divergente da interface\\\hline
+\multicolumn{4}{l}{\textit{Configuração geral}}\\\hline
+AssistantAttachment & 10 & Constante de perfil não definida nessa configuração & Configuração da suíte\\\hline
+SubmoduleBinding & 2 & Mesmas falhas da configuração do Care & Teste divergente da interface\\\hline
+Módulos de hardware do piloto & 4 & Funções e textos renomeados & Teste divergente da interface\\\hline
+\end{longtable}\noindent Fonte: Elaboração própria.\par}
+
+\subsubsection{Roteiro funcional de ponta a ponta}
+Os 27 cenários foram aprovados nas três rodadas, totalizando 81 de 81 execuções, com duração de 81 a 82~s por rodada. A Tabela~\ref{tab:app-e2e} apresenta cada cenário. Como as rodadas repetem os mesmos cenários, o resultado indica estabilidade do comportamento, e não uma amostra de usos independentes.
+
+{\small\setlength{\tabcolsep}{3pt}\begin{longtable}{p{\dimexpr0.08\linewidth-2\tabcolsep\relax}p{\dimexpr0.17\linewidth-2\tabcolsep\relax}p{\dimexpr0.61\linewidth-2\tabcolsep\relax}p{\dimexpr0.14\linewidth-2\tabcolsep\relax}}
+\caption{Cenários do roteiro funcional de ponta a ponta e resultado nas três rodadas}\label{tab:app-e2e}\\
+\hline\textbf{ID} & \textbf{Grupo} & \textbf{Cenário e resultado esperado} & \textbf{Aprovado}\\\hline\endfirsthead
+\hline\textbf{ID} & \textbf{Grupo} & \textbf{Cenário e resultado esperado} & \textbf{Aprovado}\\\hline\endhead
+E01 & Acesso & Tela de entrada exibe e-mail, senha e botão Entrar & 3/3\\\hline
+E02 & Acesso & Envio sem preencher não entra no aplicativo; os dois campos são marcados como inválidos & 3/3\\\hline
+E03 & Acesso & Credencial recusada mantém a tela de entrada e exibe ``Não foi possível entrar. Confira o e-mail e a senha.'' & 3/3\\\hline
+E04 & Navegação & Primeiro acesso abre o guia de apresentação & 3/3\\\hline
+E05 & Navegação & Painel mostra próxima dose e resumo das tomadas do dia & 3/3\\\hline
+E06 & Navegação & As quatro abas abrem as telas correspondentes & 3/3\\\hline
+E07 & Rotinas & Rotina lista os horários com seus estados e informa que nenhuma dose é marcada como tomada apenas pelo relógio & 3/3\\\hline
+E08 & Rotinas & Navegação entre dias altera e restaura a data exibida & 3/3\\\hline
+E09 & Cadastro & Salvar medicamento sem nome não cria registro & 3/3\\\hline
+E10 & Cadastro & Medicamento e horário cadastrados aparecem na rotina & 3/3\\\hline
+E11 & Cadastro & Nova atividade do dia a dia aparece na lista & 3/3\\\hline
+E12 & Cadastro & Nova observação é salva com autor e aparece na lista & 3/3\\\hline
+E13 & Estados da dose & Dose registrada como não tomada aparece como ``não tomada'' na rotina & 3/3\\\hline
+E14 & Estados da dose & Verificação inconclusiva aparece como tal e não é convertida em tomada & 3/3\\\hline
+E15 & Aparelho & Perda de conexão do aparelho altera o indicador de ``conectado'' para ``sem conexão'' & 3/3\\\hline
+E16 & Aparelho & Janela do aparelho lista medicamentos por posição com estoque & 3/3\\\hline
+E17 & Aparelho & Estoque esgotado aparece como zero na janela do aparelho & 3/3\\\hline
+E18 & Visões & Visão do paciente apresenta ``Seu dia''; retorno à visão do cuidador & 3/3\\\hline
+E19 & Notificações & Limpar notificações não apaga os registros da rotina & 3/3\\\hline
+E20 & Manual & Manual avança entre etapas e apresenta a tabela de cores dos sinais & 3/3\\\hline
+E21 & Navegação & Guia de apresentação pode ser reaberto pelas opções & 3/3\\\hline
+E22 & Assistente & Assistente conecta e exibe a saudação & 3/3\\\hline
+E23 & Assistente & Mensagem enviada recebe resposta, com ações de copiar e ouvir & 3/3\\\hline
+E24 & Assistente & Nova conversa reinicia o histórico & 3/3\\\hline
+E25 & Responsividade & Em 1366 pixels de largura, as abas ficam em uma barra horizontal & 3/3\\\hline
+E26 & Navegação & Recomeçar a demonstração restaura o estado inicial & 3/3\\\hline
+E27 & Robustez & Nenhuma exceção de JavaScript durante o roteiro & 3/3\\\hline
+\end{longtable}\noindent Fonte: Elaboração própria.\par}
+
+Os cenários E07, E13, E14 e E17 confirmam na interface as regras de rastreabilidade do sistema: o horário vencido não é convertido em tomada, a verificação inconclusiva permanece identificada e o estoque reflete o evento registrado. No cenário E10 observou-se que um horário novo passa a valer a partir do dia seguinte, a menos que a data de início seja definida como o dia corrente.
+
+\subsubsection{Acessibilidade e desempenho}
+A Tabela~\ref{tab:app-axe} apresenta a avaliação automática das oito telas. A tela de entrada e a janela do aparelho não apresentaram violações. Nas demais, foram encontrados dois tipos de problema. O primeiro é contraste insuficiente: o texto branco sobre o laranja dos destaques tem razão de 2,93:1, e o texto cinza claro de rótulos e horários, de 2,5:1 a 2,6:1, abaixo do mínimo de 4,5:1 para texto pequeno. O segundo é a divergência entre o texto visível e o nome acessível de alguns botões, como a aba exibida como ``Notas'' e anunciada como ``Observações''. Essa divergência contraria o critério 2.5.3 das WCAG, que pede que o nome anunciado contenha o texto visível.
+
+{\small\setlength{\tabcolsep}{3pt}\begin{longtable}{p{\dimexpr0.30\linewidth-2\tabcolsep\relax}p{\dimexpr0.16\linewidth-2\tabcolsep\relax}p{\dimexpr0.27\linewidth-2\tabcolsep\relax}p{\dimexpr0.27\linewidth-2\tabcolsep\relax}}
+\caption{Avaliação automática de acessibilidade (WCAG 2.0, 2.1 e 2.2, níveis A e AA)}\label{tab:app-axe}\\
+\hline\textbf{Tela} & \textbf{Regras aprovadas} & \textbf{Contraste (elementos)} & \textbf{Nome acessível (elementos)}\\\hline\endfirsthead
+\hline\textbf{Tela} & \textbf{Regras aprovadas} & \textbf{Contraste (elementos)} & \textbf{Nome acessível (elementos)}\\\hline\endhead
+Entrada (perfil oficial) & 13 & 0 & 0\\\hline
+Painel & 21 & 3 & 5\\\hline
+Rotinas: medicamentos & 24 & 1 & 4\\\hline
+Rotinas: dia a dia & 24 & 1 & 4\\\hline
+Observações & 21 & 1 & 4\\\hline
+Aparelho e estoque & 14 & 0 & 0\\\hline
+Manual & 28 & 0 & 1\\\hline
+Assistente & 18 & 1 & 0\\\hline
+\end{longtable}\noindent Fonte: Elaboração própria, com axe-core 4.\par}
+
+A Tabela~\ref{tab:app-lighthouse} apresenta a avaliação das telas de entrada pelo Lighthouse. As quatro medições obtiveram 100 em acessibilidade e em boas práticas. No computador, a tela de demonstração obteve 91 em desempenho, com a maior parte do conteúdo exibida em 1,7~s. No celular com rede 4G simulada, os indicadores de desempenho caíram para 58 a 63. A causa principal foi identificada: o logotipo vetorial da tela de entrada contém uma imagem incorporada de 6,1~MB, e o logotipo branco, de 0,5~MB. Na configuração medida, sem compressão de arquivos, a ferramenta estimou economia adicional de cerca de 0,6~MB com compressão de texto.
+
+{\small\setlength{\tabcolsep}{3pt}\begin{longtable}{p{\dimexpr0.26\linewidth-2\tabcolsep\relax}p{\dimexpr0.12\linewidth-2\tabcolsep\relax}p{\dimexpr0.11\linewidth-2\tabcolsep\relax}p{\dimexpr0.11\linewidth-2\tabcolsep\relax}p{\dimexpr0.13\linewidth-2\tabcolsep\relax}p{\dimexpr0.13\linewidth-2\tabcolsep\relax}p{\dimexpr0.14\linewidth-2\tabcolsep\relax}}
+\caption{Avaliação das telas de entrada pelo Lighthouse}\label{tab:app-lighthouse}\\
+\hline\textbf{Tela e dispositivo} & \textbf{Desemp.} & \textbf{Acess.} & \textbf{Boas prát.} & \textbf{Primeiro conteúdo} & \textbf{Maior conteúdo} & \textbf{Peso total}\\\hline\endfirsthead
+\hline\textbf{Tela e dispositivo} & \textbf{Desemp.} & \textbf{Acess.} & \textbf{Boas prát.} & \textbf{Primeiro conteúdo} & \textbf{Maior conteúdo} & \textbf{Peso total}\\\hline\endhead
+Demonstração, celular & 63 & 100 & 100 & 4,5 s & 9,1 s & 1,4 MB\\\hline
+Demonstração, computador & 91 & 100 & 100 & 1,0 s & 1,7 s & 1,4 MB\\\hline
+Entrada oficial, celular & 58 & 100 & 100 & 4,9 s & 39,7 s & 7,6 MB\\\hline
+Entrada oficial, computador & 71 & 100 & 100 & 1,2 s & 6,4 s & 7,6 MB\\\hline
+\end{longtable}\noindent Fonte: Elaboração própria, com Lighthouse 12 em servidor local sem compressão.\par}
+
+\subsubsection{Síntese e correções indicadas}
+Os 27 cenários do roteiro funcionaram como especificado nas três rodadas e nos perfis avaliados, e a tela de entrada e a janela do aparelho não apresentaram violações automáticas de acessibilidade. A verificação também apontou correções objetivas, ainda não implementadas: atualizar os 12 testes divergentes e adaptar os dois que dependem do ambiente; escurecer o laranja e o cinza dos textos pequenos até a razão de 4,5:1; alinhar o nome acessível ao texto visível dos botões indicados; e substituir os logotipos da tela de entrada por imagens otimizadas, com redução potencial do peso da tela, a ser medida após implementação e reteste. Esses resultados verificam a interface e suas regras com dados fictícios; a verificação de operações reais no servidor deve ser interpretada separadamente, conforme o alcance da suíte da API e dos ensaios de dispensação vinculada. A aprovação do roteiro com resposta fixa do assistente não mede o agente real, e a nota 100 do Lighthouse na entrada não anula as violações encontradas pelo axe-core nas telas internas.

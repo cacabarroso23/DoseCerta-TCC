@@ -1,0 +1,29 @@
+DOSECERTA — COMPLEMENTO DE APLICATIVO E RETESTES (30/11/2026)
+
+APLICAÇÃO
+Copie o conteúdo do ZIP para a raiz do projeto, preservando toda a estrutura de pastas, incluindo Capitulos/, PreTextual/, PosTextual/, FEI-bib/, Figuras/ e Dados/, além de referencias.tex na raiz. Faça uma cópia de segurança antes de substituir os arquivos. O ZIP contém somente fontes alterados ou novos e as imagens/evidências utilizadas. Não inclui main.tex nem altera a ordem dos capítulos. A folha de aprovação, a epígrafe e os agradecimentos da entrega anterior não são substituídos.
+
+ALTERAÇÕES
+- Desenvolvimento do app: decisões de hierarquia, Stitch, AI Studio, evolução das telas, cores e continuidade do logo, com oito figuras do acervo e notas de origem.
+- Rotina do usuário: nova seção no capítulo do aplicativo, da preparação ao fechamento do dia, distinguindo cenário operacional de estudo com participantes.
+- Método e resultados dos testes do app: dois arquivos novos do pacote, incorporados por inclusão explícita; preservadas falhas unitárias, limitações de ambiente, acessibilidade e respostas fixas do assistente.
+- Reteste físico atualizado até 0.9.8: 9/9 doses, 15 comprimidos; três doses sem rede; lotes de duas e três unidades; parada e falta de energia. Mantidos 18/22 agregados entre versões e 16/16 inícios sem rede (dois com silo vazio).
+- Mecânica e embarcados: assentamento parcial, disco parado sem encoder, recalibração e propostas de sensores, sem inventar alterações no CAD ou fabricação de peças.
+- Discussão, conclusão e resumos alinhados com os novos ensaios.
+- v32/Yara registrada como informação da nota recebida, não como uma inspeção da implantação executada aqui. Resultados históricos da avaliação v28 preservados.
+- Alargadas as colunas Qtd. e Ciclos da tabela de ensaios.
+- Matriz de requisitos atualizada sem declarar aceite integral; novo arquivo de referências internas acrescentado à bibliografia, sem substituir o .bib existente.
+
+O QUE AINDA PRECISA DE CONFIRMAÇÃO
+- Variante verde/vermelho: foi relatada pela equipe, mas não identificada inequivocamente nos registros. Não foi inventada uma imagem nem a motivação da paleta.
+- Origem e intenção do símbolo do logo, autoria e inspiração: não documentadas. O texto explica continuidade de identidade, sem atribuir uma história não comprovada.
+- Falhas unitárias, contraste, nomes acessíveis e otimização dos logos continuam pendentes de implementação e reteste; foram corrigidos os relatos na monografia, não o código do aplicativo.
+- Inspeção dimensional, material efetivo das peças, elétrica transitória, longa campanha física e avaliação independente da visão continuam sem comprovação nova.
+- Os avisos editoriais não foram removidos em massa: os pertinentes foram atualizados. Os dados de visão entregues por outro integrante não foram presumidos a partir do nome citado no LEIA-ME.
+
+BASE E COMPATIBILIDADE
+Edição pontual sobre os fontes recuperados nesta conversa, preservando a revisão autor-data anterior. A alteração de fluxo de figuras cancelada não é dependência deste pacote. Os arquivos usam os mesmos pacotes, comandos de legenda e estrutura existentes no projeto. O material de outubro foi usado como histórico; não rebaixa nem substitui estados e contratos mais recentes.
+
+VALIDAÇÃO
+Estrutura de ambientes/chaves, inclusões, referências, chamadas de figuras, caminhos, contagens dos CSVs/JSONs e integridade do ZIP verificadas por programa. As oito figuras foram verificadas quanto à integridade e inspecionadas em folha de contato; isso não substitui a conferência da diagramação no PDF final.
+Não foi realizada compilação LaTeX ou inspeção de um PDF recompilado: não há motor TeX disponível neste ambiente. Os testes de software citados são evidências fornecidas pela equipe; não foram reexecutados aqui.

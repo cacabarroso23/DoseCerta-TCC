@@ -8,7 +8,7 @@ A bateria compatível ainda precisava ser conferida.
 Na coleta de referência, a central registrava runtime 0.9.2, release \texttt{2026.11.25-cam-3}, INT01 0.3.1 e SUB01 0.6.1, em ambiente Simulado.
 O provisionamento documentado é 0.1.0+dc9.
 As duas placas respondiam na coleta posterior, superando o relato anterior de indisponibilidade, mas sem demonstrar a correção da causa.
-O RTC não estava habilitado no Linux e a dispensação agendada permanecia desligada.
+Nessa coleta de referência, o RTC não estava habilitado no Linux e a dispensação agendada ainda estava desligada. A agenda foi habilitada nos ensaios posteriores de 27 a 29/11, que chegaram ao runtime 0.9.8 e são apresentados na Seção~\ref{sec:reteste-rede-2911}; as versões e condições não são intercambiadas.
 As fotografias da Seção~\ref{cap:mecanica} documentam a montagem, e a Tabela~\ref{tab:v75-dimensoes} apresenta as cotas nominais V75.
 A inspeção dimensional das peças impressas permanece uma avaliação distinta.
 
@@ -23,12 +23,13 @@ A influência óptica do reservatório e a intervenção com fita preta são ana
 Não foram realizadas medições dimensionais da peça fabricada, corrente em atuação ou tensão transitória no SUB01.
 A queda de alimentação é diagnóstico confirmado em uma ocorrência de brownout; não foi demonstrada como causa única de todos os reinícios.
 
-\begin{figuracontextual}{As faixas salvas são comparadas na Figura~\ref{fig:result-faixas}; representam perfis, não uma distribuição de erros de classificação.}
+\chamadafigura{As faixas salvas são comparadas na Figura~\ref{fig:result-faixas}; representam perfis, não uma distribuição de erros de classificação.}
+\begin{figure}[H]
+\centering
 \caption{Faixas ADC de ocupado e vazio nos três perfis salvos}\label{fig:result-faixas}
-\includegraphics[width=0.94\textwidth,height=0.52\textheight,keepaspectratio]{Figuras/Validacao20261126/faixas_calibracao.png}
+\includegraphics[width=0.94\textwidth,keepaspectratio]{Figuras/Validacao20261126/faixas_calibracao.png}
 \fonte{Elaboração própria.}
-\end{figuracontextual}
-
+\end{figure}
 \subsection{Comunicação e controle embarcado}
 O registro DC1 contém 3.430 comandos em 17 dias de uso registrados: 2.669 para INT01 e 761 para SUB01.
 Os identificadores registrados são únicos e contíguos por placa.
@@ -68,12 +69,13 @@ Essa proporção descreve a pequena amostra disponível, não a taxa de erro fin
 Os dois casos de reabastecimento terminam com leitura ocupada ou ambígua, de modo que a interpretação do controlador precisa permanecer separada da observação física.
 Sem contagem humana por ciclo, não se calcula taxa pedido = saída nem se demonstra ausência de dose dupla.
 
-\begin{figuracontextual}{A Figura~\ref{fig:result-ciclos} sintetiza as categorias de registro, sem equipará-las à saída observada no coletor.}
+\chamadafigura{A Figura~\ref{fig:result-ciclos} sintetiza as categorias de registro, sem equipará-las à saída observada no coletor.}
+\begin{figure}[H]
+\centering
 \caption{Categorias dos ciclos registrados, sem contagem física independente}\label{fig:result-ciclos}
-\includegraphics[width=0.94\textwidth,height=0.52\textheight,keepaspectratio]{Figuras/Validacao20261126/desfechos_ciclos.png}
+\includegraphics[width=0.94\textwidth,keepaspectratio]{Figuras/Validacao20261126/desfechos_ciclos.png}
 \fonte{Elaboração própria.}
-\end{figuracontextual}
-
+\end{figure}
 \subsection{Resultados da dispensação vinculada}
 Foram analisados, no Oficial, oito registros exploratórios, não oito execuções homogêneas bem-sucedidas.
 Três pedidos (2, 6 e 7) foram recusados antes de mover e têm relato de zero saída.
@@ -108,6 +110,7 @@ O ADC parado teve média 143,4, desvio-padrão 1,21 e extremos 138--148 em 1.724
 A temperatura da Raspberry, em 173 leituras, variou de 53,692 a 57,458 graus Celsius, média 56,0; o indicador \texttt{throttled} foi zero nessas leituras.
 Há 121 amostras com fila não vazia no resumo, portanto não se afirma que todas as filas estiveram vazias durante a janela.
 A coleta sem movimento não avalia ruído e alimentação durante atuação.
+\input{Capitulos/15b_reteste_rede_20261129}
 \subsection{Servidor, enlace e atualização}
 No Simulado, foram registrados 98.722 relatórios de estado no intervalo analisado, mediana entre relatórios de 10,53 s e 29 lacunas maiores que 60 s.
 A disponibilidade estimada do enlace é 98,90\% em 293,60 h, com 3,22 h de lacunas.
@@ -142,9 +145,8 @@ O erro do runtime pertence ao teste legado \texttt{test\_can\_hardware}; a API r
 O app da rodada de integração apresenta 12 falhas e quatro ignorados mesmo na execução isolada; ``nenhuma falha nova'' não significa aprovação integral.
 A rodada de provisionamento corresponde a dc8 e não foi atribuída à versão dc9.
 
-Em uma rodada anterior, foram registrados 224/240 casos aprovados na suíte geral e 341/359 no Care, incluindo quatro ignorados.
-Não se trata de reexecução posterior à rodada de integração; por isso, esses valores são históricos e não substituem a tabela de rodadas acima.
-As capturas demonstram a interface, não a aprovação dos testes ou o isolamento do paciente.
+A entrega de 30/11 documenta a execução isolada das suítes do aplicativo em 29/11, com classificação das falhas e evidências próprias. Esses recortes não são somados às rodadas históricas da tabela anterior. Os resultados estão na Seção~\ref{sec:result-app}.
+\input{Capitulos/15c_resultados_app}
 \subsection{Avaliação do agente e do MCP}\label{sec:result-agente}
 A avaliação principal segue os quatro níveis descritos na Seção~\ref{sec:metodo-agente} e o relatório técnico correspondente.
 Os resultados se referem à camada e à configuração identificadas; testes de software e de linguagem não constituem medições de dispensação física ou de desfechos clínicos.
@@ -201,7 +203,7 @@ Portanto, o resultado da variante não é atribuído à versão utilizada pelo a
 Os achados sustentam melhora do comportamento textual na configuração avaliada e mostram que a revisão humana identificou um erro não capturado pelo primeiro verificador automático.
 Permanecem limites: cenários repetidos escritos pelo desenvolvedor, um único revisor, um paciente, estado de dados específico e política de aprovação diferente da produção.
 Não foram avaliados áudio real de ponta a ponta, cuidadores representativos, instruções maliciosas em registros armazenados, carga ou concorrência entre instâncias.
-A v28 foi a configuração da avaliação sistemática principal. A atualização de perfis registra a v31 no Foundry e a v28 fixada no relay oficial; não há nova bateria comportamental para a v31. O agente próprio da demonstração também não implica que o relay publicado já o utilize.
+A v28 foi a configuração da avaliação sistemática principal. A atualização de perfis registra historicamente a v31 no Foundry e a v28 fixada no relay oficial. A nota posterior dos testes do app informa a adoção da v32, equivalente à v31, com voz Yara em 29/11. Não foi fornecida nova bateria comportamental da v32 nem ensaio de voz que permita transferir a ela os resultados da v28. O agente próprio da demonstração também não implica que o relay público já o utilize.
 Observações exploratórias de aproximadamente 11~s até a primeira palavra e 15~s para leitura de uma receita fictícia não são comparáveis à mediana de 2,3~s das chamadas textuais.
 São caminhos, amostras e relógios de medição diferentes.
 \input{Capitulos/18_atualizacoes_demo}
@@ -216,6 +218,7 @@ Um gesto de espreguiçar também levou a resposta positiva e motivou revisão da
 Esses achados descrevem ajuste durante o desenvolvimento, não avaliação independente da vision-v3.
 Os escores da regressão logística, sua janela e seus limiares não foram usados como precisão da máquina de estados final.
 Para essa versão permanecem necessárias sequências rotuladas e medições no aparelho.
+
 
 \subsection{Interferência óptica do reservatório e posição do disco}
 As leituras escuras observadas com o reservatório deixaram de ser apenas uma causa desconhecida: o registro de bancada relaciona a mudança à reflexão infravermelha da sua base.
@@ -252,8 +255,9 @@ A definição de prazo de retenção para sinais de vida e chaves de idempotênc
 As evidências sustentam implementação e operação parcial de interfaces, comunicação, manutenção e coleta de dados; não sustentam aceite integral do fluxo autônomo.
 O Apêndice~\ref{ap:ensaios} relaciona requisitos e evidências sem declarar cumprimento por simples reconhecimento de comando.
 
+
 \subsection{Limites da evidência disponível}
-Permanecem ausentes medições físicas e campanhas independentes necessárias para estimar a exatidão da dose e o desempenho da versão visual final. Não houve avaliação clínica, estudo com participantes ou validação de usabilidade. As contagens de software, comunicação e cenários conservam seus próprios denominadores e não foram convertidas em taxa de adesão.
+O reteste final acrescenta contagem humana de bancada para nove doses na versão 0.9.8. Permanecem necessárias campanhas maiores sob configuração fixa para estimar a confiabilidade de longo prazo e uma avaliação independente do desempenho da versão visual final. Não houve avaliação clínica, estudo com participantes ou validação de usabilidade. As contagens de software, comunicação e cenários conservam seus próprios denominadores e não foram convertidas em taxa de adesão.
 
 % Aviso editorial da cópia de revisão; não integra a prosa acadêmica.
 \pendencia{RES01}{Conferir os resultados com os arquivos de evidência e a configuração apresentada. Incluir novos ensaios somente se executados e documentados; manter denominadores, revisões e a separação entre teste computacional e saída física.}

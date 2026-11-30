@@ -1,8 +1,45 @@
-% Inserir na seção de resultados por \input{Capitulos/15b_reteste_rede_20261129}.
-\subsection{Complemento dos ensaios de rede e de dispensação de 29/11/2026}\label{sec:reteste-rede-2911}
-O complemento de 29/11/2026 reúne ensaios executados entre 27 e 29/11 e distingue indisponibilidade do servidor, desligamento efetivo do Wi-Fi e relógio sem comprovação. Esses ensaios substituem a indicação genérica de ausência de avaliação sem rede, mas não representam ensaio de recuperação de falta física de energia.
-Foram documentados o início pela agenda local, o desfecho físico da tentativa e a entrega do registro após a reconexão. Nas dez tentativas agendadas sem rede, o início ocorreu em 10/10 e os registros chegaram ao servidor em 10/10. Esse resultado de comunicação não significa dez dispensações fisicamente corretas: as primeiras rodadas apresentaram bloqueios e falhas que motivaram correções.
-Na sequência de avaliação, o runtime 0.9.4 apresentou uma dispensação correta em quatro tentativas (25\%), e o primeiro reteste, com o runtime 0.9.5, apresentou uma em duas (50\%). A rodada final P1--P5, com o runtime 0.9.6, apresentou cinco em cinco (100\%), com contagem humana de uma unidade no copo em cada tentativa. Três dessas cinco tentativas ocorreram sem rede. Os cinco casos finais não são agregados às configurações anteriores para apresentar uma taxa única da versão final.
-Os casos V1 e V2 avaliaram o silo vazio: a ausência de unidades foi reconhecida em 2/2, sem liberação. Eles são separados das cinco dispensações P1--P5; somá-los como sete doses entregues produziria um denominador incorreto. Não houve relato de liberação acima da quantidade solicitada na amostra documentada, o que não comprova taxa de sobredose nula fora desses ensaios.
-A amostra final é pequena e não estabelece confiabilidade de longo prazo nem eficácia clínica. Não foram repetidos, após as correções, lotes de duas e três unidades. Falta física de energia, comando de parada durante a dose e troca ou recadastramento de rede não são declarados concluídos com base neste complemento. A continuidade após reinício sem internet permanece limitada pela ausência de referência temporal comprovada por RTC com bateria.
-\par\noindent\textbf{Rastreabilidade dos dados.} O complemento está documentado em \path{Dados/validacao20261129/RETESTE_E_EFICACIA_2026-11-29.pdf}, \path{Dados/validacao20261129/eficacia_doses_28-29_11.csv} e \path{Dados/validacao20261129/matriz_testes_caixa_branca_preta.csv}. O relatório \path{ENSAIO_PERDA_DE_REDE.pdf} conserva os cenários anteriores e seus resultados, que não devem ser substituídos retroativamente pelo reteste final.
+% Atualização com o complemento final de 29/11/2026 (runtime 0.9.8).
+\subsection{Retestes de rede, dispensação e recuperação de 27 a 29/11/2026}\label{sec:reteste-rede-2911}
+O complemento final de 29/11 \cite{DOSECERTA_RETESTE_20261129_FINAL} atualiza os ensaios de bancada no ambiente Simulado com aparelho físico. Os casos conservam a versão do runtime, a condição de rede, a leitura do disco, a quantidade pedida e a contagem humana no copo. O resultado de software não foi adotado como substituto dessa contagem. Os dados anteriores permanecem históricos: uma correção posterior não transforma uma tentativa malsucedida em dispensação correta.
+
+\subsubsection{Unidades e denominadores}
+O CSV atualizado contém 31 registros: 28 tentativas com comprimidos solicitados, dois ensaios de silo vazio e um ensaio de parada. Os dois últimos tipos têm quantidade de saída esperada igual a zero e não entram no denominador de doses entregues. A medida de resultado correto compara a quantidade coletada com a solicitada para cada tentativa. Um lote de três comprimidos constitui uma dose e três unidades físicas, não três tentativas independentes.
+
+\subsubsection{Eficácia de dispensação por etapa}
+A Tabela~\ref{tab:reteste-etapas-final} preserva as falhas e as alterações entre versões. A rodada P1--P5 da 0.9.6 deixa de ser denominada ``final'': depois dela ocorreram novos ensaios que revelaram imobilidade do disco e recusas por leitura próxima à faixa de vazio.
+{\small\setlength{\tabcolsep}{3pt}\begin{longtable}{p{0.28\linewidth}p{0.10\linewidth}p{0.14\linewidth}p{0.36\linewidth}}
+\caption{Resultado correto por etapa nos ensaios com comprimidos}\label{tab:reteste-etapas-final}\\
+\hline\textbf{Etapa} & \textbf{Runtime} & \textbf{Corretas / tentativas} & \textbf{Interpretação}\\\hline\endfirsthead
+\hline\textbf{Etapa} & \textbf{Runtime} & \textbf{Corretas / tentativas} & \textbf{Interpretação}\\\hline\endhead
+Noite de 28--29/11 & 0.9.4 & 1/4 (25\%) & Três recusas por leitura ambígua\\\hline
+Primeiro reteste & 0.9.5 & 1/2 (50\%) & R2 exigiu reconciliação sem saída\\\hline
+Rodada P1--P5 & 0.9.6 & 5/5 (100\%) & Uma unidade por tentativa; três sem rede\\\hline
+Amostra 1 & 0.9.6 & 0/2 (0\%) & Disco não girou após manuseio; retomada após reinício do SUB01\\\hline
+Amostra 2 & 0.9.7 & 4/6 (66,7\%) & Duas recusas por leitura próxima à faixa de vazio\\\hline
+Amostra 3, final & 0.9.8 & 9/9 (100\%) & 15 comprimidos; lotes de uma, duas e três unidades\\\hline
+\end{longtable}\noindent Fonte: Relatório de reteste e CSV de eficácia de 29/11/2026, produzidos pela equipe.\par}
+
+Na configuração final 0.9.8, as nove doses corresponderam a 15 comprimidos contados no copo. Quatro doses eram lotes de duas ou três unidades e foram corretas em 4/4; dois desses lotes ocorreram sem rede. Três das nove doses foram executadas sem conexão e apresentaram saída correta em 3/3. O relatório registra quatro unidades no copo após a amostra 2 e 19 ao fim da amostra 3, correspondendo ao acréscimo de 15. O giro de três minutos, que não constituiu uma dose, ficou fora da contagem.
+
+Considerando apenas as tentativas com comprimidos das versões 0.9.6 a 0.9.8, foram 18 resultados corretos em 22 (81,8\%). Esse valor reúne configurações distintas e descreve a trajetória posterior às primeiras correções, não a taxa de uma única versão. As quatro falhas foram duas tentativas com disco parado e duas recusas próximas à faixa de vazio. Não houve quantidade coletada acima da solicitada nas tentativas documentadas; a observação não estabelece risco nulo de dose extra fora da amostra. Os casos V1 e V2 reconheceram silo vazio em 2/2 e são analisados como reconhecimento correto de ausência, não como doses entregues.
+
+\subsubsection{Rede, sincronização e relógio}
+Nas 16 tentativas agendadas sem rede, houve início pela agenda local e envio posterior do resultado em 16/16. Esse conjunto inclui os dois casos de silo vazio; portanto, não equivale a 16 dispensações com comprimidos nem a 16 doses corretas. A indisponibilidade do servidor com Wi-Fi ligado e o desligamento efetivo do Wi-Fi foram condições distintas. A inicialização da tentativa, sua saída física e sua sincronização foram verificadas separadamente.
+
+No caso B1, a queda foi percebida em cerca de 9~s, o pareamento Bluetooth abriu aproximadamente três minutos depois e fechou 2~min~17~s após a volta da rede. O aparelho voltou ao estado online em 24~s nesse caso. No ensaio de relógio sem comprovação, o comando de LED foi recusado com \path{dc1_led_clock_untrusted} e voltou a ser aceito após recuperar a referência por NTP. Esses tempos caracterizam os casos registrados, não um limite máximo garantido.
+
+\subsubsection{Falta física de energia e parada}
+Em 29/11, o equipamento ficou fora da tomada por aproximadamente um minuto e meio. Após religar, o Raspberry iniciou em 37~s, o servidor voltou a ser alcançado em 33~s e a referência temporal foi recuperada por internet em cerca de 40~s. São marcos medidos separadamente, não tempos a somar. As placas retornaram e não houve perda de registros relatada nesse ensaio; a posição do disco exigiu nova calibração com disco vazio. O ensaio não comprova partida autônoma sem internet, pois o RTC com bateria não estava ativo.
+
+No ensaio S2, o comando de parada foi enviado quatro segundos depois do início da dose. O motor parou com movimento confirmado, não houve saída e não restou revisão pendente. Quatro segundos é o instante de envio em relação ao início, não uma latência medida entre comando e parada. Para a dose da agenda, o comando foi enviado diretamente ao aparelho; o botão do aplicativo cobre testes manuais e não deve ser descrito como disponível nesse fluxo agendado.
+
+\subsubsection{Correções, caixa branca e limites mecânicos}
+As correções incluíram acomodação de leituras ambíguas, tratamento de comprimido parcialmente assentado, retentativa de acesso ao barramento I²C e reconhecimento de leitura próxima à faixa de vazio após acomodação. Na 0.9.7, a espera por banco ocupado passou de dois para dez segundos, com teste de trava real de três segundos. A 0.9.8 tratou a condição de bolso quase vazio observada na rodada anterior.
+
+A rodada do runtime 0.9.8 reuniu 878 casos automatizados, com uma falha histórica associada a hardware ausente no contêiner. O relatório registra 308 casos da API e dois problemas de módulos dependentes de \texttt{pytest}; não se apresenta o conjunto como aprovação integral. Os testes de mutação detectaram a retirada das correções. As quatro revisões de código descritas como independentes no relatório pertencem às versões anteriores; a 0.9.8 não recebeu revisão independente própria. Na coleta contínua noturna foram registradas 288 leituras, temperatura de 51,5 a 65,0~°C e ausência de subtensão e erro I²C naquela janela, o que não substitui medições elétricas transitórias.
+
+A amostra 1 demonstrou uma limitação física ainda presente: sem sensor de rotação, a contagem de fases do motor não detecta diretamente o disco parado. A leitura óptica do bolso tampouco constitui contagem na saída. A geometria da boca do silo pode permitir assentamento parcial; guia de alimentação, sensor de rotação e sensor na saída permanecem melhorias propostas, não modificações fabricadas comprovadas neste pacote.
+
+A amostra final é pequena e não estabelece eficácia clínica ou confiabilidade de longo prazo. Permanecem pendentes troca e recadastramento de rede, botão de liberação de dose incerta no aplicativo e ensaio prolongado. A referência temporal sem NTP depende de RTC com bateria; a análise visual da tomada exige avaliação independente e não é comprovada pelos 9/9 resultados de dispensação.
+
+\par\noindent\textbf{Rastreabilidade.} Foram preservados o relatório e os CSVs atualizados em \path{Dados/validacao20261130/}. As instruções do pacote e os relatórios anteriores não foram usados para manter números já superados pelo complemento final. As evidências do aplicativo, em diretório separado, conservam seus próprios ambientes e denominadores.

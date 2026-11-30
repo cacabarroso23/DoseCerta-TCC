@@ -1,0 +1,32 @@
+fase;versao;dose;rede;inicio_sem_rede;leitura_bolso;acomodacoes;resultado_disco;chegou_apos_rede_s;comprimidos_saida;esperado;correto;observacao
+Noite 28-29/11;0.9.4;D1;rede normal;—;125;0;slot_quantity_completed;—;1;1;sim;girou e soltou
+Noite 28-29/11;0.9.4;D2;servidor fora (Wi-Fi ligado);sim;1441 (ambíguo);0;slot_pre_ambiguous;85;0;1;não;recusou sem girar: bolso ambíguo (defeito P6)
+Noite 28-29/11;0.9.4;D3;servidor fora (Wi-Fi ligado);sim;1441 (ambíguo);0;slot_pre_ambiguous;156;0;1;não;recusou sem girar: bolso ambíguo (defeito P6)
+Noite 28-29/11;0.9.4;D4;Wi-Fi desligado;sim;1441 (ambíguo);0;slot_pre_ambiguous;23;0;1;não;recusou sem girar: bolso ambíguo (defeito P6)
+Reteste 1;0.9.5;R1;servidor fora (Wi-Fi ligado);sim;1584 → 1713 → 126;1;slot_quantity_completed;24;1;1;sim;acomodou o bolso ambíguo e soltou (P6 corrigido)
+Reteste 1;0.9.5;R2;servidor fora (Wi-Fi ligado);sim;901;0;slot_requires_reconciliation (giro incerto);5;0;1;não;"comprimido só em parte no bolso (901) não saiu; destravamento perdeu a vez no barramento"
+Reteste sem comprimido;0.9.6;V1;servidor fora (Wi-Fi ligado);sim;furos (silo vazio);0;slot_insufficient_candidates;31;0;0;sim;silo vazio: percorreu os 5 bolsos e reconheceu que não havia comprimido
+Reteste sem comprimido;0.9.6;V2;Wi-Fi desligado;sim;furos (silo vazio);0;slot_insufficient_candidates;1;0;0;sim;silo vazio: percorreu os 5 bolsos e reconheceu que não havia comprimido
+Rodada de 5 doses;0.9.6;P1;rede normal;—;2416 → 2463 → 149;0;slot_quantity_completed;—;1;1;sim;soltou 1
+Rodada de 5 doses;0.9.6;P2;servidor fora (Wi-Fi ligado);sim;1808 → 116;0;slot_quantity_completed;11;1;1;sim;soltou 1
+Rodada de 5 doses;0.9.6;P3;Wi-Fi desligado;sim;1875 → 131;0;slot_quantity_completed;2;1;1;sim;soltou 1
+Rodada de 5 doses;0.9.6;P4;rede normal;—;2035 → 131;0;slot_quantity_completed;—;1;1;sim;soltou 1
+Rodada de 5 doses;0.9.6;P5;servidor fora (Wi-Fi ligado);sim;1616 → 1807 → 119;1;slot_quantity_completed;2;1;1;sim;acomodou o bolso 1x e soltou 1
+Amostra 1 (parada);0.9.6;A1;rede normal;—;146;0;slot_unit_retained;—;0;1;não;"o disco não girou (sensor parado em ~145 a cada movimento; copo vazio); entendeu como comprimido preso"
+Amostra 1 (parada);0.9.6;A2;servidor fora (Wi-Fi ligado);sim;144;0;slot_requires_reconciliation (giro incerto);10;0;1;não;"o disco não girou; o fim de um movimento não foi gravado (banco ocupado, memória em swap): giro incerto, liberado sem girar"
+Amostra 2 (parada);0.9.7;A1;rede normal;—;2185 → 2494 → 132;0;slot_quantity_completed;—;1;1;sim;soltou 1
+Amostra 2 (parada);0.9.7;A2;servidor fora (Wi-Fi ligado);sim;1931 → 104;0;slot_quantity_completed;11;1;1;sim;soltou 1
+Amostra 2 (parada);0.9.7;A3;rede normal;—;1917 → 141;0;slot_quantity_completed;—;1;1;sim;soltou 1
+Amostra 2 (parada);0.9.7;A4;Wi-Fi desligado;sim;1575 → 1780 → 80;1;slot_quantity_completed;—;1;1;sim;acomodou o bolso 1x e soltou 1
+Amostra 2 (parada);0.9.7;L2a;rede normal;—;1606 → 1744 → 1692;2;slot_pre_ambiguous;—;0;2;não;bolso vazio lido logo abaixo da faixa de furo (1606→1744→1692): recusou por dúvida
+Amostra 2 (parada);0.9.7;A5;rede normal;—;1693 → 1683 → 1758;2;slot_pre_ambiguous;—;0;1;não;mesmo bolso, mesma dúvida: recusou (corrigido na 0.9.8)
+Amostra 3;0.9.8;A5b;rede normal;—;1758 → 1746 → 1900 → 92;2;slot_quantity_completed;—;1;1;sim;"o bolso 'quase vazio' contou como furo depois de acomodar; avançou e soltou (0.9.8)"
+Amostra 3;0.9.8;A6;servidor fora (Wi-Fi ligado);sim;2127 → 131;0;slot_quantity_completed;10;1;1;sim;soltou 1
+Amostra 3;0.9.8;L2a2;rede normal;—;1938 → 143 → 115;0;slot_quantity_completed;—;2;2;sim;soltou 2
+Amostra 3;0.9.8;L3a;rede normal;—;1989 → 2499 → 98 → 80 → 1870;1;slot_quantity_completed;—;3;3;sim;acomodou o bolso 1x e soltou 3
+Amostra 3;0.9.8;A7;rede normal;—;2015 → 134;0;slot_quantity_completed;—;1;1;sim;soltou 1
+Amostra 3;0.9.8;L2b;servidor fora (Wi-Fi ligado);sim;2016 → 120 → 128;0;slot_quantity_completed;15;2;2;sim;soltou 2
+Amostra 3;0.9.8;L3b;Wi-Fi desligado;sim;1669 → 1883 → 2454 → 110 → 88;1;slot_quantity_completed;—;3;3;sim;acomodou o bolso 1x e soltou 3
+Amostra 3;0.9.8;A8;rede normal;—;2234 → 144;0;slot_quantity_completed;—;1;1;sim;soltou 1
+Amostra 3;0.9.8;S1;rede normal;—;1882 → 112;0;slot_quantity_completed;—;1;1;sim;soltou 1
+Teste do Parar;0.9.8;S2;rede normal;—;furo → (parada);0;slot_stopped;—;0;0;sim;"parada 4 s depois do início; o motor parou com o movimento confirmado; nenhum comprimido saiu; sem revisão pendente"

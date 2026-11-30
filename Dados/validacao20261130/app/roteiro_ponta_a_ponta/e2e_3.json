@@ -1,0 +1,339 @@
+{
+  "rodada": "3",
+  "quando": "2026-11-30T02:12:48.375Z",
+  "resultados": [
+    {
+      "id": "E01",
+      "grupo": "Acesso",
+      "descricao": "Tela de entrada exibe e-mail, senha e botão Entrar",
+      "ok": true,
+      "ms": 9,
+      "detalhe": ""
+    },
+    {
+      "id": "E02",
+      "grupo": "Acesso",
+      "descricao": "Envio sem preencher não entra no aplicativo",
+      "ok": true,
+      "ms": 722,
+      "detalhe": "2 campo(s) marcados como inválidos"
+    },
+    {
+      "id": "E03",
+      "grupo": "Acesso",
+      "descricao": "Credencial recusada ou servidor indisponível mantém a tela e informa o erro",
+      "ok": true,
+      "ms": 3731,
+      "detalhe": "mensagem: \"Não foi possível entrar. Confira o e-mail e a senha.\""
+    },
+    {
+      "id": "E04",
+      "grupo": "Navegação",
+      "descricao": "Entrada na demonstração abre o guia de primeiro acesso",
+      "ok": true,
+      "ms": 2221,
+      "detalhe": ""
+    },
+    {
+      "id": "E05",
+      "grupo": "Navegação",
+      "descricao": "Painel mostra próxima dose e resumo do dia",
+      "ok": true,
+      "ms": 790,
+      "detalhe": ""
+    },
+    {
+      "id": "E06",
+      "grupo": "Navegação",
+      "descricao": "As quatro abas abrem as telas correspondentes",
+      "ok": true,
+      "ms": 5486,
+      "detalhe": ""
+    },
+    {
+      "id": "E07",
+      "grupo": "Rotinas",
+      "descricao": "Rotina lista os horários com estado e não marca tomada pelo relógio",
+      "ok": true,
+      "ms": 766,
+      "detalhe": ""
+    },
+    {
+      "id": "E08",
+      "grupo": "Rotinas",
+      "descricao": "Navegação entre dias altera e restaura a data exibida",
+      "ok": true,
+      "ms": 1518,
+      "detalhe": "\"Domingo, 29 De Novembro\" → \"Segunda-Feira, 30 De Novembro\" → de volta"
+    },
+    {
+      "id": "E09",
+      "grupo": "Cadastro",
+      "descricao": "Salvar medicamento sem nome não cria registro",
+      "ok": true,
+      "ms": 2862,
+      "detalhe": ""
+    },
+    {
+      "id": "E10",
+      "grupo": "Cadastro",
+      "descricao": "Cadastrar medicamento e horário faz o item aparecer na rotina do dia",
+      "ok": true,
+      "ms": 4859,
+      "detalhe": ""
+    },
+    {
+      "id": "E11",
+      "grupo": "Cadastro",
+      "descricao": "Nova atividade do dia a dia aparece na lista",
+      "ok": true,
+      "ms": 3175,
+      "detalhe": ""
+    },
+    {
+      "id": "E12",
+      "grupo": "Cadastro",
+      "descricao": "Nova observação é salva com autor e aparece na lista",
+      "ok": true,
+      "ms": 3346,
+      "detalhe": ""
+    },
+    {
+      "id": "E13",
+      "grupo": "Estados da dose",
+      "descricao": "Dose marcada como não tomada aparece como tal na rotina",
+      "ok": true,
+      "ms": 4298,
+      "detalhe": ""
+    },
+    {
+      "id": "E14",
+      "grupo": "Estados da dose",
+      "descricao": "Verificação inconclusiva não é convertida em tomada",
+      "ok": true,
+      "ms": 3636,
+      "detalhe": ""
+    },
+    {
+      "id": "E15",
+      "grupo": "Aparelho",
+      "descricao": "Perda de conexão do aparelho é sinalizada na interface",
+      "ok": true,
+      "ms": 4579,
+      "detalhe": "\"DoseCerta conectado. Abrir dispositivo\" → \"DoseCerta sem conexão. Abrir dispositivo\""
+    },
+    {
+      "id": "E16",
+      "grupo": "Aparelho",
+      "descricao": "Janela do aparelho lista medicamentos por posição com estoque",
+      "ok": true,
+      "ms": 2417,
+      "detalhe": ""
+    },
+    {
+      "id": "E17",
+      "grupo": "Aparelho",
+      "descricao": "Esgotamento de estoque informado no simulador aparece na janela do aparelho",
+      "ok": true,
+      "ms": 5421,
+      "detalhe": "janela: \"reposição Losartana Posição 1 · 0 comprimido(s) Repor Metfor\""
+    },
+    {
+      "id": "E18",
+      "grupo": "Visões",
+      "descricao": "Troca de visão ajusta o painel (paciente: “Seu dia”) e retorna ao cuidador",
+      "ok": true,
+      "ms": 6705,
+      "detalhe": ""
+    },
+    {
+      "id": "E19",
+      "grupo": "Notificações",
+      "descricao": "Limpar notificações não apaga os registros",
+      "ok": true,
+      "ms": 3254,
+      "detalhe": ""
+    },
+    {
+      "id": "E20",
+      "grupo": "Manual",
+      "descricao": "Manual avança etapas e mostra a tabela de sinais",
+      "ok": true,
+      "ms": 2420,
+      "detalhe": ""
+    },
+    {
+      "id": "E21",
+      "grupo": "Navegação",
+      "descricao": "Guia de primeiro acesso pode ser reaberto pelas opções",
+      "ok": true,
+      "ms": 2312,
+      "detalhe": ""
+    },
+    {
+      "id": "E22",
+      "grupo": "Assistente",
+      "descricao": "Assistente conecta e recebe a saudação",
+      "ok": true,
+      "ms": 4604,
+      "detalhe": ""
+    },
+    {
+      "id": "E23",
+      "grupo": "Assistente",
+      "descricao": "Mensagem enviada recebe resposta com ações Copiar e Ouvir",
+      "ok": true,
+      "ms": 2946,
+      "detalhe": ""
+    },
+    {
+      "id": "E24",
+      "grupo": "Assistente",
+      "descricao": "Nova conversa reinicia o histórico",
+      "ok": true,
+      "ms": 4092,
+      "detalhe": ""
+    },
+    {
+      "id": "E25",
+      "grupo": "Responsividade",
+      "descricao": "Em tela larga (1366 px) a navegação fica em barra horizontal",
+      "ok": true,
+      "ms": 1381,
+      "detalhe": ""
+    },
+    {
+      "id": "E26",
+      "grupo": "Navegação",
+      "descricao": "Recomeçar a demonstração restaura o estado inicial",
+      "ok": true,
+      "ms": 3735,
+      "detalhe": ""
+    },
+    {
+      "id": "E27",
+      "grupo": "Robustez",
+      "descricao": "Nenhum erro de JavaScript durante o roteiro",
+      "ok": true,
+      "ms": 0,
+      "detalhe": ""
+    }
+  ],
+  "acessibilidade": [
+    {
+      "tela": "Login (perfil oficial)",
+      "violacoes": [],
+      "aprovadas": 13,
+      "incompletas": 0
+    },
+    {
+      "tela": "Painel",
+      "violacoes": [
+        {
+          "id": "color-contrast",
+          "impacto": "serious",
+          "nos": 3,
+          "ajuda": "Elements must meet minimum color contrast ratio thresholds"
+        },
+        {
+          "id": "label-content-name-mismatch",
+          "impacto": "serious",
+          "nos": 5,
+          "ajuda": "Elements must have their visible text as part of their accessible name"
+        }
+      ],
+      "aprovadas": 21,
+      "incompletas": 2
+    },
+    {
+      "tela": "Rotinas: medicamentos",
+      "violacoes": [
+        {
+          "id": "color-contrast",
+          "impacto": "serious",
+          "nos": 1,
+          "ajuda": "Elements must meet minimum color contrast ratio thresholds"
+        },
+        {
+          "id": "label-content-name-mismatch",
+          "impacto": "serious",
+          "nos": 4,
+          "ajuda": "Elements must have their visible text as part of their accessible name"
+        }
+      ],
+      "aprovadas": 24,
+      "incompletas": 2
+    },
+    {
+      "tela": "Rotinas: dia a dia",
+      "violacoes": [
+        {
+          "id": "color-contrast",
+          "impacto": "serious",
+          "nos": 1,
+          "ajuda": "Elements must meet minimum color contrast ratio thresholds"
+        },
+        {
+          "id": "label-content-name-mismatch",
+          "impacto": "serious",
+          "nos": 4,
+          "ajuda": "Elements must have their visible text as part of their accessible name"
+        }
+      ],
+      "aprovadas": 24,
+      "incompletas": 2
+    },
+    {
+      "tela": "Observações",
+      "violacoes": [
+        {
+          "id": "color-contrast",
+          "impacto": "serious",
+          "nos": 1,
+          "ajuda": "Elements must meet minimum color contrast ratio thresholds"
+        },
+        {
+          "id": "label-content-name-mismatch",
+          "impacto": "serious",
+          "nos": 4,
+          "ajuda": "Elements must have their visible text as part of their accessible name"
+        }
+      ],
+      "aprovadas": 21,
+      "incompletas": 2
+    },
+    {
+      "tela": "Aparelho e estoque",
+      "violacoes": [],
+      "aprovadas": 14,
+      "incompletas": 0
+    },
+    {
+      "tela": "Manual (sinais)",
+      "violacoes": [
+        {
+          "id": "label-content-name-mismatch",
+          "impacto": "serious",
+          "nos": 1,
+          "ajuda": "Elements must have their visible text as part of their accessible name"
+        }
+      ],
+      "aprovadas": 28,
+      "incompletas": 2
+    },
+    {
+      "tela": "Assistente",
+      "violacoes": [
+        {
+          "id": "color-contrast",
+          "impacto": "serious",
+          "nos": 1,
+          "ajuda": "Elements must meet minimum color contrast ratio thresholds"
+        }
+      ],
+      "aprovadas": 18,
+      "incompletas": 0
+    }
+  ],
+  "erros": []
+}

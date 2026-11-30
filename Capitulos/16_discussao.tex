@@ -15,6 +15,11 @@ A análise dos oito casos vinculados no Oficial relaciona relatos humanos e iden
 Há saídas relatadas e recusas antes do movimento; os campos de estoque permitem verificar consistência contábil em seis linhas sem a inconsistência temporal.
 Isso melhora a rastreabilidade, sem sustentar ``estoque físico correto em 8/8'' ou taxa final de acerto.
 Os sete casos do Simulado têm quatro fechamentos automáticos, dois relatos de apresentação e um caso aberto; não substituem contagem independente.
+\subsubsection{Leitura dos novos resultados físicos e do aplicativo}
+Os 9/9 resultados corretos da 0.9.8 são distintos dos 18/22 que reúnem versões de 0.9.6 a 0.9.8. O primeiro descreve uma pequena amostra final; o segundo preserva falhas durante a evolução. Nenhum deve ser apresentado como confiabilidade populacional. A ausência de unidades extras na amostra não elimina a necessidade de sensor de saída e campanha prolongada.
+
+No Care, 81/81 execuções de 27 cenários mostram repetição bem-sucedida do roteiro nos perfis testados, não uso por 81 pessoas nem aprovação da integração física. A aprovação não anula as 14 falhas e quatro casos ignorados da suíte do Care. Os achados de contraste e nome acessível também limitam a descrição da paleta como acessível. Os motivos de organização da interface são documentados como decisões de projeto; melhora de usabilidade continua uma hipótese a avaliar.
+
 \subsection{Comparação com a literatura}
 A literatura discutida na Seção~\ref{cap:estadoarte} situa a integração de organização, dispensação e acompanhamento; os achados deste protótipo não permitem afirmar superioridade em adesão, segurança clínica, autonomia ou exatidão de dose.
 Comparações quantitativas exigem método, unidade experimental, amostra e condições equivalentes.
@@ -25,7 +30,7 @@ O ambiente Simulado com aparelho real possui política de apresentação mais pe
 A coleta passiva sem motor também não resolve a instabilidade elétrica sob carga.
 Esses fatores limitam generalizações.
 A arquitetura de continuidade local depende de relógio confiável, referência mecânica e comissionamento.
-Como o RTC não está ativo e a dispensação agendada permanece desligada, a operação autônoma sem rede não foi demonstrada.
+Os retestes documentaram 16/16 inícios de tentativas agendadas sem rede com envio posterior dos registros, incluindo dois casos de silo vazio, e 9/9 dispensações corretas na rodada final 0.9.8, três delas sem rede (Seção~\ref{sec:reteste-rede-2911}). Isso demonstra continuidade nas condições ensaiadas, não partida autônoma após desligamento sem internet: o RTC com bateria não estava ativo.
 O fato de o enlace recuperar comunicação não comprova que a agenda execute uma dose corretamente após reinício.
 Na visão, os escores históricos não são combinados com o método vision-v3.
 Mesmo com essa separação, a identificação de uma sequência visual não comprova deglutição.
@@ -36,7 +41,7 @@ Conversas e receitas podem ser processadas no Azure, enquanto a análise visual 
 \subsection{Implicações e continuidade}
 A prioridade é fechar o vínculo entre configuração, pedido, movimento, contagem física e registro.
 A campanha deve manter falhas e interrupções no denominador, caracterizar retenção e unidade extra, medir energia durante movimento e verificar recuperação sem repetir o efeito.
-Depois do comissionamento, cabem ensaios sem rede e sem NTP com RTC, avaliação rotulada da visão, reteste da correção temporal do agente no caminho utilizado pelo Care e tarefas de uso autorizadas.
+Os ensaios sem rede e de falta física de energia já documentados devem ser ampliados sob configuração fixa. Permanecem necessários partida sem NTP com RTC ativo, avaliação rotulada da visão, reteste da correção temporal do agente no caminho utilizado pelo Care e tarefas de uso autorizadas.
 Esses itens são validação ainda necessária, não benefícios já entregues.
 
 

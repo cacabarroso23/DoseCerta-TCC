@@ -1,0 +1,77 @@
+% Desenvolvimento visual: síntese da contribuição ilustrada de 22/10/2026.
+\subsection{Concepção visual e decisões de interação}\label{sec:app-concepcao}
+A descrição desta seção se baseia na contribuição ilustrada e no acervo de desenvolvimento fornecidos pela equipe \cite{DOSECERTA_APP_VISUAL_20261022}. As escolhas documentadas podem ser organizadas por uma pergunta operacional: quais informações ajudam a pessoa responsável a reconhecer o próximo cuidado e a conferir o que aconteceu? A apresentação foi organizada em torno de medicamento, horário, situação do aparelho e acesso ao assistente. O desenvolvimento separou três responsabilidades: experimentar a composição no Google Stitch, avaliar navegação e estados no Google AI Studio e implementar as regras e a persistência na aplicação integrada. Uma tela gerada foi tratada como ponto de partida para discussão, não como requisito já resolvido nem como evidência de funcionamento físico.
+
+\subsubsection{Hierarquia da informação e prototipação no Stitch}
+O registro do projeto original preserva o pedido de destacar medicamento e horário, acrescentar pequenos painéis de acompanhamento e explorar o contraste entre azul e laranja. As alternativas recuperadas permitem comparar um painel mais abrangente e outro concentrado na próxima dose e no acesso ao agente. A alteração responde à prioridade da tarefa: ao abrir o aplicativo, o cuidador deve localizar o próximo horário sem percorrer primeiro informações administrativas.
+\chamadafigura{A Figura~\ref{fig:app-stitch-alternativas} apresenta as duas composições originais. A redução de ações e cartões torna explícita a passagem de uma proposta abrangente para outra centrada no próximo cuidado.}
+\begin{figure}[H]
+\centering
+\caption{Alternativas preservadas do painel no Google Stitch}\label{fig:app-stitch-alternativas}
+\includegraphics[width=0.94\textwidth,height=0.45\textheight,keepaspectratio]{Figuras/AppDesenvolvimento20261130/stitch-paineis.png}
+\fonte{Acervo de desenvolvimento do DoseCerta.}\par{\footnotesize Nota: HTML das telas originais renderizado em 21/10/2026, conforme o acervo. O nome, o estoque e o indicador de 85\% são demonstrativos; a sobreposição de um botão pertence ao desenho preservado e não foi corrigida retrospectivamente.\par}
+\end{figure}
+
+O acesso à conversa também foi objeto de escolha. O histórico registra a solicitação de retirar o menu inferior da tela do agente para concentrar a interação nas mensagens. Isso não eliminou a necessidade de orientação e retorno: buscou separar a tarefa de conversar da navegação pelo restante do sistema.
+\chamadafigura{A Figura~\ref{fig:app-stitch-conversa} relaciona o pedido de simplificação à mudança efetivamente visível no protótipo. Câmera, microfone e sugestões representam possibilidades de interação naquele estágio, não funcionalidades cuja implementação já estivesse comprovada.}
+\begin{figure}[H]
+\centering
+\caption{Alternativas da conversa: com menu e concentrada no agente}\label{fig:app-stitch-conversa}
+\includegraphics[width=0.94\textwidth,height=0.45\textheight,keepaspectratio]{Figuras/AppDesenvolvimento20261130/stitch-chats.png}
+\fonte{Acervo de desenvolvimento do DoseCerta.}\par{\footnotesize Nota: Telas originais do Stitch renderizadas em 21 e 22/10/2026. Mensagens fictícias; os ícones não demonstram reconhecimento de fala, leitura de receita ou escrita em banco.\par}
+\end{figure}
+
+\subsubsection{Cores e identidade visual}
+Na identidade preservada, o azul concentra os elementos principais do painel e da navegação, enquanto o laranja destaca chamadas, avisos e acesso ao assistente. A combinação cria uma hierarquia visual reconhecível entre conteúdo principal e ações. Essa descrição corresponde ao uso documentado das cores; não se atribuem a elas efeitos psicológicos, melhora de adesão ou redução de erros sem avaliação específica.
+
+Uma alternativa em verde e vermelho foi mencionada pela equipe como parte da exploração inicial. Como o material analisado não identifica inequivocamente sua revisão, data e motivação, ela é registrada como alternativa relatada, sem a confundir com as telas originais em azul e laranja. Também é necessário distinguir uma paleta de identidade das cores usadas para comunicar sucesso, falha e atenção: um indicador verde ou vermelho em uma captura não comprova que toda a identidade daquela versão utilizasse essas cores.
+
+A documentação de outubro registra que uma primeira proposta de reorganização não preservou adequadamente a identidade esperada. A revisão seguinte retomou logo, tipografia, azul, laranja, manual e acesso ao agente, mantendo o foco nas tarefas do dia. O logotipo funciona, nessa etapa, como elemento de continuidade entre versões. O acervo sustenta sua presença e restauração, mas não permite atribuir uma inspiração específica ao símbolo, uma autoria gráfica individual ou um significado pretendido que não tenha sido registrado.
+\chamadafigura{A Figura~\ref{fig:app-identidade-evolucao} mostra a revisão do piloto de outubro. A comparação permite observar a retomada do logotipo e do cartão azul, sem apresentar uma reconstrução posterior como se fosse uma nova captura de produção.}
+\begin{figure}[H]
+\centering
+\caption{Piloto inicial, retomada da identidade e organização cotidiana}\label{fig:app-identidade-evolucao}
+\includegraphics[width=0.94\textwidth,height=0.45\textheight,keepaspectratio]{Figuras/AppDesenvolvimento20261130/identidade.png}
+\fonte{Acervo de desenvolvimento do DoseCerta.}\par{\footnotesize Nota: Pilotos locais preservados nos pares F26, F27 e F28, capturados em 12/10/2026, com dados fictícios.\par}
+\end{figure}
+
+A intenção visual não equivale a conformidade de acessibilidade. As cores devem ser acompanhadas de texto e de estados identificáveis por outros meios. Os testes automáticos posteriores encontraram contraste insuficiente em parte dos textos laranja e cinza; por isso, a identidade deve ser mantida com ajustes de contraste e reteste, conforme a Seção~\ref{sec:result-app}, e não descrita como universalmente acessível.
+
+\subsubsection{Do desenho à experimentação no AI Studio}
+No Google AI Studio, o protótipo passou a permitir experimentar navegação, próxima dose, cronograma, estoque, alertas, histórico e conversa. O material preservado contém frontend React/TypeScript e servidor Express com estado em memória. Essa organização permitiu explorar transições sem depender do dispensador, mas ainda não fornecia o mesmo contrato de identidade, persistência e autorização da aplicação integrada.
+\chamadafigura{A Figura~\ref{fig:app-ai-painel-preservado} mostra o painel integral preservado do AI Studio. A concentração de dose, cronograma, estoque e acompanhamento no mesmo percurso tornou possível discutir a densidade da interface antes da integração com o aparelho.}
+\begin{figure}[H]
+\centering
+\caption{Painel integral preservado do protótipo no AI Studio}\label{fig:app-ai-painel-preservado}
+\includegraphics[width=0.65\textwidth,height=0.57\textheight,keepaspectratio]{Figuras/AppDesenvolvimento20261130/ai-painel.png}
+\fonte{Acervo de desenvolvimento do DoseCerta.}\par{\footnotesize Nota: captura direta do frontend original em 21/10/2026, par F08. Horários, medicamentos e indicadores são simulados; o painel não comprova integração física ou acompanhamento de pacientes.\par}
+\end{figure}
+
+\chamadafigura{A Figura~\ref{fig:app-ai-historico-simulacao} explicita a diferença entre observar uma tela e medir um resultado do sistema. O simulador permite introduzir ocorrências e gerar histórico, recurso útil para examinar estados e mensagens sem realizar acompanhamento de pacientes.}
+\begin{figure}[H]
+\centering
+\caption{Histórico e controles de simulação do protótipo no AI Studio}\label{fig:app-ai-historico-simulacao}
+\includegraphics[width=0.94\textwidth,height=0.45\textheight,keepaspectratio]{Figuras/AppDesenvolvimento20261130/ai-historico.png}
+\fonte{Acervo de desenvolvimento do DoseCerta.}\par{\footnotesize Nota: Capturas diretas do protótipo original em 21/10/2026. O histórico é demonstrativo; o comando de gerar seis meses não representa uma campanha experimental.\par}
+\end{figure}
+
+O gerador preservado aumenta programadamente a probabilidade de sucesso ao longo de uma série fictícia. Portanto, uma curva crescente gerada nesse ambiente não demonstra melhora real de adesão nem eficácia do DoseCerta. A passagem à aplicação integrada exigiu substituir estados transitórios por operações autenticadas, validação na API, relações no PostgreSQL e respostas de erro compreensíveis.
+
+\subsubsection{Refinamento progressivo e justificativa da organização atual}
+A reconstrução de abril e maio mostra a retirada gradual de informações técnicas da abertura, enquanto paciente, próxima dose, estoque e observações ganham prioridade. O histórico não é uma evolução linear sem regressões: a revisão de julho volta a reunir funções mais amplas, e não há fontes mensais integrais de junho e agosto. As datas das reconstruções não são usadas como datas de publicação de cada alteração.
+\chamadafigura{A Figura~\ref{fig:app-abril-maio} compara composições históricas reconstruídas. A seleção ajuda a explicar por que a abertura passou a privilegiar o cuidado, deslocando seletores e informações técnicas para áreas internas.}
+\begin{figure}[H]
+\centering
+\caption{Reorganização do painel nas revisões de abril e maio}\label{fig:app-abril-maio}
+\includegraphics[width=0.94\textwidth,height=0.45\textheight,keepaspectratio]{Figuras/AppDesenvolvimento20261130/abril-maio.png}
+\fonte{Acervo de desenvolvimento do DoseCerta.}\par{\footnotesize Nota: Reconstruções locais dos fontes de abril e maio, capturadas em 12/10/2026, pares F01, F03 e F11. Os dados são fictícios.\par}
+\end{figure}
+\chamadafigura{A Figura~\ref{fig:app-setembro-outubro} mostra a continuidade dessa decisão nas revisões de setembro e outubro: preservar a próxima dose, reduzir a densidade inicial e manter notificações e assistente acessíveis sem exibir todos os detalhes permanentemente.}
+\begin{figure}[H]
+\centering
+\caption{Revisões de setembro e reorganização do Care em outubro}\label{fig:app-setembro-outubro}
+\includegraphics[width=0.94\textwidth,height=0.45\textheight,keepaspectratio]{Figuras/AppDesenvolvimento20261130/setembro-outubro.png}
+\fonte{Acervo de desenvolvimento do DoseCerta.}\par{\footnotesize Nota: Reconstruções e cenários locais preservados nos pares F14, F20 e F28, capturados em 12/10/2026; não constituem três observações da mesma conta em produção.\par}
+\end{figure}
+
+A organização atual resulta dessas escolhas: painel para reconhecer o próximo cuidado; Rotinas para conferir medicamentos e atividades; observações para acrescentar contexto com autoria; notificações consultadas sob demanda; aparelho e estoque para configuração e reposição; manual para orientação; e conversa em tela própria. Assim, o desenvolvimento não se limita à enumeração de ferramentas: relaciona cada recurso à tarefa que motivou sua inclusão ou simplificação. A adequação dessa organização a idosos e cuidadores ainda exige avaliação com participantes.

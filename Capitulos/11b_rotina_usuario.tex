@@ -1,0 +1,43 @@
+% Cenário de uso, não observação de participantes nem prescrição.
+\subsection{Rotina de uso: do planejamento ao acompanhamento}\label{sec:app-rotina-usuario}
+A rotina de uso articula o aplicativo com o aparelho ao longo do dia. O percurso descrito a seguir é um cenário operacional do protótipo, construído a partir das funções documentadas; não corresponde a observação de uma pessoa, ensaio clínico ou prescrição. A preparação é atribuída ao responsável pelo cuidado. A participação da pessoa em tratamento depende das condições de uso e não substitui esse acompanhamento.
+
+\subsubsection{Preparação e configuração}
+O responsável acessa o Care, confere o paciente e o aparelho selecionados e consulta o manual antes de configurar o sistema. O cadastro de medicamentos e horários deve reproduzir uma orientação profissional já existente; o aplicativo e o assistente não escolhem a terapia. A quantidade é informada em unidades por dose, sem converter automaticamente miligramas em comprimidos. Atividades como alimentação, higiene e descanso são cadastradas separadamente das rotinas medicamentosas.
+
+O reservatório, o disco e a posição física precisam corresponder ao medicamento cadastrado. A preparação respeita a calibração e a localização com disco vazio quando exigidas, antes do abastecimento. A reposição no aplicativo registra a quantidade conferida fisicamente; associar uma medicação a uma posição não comprova presença do módulo nem disponibilidade da rede. Publicar uma configuração no servidor e verificar sua aplicação no aparelho são etapas distintas.
+
+\subsubsection{Consulta e realização do cuidado}
+Ao iniciar o acompanhamento do dia, o cuidador consulta a próxima dose, os horários, as atividades e a situação de conexão. A pessoa em tratamento pode utilizar a apresentação ``Seu dia'', quando apropriado, sem que essa mudança visual represente uma nova conta ou uma permissão independente. A agenda organiza o planejamento; o simples vencimento do horário não registra tomada.
+
+No momento previsto, a execução local depende de configuração aplicada, relógio confiável, referência mecânica e ausência de operação incerta. No protótipo, os sinais do aparelho orientam a interação, e a quantidade no copo deve ser conferida no contexto supervisionado dos ensaios. A análise visual procura reconhecer a sequência de tomada, mas não observa diretamente a deglutição. Comando aceito, movimento concluído, comprimidos no copo e sequência visual são evidências diferentes.
+
+Se houver resultado inconclusivo, falha, ausência de atualização ou dúvida sobre a saída, o estado permanece identificado para conferência. Não se recomenda repetir uma dose apenas porque a interface demorou a atualizar. A continuidade exige verificar o ocorrido e, quando aplicável, reconciliar a operação pelos meios disponíveis no protótipo.
+
+\subsubsection{Acompanhamento e fechamento do dia}
+Após o cuidado, o responsável confere o histórico e as notificações, acrescenta observações identificadas e verifica necessidade de reposição. Uma observação contextualiza o evento sem apagá-lo; limpar notificações modifica a leitura da pessoa que limpou, não elimina os registros. O assistente pode auxiliar na consulta e na compreensão do manual, mas uma resposta textual não comprova uma alteração persistida.
+
+Na ausência de internet, a agenda já aplicada pode continuar sob as condições locais de segurança, com envio posterior dos registros. Isso não garante partida autônoma após desligamento sem internet: sem RTC ativo com bateria, o aparelho depende de recuperar uma referência temporal confiável. A falta física de energia testada também exigiu nova calibração com disco vazio. As condições ensaiadas e seus limites estão na Seção~\ref{sec:reteste-rede-2911}.
+\chamadafigura{A Figura~\ref{fig:app-rotina-planejamento} ilustra dois componentes da jornada: o planejamento de medicamento e a organização de atividades. A distinção impede que cadastrar uma atividade seja interpretado como confirmar sua realização.}
+\begin{figure}[H]
+\centering
+\caption{Planejamento medicamentoso e atividades cotidianas em registros distintos}\label{fig:app-rotina-planejamento}
+\includegraphics[width=0.94\textwidth,height=0.45\textheight,keepaspectratio]{Figuras/AppDesenvolvimento20261130/rotinas.png}
+\fonte{Acervo de desenvolvimento do DoseCerta.}\par{\footnotesize Nota: À esquerda, reconstrução de julho; à direita, cenário local de atividades do Care, pares F13 e F36 do acervo histórico. Dados demonstrativos; não são duas telas da mesma sessão em produção.\par}
+\end{figure}
+
+\begin{quadro}[H]
+\caption{Jornada operacional e evidência a conferir em cada etapa}\label{qua:app-jornada}
+\centering\small
+\begin{tabular}{p{0.20\textwidth}p{0.35\textwidth}p{0.35\textwidth}}
+\hline
+\textbf{Momento} & \textbf{Ação do responsável} & \textbf{Conferência necessária}\\\hline
+Preparação & Conferir contexto, cadastro, disco e abastecimento & Compatibilidade física, quantidade e configuração aplicada\\\hline
+Início do dia & Consultar painel, horários e atividades & Próximo cuidado e atualização do aparelho\\\hline
+Horário previsto & Acompanhar a execução e o coletor & Quantidade observada, não apenas retorno do motor\\\hline
+Após a interação & Conferir evento e eventual análise visual & Origem, resultado inconclusivo e revisão necessária\\\hline
+Fechamento & Registrar observações e conferir estoque & Autoria, histórico preservado e necessidade de reposição\\\hline
+Falha ou desconexão & Verificar estado antes de nova atuação & Relógio, referência do disco, filas e operação incerta\\\hline
+\end{tabular}
+\fonte{Elaboração própria a partir dos fluxos documentados do protótipo.}
+\end{quadro}
