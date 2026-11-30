@@ -14,13 +14,13 @@ def rows(name):
 class Complementos(unittest.TestCase):
  def test_matriz_vinte_cinco_requisitos(self):
   actual=rows('Dados/complementos20261130/matriz_requisito_teste_evidencia.csv')
-  req=set(re.findall(r'(?:RF|RNF)\d+(?:-[A-Z]+)?(?=\s*&)',text('Capitulos/05_requisitos.tex')))
+  req=set(re.findall(r'(?:RF|RNF)\d+(?:-[A-Z]+)?(?=\s*&)',text('Capitulos/05_requisitos.tex').replace(r'\allowbreak{}','')))
   self.assertEqual(len(actual),25);self.assertEqual({r['requisito'] for r in actual},req)
  def test_casos_unicos_no_apendice(self):
   rs=rows('Dados/complementos20261130/matriz_requisito_teste_evidencia.csv')
   cases=[r['caso'].split(':')[0] for r in rs]
   self.assertEqual(cases,[f'T{i:02}' for i in range(1,26)])
-  for r in rs:self.assertIn(r['requisito']+' & '+r['caso'],text('PosTextual/apendices.tex'))
+  for r in rs:self.assertIn(r['requisito']+' & '+r['caso'],text('PosTextual/apendices.tex').replace(r'\allowbreak{}',''))
  def test_evidencias_existem(self):
   for r in rows('Dados/complementos20261130/matriz_requisito_teste_evidencia.csv'):
    for name in r['arquivos_evidencia'].split(' | '):
@@ -54,7 +54,7 @@ class Complementos(unittest.TestCase):
   self.assertIn('nove contagens humanas independentes',s);self.assertIn('16/16 inícios locais',s)
   for value in ['0.9.6 & 5/7','0.9.7 & 4/6','0.9.8 & 9/9']:self.assertIn(value,s)
  def test_captura_nao_prova_http(self):
-  self.assertIn('não são utilizadas como prova de resposta HTTP 403',text('Capitulos/11_aplicativo.tex'))
+  s=text('Capitulos/11_aplicativo.tex');self.assertIn('não apresentam o código HTTP',s);self.assertIn('nem avaliam acesso cruzado',s)
  def test_filamento_compra_nao_e_lote(self):
   self.assertNotIn('impressão 3D em PLA',text('Capitulos/04_metodologia.tex'))
   self.assertIn('não certificada pela lista',text('Capitulos/07_projeto_mecanico.tex').replace('não é certificada','não certificada'))
@@ -64,7 +64,7 @@ class Complementos(unittest.TestCase):
    with self.subTest(file=name):
     self.assertNotRegex(s,r'\\{4,}hline|hlinehline')
  def test_referencia_gpio_corrigida(self):
-  s=text('PosTextual/esquema_documental.tex');self.assertIn(r'Quadro~\ref{qua:eletrica-gpio}',s);self.assertNotIn('tab:eletrica-gpio',s)
+  s=text('PosTextual/eletrica_detalhada.tex');self.assertIn(r'Quadro~\ref{qua:eletrica-gpio}',s);self.assertNotIn('tab:eletrica-gpio',s)
  def test_usb_traseira_sem_promessa_de_validacao(self):
   s=text('Capitulos/09_embarcados.tex');self.assertIn('ainda sem ensaio documentado',s);self.assertIn('host USB',s)
  def test_nao_cria_avisos_editoriais(self):

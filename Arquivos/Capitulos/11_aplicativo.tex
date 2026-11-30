@@ -52,7 +52,7 @@ A avaliação de autenticação considera sessão válida, expiração e recusa 
 \begin{minipage}[t]{0.42\textwidth}\centering
 \includegraphics[width=\textwidth,height=0.55\textheight,keepaspectratio]{Figuras/App/02_painel.jpg}\par\small (b) Painel
 \end{minipage}
-\fonte{Elaboração própria.}\par{\footnotesize Nota: captura da interface com dados fictícios, utilizada para apresentar as funções.\par}
+\fonte{Elaboração própria.}
 \end{figure}
 \chamadafigura{A interface oferece três visões: cuidador, familiar e paciente (Figura~\ref{fig:app_visoes}).
 São formas de apresentação do mesmo contexto, não três contas independentes.
@@ -67,10 +67,10 @@ A avaliação principal foi realizada com um único contexto. Na atualização d
 \begin{minipage}[t]{0.42\textwidth}\centering
 \includegraphics[width=\textwidth,height=0.55\textheight,keepaspectratio]{Figuras/App/14_painel_visao_paciente.jpg}\par\small (b) Visão do paciente
 \end{minipage}
-\fonte{Elaboração própria.}\par{\footnotesize Nota: captura da interface com dados fictícios, utilizada para apresentar as funções.\par}
+\fonte{Elaboração própria.}
 \end{figure}
 \subsubsection{Registros de validação e falha de autenticação}
-As Figuras~\ref{fig:app-validacao-email} e~\ref{fig:app-falha-login} documentam dois retornos visíveis da interface: validação do campo de e-mail e falha na tentativa de entrada. Elas complementam a apresentação do login, mas não registram o código HTTP da resposta, a regra de autorização no servidor ou uma tentativa de acesso cruzado entre pacientes. Por isso, não são utilizadas como prova de resposta HTTP 403, isolamento multiusuário ou cumprimento integral de RNF05.
+As Figuras~\ref{fig:app-validacao-email} e~\ref{fig:app-falha-login} mostram a validação do campo de e-mail e a recusa de entrada. As telas não apresentam o código HTTP nem avaliam acesso cruzado entre pacientes; a verificação de autorização exige testes específicos.
 \begin{figure}[H]\centering
 \caption{Mensagem de validação do campo de e-mail na entrada do Care}\label{fig:app-validacao-email}
 \includegraphics[width=0.94\textwidth,height=0.55\textheight,keepaspectratio]{Figuras/complementos20261130/acesso_negado_email.png}
@@ -109,7 +109,7 @@ Um horário vencido nunca é convertido em tomada; a ausência de informação a
 \begin{minipage}[t]{0.42\textwidth}\centering
 \includegraphics[width=\textwidth,height=0.55\textheight,keepaspectratio]{Figuras/App/04_rotinas_dia_a_dia.jpg}\par\small (b) Dia a dia
 \end{minipage}
-\fonte{Elaboração própria.}\par{\footnotesize Nota: captura da interface com dados fictícios, utilizada para apresentar as funções.\par}
+\fonte{Elaboração própria.}
 \end{figure}
 \subsubsection{Observações e notificações}
 \chamadafigura{As observações registram relatos do cuidado, com autor, horário e visibilidade (compartilhada ou reservada).
@@ -123,7 +123,7 @@ As notificações reúnem registros e avisos recentes; limpar a lista afeta apen
 \begin{minipage}[t]{0.42\textwidth}\centering
 \includegraphics[width=\textwidth,height=0.55\textheight,keepaspectratio]{Figuras/App/09_notificacoes.jpg}\par\small (b) Notificações
 \end{minipage}
-\fonte{Elaboração própria.}\par{\footnotesize Nota: captura da interface com dados fictícios, utilizada para apresentar as funções.\par}
+\fonte{Elaboração própria.}
 \end{figure}
 \subsubsection{Aparelho e estoque}
 \chamadafigura{A janela do aparelho informa o último retorno recebido da central, permite verificar a conexão e lista os medicamentos por posição com a quantidade em estoque (Figura~\ref{fig:app_aparelho}).
@@ -137,10 +137,10 @@ A reposição é registrada pelo usuário; a baixa automática ocorre apenas qua
 \begin{minipage}[t]{0.42\textwidth}\centering
 \includegraphics[width=\textwidth,height=0.55\textheight,keepaspectratio]{Figuras/App/08_estoque_reposicao.jpg}\par\small (b) Estoque e reposição
 \end{minipage}
-\fonte{Elaboração própria.}\par{\footnotesize Nota: captura da interface com dados fictícios, utilizada para apresentar as funções.\par}
+\fonte{Elaboração própria.}
 \end{figure}
 \subsubsection{Manual tridimensional e guia de primeiro acesso}
-\chamadafigura{O manual apresenta a montagem do aparelho em 16 etapas sobre um modelo tridimensional que pode ser girado, além de uma tabela dos sinais luminosos e sonoros e das instruções de conexão.
+\chamadafigura{O manual apresenta a montagem do aparelho em 16 etapas sobre um modelo tridimensional que pode ser girado, além de uma síntese dos sinais luminosos e sonoros e das instruções de conexão.
 O guia de primeiro acesso percorre as funções do aplicativo e pode ser reaberto pelas configurações (Figura~\ref{fig:app_manual}).
 O carregamento do modelo 3D é feito apenas quando o manual é aberto, para não atrasar a abertura do painel.}
 \begin{figure}[H]
@@ -152,7 +152,7 @@ O carregamento do modelo 3D é feito apenas quando o manual é aberto, para não
 \begin{minipage}[t]{0.42\textwidth}\centering
 \includegraphics[width=\textwidth,height=0.55\textheight,keepaspectratio]{Figuras/App/01_guia_primeiro_acesso.jpg}\par\small (b) Guia
 \end{minipage}
-\fonte{Elaboração própria.}\par{\footnotesize Nota: captura da interface com dados fictícios, utilizada para apresentar as funções.\par}
+\fonte{Elaboração própria.}
 \end{figure}
 \subsection{Assistente no aplicativo}
 O assistente abre em tela própria. No caminho de voz oficial, o relay valida o \texttt{patient\_id} informado na abertura da sessão, mas não o repassa ao agente: o contexto consultado pelo MCP continua determinado pela chave da conexão no Foundry. Na inspeção da atualização de perfis, o relay oficial estava fixado na versão 28, embora a versão 31 já existisse no serviço. A nota de entrega dos testes do app informa mudança para a v32, equivalente à v31, com voz Yara em 29/11 às 14h45.
@@ -186,22 +186,17 @@ O fluxo separa quatro momentos, cada um com registro próprio no banco de dados:
 \end{enumerate}
 Essa separação permite comparar, em cada ensaio, o que foi pedido, o que o aparelho relatou e o que a pessoa observou.
 Quando o resultado do motor é incerto, o aplicativo bloqueia um novo pedido até que a situação seja reconciliada.
-Os mesmos registros formam a ficha de cada ensaio utilizada na Seção~\ref{cap:resultados}.
 No perfil simulado, uma área de testes reúne ainda o teste das ligações (LEDs, buzzer, motor e sensor), a calibração e a localização do disco, a câmera e o modo de apresentação.
 \subsection{Tratamento de falhas e acessibilidade}
 A interface distingue carregamento, conclusão, recusa e resultado desconhecido. Uma consulta vazia não é tratada como estoque zero, e uma resposta do assistente não é tratada como alteração gravada. Mensagens de erro da API e do aparelho são traduzidas para frases curtas, com orientação sobre o que fazer; por exemplo, a perda de comunicação com o submódulo durante um giro gera a orientação de verificar energia e contatos. A interface adota as WCAG 2.2 do World Wide Web Consortium \cite{WCAG22} como referência: controles identificados por texto e por rótulo acessível, estados comunicados por texto além da cor, busca de legibilidade e áreas de toque amplas.
 
-A avaliação automática de 29/11 identificou contrastes insuficientes e divergências entre texto visível e nome acessível em parte das telas (Seção~\ref{sec:result-app}). A intenção de projeto não elimina esses achados nem comprova conformidade integral; permanecem necessárias correção, avaliação manual e verificação com participantes.
+A avaliação automática de 29/11 identificou contrastes insuficientes e divergências entre texto visível e nome acessível em parte das telas (Seção~\ref{sec:result-app}). São necessárias correção, avaliação manual e verificação com participantes.
 \begin{figure}[H]
 \centering
 \caption{Painel em tela larga, com a navegação reorganizada em barra horizontal}\label{fig:app_desktop}
 \includegraphics[width=0.9\textwidth,keepaspectratio]{Figuras/App/15_painel_desktop.jpg}
-\fonte{Elaboração própria.}\par{\footnotesize Nota: captura da interface com dados fictícios, utilizada para apresentar as funções.\par}
+\fonte{Elaboração própria.}
 \end{figure}
 \subsection{Verificação do aplicativo}
 O aplicativo possui testes automatizados com Vitest e Testing Library, que cobrem componentes, estados e a comunicação com a API simulada.
 A verificação de tipos é feita pelo compilador TypeScript.
-Os resultados das rodadas identificadas são apresentados na Seção~\ref{cap:resultados}.
-
-\subsection{Limites da evidência disponível}
-As telas e cenários documentados não constituem avaliação de usabilidade com idosos ou cuidadores nem certificam conformidade de acessibilidade. As referências a perfis descrevem o produto; não representam validação multiusuário em ambiente real.

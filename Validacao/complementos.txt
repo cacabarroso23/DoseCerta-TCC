@@ -15,7 +15,7 @@ test_tabela_nao_mistura_contagem_individual (__main__.Complementos.test_tabela_n
 test_usb_traseira_sem_promessa_de_validacao (__main__.Complementos.test_usb_traseira_sem_promessa_de_validacao) ... ok
 
 ----------------------------------------------------------------------
-Ran 15 tests in 0.065s
+Ran 15 tests in 0.051s
 
 OK
 

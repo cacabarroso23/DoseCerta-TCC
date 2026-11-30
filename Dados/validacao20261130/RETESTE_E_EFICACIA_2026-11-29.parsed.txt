@@ -1,0 +1,1016 @@
+DoseCerta – reteste depois das correções e eficácia (29/11/2026)
+Complemento aos insumos de validação de 26 e 29/11. Ensaios de bancada no protótipo, ambiente Simulado. Os ensaios de rede
+de 27 a 29/11 estão no relatório ENSAIO_PERDA_DE_REDE.pdf.
+Doses corretas na versão final
+(0.9.8)
+9/9 (100%)
+15 comprimidos, lotes de 1, 2 e 3
+Doses corretas depois das
+correções (0.9.6-0.9.8)
+18/22 (82%)
+falhas seguras e corrigidas
+Doses sem rede que começaram
+sozinhas no horário
+16/16 (100%)
+Doses com mais comprimidos
+que o pedido
+0
+Como ler. Cada dose pede 1, 2 ou 3 comprimidos pela agenda do próprio aparelho. A saída é conferida pelo sensor óptico do
+disco e pela contagem humana do copo. Contagens humanas do copo: 1 depois da noite (D1); 2 depois da R1; 5 depois da
+rodada de 5 doses; 0 depois da amostra 1 (o disco não girou); 4 depois da amostra 2; 19 ao fim da amostra 3 (esperado 19: 4
++ 15). O copo foi esvaziado entre as etapas; os 16 comprimidos do teste de giro de 3 min (não é dose) ficaram fora da conta.
+Nas doses de silo vazio (V1, V2) o certo é não sair nada e o aparelho reconhecer o silo vazio.
+1 Matriz de testes: caixa branca e caixa preta
+Caixa branca: o software testado por dentro (testes automatizados, mutação e revisão de código). Caixa preta: o aparelho testado
+por fora, pelo comportamento observável (doses, rede, relógio, Bluetooth, energia).
+Tabela 1 – Matriz de testes de 27 a 29/11 e situação
+#
+Tipo
+Teste
+Situação
+Evidência ou resultado
+Como fechar / responsável
+1
+Caixa
+branca
+Testes automatizados do
+aparelho (runtime)
+Feito
+878 casos na 0.9.8 (875 na 0.9.7, 873 na 0.9.6,
+861 na 0.9.5, 844 na 0.9.4); só falha 1 antigo
+(test_can_hardware), que depende de hardware
+ausente no contêiner de testes
+—
+2
+Caixa
+branca
+Testes automatizados da API
+Feito
+308 casos; só os 2 módulos que exigem pytest
+—
+3
+Caixa
+branca
+Testes de mutação das
+correções
+Feito
+cada correção removida faz os testes novos
+falharem
+—
+4
+Caixa
+branca
+Revisões independentes de
+código
+Feito
+4 revisões (0.9.3, 0.9.4, 0.9.5, 0.9.6), sem
+bloqueio; ajustes aplicados
+—
+5
+Caixa
+branca
+Testes do app (web)
+Feito em
+26/11
+pacote de insumos de 26/11
+—
+6
+Caixa
+branca
+Testes do firmware das
+placas
+Fora desta
+campanha
+o firmware não mudou nas correções
+—
+7
+Caixa
+preta
+Queda de internet de 1 a 30
+min
+Feito
+6 cenários + 11 repetições + doses; todas
+recuperadas sozinhas; queda percebida em ~9 s
+—
+8
+Caixa
+preta
+Wi-Fi desligado de verdade
+Feito
+3 cenários (1, 3, 10 min) + 5 doses da agenda com
+o Wi-Fi desligado
+—
+9
+Caixa
+preta
+Reinício do software no meio
+da queda
+Feito
+1 cenário; nada perdido
+—
+10
+Caixa
+preta
+App muda dados com o
+aparelho offline e sincroniza
+na volta
+Feito
+27/11: medicamento, horário e estoque alterados
+offline; aplicados na volta
+—
+11
+Caixa
+preta
+Relógio sem comprovação
+(trava motor e LEDs)
+Feito
+28/11 e 29/11 (K): LED recusado com
+dc1_led_clock_untrusted; aceito de novo após o
+NTP
+—
+12
+Caixa
+preta
+Bluetooth de pareamento
+abre e fecha
+Feito
+B1: abriu ~3 min após a queda; fechou 2 min 17 s
+após a volta
+—
+13
+Caixa
+preta
+Dose pela agenda com rede
+Feito
+D1, P1, P4 e as doses com rede das amostras 2 e
+3: corretas
+—
+14
+Caixa
+preta
+Dose pela agenda sem rede
+Feito
+16 de 16 começaram sozinhas no horário e
+enviaram o resultado na volta; 3 de 3 corretas na
+versão final (0.9.8)
+—
+15
+Caixa
+preta
+Silo vazio
+Feito
+V1, V2: o disco percorre os 5 bolsos e reconhece
+que não há comprimido
+—
+16
+Caixa
+preta
+Dose incerta e liberação
+Feito
+caso real na R2: liberada sem girar e contada (0)
+—
+17
+Caixa
+preta
+Atualização remota assinada
+Feito
+5 instalações remotas; 1 recusa correta do
+atualizador (dose incerta pendente)
+—
+18
+Caixa
+preta
+Energia, temperatura e I²C
+em uso contínuo
+Feito
+noite inteira: 288 leituras, 51,5-65 °C, sem
+subtensão nem erro I²C
+—
+
+19
+Caixa
+preta
+Eficácia com amostra
+Feito
+versão final 0.9.8: 9 de 9 doses (15 comprimidos);
+depois das correções, 18 de 22 (falhas seguras,
+corrigidas)
+ensaio longo como trabalho futuro
+20
+Caixa
+preta
+Lotes de 2 e 3 comprimidos
+Feito
+4 de 4 na 0.9.8 (2 de 2 comprimidos e 2 de 3), 2
+deles sem rede
+—
+21
+Caixa
+preta
+Botão Parar no meio da dose
+Feito
+parada 4 s depois do início; nenhum comprimido
+saiu; sem revisão pendente
+botão no app para dose da agenda:
+trabalho futuro
+22
+Caixa
+preta
+Falta de energia física
+Feito
+boot 37 s, relógio ~40 s, servidor 33 s; placas
+prontas; nada perdido
+nova calibração com o disco vazio
+depois
+23
+Caixa
+preta
+Troca de rede, rede
+desconhecida,
+recadastramento
+Pendente
+—
+roteiro presencial com celular e outra
+rede (~15 min)
+24
+Caixa
+preta
+Visão com pessoa
+(confirmação de tomada)
+Com outro
+integrante
+limitação conhecida: o aparelho processa ~1,3
+quadro/s
+Vinícius (visão computacional) entrega
+25
+Caixa
+preta
+Botão 'Liberar' no app
+Pendente
+a liberação existe no aparelho (comando de
+ensaio), sem botão no app
+trabalho futuro
+26
+Caixa
+preta
+Ensaio longo (centenas de
+doses)
+Pendente
+—
+trabalho futuro; base para taxa de falha
+estatística
+Fonte: Autoria própria.
+2 Eficácia por etapa
+Tabela 2 – Eficácia de dispensação por etapa e versão
+Etapa
+Versão
+Doses
+Resultado correto
+Observação
+Noite 28-29/11
+0.9.4
+4
+1 de 4 (25%)
+3 de 3 começaram sem rede; o disco recusou girar por leitura ambígua
+Reteste 1
+0.9.5
+2
+1/2 (50%)
+R1 corrigiu o defeito da noite; R2 revelou 3 defeitos (corrigidos na 0.9.6)
+Reteste sem comprimido
+0.9.6
+2
+2/2 (100%)
+silo vazio reconhecido nas duas, sem rede
+Rodada de 5 doses
+0.9.6
+5
+5/5 (100%)
+3 delas sem rede
+Amostra 1 (parada)
+0.9.6
+2
+0/2 (0%)
+o disco não girou depois de o aparelho ser manuseado; voltou com o reinício do SUB-01
+Amostra 2 (parada)
+0.9.7
+6
+4/6 (67%)
+2 recusas seguras por bolso vazio lido logo abaixo da faixa de furo (corrigido na 0.9.8)
+Amostra 3
+0.9.8
+9
+9/9 (100%)
+versão final; 3 sem rede; lotes de 2 e 3: 4 de 4
+Fonte: Autoria própria.
+3 Todas as doses pela agenda
+Leitura do bolso: valor do sensor em cada bolso lido antes de girar, na ordem (furo ≈ 1.800-2.500; comprimido assentado ≈ 120-
+150; entre as faixas = ambíguo; a seta marca a acomodação ou o próximo bolso).
+Tabela 3 – Doses pela agenda do aparelho, de 28 a 29/11
+Etapa
+Versão
+Dose
+Rede
+Começou
+sem rede
+Leitura
+do bolso
+Acomod.
+Resultado do disco
+Chegou
+ao
+servidor
+(s após
+a rede)
+Saíram
+Correto
+Observação
+Noite 28-
+29/11
+0.9.4
+D1
+rede
+normal
+—
+125
+0
+slot_quantity_completed
+—
+1/1
+sim
+girou e soltou
+Noite 28-
+29/11
+0.9.4
+D2
+servidor
+fora (Wi-
+Fi ligado)
+sim
+1441
+(ambíguo)
+0
+slot_pre_ambiguous
+85
+0/1
+não
+recusou sem girar:
+bolso ambíguo
+(defeito P6)
+Noite 28-
+29/11
+0.9.4
+D3
+servidor
+fora (Wi-
+Fi ligado)
+sim
+1441
+(ambíguo)
+0
+slot_pre_ambiguous
+156
+0/1
+não
+recusou sem girar:
+bolso ambíguo
+(defeito P6)
+Noite 28-
+29/11
+0.9.4
+D4
+Wi-Fi
+desligado
+sim
+1441
+(ambíguo)
+0
+slot_pre_ambiguous
+23
+0/1
+não
+recusou sem girar:
+bolso ambíguo
+(defeito P6)
+Reteste 1
+0.9.5
+R1
+servidor
+fora (Wi-
+Fi ligado)
+sim
+1584 →
+1713 →
+126
+1
+slot_quantity_completed
+24
+1/1
+sim
+acomodou o bolso
+ambíguo e soltou (P6
+corrigido)
+Reteste 1
+0.9.5
+R2
+servidor
+fora (Wi-
+Fi ligado)
+sim
+901
+0
+slot_requires_reconciliation
+(giro incerto)
+5
+0/1
+não
+comprimido só em
+parte no bolso (901)
+não saiu;
+destravamento
+perdeu a vez no
+barramento
+
+Reteste
+sem
+comprimido
+0.9.6
+V1
+servidor
+fora (Wi-
+Fi ligado)
+sim
+furos (silo
+vazio)
+0
+slot_insufficient_candidates
+31
+0/0
+sim
+silo vazio: percorreu
+os 5 bolsos e
+reconheceu que não
+havia comprimido
+Reteste
+sem
+comprimido
+0.9.6
+V2
+Wi-Fi
+desligado
+sim
+furos (silo
+vazio)
+0
+slot_insufficient_candidates
+1
+0/0
+sim
+silo vazio: percorreu
+os 5 bolsos e
+reconheceu que não
+havia comprimido
+Rodada de
+5 doses
+0.9.6
+P1
+rede
+normal
+—
+2416 →
+2463 →
+149
+0
+slot_quantity_completed
+—
+1/1
+sim
+soltou 1
+Rodada de
+5 doses
+0.9.6
+P2
+servidor
+fora (Wi-
+Fi ligado)
+sim
+1808 →
+116
+0
+slot_quantity_completed
+11
+1/1
+sim
+soltou 1
+Rodada de
+5 doses
+0.9.6
+P3
+Wi-Fi
+desligado
+sim
+1875 →
+131
+0
+slot_quantity_completed
+2
+1/1
+sim
+soltou 1
+Rodada de
+5 doses
+0.9.6
+P4
+rede
+normal
+—
+2035 →
+131
+0
+slot_quantity_completed
+—
+1/1
+sim
+soltou 1
+Rodada de
+5 doses
+0.9.6
+P5
+servidor
+fora (Wi-
+Fi ligado)
+sim
+1616 →
+1807 →
+119
+1
+slot_quantity_completed
+2
+1/1
+sim
+acomodou o bolso 1x
+e soltou 1
+Amostra 1
+(parada)
+0.9.6
+A1
+rede
+normal
+—
+146
+0
+slot_unit_retained
+—
+0/1
+não
+o disco não girou
+(sensor parado em
+~145 a cada
+movimento; copo
+vazio); entendeu
+como comprimido
+preso
+Amostra 1
+(parada)
+0.9.6
+A2
+servidor
+fora (Wi-
+Fi ligado)
+sim
+144
+0
+slot_requires_reconciliation
+(giro incerto)
+10
+0/1
+não
+o disco não girou; o
+fim de um movimento
+não foi gravado
+(banco ocupado,
+memória em swap):
+giro incerto, liberado
+sem girar
+Amostra 2
+(parada)
+0.9.7
+A1
+rede
+normal
+—
+2185 →
+2494 →
+132
+0
+slot_quantity_completed
+—
+1/1
+sim
+soltou 1
+Amostra 2
+(parada)
+0.9.7
+A2
+servidor
+fora (Wi-
+Fi ligado)
+sim
+1931 →
+104
+0
+slot_quantity_completed
+11
+1/1
+sim
+soltou 1
+Amostra 2
+(parada)
+0.9.7
+A3
+rede
+normal
+—
+1917 →
+141
+0
+slot_quantity_completed
+—
+1/1
+sim
+soltou 1
+Amostra 2
+(parada)
+0.9.7
+A4
+Wi-Fi
+desligado
+sim
+1575 →
+1780 →
+80
+1
+slot_quantity_completed
+—
+1/1
+sim
+acomodou o bolso 1x
+e soltou 1
+Amostra 2
+(parada)
+0.9.7
+L2a
+rede
+normal
+—
+1606 →
+1744 →
+1692
+2
+slot_pre_ambiguous
+—
+0/2
+não
+bolso vazio lido logo
+abaixo da faixa de
+furo
+(1606→1744→1692):
+recusou por dúvida
+Amostra 2
+(parada)
+0.9.7
+A5
+rede
+normal
+—
+1693 →
+1683 →
+1758
+2
+slot_pre_ambiguous
+—
+0/1
+não
+mesmo bolso,
+mesma dúvida:
+recusou (corrigido na
+0.9.8)
+Amostra 3
+0.9.8
+A5b
+rede
+normal
+—
+1758 →
+1746 →
+1900 →
+92
+2
+slot_quantity_completed
+—
+1/1
+sim
+o bolso 'quase vazio'
+contou como furo
+depois de acomodar;
+avançou e soltou
+(0.9.8)
+Amostra 3
+0.9.8
+A6
+servidor
+fora (Wi-
+Fi ligado)
+sim
+2127 →
+131
+0
+slot_quantity_completed
+10
+1/1
+sim
+soltou 1
+Amostra 3
+0.9.8
+L2a2
+rede
+normal
+—
+1938 →
+143 →
+115
+0
+slot_quantity_completed
+—
+2/2
+sim
+soltou 2
+Amostra 3
+0.9.8
+L3a
+rede
+normal
+—
+1989 →
+2499 →
+98 → 80
+→ 1870
+1
+slot_quantity_completed
+—
+3/3
+sim
+acomodou o bolso 1x
+e soltou 3
+
+Amostra 3
+0.9.8
+A7
+rede
+normal
+—
+2015 →
+134
+0
+slot_quantity_completed
+—
+1/1
+sim
+soltou 1
+Amostra 3
+0.9.8
+L2b
+servidor
+fora (Wi-
+Fi ligado)
+sim
+2016 →
+120 →
+128
+0
+slot_quantity_completed
+15
+2/2
+sim
+soltou 2
+Amostra 3
+0.9.8
+L3b
+Wi-Fi
+desligado
+sim
+1669 →
+1883 →
+2454 →
+110 → 88
+1
+slot_quantity_completed
+—
+3/3
+sim
+acomodou o bolso 1x
+e soltou 3
+Amostra 3
+0.9.8
+A8
+rede
+normal
+—
+2234 →
+144
+0
+slot_quantity_completed
+—
+1/1
+sim
+soltou 1
+Amostra 3
+0.9.8
+S1
+rede
+normal
+—
+1882 →
+112
+0
+slot_quantity_completed
+—
+1/1
+sim
+soltou 1
+Teste do
+Parar
+0.9.8
+S2
+rede
+normal
+—
+furo →
+(parada)
+0
+slot_stopped
+—
+0/0
+sim
+parada 4 s depois do
+início; o motor parou
+com o movimento
+confirmado; nenhum
+comprimido saiu;
+sem revisão
+pendente
+Fonte: Autoria própria.
+4 Defeitos encontrados, correção e situação
+Tabela 4 – Defeitos e correções
+Defeito
+Correção
+Situação
+Bolso ambíguo travava as doses seguintes
+(noite, D2-D4)
+0.9.5: o bolso é acomodado (avança 160 e 400 fases e volta)
+antes de recusar
+corrigido e verificado (R1)
+Registro de 'dose tomada' de paciente
+vinculado recusado (403)
+API: aceita paciente ativo no aparelho; 4 registros presos
+entraram
+corrigido e verificado
+Recusa 403 de regra tirava o aparelho do
+normal
+0.9.5: 403 de regra é recusa de conteúdo, não de credencial
+corrigido, testado em software
+Bluetooth ficava até 8 min aberto depois
+da volta da rede
+0.9.5: janela em passos de 2 min, renovada só sem servidor
+corrigido e verificado (B1: fechou 2 min 17 s após
+a volta)
+Comprimido só em parte no bolso não
+saía (R2)
+0.9.6: o bolso 'ocupado' fraco também é acomodado antes da
+saída
+corrigido; a acomodação atuou na P5 (bolso
+entre as faixas) e a dose saiu certa
+Leitura do motor perdia a vez no
+barramento I²C (R2)
+0.9.6: nova leitura e reenvio do ACK/ABORT quando a trava
+não foi obtida
+corrigido, testado em software; não se repetiu
+nas 7 doses da 0.9.6
+Dose incerta da agenda sem saída (R2)
+0.9.6 + API: liberação sem giro e contagem humana; usado
+de verdade na R2
+corrigido e verificado
+Disco não girou na amostra 1, com o
+motor contando passos
+nenhuma no software: sem sensor de rotação, o aparelho
+não percebe o disco parado; voltou ao normal com o reinício
+do SUB-01
+limitação de hardware documentada; melhoria:
+sensor de rotação ou alerta de leitura que não
+muda
+Gravação do fim de um movimento
+desistiu com o banco ocupado (memória
+em swap)
+0.9.7: espera de até 10 s pelo banco (era 2 s)
+corrigido, testado em software (trava real de 3 s);
+não se repetiu nas 15 doses seguintes
+Bolso vazio lido logo abaixo da faixa de
+furo travava as doses (L2a, A5)
+0.9.8: depois de acomodar, leitura colada na faixa de furo
+conta como furo
+corrigido e verificado (A5b e as 8 doses
+seguintes)
+Túnel de manutenção preso na VPS
+vigia que libera a sessão presa (infraestrutura de teste)
+contornado
+Fonte: Autoria própria.
+5 Bluetooth na volta da rede e relógio sem comprovação
+B1 (0.9.6, servidor fora 5 min com Wi-Fi ligado): o aparelho percebeu a queda em 9 s; o Bluetooth de pareamento abriu
+cerca de 3 min depois; a rede voltou às 16h11min10 e o aparelho ficou online em 24 s; o Bluetooth fechou 2 min 17 s depois da
+volta (na 0.9.4 ficava até 8 min).
+K (relógio sem comprovação por 150 s): comando 'apagar LEDs' com o relógio sem comprovação: recusado
+(dc1_led_clock_untrusted); comando 'apagar LEDs' com o relógio de volta: aplicado (dc1_led_applied); o relógio voltou a ser
+confiável cerca de 2 min 40 s depois do corte.
+5b Falta de energia e botão Parar
+Falta de energia física (29/11, 19h37): o dispenser ficou fora da tomada por cerca de 1 min e meio. O Raspberry fez o boot
+em 37 s; o relógio sincronizou pela internet cerca de 40 s depois de ligar (até lá o motor fica travado de propósito); o aparelho
+voltou ao servidor 33 s depois de ligar; as duas placas voltaram sozinhas e prontas; nenhum registro se perdeu. A posição do
+disco precisou de nova calibração com o disco vazio.
+
+Parar no meio da dose (29/11, 21h14, 0.9.8): o comando chegou 4 s depois do início; o motor parou com o movimento
+confirmado pela placa, nenhum comprimido saiu e não ficou revisão pendente. Pelo app, o botão Parar só existe para os testes
+manuais; para a dose da agenda, o comando foi enviado direto ao aparelho.
+6 Caixa branca das correções
+Tabela 5 – Testes automatizados das correções
+Rodada
+Suíte
+Casos
+Falhas
+Observação
+Runtime 0.9.5
+runtime (Linux,
+python:3.13)
+861
+1 antiga
+(test_can_hardware)
+mutações das 3 correções detectadas
+Runtime 0.9.6
+runtime (Linux,
+python:3.13)
+873
+1 antiga
+(test_can_hardware)
+mutações das correções detectadas; 2 travas duplicadas por
+desenho
+Runtime 0.9.7
+runtime (Linux,
+python:3.13)
+875
+1 antiga
+(test_can_hardware)
+trava real de 3 s no banco; mutação '2 s' detectada
+Runtime 0.9.8
+runtime (Linux,
+python:3.13)
+878
+1 antiga
+(test_can_hardware)
+mutação 'sem a regra nova' detectada
+API (Simulado)
+API
+308
+2 módulos que exigem
+pytest
+a imagem anterior reprova os testes novos
+Revisões
+independentes
+0.9.5 e 0.9.6
+—
+sem bloqueio
+ajustes aplicados antes de instalar
+Fonte: Autoria própria.
+7 O que não foi validado e limitações
+Amostra de bancada: 9 doses (15 comprimidos) na versão final e 22 depois das correções; uma taxa estatística pede dezenas
+de doses por condição.
+Troca de rede, rede desconhecida e recadastramento continuam para o roteiro presencial.
+Sem sensor de rotação: um disco parado com o motor contando passos não é detectado (amostra 1).
+A 0.9.8 foi validada por testes e na bancada, sem revisão independente própria (as 0.9.5 e 0.9.6 tiveram).
+A visão do aparelho não confirma a tomada (processa ~1,3 quadro/s); a confirmação de saída é humana.
+O relógio depende do NTP; sem RTC com bateria, uma falta de energia sem internet bloqueia o motor até sincronizar.
+A liberação da dose incerta ainda não tem botão no app: hoje usa o comando de ensaio no aparelho.
+8 O que falta para uma solução completa
+Sensor na saída (contagem física da queda) em vez de inferir pela leitura do bolso.
+Boca do silo com guia, para o comprimido não ficar meio encaixado.
+Sensor de rotação (ou alerta quando a leitura não muda depois de um movimento).
+RTC com bateria; botão 'Liberar' para dose incerta no app; ensaio longo (centenas de doses) para a taxa de falha.
+9 Texto sugerido para a monografia
+Os ensaios de 27 a 29/11/2026 combinaram caixa branca (878 testes automatizados do runtime e 308 da API, testes de
+mutação e quatro revisões independentes de código) e caixa preta (o protótipo observado por fora, em bancada). Na caixa
+preta, o aparelho passou por cerca de 30 quedas de rede, entre corte da internet de 1 a 30 minutos e Wi-Fi desligado de
+verdade, por uma falta de energia física e por 30 doses pela agenda local, com e sem rede. Nas quedas, percebeu a falta de
+conexão em cerca de 9 s, continuou cumprindo a agenda e enviou os resultados na volta. A eficácia de dispensação evoluiu
+com as correções: 25% na primeira noite (runtime 0.9.4), 50% no primeiro reteste (0.9.5) e 9/9 (100%) na versão final (0.9.8),
+com lotes de 1, 2 e 3 comprimidos, com e sem rede, conferida pela contagem humana do copo. Somando todas as doses
+depois das correções, foram 18/22 (82%); as falhas foram seguras (nenhuma dose liberou mais comprimidos que o pedido) e
+cada uma foi analisada pelos dados do sensor e corrigida. Ficam como trabalhos futuros um ensaio longo, um sensor de
+rotação e de saída, um relógio com bateria e o botão de liberação no app.

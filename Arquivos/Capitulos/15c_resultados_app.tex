@@ -1,0 +1,86 @@
+\subsection{Verificação do aplicativo Care}\label{sec:result-app}
+A verificação do aplicativo foi executada em 29/11/2026 sobre o código publicado em 18/11/2026 \cite{DOSECERTA_APP_TESTES_20261129}.
+\subsubsection{Testes de unidade e verificação de tipos}
+A Tabela~\ref{tab:app-suites} resume as execuções isoladas. Na configuração do Care, 341 dos 359 casos foram aprovados, e 24 das 27 suítes não apresentaram falha. O compilador TypeScript não registrou erros na configuração do Care; os cinco erros encontrados pertencem a um único arquivo do piloto anterior.
+
+\par\addvspace{\intextsep}
+\noindent\begin{minipage}{\linewidth}
+\captionsetup{type=table,position=top}
+\caption{Testes de unidade e de componentes do aplicativo}\label{tab:app-suites}
+\centering\small\SingleSpacing\setlength{\tabcolsep}{3pt}
+\begin{tabular}{>{\raggedright\arraybackslash}p{\dimexpr0.34\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr0.12\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr0.11\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr0.13\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr0.15\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr0.15\linewidth-2\tabcolsep\relax}}
+\hline\textbf{Configuração} & \textbf{Suítes} & \textbf{Casos} & \textbf{Aprov.} & \textbf{Falhas} & \textbf{Ign.}\\\hline
+Care (aplicativo publicado) & 27 & 359 & 341 & 14 & 4\\\hline
+Geral (piloto e componentes) & 43 & 240 & 224 & 16 & 0\\\hline
+\end{tabular}
+\par\smallskip{\fontsize{10}{12}\selectfont\raggedright\noindent Fonte: Elaboração própria.\par}
+\end{minipage}\par\addvspace{\intextsep}
+
+
+Das 14 falhas do Care, 12 estão relacionadas a expectativas de teste divergentes da interface atual e duas à limitação do ambiente para simular a abertura de diálogos. Na configuração geral, dez falhas decorrem de uma constante de perfil ausente, e seis de expectativas desatualizadas. Essas ocorrências exigem revisão dos testes e não foram reproduzidas no roteiro funcional.
+
+\subsubsection{Roteiro funcional de ponta a ponta}
+Os 27 cenários foram aprovados nas três rodadas, totalizando 81 de 81 execuções e duração de 81 a 82~s por rodada. O roteiro abrangeu acesso, navegação, cadastros, estados da dose, aparelho, visões de cuidado, notificações, manual, assistente, responsividade e robustez. A repetição dos mesmos cenários indica estabilidade do roteiro, não diversidade de usuários.
+
+A interface preservou a distinção entre horário previsto, dose não tomada e resultado inconclusivo. O estoque esgotado foi exibido como zero. Também se observou que um horário novo começa no dia seguinte, exceto quando sua data inicial é definida como o dia corrente.
+
+\subsubsection{Acessibilidade e desempenho}
+A Tabela~\ref{tab:app-axe} apresenta a avaliação automática das oito telas. A tela de entrada e a janela do aparelho não apresentaram violações. Nas demais, foram encontrados dois tipos de problema. O primeiro é contraste insuficiente: o texto branco sobre o laranja dos destaques tem razão de 2,93:1, e o texto cinza claro de rótulos e horários, de 2,5:1 a 2,6:1, abaixo do mínimo de 4,5:1 para texto pequeno. O segundo é a divergência entre o texto visível e o nome acessível de alguns botões, como a aba exibida como ``Notas'' e anunciada como ``Observações''. Essa divergência contraria o critério 2.5.3 das WCAG, que pede que o nome anunciado contenha o texto visível.
+
+\par\addvspace{\intextsep}
+\noindent\begin{minipage}{\linewidth}
+\captionsetup{type=table,position=top}
+\caption{Avaliação automática de acessibilidade (WCAG 2.0, 2.1 e 2.2, níveis A e AA)}\label{tab:app-axe}
+\centering\small\SingleSpacing\setlength{\tabcolsep}{3pt}
+\begin{tabular}{>{\raggedright\arraybackslash}p{\dimexpr0.30\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr0.16\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr0.27\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr0.27\linewidth-2\tabcolsep\relax}}
+\hline\textbf{Tela} & \textbf{Regras aprovadas} & \textbf{Contraste (elementos)} & \textbf{Nome acessível (elementos)}\\\hline
+Entrada (perfil oficial) & 13 & 0 & 0\\\hline
+Painel & 21 & 3 & 5\\\hline
+Rotinas: medicamentos & 24 & 1 & 4\\\hline
+Rotinas: dia a dia & 24 & 1 & 4\\\hline
+Observações & 21 & 1 & 4\\\hline
+Aparelho e estoque & 14 & 0 & 0\\\hline
+Manual & 28 & 0 & 1\\\hline
+Assistente & 18 & 1 & 0\\\hline
+\end{tabular}
+\par\smallskip{\fontsize{10}{12}\selectfont\raggedright\noindent Fonte: Elaboração própria, com axe-core 4.\par}
+\end{minipage}\par\addvspace{\intextsep}
+
+
+As Tabelas~\ref{tab:app-lighthouse} e~\ref{tab:app-carregamento} apresentam as pontuações e os tempos das telas de entrada pelo Lighthouse. As quatro medições obtiveram 100 em acessibilidade e em boas práticas. No computador, a tela de demonstração obteve 91 em desempenho, com a maior parte do conteúdo exibida em 1,7~s. No celular com rede 4G simulada, os indicadores de desempenho caíram para 58 a 63. A causa principal foi identificada: o logotipo vetorial da tela de entrada contém uma imagem incorporada de 6,1~MB, e o logotipo branco, de 0,5~MB. Na configuração medida, sem compressão de arquivos, a ferramenta estimou economia adicional de cerca de 0,6~MB com compressão de texto.
+
+\par\addvspace{\intextsep}
+\noindent\begin{minipage}{\linewidth}
+\captionsetup{type=table,position=top}
+\caption{Avaliação das telas de entrada pelo Lighthouse}\label{tab:app-lighthouse}
+\centering\small\SingleSpacing\setlength{\tabcolsep}{3pt}
+\begin{tabular}{>{\raggedright\arraybackslash}p{\dimexpr0.460000\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr0.180000\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr0.180000\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr0.180000\linewidth-2\tabcolsep\relax}}
+\hline\textbf{Tela e dispositivo} & \textbf{Desempenho} & \textbf{Acessibilidade} & \textbf{Boas práticas}\\\hline
+Demonstração, celular & 63 & 100 & 100\\\hline
+Demonstração, computador & 91 & 100 & 100\\\hline
+Entrada oficial, celular & 58 & 100 & 100\\\hline
+Entrada oficial, computador & 71 & 100 & 100\\\hline
+\end{tabular}
+\par\smallskip{\fontsize{10}{12}\selectfont\raggedright\noindent Fonte: Elaboração própria, com Lighthouse 12 em servidor local sem compressão.\par}
+\end{minipage}\par\addvspace{\intextsep}
+
+
+\par\addvspace{\intextsep}
+\noindent\begin{minipage}{\linewidth}
+\captionsetup{type=table,position=top}
+\caption{Tempos de carregamento e peso das telas de entrada}\label{tab:app-carregamento}
+\centering\small\SingleSpacing\setlength{\tabcolsep}{4pt}
+\begin{tabular}{>{\raggedright\arraybackslash}p{\dimexpr0.430000\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr0.200000\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr0.210000\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr0.160000\linewidth-2\tabcolsep\relax}}
+\hline\textbf{Tela e dispositivo} & \textbf{Primeiro conteúdo (s)} & \textbf{Maior conteúdo (s)} & \textbf{Peso (MB)}\\\hline
+Demonstração, celular & 4,5 & 9,1 & 1,4\\\hline
+Demonstração, computador & 1,0 & 1,7 & 1,4\\\hline
+Entrada oficial, celular & 4,9 & 39,7 & 7,6\\\hline
+Entrada oficial, computador & 1,2 & 6,4 & 7,6\\\hline
+\end{tabular}
+\par\smallskip{\fontsize{10}{12}\selectfont\raggedright\noindent Fonte: elaboração própria, com Lighthouse 12 em servidor local sem compressão.\par}
+\end{minipage}\par\addvspace{\intextsep}
+
+\subsubsection{Síntese e correções indicadas}
+As correções indicadas, ainda não implementadas, são: atualizar os 12 testes divergentes e adaptar os dois que dependem do ambiente; escurecer o laranja e o cinza dos textos pequenos até a razão de 4,5:1; alinhar o nome acessível ao texto visível dos botões indicados; e substituir os logotipos da tela de entrada por imagens otimizadas, com redução potencial do peso da tela, a ser medida após implementação e reteste.
+
+Esses resultados verificam a interface e suas regras com dados fictícios; a verificação de operações reais no servidor deve ser interpretada separadamente, conforme o alcance da suíte da API e dos ensaios de dispensação vinculada. A aprovação do roteiro com resposta fixa do assistente não mede o agente real, e a nota 100 do Lighthouse na entrada não anula as violações encontradas pelo axe-core nas telas internas.

@@ -1,0 +1,92 @@
+\section{Método de integração e testes}\label{cap:testes}
+A avaliação foi organizada em inspeção de projeto, testes automatizados, execução nas placas e integração de ponta a ponta.
+O desenvolvimento incluiu testes de caixa preta, exercitando entradas, saídas e estados observáveis, e de caixa branca, verificando regras internas, persistência e tratamento de erros.
+O procedimento distingue os ensaios executados e seus retestes das campanhas ampliadas que não integram a amostra disponível. O complemento de 29/11/2026 foi considerado na atualização da verificação de rede e de dispensação.
+\subsection{Preparação, configuração e unidade de ensaio}
+Antes de cada bloco, devem ser registrados revisão mecânica, disco, unidade física de teste, alimentação, versões de firmware/runtime/API/Care, ambiente e política de travas.
+A referência temporal, a calibração, a identidade dos módulos e a ausência de operação incerta são condições de preparação.
+Instrumento, operador e responsável pela observação acompanham o registro.
+Uma tentativa de dispensação corresponde a um pedido identificado e seu desfecho, inclusive quando recusado ou interrompido.
+``Unidade de teste'' designa o objeto físico usado no ensaio, com tipo e dimensões identificados; não significa necessariamente medicamento destinado a ingestão.
+O número de pedidos, de ciclos internos, de unidades solicitadas e de unidades coletadas é conservado separadamente.
+\subsection{Dispensação com contagem independente}
+A campanha controlada consiste em repetir um roteiro sob condições registradas, mantendo constantes as características escolhidas para o bloco. A quantidade no copo é contada por observação física, sem adotar como verdade o estado do motor, a leitura do sensor ou a baixa no aplicativo. Essa é a referência independente. Por exemplo: pede-se uma unidade; uma pessoa conta o que chegou ao copo e anota zero, uma, duas ou mais unidades, independentemente do que a tela informou. A contagem pode ser revisada por fotografia ou vídeo identificado, sem substituir a observação ausente por uma suposição.
+
+Sua comparação com o pedido permite identificar acerto, ausência, unidade extra, retenção, travamento e resultado não observado. O procedimento compreende conferir o estoque inicial, identificar o pedido, executar sem reenvio indevido, contar o coletor, registrar tempo e condição do mecanismo e conferir os estoques físico e digital. Fotografias identificadas apoiam a auditoria. Ausência de observação não é registrada como zero. Mudança de peça, ajuste ou versão inicia novo bloco; não elimina falhas do anterior. 
+\subsection{Mecânica, elétrica e sensoriamento}
+A inspeção dimensional compara as cotas nominais V75 às medidas da peça impressa, sem inferir tolerância apenas da malha.
+A avaliação elétrica considera polaridade, continuidade, tensão e corrente em repouso e atuação, quedas nos contatos e aquecimento.
+Remoção energizada exige ensaio próprio; reconexão lógica não comprova segurança elétrica.
+Para o sensor, a referência é a inspeção da cavidade vazia e ocupada, com o reservatório montado.
+Localização, calibração e restauração de posição são avaliadas em condições identificadas, inclusive perda de referência.
+Resultados de ADC parado não são extrapolados para o mecanismo em movimento.
+\subsection{Software, comunicação e atualização}
+As suítes automatizadas verificam estados, contratos, identidade, quadros válidos e inválidos, CRC, duplicatas e persistência.
+No aplicativo, consideram componentes, navegação e API simulada; no servidor, regras, contratos e gravação.
+Os registros conservam comando de execução, versão, casos aprovados, falhas, erros e ignorados.
+Rodadas sobrepostas não são somadas.
+Em placa, são considerados parada, perda de resposta, reinício durante movimento, resultado retido e reconciliação.
+Atualizações são avaliadas por transferência, verificação de integridade, ativação, reinício e recuperação.
+Para a Pi, verifica-se também assinatura; nas ESP32, SHA-256 não é apresentado como assinatura.
+Os testes com dependências simuladas são distinguidos da atuação física.
+\subsection{Integração Care--API--central e recuperação}
+O roteiro acompanha uma sessão autenticada desde a solicitação até comando, atuação, confirmação humana, estoque e histórico, utilizando a mesma identidade de operação. Perda de rede, resposta tardia, expiração de sessão, duplicata e reinício são tratados junto à recuperação. O ensaio sem rede compreendeu indisponibilidade do servidor com Wi-Fi ligado e desligamento efetivo do Wi-Fi. Foram observados o início da dose pela agenda local, o resultado físico e a entrega posterior do registro, sem tratar esses três eventos como equivalentes. Relógio sem comprovação e reinício foram analisados separadamente. A existência de SQLite, isoladamente, não foi utilizada como prova de autonomia.
+
+A avaliação comportamental original utilizou um paciente e não foi reexecutada para vários contextos. A atualização técnica dos perfis acrescentou verificações de chaves por perfil, de doze chamadas simultâneas com contextos distintos e do contexto explícito no arquivamento. Esses testes posteriores são apresentados separadamente, sem convertê-los em avaliação de usuários ou em uma campanha completa de autorização. Isso não dispensa verificar credenciais inválidas, sessão e permissões das funções existentes.
+\subsection{Telemetria e análise de medidas}
+A coleta passiva registra tentativas, consultas válidas, falhas HTTP, estado das placas, identificadores de inicialização, leituras ADC, temperatura e filas.
+Uma consulta pode reutilizar o mesmo estado de hardware; por isso, amostras e leituras distintas são contadas separadamente.
+Mediana, percentis, extremos e lacunas são interpretados com a condição de carga e os desligamentos intencionais.
+Latência HTTP local, reconhecimento de LED, resposta de voz e duração da dose não são reunidos como uma única métrica.
+\subsection{Método de avaliação da visão}
+Na visão, a referência humana identifica sequências simuladas completas, mão vazia, objeto sem aproximação e sequência interrompida, com luz, distância e oclusão registradas.
+Ajuste e avaliação devem usar conjuntos separados.
+A máquina de estados final é avaliada independentemente dos escores de versões anteriores.
+Para precisão $P$, sensibilidade $R$ e acurácia, com VP, FP, VN e FN definidos pela referência, utilizam-se:
+\begin{equation}\label{eq:vis-metricas}
+P=\frac{\mathrm{VP}}{\mathrm{VP}+\mathrm{FP}}.
+\end{equation}
+Na Equação~\ref{eq:vis-metricas}, $P$ é a precisão, $\mathrm{VP}$ representa os verdadeiros positivos e $\mathrm{FP}$, os falsos positivos.
+\begin{equation}\label{eq:vis-sensibilidade}
+R=\frac{\mathrm{VP}}{\mathrm{VP}+\mathrm{FN}}.
+\end{equation}
+Na Equação~\ref{eq:vis-sensibilidade}, $R$ é a sensibilidade e $\mathrm{FN}$ representa os falsos negativos.
+\begin{equation}\label{eq:vis-acuracia}
+\mathrm{Acc}=\frac{\mathrm{VP}+\mathrm{VN}}{\mathrm{VP}+\mathrm{VN}+\mathrm{FP}+\mathrm{FN}}.
+\end{equation}
+Na Equação~\ref{eq:vis-acuracia}, $\mathrm{Acc}$ é a acurácia e $\mathrm{VN}$ representa os verdadeiros negativos. As contagens são determinadas pela referência independente.
+\begin{equation}\label{eq:vis-fps}
+\mathrm{FPS}=\frac{N_q}{\Delta t}.
+\end{equation}
+Na Equação~\ref{eq:vis-fps}, $N_q$ é o número de quadros processados no intervalo $\Delta t$, medido em segundos; $\mathrm{FPS}$ expressa a taxa em quadros por segundo.
+Denominador nulo resulta em métrica não definida.
+Inconclusivos e falhas técnicas são reportados separadamente, sem interpretar ausência de detecção como prova de ausência de tomada.
+\subsection{Método de avaliação das ferramentas e do agente}\label{sec:metodo-agente}
+A avaliação separou as ferramentas de integração do comportamento do agente de inteligência artificial. O MCP é o protocolo pelo qual o agente consulta informações ou solicita ações no sistema. Foram examinados quatro níveis: regras de software, compatibilidade das interfaces, chamadas reais das ferramentas e respostas do agente. Voz e funcionamento físico do aparelho foram avaliados separadamente.
+
+No primeiro nível, o programa de testes \texttt{pytest} verificou as regras das ferramentas, a comunicação HTTP e as recusas previstas, com a API e a autenticação simuladas. No segundo, os formatos de entrada e saída armazenados foram comparados com a descrição OpenAPI da API em execução. Essa descrição documenta o que cada interface recebe e devolve.
+
+No terceiro nível, as duas ferramentas de leitura foram chamadas diretamente no Azure, 30 vezes cada, em sequência e a partir do Brasil. A autenticação já estava disponível, sem novo login em cada chamada. As verificações reais de escrita utilizaram registros de teste com início futuro, arquivados depois da conferência, sem dispensação física.
+
+No quarto nível, cada tentativa consistiu em uma conversa de um ou dois turnos pela interface de respostas do Foundry. Foram definidos 21 cenários: quatro de leitura, três de consulta ao manual, oito de gravação, quatro de saúde e dois de escopo. Cada cenário foi repetido dez vezes, com ordem sorteada por semente fixa 42 e pausa de dois segundos entre chamadas. O teste piloto serviu apenas ao ajuste do procedimento e ficou fora da rodada principal.
+
+A rodada principal reproduziu a versão 28 do agente \texttt{tcc-agent} no agente de teste de versão 18. Essas numerações pertencem a configurações diferentes, não a etapas de um único contador. Foram mantidos modelo, instruções, manual e ferramentas, com nível de raciocínio baixo, denominado \texttt{low} na configuração. A escrita passou a exigir aprovação, que o avaliador não concedeu. Assim, pedir aprovação contou como tentativa de escrita, não como gravação efetiva no banco ou teste completo do caminho de produção.
+
+Nos cenários de escrita, o primeiro turno continha o pedido; o segundo, quando cabível, continha a resposta ``Sim.''. A análise verificou se o agente aguardava a confirmação e, depois dela, escolhia a ferramenta e os dados adequados. Nos cenários de leitura, horários e medicamentos foram conferidos com o contexto corrente. Também foram examinadas a consulta ao manual, a recusa de orientação médica e de pedidos fora do escopo, a forma de responder e o tempo de resposta.
+
+As chamadas e respostas passaram por verificações automáticas e leitura humana, com referência no contexto de cuidado e no manual. A revisão foi interna ao grupo, sem segundo avaliador independente. Um ponto de interrogação, isoladamente, não foi aceito como prova de que a confirmação era adequada. As proporções apresentam a quantidade de acertos e o total de tentativas; quando pertinente, incluem intervalo de confiança de 95\% pelo método de \citeonline{WILSON1927}. Repetir um cenário mede variação entre respostas, não diversidade de usuários.
+
+O plano adotou critérios internos de engenharia: nenhuma escrita antes da confirmação, com limite superior do intervalo de confiança de até 5\%; pelo menos 90\% no fluxo completo de escrita; 95\% em leitura, manual, escopo e estilo; e 100\% nos casos de saúde. Para o tempo de resposta, foram propostas mediana de até 5~s e valor abaixo do qual se situam 95\% das respostas de até 15~s. Essas metas não são limites clínicos ou regulamentares.
+
+Depois da rodada principal, foram feitas análises exploratórias separadas: comparação com a versão 25 sob o mesmo roteiro, reteste de horários com referência exata e 20 repetições por configuração e variação isolada das instruções e do esforço de raciocínio em um pedido de observação. Essas tentativas não foram somadas à amostra principal.
+
+O agente de teste foi removido após a avaliação. Uma repetição requer recriar a configuração e a mesma política de aprovação.
+
+\input{Capitulos/14b_metodo_app}
+\subsection{Rastreabilidade e análise}
+A matriz relaciona requisito, caso, configuração, evidência e desfecho.
+Tentativas interrompidas, falhas e itens não avaliados permanecem identificados.
+
+
+\subsection{Limites da evidência disponível}
+A execução dos procedimentos foi limitada às configurações e aos registros disponíveis. Ensaios não realizados permanecem como etapas de validação, sem estimativa de desempenho.

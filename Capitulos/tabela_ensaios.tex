@@ -1,11 +1,14 @@
 % Oito pedidos vinculados do Oficial; identificadores históricos preservados.
 % Não agregar aos ciclos internos nem aos pedidos do Simulado.
-{\small\setlength{\tabcolsep}{3pt}\begin{longtable}{p{\dimexpr0.035\linewidth-2\tabcolsep\relax}p{\dimexpr0.04\linewidth-2\tabcolsep\relax}p{\dimexpr0.05\linewidth-2\tabcolsep\relax}p{\dimexpr0.155\linewidth-2\tabcolsep\relax}p{\dimexpr0.18\linewidth-2\tabcolsep\relax}p{\dimexpr0.13\linewidth-2\tabcolsep\relax}p{\dimexpr0.105\linewidth-2\tabcolsep\relax}}
-\caption{Ensaios de dispensação integrada no submódulo SUB01 (aplicativo, API, central e ESP32)}\label{tab:ensaios-dispensacao}\\
+\begin{landscape}
+{\small\SingleSpacing\renewcommand{\arraystretch}{1.15}\setlength{\tabcolsep}{3pt}\begin{quadrolongo}{|>{\raggedright\arraybackslash}p{\dimexpr0.060000\linewidth-2\tabcolsep-2\arrayrulewidth\relax}|>{\raggedright\arraybackslash}p{\dimexpr0.065000\linewidth-2\tabcolsep-2\arrayrulewidth\relax}|>{\raggedright\arraybackslash}p{\dimexpr0.065000\linewidth-2\tabcolsep-2\arrayrulewidth\relax}|>{\raggedright\arraybackslash}p{\dimexpr0.200000\linewidth-2\tabcolsep-2\arrayrulewidth\relax}|>{\raggedright\arraybackslash}p{\dimexpr0.230000\linewidth-2\tabcolsep-2\arrayrulewidth\relax}|>{\raggedright\arraybackslash}p{\dimexpr0.220000\linewidth-2\tabcolsep-2\arrayrulewidth\relax}|>{\raggedright\arraybackslash}p{\dimexpr0.160000\linewidth-2\tabcolsep-2\arrayrulewidth\relax}|}
+\caption{Ensaios de dispensação integrada no submódulo SUB01 (aplicativo, API, central e ESP32)}\label{qua:ensaios-dispensacao}\\
 \hline
-\textbf{N.} & \textbf{Qtd.} & \textbf{Ciclos} & \textbf{Sensor antes/depois} & \textbf{Estado reportado} & \textbf{Observação humana} & \textbf{Estoque}\\\hline
-\endfirsthead\hline
-\textbf{N.} & \textbf{Qtd.} & \textbf{Ciclos} & \textbf{Sensor antes/depois} & \textbf{Estado reportado} & \textbf{Observação humana} & \textbf{Estoque}\\\hline
+\textbf{Caso} & \textbf{Pedido} & \textbf{Ciclos} & \textbf{Sensor: antes / depois} & \textbf{Estado reportado} & \textbf{Observação humana} & \textbf{Estoque registrado}\\\hline
+\endfirsthead
+\multicolumn{7}{p{\dimexpr\linewidth-2\tabcolsep\relax}}{\footnotesize Quadro~\thequadro{} -- Ensaios de dispensação integrada no submódulo SUB01 (aplicativo, API, central e ESP32) (continuação)}\\
+\hline
+\textbf{Caso} & \textbf{Pedido} & \textbf{Ciclos} & \textbf{Sensor: antes / depois} & \textbf{Estado reportado} & \textbf{Observação humana} & \textbf{Estoque registrado}\\\hline
 \endhead
 1 & 1 & 0 & -- & Falha antes do ciclo (leitura do ADC alterada) & Relato tardio de 1; vínculo temporal não confiável & 13 $\rightarrow$ 12\\\hline
 2 & 2 & 0 & -- & Recusa: estado inicial ambíguo & Sem saída & 12 $\rightarrow$ 12\\\hline
@@ -15,21 +18,5 @@
 6 & 1 & 0 & -- & Recusa: estado inicial ambíguo & Sem saída & 11 $\rightarrow$ 11\\\hline
 7 & 1 & 0 & -- & Recusa: estado inicial ambíguo & Sem saída & 11 $\rightarrow$ 11\\\hline
 8 & 1 & 1 & 388 ocupado / -- & Ciclo interrompido; exige reconciliação & Saída de 1 & 11 $\rightarrow$ 10\\\hline
-\end{longtable}}{\small\noindent Fonte: Elaboração própria.\par}
-{\small\setlength{\tabcolsep}{3pt}\begin{longtable}{p{\dimexpr0.65\linewidth-2\tabcolsep\relax}p{\dimexpr0.25\linewidth-2\tabcolsep\relax}}
-\caption{Qualidade e elegibilidade dos oito registros do Oficial}\label{tab:indicadores-dispensacao}\\
-\hline\textbf{Critério de leitura} & \textbf{Registros}\\\hline\endfirsthead
-\hline\textbf{Critério de leitura} & \textbf{Registros}\\\hline\endhead
-Total de linhas no CSV & 8\\\hline
-Quantidade observada preenchida & 7/8\\\hline
-Observação tardia incompatível com o ciclo & 1 (ensaio 1)\\\hline
-Sem quantidade observada e sem estoque posterior & 1 (ensaio 5)\\\hline
-Linhas com quantidade e estoque antes/depois, excluído o caso tardio & 6 (2, 3, 4, 6, 7 e 8)\\\hline
-Nessas seis, redução do estoque registrado igual à quantidade relatada & 6/6; consistência contábil\\\hline
-Saídas unitárias relatadas sem a inconsistência temporal do ensaio 1 & 2 (4 e 8)\\\hline
-Recusas antes de mover com relato de zero saída & 3 (2, 6 e 7)\\\hline
-Ciclo retido com relato de zero saída & 1 (3)\\\hline
-Taxa de acerto físico e taxa de unidades extras & Não estimadas com referência independente suficiente\\\hline
-\end{longtable}\noindent Fonte: Elaboração própria.\par}
-
-As seis correspondências contábeis incluem recusas e uma interrupção: não são seis dispensações corretas. Ausência de quantidade observada não significa zero saída; não se atribui ausência de unidades extras a todos os oito pedidos.
+\end{quadrolongo}}{\small\noindent Fonte: Elaboração própria.\par}
+\end{landscape}

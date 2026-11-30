@@ -1,9 +1,9 @@
 {
   "tipo": "integridade_estatica",
   "arquivos_tex_ativos": 52,
-  "rotulos": 189,
-  "chamadas_de_referencia": 208,
-  "figuras_incluidas": 103,
+  "rotulos": 182,
+  "chamadas_de_referencia": 179,
+  "figuras_incluidas": 97,
   "pdfs_incluidos": 1,
   "chaves_citadas": 72,
   "entradas_bibtex": 79,

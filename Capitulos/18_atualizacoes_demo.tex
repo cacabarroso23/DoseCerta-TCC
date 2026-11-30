@@ -1,24 +1,35 @@
 \subsection{Integração de perfis, arquivamento e demonstração}\label{sec:atualizacao-2811}
 A integração dos perfis MCP acrescentou separação de contexto por chave e arquivamento com identificação explícita de paciente. Os resultados a seguir complementam os testes da configuração de paciente único, sem substituir a avaliação comportamental da v28 nem os ensaios físicos.
 \subsubsection{Suítes e separação de contexto}
-A Tabela~\ref{tab:resultados-2811} separa as suítes, a cobertura histórica e as verificações de perfil. O total de 812 testes substitui 777 como contagem mais recente da suíte MCP; não é somado a ela. Os seis novos testes da API já integram o resultado reportado para a API, não constituindo seis aprovações adicionais ao total.
-{\small\setlength{\tabcolsep}{3pt}\begin{longtable}{p{\dimexpr0.26\linewidth-2\tabcolsep\relax}p{\dimexpr0.26\linewidth-2\tabcolsep\relax}p{\dimexpr0.42\linewidth-2\tabcolsep\relax}}
-\caption{Resultados de software por configuração, camada e alcance}\label{tab:resultados-2811}\\
-\hline\textbf{Camada/configuração} & \textbf{Resultado relatado} & \textbf{Alcance e ressalva}\\\hline\endfirsthead
-\hline\textbf{Camada/configuração} & \textbf{Resultado relatado} & \textbf{Alcance e ressalva}\\\hline\endhead
-MCP anterior & 777 aprovados, 19 arquivos & Recorte histórico; API e autenticação simuladas\\\hline
-Cobertura MCP anterior & 97,0\% das instruções; 95,4\% dos ramos & Medição anterior à introdução dos perfis; não transferida para a versão com perfis\\\hline
-MCP com perfis & 812 aprovados, 22 arquivos & Acréscimo de 35 testes; cobertura não medida novamente\\\hline
-API com contexto & 301 aprovados, 3 falhas reportadas e 1 ignorado & Há seis testes novos de contexto aprovados; não equivale a uma suíte integralmente aprovada\\\hline
-Dois perfis MCP & 12 requisições simultâneas sem mistura de paciente & Verificação limitada de contexto, não ensaio de carga ou de concorrência entre instâncias\\\hline
-Chave MCP desconhecida & Recusada & Verificação negativa de autenticação; não auditoria de todas as permissões\\\hline
-\end{longtable}\noindent Fonte: elaboração própria.\par}
-Os 35 testes novos do MCP abrangem validação dos perfis, separação das requisições, comportamento sem perfis, modo de simulação por perfil, propagação de \texttt{patient\_id} no arquivamento e proteção do script de limpeza. As três falhas da API foram descritas como preexistentes: duas relacionadas à dependência Azure no ambiente de testes e uma no controle de autenticação da demonstração. Elas não foram investigadas naquela atualização. Esses resultados são preservados como registro histórico; a equipe informou posteriormente a resolução da pendência, sem fornecer uma nova decomposição de resultados nesta revisão.
+A Tabela~\ref{tab:resultados-2811} apresenta as contagens relatadas das suítes da atualização de perfis. O Quadro~\ref{qua:contexto-2811} distingue os cenários de separação de contexto e autenticação. Os seis novos casos da API já integram o total dessa suíte. A cobertura não foi medida novamente após a atualização.
+{\small\SingleSpacing\setlength{\tabcolsep}{3pt}
+\begin{longtable}{>{\raggedright\arraybackslash}p{\dimexpr0.38\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr0.22\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr0.20\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr0.20\linewidth-2\tabcolsep\relax}}
+\caption{Contagens relatadas das suítes na atualização de perfis}\label{tab:resultados-2811}\\
+\hline\textbf{Suíte/configuração} & \textbf{Aprovados} & \textbf{Falhas} & \textbf{Ignorados}\\\hline\endfirsthead
+\multicolumn{4}{p{\dimexpr\linewidth-2\tabcolsep\relax}}{\footnotesize Tabela~\thetable{} -- Contagens relatadas das suítes na atualização de perfis (continuação)}\\
+\hline\textbf{Suíte/configuração} & \textbf{Aprovados} & \textbf{Falhas} & \textbf{Ignorados}\\\hline\endhead
+MCP com perfis & 812 & -- & --\\\hline
+API com contexto & 301 & 3 & 1\\\hline
+\end{longtable}
+\noindent Fonte: elaboração própria.\par
+\noindent Nota: -- indica contagem não informada separadamente; não representa zero. O MCP abrange 22 arquivos e acrescenta 35 testes à rodada anterior. Os seis novos testes de contexto da API estão entre os aprovados; a suíte não foi integralmente aprovada. A cobertura não foi medida novamente.\par}
+{\small\SingleSpacing\setlength{\tabcolsep}{3pt}
+\begin{quadrolongo}{|>{\raggedright\arraybackslash}p{\dimexpr0.28\linewidth-2\tabcolsep-2\arrayrulewidth\relax}|>{\raggedright\arraybackslash}p{\dimexpr0.30\linewidth-2\tabcolsep-2\arrayrulewidth\relax}|>{\raggedright\arraybackslash}p{\dimexpr0.42\linewidth-2\tabcolsep-2\arrayrulewidth\relax}|}
+\caption{Verificações de separação de contexto e autenticação}\label{qua:contexto-2811}\\
+\hline\textbf{Cenário} & \textbf{Comportamento relatado} & \textbf{Limite de interpretação}\\\hline\endfirsthead
+\multicolumn{3}{p{\dimexpr\linewidth-2\tabcolsep\relax}}{\footnotesize Quadro~\thequadro{} -- Verificações de separação de contexto e autenticação (continuação)}\\
+\hline\textbf{Cenário} & \textbf{Comportamento relatado} & \textbf{Limite de interpretação}\\\hline\endhead
+Dois perfis MCP & Ausência de mistura de paciente em 12 requisições simultâneas & Verificação limitada de contexto, não ensaio de carga ou de concorrência entre instâncias\\\hline
+Chave MCP desconhecida & Recusa da autenticação & Verificação negativa de autenticação; não auditoria de todas as permissões\\\hline
+\end{quadrolongo}
+\noindent Fonte: elaboração própria.\par}
+Os 35 testes novos do MCP abrangem validação dos perfis, separação das requisições, comportamento sem perfis, modo de simulação por perfil, propagação de \texttt{patient\_id} no arquivamento e proteção do script de limpeza. As três falhas da API foram descritas como preexistentes: duas relacionadas à dependência Azure no ambiente de testes e uma no controle de autenticação da demonstração. Elas não foram investigadas naquela atualização. A equipe informou posteriormente a resolução da pendência; a contagem apresentada corresponde à execução registrada, anterior a essa informação.
 \subsubsection{Verificação das operações de arquivamento}
-A Tabela~\ref{tab:arquivamento-2811} apresenta os comportamentos registrados para o arquivamento com contexto explícito. Distingue verificação relatada em produção de regra contratual descrita na nota. Não se presume que todos os cenários tenham sido reexecutados em cada uma das duas rotas.
-{\small\setlength{\tabcolsep}{3pt}\begin{longtable}{p{\dimexpr0.37\linewidth-2\tabcolsep\relax}p{\dimexpr0.27\linewidth-2\tabcolsep\relax}p{\dimexpr0.30\linewidth-2\tabcolsep\relax}}
-\caption{Evidências e regras do arquivamento com contexto de paciente}\label{tab:arquivamento-2811}\\
+O Quadro~\ref{qua:arquivamento-2811} apresenta os comportamentos registrados para o arquivamento com contexto explícito. Distingue verificação relatada em produção de regra contratual descrita na nota. Não se presume que todos os cenários tenham sido reexecutados em cada uma das duas rotas.
+{\small\setlength{\tabcolsep}{3pt}\begin{quadrolongo}{|>{\raggedright\arraybackslash}p{\dimexpr0.393617\linewidth-2\tabcolsep-2\arrayrulewidth\relax}|>{\raggedright\arraybackslash}p{\dimexpr0.287234\linewidth-2\tabcolsep-2\arrayrulewidth\relax}|>{\raggedright\arraybackslash}p{\dimexpr0.319149\linewidth-2\tabcolsep-2\arrayrulewidth\relax}|}
+\caption{Evidências e regras do arquivamento com contexto de paciente}\label{qua:arquivamento-2811}\\
 \hline\textbf{Condição} & \textbf{Resposta/efeito informado} & \textbf{Natureza da evidência}\\\hline\endfirsthead
+\multicolumn{3}{p{\dimexpr\linewidth-2\tabcolsep\relax}}{\footnotesize Quadro~\thequadro{} -- Evidências e regras do arquivamento com contexto de paciente (continuação)}\\
 \hline\textbf{Condição} & \textbf{Resposta/efeito informado} & \textbf{Natureza da evidência}\\\hline\endhead
 Item da paciente fictícia, sem contexto explícito & 403; permanece o paciente padrão & Chamada de verificação em produção\\\hline
 Mesmo tipo de item, contexto correto & Arquivamento e retirada do estado ativo & Verificação em produção com medicamento descartável\\\hline
@@ -26,19 +37,20 @@ Item da paciente fictícia, contexto do perfil principal & 403; propriedade não
 Paciente válido da demonstração e medicamento inexistente & 404, \texttt{medication\_not\_found} & Reverificação do contrato; contexto aceito, sem provar arquivamento nessa chamada\\\hline
 Paciente sem vínculo ativo com o aparelho & 403, \texttt{outside\_care\_context} & Regra de validação descrita\\\hline
 Identificador de paciente fora do formato UUID & 422 & Regra de validação descrita\\\hline
-\end{longtable}\noindent Fonte: elaboração própria.\par}
+\end{quadrolongo}\noindent Fonte: elaboração própria.\par}
 A nota relata ainda criação e arquivamento de um medicamento descartável pela ferramenta do agente dedicado à demonstração, após a republicação do MCP. O perfil principal continuou consultando seu próprio contexto. Esses fatos são verificações pontuais do caminho textual; não demonstram uma sessão de voz com escrita, uma campanha de restauração ou toda a matriz de autorização.
 \subsubsection{Configuração publicada e limites da demonstração}
 No Foundry, o agente principal foi identificado como v31, e o agente dedicado à demonstração, como v1. A verificação textual do nome da paciente acionou a ferramenta de contexto em cada agente e retornou o contexto esperado. Não houve nova execução da bateria de 210 conversas. Naquela nota, o relay oficial estava fixado na v28; o relay público da demonstração ainda não havia sido trocado, e sua configuração em execução não havia sido inspecionada diretamente. Esse estado é histórico e não identifica automaticamente uma publicação posterior.
-{\small\setlength{\tabcolsep}{3pt}\begin{longtable}{p{\dimexpr0.23\linewidth-2\tabcolsep\relax}p{\dimexpr0.36\linewidth-2\tabcolsep\relax}p{\dimexpr0.35\linewidth-2\tabcolsep\relax}}
-\caption{Estado documentado e limitações de implantação na atualização de perfis}\label{tab:implantacao-2811}\\
+{\small\setlength{\tabcolsep}{3pt}\begin{quadrolongo}{|>{\raggedright\arraybackslash}p{\dimexpr0.244681\linewidth-2\tabcolsep-2\arrayrulewidth\relax}|>{\raggedright\arraybackslash}p{\dimexpr0.382979\linewidth-2\tabcolsep-2\arrayrulewidth\relax}|>{\raggedright\arraybackslash}p{\dimexpr0.372340\linewidth-2\tabcolsep-2\arrayrulewidth\relax}|}
+\caption{Estado documentado e limitações de implantação na atualização de perfis}\label{qua:implantacao-2811}\\
 \hline\textbf{Item} & \textbf{Estado documentado} & \textbf{Limite da conclusão}\\\hline\endfirsthead
+\multicolumn{3}{p{\dimexpr\linewidth-2\tabcolsep\relax}}{\footnotesize Quadro~\thequadro{} -- Estado documentado e limitações de implantação na atualização de perfis (continuação)}\\
 \hline\textbf{Item} & \textbf{Estado documentado} & \textbf{Limite da conclusão}\\\hline\endhead
 Correção da API & Aplicada e reverificada no contêiner & Imagem não reconstruída; recriação da imagem antiga pode perder a mudança\\\hline
-Limpeza da demonstração & \texttt{reset\_demo.py} arquiva itens novos e admite simulação & Não restaura todas as alterações iniciais, não recria toda rotina arquivada e não apaga histórico\\\hline
+Limpeza da demonstração & A rotina de limpeza arquiva itens novos e admite simulação & Não restaura todas as alterações iniciais, não recria toda rotina arquivada e não apaga histórico\\\hline
 Interface e agente da demonstração & Tela usa estados locais; agente dedicado usa banco & Cadastro pela conversa não aparece automaticamente na tela local\\\hline
 Relay público & Troca para o agente dedicado ainda não comprovada & Artefatos anteriores não certificam a versão publicada; voz com MCP não avaliada\\\hline
 Aparelho físico & Rotinas da paciente fictícia entram na configuração publicada & Não foi verificado se seriam dispensadas; ausência de comunicação não é trava de segurança\\\hline
-\end{longtable}\noindent Fonte: elaboração própria.\par}
+\end{quadrolongo}\noindent Fonte: elaboração própria.\par}
 A paciente fictícia está no banco oficial, e não num banco independente de demonstração. O cadastro de três pacientes ativos e os dois perfis MCP são fatos de implementação, não um estudo com participantes. A separação por chave evita oferecer ao modelo um seletor livre de paciente, mas exige controle dos segredos e conferência da correspondência entre interface, relay e conexão MCP.
-A verificação de arquivamento confirmou a operação no perfil de demonstração e a existência de limpeza parcial. Permanecem, entretanto, a limpeza incompleta e as restrições de outras rotas de operações ao paciente padrão. Assim, avanço funcional, dívida de implantação e validação pendente são mantidos como categorias distintas.
+As demais rotas de operação permanecem limitadas ao paciente padrão na configuração descrita.

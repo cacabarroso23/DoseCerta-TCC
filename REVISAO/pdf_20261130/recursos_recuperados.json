@@ -1,0 +1,120 @@
+[
+  {
+    "arquivo": "Figuras/AppDesenvolvimento20261130/stitch-paineis.png",
+    "origem": "imagem incorporada ao main.pdf anexado",
+    "pagina_pdf": 91,
+    "dimensoes_px": [
+      1800,
+      1775
+    ],
+    "igualdade_pixels": true,
+    "sha256": "d0e8e1a988afab89544bb7369306ff8df4cad18abb3777c5be82f7179f4b64ed",
+    "identico_ao_blob_git": "não alegado"
+  },
+  {
+    "arquivo": "Figuras/AppDesenvolvimento20261130/stitch-chats.png",
+    "origem": "imagem incorporada ao main.pdf anexado",
+    "pagina_pdf": 92,
+    "dimensoes_px": [
+      1800,
+      1425
+    ],
+    "igualdade_pixels": true,
+    "sha256": "0506ebd586429c20d876cacba086641f80fa00f67b6f43e9071d8fbaf8651139",
+    "identico_ao_blob_git": "não alegado"
+  },
+  {
+    "arquivo": "Figuras/AppDesenvolvimento20261130/identidade.png",
+    "origem": "imagem incorporada ao main.pdf anexado",
+    "pagina_pdf": 93,
+    "dimensoes_px": [
+      1800,
+      1267
+    ],
+    "igualdade_pixels": true,
+    "sha256": "6ef532341068df7e817d0fa9a0babfb3cf4e2981d08e451e27fb3d4ec8201eeb",
+    "identico_ao_blob_git": "não alegado"
+  },
+  {
+    "arquivo": "Figuras/AppDesenvolvimento20261130/abril-maio.png",
+    "origem": "imagem incorporada ao main.pdf anexado",
+    "pagina_pdf": 96,
+    "dimensoes_px": [
+      1800,
+      1267
+    ],
+    "igualdade_pixels": true,
+    "sha256": "c8d0ab916c76691637cdff6e8eea8d6eb647f6e43013560b1231c8d38c737beb",
+    "identico_ao_blob_git": "não alegado"
+  },
+  {
+    "arquivo": "Figuras/AppDesenvolvimento20261130/setembro-outubro.png",
+    "origem": "imagem incorporada ao main.pdf anexado",
+    "pagina_pdf": 97,
+    "dimensoes_px": [
+      1800,
+      1267
+    ],
+    "igualdade_pixels": true,
+    "sha256": "9c443819efb708e09c122735ce8eba707cba5b2f12941cfc7e2e3a35da43f489",
+    "identico_ao_blob_git": "não alegado"
+  },
+  {
+    "arquivo": "Figuras/SharePoint/agente_arquitetura.png",
+    "origem": "imagem incorporada ao main.pdf anexado",
+    "pagina_pdf": 122,
+    "dimensoes_px": [
+      1672,
+      941
+    ],
+    "igualdade_pixels": true,
+    "sha256": "f530c8737238f0e73f9806eac89eb58f31b0d9a9a8291048041de41de2bb0c93",
+    "identico_ao_blob_git": "não alegado"
+  },
+  {
+    "arquivo": "Figuras/SharePoint/agente_aprovacao.png",
+    "origem": "imagem incorporada ao main.pdf anexado",
+    "pagina_pdf": 125,
+    "dimensoes_px": [
+      1672,
+      941
+    ],
+    "igualdade_pixels": true,
+    "sha256": "534f7e5cee425eef5f58e665cadc1a34a087dcc3d0f48191b25ce5266a65b390",
+    "identico_ao_blob_git": "não alegado"
+  },
+  {
+    "arquivo": "Documentacao/DC-V75_desenhos_recuperados_do_PDF.pdf",
+    "origem": "Form XObjects vetoriais incorporados ao main.pdf anexado",
+    "paginas_pdf": [
+      192,
+      193,
+      194,
+      195,
+      196,
+      197,
+      198,
+      199,
+      200,
+      201,
+      202,
+      203,
+      204,
+      205,
+      206,
+      207,
+      208,
+      209,
+      210,
+      211,
+      212,
+      213,
+      214
+    ],
+    "paginas": 23,
+    "rasterizado": false,
+    "identico_ao_pdf_git": "não alegado",
+    "observacao": "Reconstrução dos desenhos incorporados, sem número de página externo da tese; não substitui o original CAD.",
+    "sha256": "90f692195adcefb02c30819906c27f3dcfb5b9ab5ac5a7de9c740b312cf35d4b"
+  }
+]

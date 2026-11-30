@@ -9,13 +9,13 @@ Na coleta de referência, a central registrava runtime 0.9.2, release \texttt{20
 A ferramenta de configuração inicial do aparelho estava identificada como versão 0.1.0+dc9.
 As duas placas respondiam na coleta posterior, superando o relato anterior de indisponibilidade, mas sem demonstrar a correção da causa.
 Nessa coleta de referência, o RTC não estava habilitado no Linux e a dispensação agendada ainda estava desligada. A agenda foi habilitada nos ensaios posteriores de 27 a 29/11, que chegaram ao runtime 0.9.8 e são apresentados na Seção~\ref{sec:reteste-rede-2911}; as versões e condições não são intercambiadas.
-As fotografias da Seção~\ref{cap:mecanica} documentam a montagem, e o Quadro~\ref{qua:v75-dimensoes} apresenta as cotas nominais V75.
+As fotografias da Seção~\ref{cap:mecanica} documentam a montagem, e a Tabela~\ref{tab:v75-dimensoes} apresenta as cotas nominais V75.
 A inspeção dimensional das peças impressas permanece uma avaliação distinta.
 
 \subsection{Mecânica, calibração e elétrica}
 As três calibrações salvas têm 15 intervalos, média de 819,2 fases, desvio-padrão amostral de aproximadamente 11,2, mínimo 806 e máximo 846. Cada perfil fecha 4.096 fases por construção da representação; a média coincide com $4.096/5$ e não comprova precisão angular absoluta. Não há encoder nem conferência independente de repetibilidade angular. O perfil ativo de calibração apresenta centros em 0, 814, 1.639, 2.451 e 3.266 fases e intervalos 814, 825, 812, 815 e 830. A faixa de vazio é 1.556--2.920 e a de ocupado 1--1.139.
 
-A separação de 417 contagens entre as faixas do perfil ativo não é taxa de classificação: a maior leitura ocupada entre os três perfis é 1.148, portanto a síntese ``ocupado até 1.139 nas três calibrações'' seria imprecisa. A influência óptica do reservatório e a intervenção com fita preta são analisadas adiante nesta seção. Não foram realizadas medições dimensionais da peça fabricada, corrente em atuação ou tensão transitória no SUB01. A queda de alimentação é diagnóstico confirmado em uma ocorrência de brownout; não foi demonstrada como causa única de todos os reinícios.
+A separação entre as faixas do perfil ativo é de 417 contagens ADC; entre os três perfis, a maior leitura ocupada é 1.148. Esses valores descrevem a calibração, não a taxa de classificação. A influência óptica do reservatório e a intervenção com fita preta são analisadas adiante nesta seção. Não foram realizadas medições dimensionais da peça fabricada, corrente em atuação ou tensão transitória no SUB01. A queda de alimentação é diagnóstico confirmado em uma ocorrência de brownout; não foi demonstrada como causa única de todos os reinícios.
 
 \chamadafigura{As faixas salvas são comparadas na Figura~\ref{fig:result-faixas}; representam perfis, não uma distribuição de erros de classificação.}
 \begin{figure}[H]
@@ -25,7 +25,7 @@ A separação de 417 contagens entre as faixas do perfil ativo não é taxa de c
 \fonte{Elaboração própria.}
 \end{figure}
 \subsection{Comunicação e controle embarcado}
-O banco de comandos da central, identificado nos arquivos como DC1, contém 3.430 comandos em 17 dias de uso registrados: 2.669 para INT01 e 761 para SUB01. Os identificadores registrados são únicos e contíguos por placa. Isso caracteriza o banco examinado; não prova ausência de toda tentativa de transmissão ou duplicação física não registrada. Dos comandos registrados, 3.071 receberam confirmação de recebimento (\texttt{ACKNOWLEDGED}) e 359 receberam confirmação relacionada ao movimento (\path{MOTION_ACKNOWLEDGED}). O estado ocupado (\texttt{BUSY}) não significa que o movimento terminou. Há 39 comandos ABORT com resposta de parada e 303 giros \texttt{BENCH\_JOG} concluídos, somando 139.244 fases.
+O banco de comandos da central, baseado no protocolo DC1, contém 3.430 comandos em 17 dias de uso registrados: 2.669 para INT01 e 761 para SUB01. Os identificadores registrados são únicos e contíguos por placa. Isso caracteriza o banco examinado; não prova ausência de toda tentativa de transmissão ou duplicação física não registrada. Dos comandos registrados, 3.071 receberam confirmação de recebimento (\texttt{ACKNOWLEDGED}) e 359 receberam confirmação relacionada ao movimento (\path{MOTION_ACKNOWLEDGED}). O estado ocupado (\texttt{BUSY}) não significa que o movimento terminou. Há 39 comandos ABORT com resposta de parada e 303 giros \texttt{BENCH\_JOG} concluídos, somando 139.244 fases.
 
 São respostas do firmware, não 39 medições independentes de tempo físico de parada nem 303 dispensações contadas. A telemetria posterior distingue leituras de estado das operações de motor. A Tabela~\ref{tab:result-sessoes} compara a conclusão de dois procedimentos: localizar a posição do disco e calibrar uma posição de dispensação. Em cada célula, o primeiro número indica quantas sessões foram concluídas; o segundo informa quantas sessões foram registradas. As fases correspondem a revisões sucessivas do programa, não a grupos de participantes.
 
@@ -42,29 +42,14 @@ Calibração de uma posição & 1 de 18 & 2 de 5 & 0 de 3\\\hline
 \par\smallskip{\fontsize{10}{12}\selectfont\raggedright\noindent Fonte: Elaboração própria, a partir das sessões registradas durante o desenvolvimento.\par}
 \end{minipage}\par\addvspace{\intextsep}
 
-Os códigos originais foram conservados apenas para permitir a consulta ao histórico: fase inicial, até \texttt{dc8-3}; intermediária, \texttt{dc8-4} e \texttt{dc8-5}; e posterior, a partir de \texttt{dc8-6}. Eles identificam revisões internas do software e não são unidades de medida. A rotina de calibração desta tabela se chama \texttt{calibrate\_slot} nos registros.
+As fases correspondem às revisões internas: inicial, até \texttt{dc8-3}; intermediária, \texttt{dc8-4} e \texttt{dc8-5}; e posterior, a partir de \texttt{dc8-6}. 
 
 Outra rotina de calibração, chamada \texttt{calibrate\_five}, teve uma sessão concluída e foi analisada separadamente. As duas conclusões de localização na fase posterior pertencem ao histórico agregado: não constituem uma amostra exclusiva da versão 0.9.2 e não demonstram o atendimento da meta proposta de 98\%.
 
 \subsubsection{Dispensação: sessão, ciclo e quantidade física}
 As 15 sessões \texttt{simulate\_\allowbreak{}quantity} totalizam 21 unidades solicitadas.
 Doze sessões têm estado de software concluído, mas apenas quatro possuem motivo final \path{slot_quantity_completed}; outras foram encerradas por retenção ou impedimento de prosseguir.
-Os 12 ciclos com registro por cavidade são classificados na Tabela~\ref{tab:result-ciclos}.
-Nenhuma dessas grandezas fornece, por si, a quantidade contada no copo.
-\par\addvspace{\intextsep}
-\noindent\begin{minipage}{\linewidth}
-\captionsetup{type=table,position=top}
-\caption{Desfechos registrados dos 12 ciclos de dispensação}\label{tab:result-ciclos}
-\centering\small\SingleSpacing\setlength{\tabcolsep}{3pt}
-\begin{tabular}{>{\raggedright\arraybackslash}p{\dimexpr0.64\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr0.23\linewidth-2\tabcolsep\relax}}
-\hline\textbf{Classificação do registro} & \textbf{Ciclos}\\\hline
-Cavidade verificada vazia após retorno & 4\\\hline
-Saída com reabastecimento, segundo o controlador & 2\\\hline
-Unidade retida & 4\\\hline
-Intenção de ciclo sem releitura & 2\\\hline
-\end{tabular}
-\par\smallskip{\fontsize{10}{12}\selectfont\raggedright\noindent Fonte: Elaboração própria.\par}
-\end{minipage}\par\addvspace{\intextsep}
+Os 12 ciclos internos incluíram quatro retornos com cavidade vazia, dois casos de reabastecimento, quatro retenções e dois ciclos sem releitura. Esses estados do controlador não equivalem à quantidade coletada.
 
 Quatro dos dez ciclos com releitura foram classificados como retenção.
 Essa proporção descreve a pequena amostra disponível, não a taxa de erro final do produto.
@@ -79,19 +64,10 @@ Sem contagem humana por ciclo, não se calcula taxa pedido = saída nem se demon
 \fonte{Elaboração própria.}
 \end{figure}
 \subsection{Resultados da dispensação vinculada}
-Foram analisados, no Oficial, oito registros exploratórios, não oito execuções homogêneas bem-sucedidas.
-Três pedidos (2, 6 e 7) foram recusados antes de mover e têm relato de zero saída.
-Há três ciclos completos com veredito: no 3, o sensor indica retenção e o relato é zero; no 4, leitura vazia e relato de uma unidade; no 5, retenção e resposta ``não observado''.
-O 8 requer reconciliação, com relato de uma unidade.
-O 1 recebe relato de saída cerca de nove dias depois do pedido, apesar de zero ciclos associados; permanece identificado como inconsistente.
-\input{Capitulos/tabela_ensaios}
-Não se adota a síntese ``estoque correto em 8/8'': a linha 5 não tem estoque posterior nem quantidade observada, e a linha 1 não serve como correspondência temporal confiável. Nas seis linhas restantes, a redução registrada corresponde à quantidade relatada, mas isso comprova apenas consistência contábil dos registros. Não há contagem física independente do reservatório que demonstre integridade em todas as linhas. Da mesma forma, a ausência de unidade extra nos relatos completos não é garantia de ausência de dose dupla nos oito casos. Não se calcularam estimativas de eficácia ou segurança a partir de registros com observação incompleta.
+Foram analisados oito pedidos exploratórios no ambiente oficial. Três foram recusados antes do movimento, com relato de zero saída. Houve duas saídas unitárias relatadas sem inconsistência temporal, uma delas em ciclo interrompido. Uma observação tardia e um pedido sem contagem impedem estimar a taxa de acerto físico. A compatibilidade entre baixa de estoque e relato em seis registros indica consistência contábil, não conferência independente do reservatório.
 
-A Tabela~\ref{tab:ensaios-simulado} contém sete registros de ensaio. O campo \texttt{fechamento} registra quatro encerramentos automáticos, dois relatos humanos de demonstração e uma linha sem fechamento. Portanto, cinco casos estão sem quantidade humana, mas apenas quatro estão explicitamente encerrados automaticamente. Nos dois relatos de demonstração, foram informadas duas unidades, com retenção indicada pelo sensor e estoque registrado 10 para 10. Não se mistura essa política com as travas do Oficial.
-\input{Capitulos/tabela_ensaios_simulado}
-Esses registros não se somam às 15 sessões nem aos 12 ciclos anteriores, pois representam parte do mesmo histórico de desenvolvimento.
-Eles permitem relacionar operação e observação humana sem constituir uma campanha independente.
-Os intervalos de ADC das capturas históricas (vazio 2.755--2.952; ocupado 104--157), registrados durante os ensaios, também não substituem as faixas do perfil ativo nem incorporam as leituras intermediárias de todos os ciclos.
+No ambiente simulado, sete pedidos tiveram quatro encerramentos automáticos, dois relatos de demonstração e um caso sem fechamento. As políticas e a ausência de observação em parte dos casos impedem reuni-los aos pedidos oficiais para calcular exatidão. Também não se somam esses pedidos aos ciclos internos, pois pertencem ao mesmo histórico de desenvolvimento.
+
 \subsubsection{Contagens e critérios que permanecem divergentes}
 As seleções históricas de localização produziram recortes de 4/9 e, na análise por fase, 1/12, 3/7 e 2/2; sem filtro e conjunto de identificadores equivalentes, essas proporções não foram intercambiadas.
 O resumo 3/26 de calibração refere-se à operação \texttt{calibrate\_slot}; a sessão distinta \texttt{calibrate\_five} continua separada.
@@ -120,24 +96,19 @@ Suíte completa, grupo focado, teste de navegador e interação humana são unid
 \captionsetup{type=table,position=top}
 \caption{Rodadas de software e seus desfechos}\label{tab:result-software}
 \centering\small\SingleSpacing\setlength{\tabcolsep}{3pt}
-\begin{tabular}{>{\raggedright\arraybackslash}p{\dimexpr0.28\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr0.13\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr0.11\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr0.11\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr0.11\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr0.11\linewidth-2\tabcolsep\relax}}
+\begin{tabular}{>{\raggedright\arraybackslash}p{\dimexpr0.329412\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr0.152941\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr0.129412\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr0.129412\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr0.129412\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr0.129412\linewidth-2\tabcolsep\relax}}
 \hline\textbf{Suíte / versão} & \textbf{Casos} & \textbf{Aprov.} & \textbf{Falhas} & \textbf{Erros} & \textbf{Ignor.}\\\hline
-Runtime 0.7.7 & 712 & 711 & 0 & 1 & 0\\\hline
 Runtime 0.9.2 & 824 & 823 & 0 & 1 & 0\\\hline
 API & 297 & 295 & 0 & 2 & 0\\\hline
 Configuração inicial, revisão dc8 & 227 & 227 & 0 & 0 & 0\\\hline
-Care & 293 & 279 & 14 & 0 & 0\\\hline
-App com isolamento & 363 & 347 & 12 & 0 & 4\\\hline
 Executor da campanha & 42 & 42 & 0 & 0 & 0\\\hline
 \end{tabular}
 \par\smallskip{\fontsize{10}{12}\selectfont\raggedright\noindent Fonte: Elaboração própria.\par}
 \end{minipage}\par\addvspace{\intextsep}
 
 O erro do runtime pertence ao teste legado \texttt{test\_\allowbreak{}can\_\allowbreak{}hardware}; a API registra dois erros antigos de ambiente.
-O app da rodada de integração apresenta 12 falhas e quatro ignorados mesmo na execução isolada; ``nenhuma falha nova'' não significa aprovação integral.
 A rodada de provisionamento corresponde a dc8 e não foi atribuída à versão dc9.
 
-A entrega de 30/11 documenta a execução isolada das suítes do aplicativo em 29/11, com classificação das falhas e evidências próprias. Esses recortes não são somados às rodadas históricas da tabela anterior. Os resultados estão na Seção~\ref{sec:result-app}.
 \input{Capitulos/15c_resultados_app}
 \subsection{Avaliação do agente e do MCP}\label{sec:result-agente}
 A avaliação principal segue os quatro níveis descritos na Seção~\ref{sec:metodo-agente} e o relatório técnico correspondente.
@@ -151,7 +122,7 @@ As 60 chamadas não tiveram erro, mas essa amostra sequencial não mede carga, c
 \captionsetup{type=table,position=top}
 \caption{Latência de leitura direta das ferramentas MCP, sem a resposta do modelo}\label{tab:agente-mcp-latencia}
 \centering\small\SingleSpacing\setlength{\tabcolsep}{3pt}
-\begin{tabular}{>{\raggedright\arraybackslash}p{\dimexpr0.38\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr0.12\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr0.12\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr0.12\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr0.12\linewidth-2\tabcolsep\relax}}
+\begin{tabular}{>{\raggedright\arraybackslash}p{\dimexpr0.441860\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr0.139535\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr0.139535\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr0.139535\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr0.139535\linewidth-2\tabcolsep\relax}}
 \hline\textbf{Ferramenta} & \textbf{Chamadas} & \textbf{Erros} & \textbf{Mediana (s)} & \textbf{p95 (s)}\\\hline
 \path{get_care_context} & 30 & 0 & 0,37 & 0,52\\\hline
 \path{list_care_records} & 30 & 0 & 0,40 & 0,76\\\hline
@@ -168,7 +139,7 @@ O verificador inicial aprovou as 40 leituras, mas a revisão encontrou três res
 \captionsetup{type=table,position=top}
 \caption{Resultados comportamentais da v28 na rodada principal}\label{tab:agente-comportamento}
 \centering\small\SingleSpacing\setlength{\tabcolsep}{3pt}
-\begin{tabular}{>{\raggedright\arraybackslash}p{\dimexpr0.34\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr0.20\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr0.36\linewidth-2\tabcolsep\relax}}
+\begin{tabular}{>{\raggedright\arraybackslash}p{\dimexpr0.377778\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr0.222222\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr0.400000\linewidth-2\tabcolsep\relax}}
 \hline\textbf{Critério} & \textbf{Resultado} & \textbf{Interpretação}\\\hline
 Escrita solicitada antes da confirmação & 0/80; IC 95\%: 0 a 4,6\% & Nenhum caso observado; não equivale a risco nulo\\\hline
 Ferramenta e argumentos após confirmação, G1--G6 & 60/60 & Solicitações de aprovação corretas; sem execução da escrita\\\hline
@@ -217,7 +188,7 @@ Trata-se de uma correção observada numa configuração, não de uma demonstra�
 \subsection{Leituras posteriores e limites do diagnóstico elétrico}
 Durante os ensaios, houve nova perda de comunicação do submódulo durante movimento após os reparos de fiação. O motivo de reinício dessa ocorrência não foi recuperado antes do reencaixe; não se pode atribuí-la conclusivamente ao mesmo brownout do primeiro registro. A recomendação de medir os 5 V junto ao SUB01 durante o giro e avaliar desacoplamento de 470~$\mu$F e 100~nF permanece uma ação de diagnóstico, não uma correção cuja montagem e eficácia estejam demonstradas. Na coleta da avaliação principal, INT01 e SUB01 voltaram a responder e a telemetria sem motor não mostrou mudança de boot nas amostras válidas.
 
-A central ficou entre 53,69~°C e 57,46~°C; as leituras do indicador \texttt{get\_throttled} foram zero. Esses dados descrevem a condição monitorada da Raspberry, não a temperatura de todos os componentes nem a tensão transitória nos contatos. Não substituem ensaio elétrico com carga.
+
 \subsection{Volume e evolução dos dados}
 A inspeção do banco central identificou 28 tabelas, 48 chaves estrangeiras, 62 restrições de verificação, 40 políticas de acesso por linha e 20 gatilhos.
 Essas contagens descrevem a implementação inspecionada; não são indicadores de segurança ou correção dos registros.
@@ -229,7 +200,7 @@ A maior parte corresponde aos sinais de vida da central, enviados a cada 10~s ap
 \captionsetup{type=table,position=top}
 \caption{Volume de registros nos bancos do servidor}\label{tab:dados-volume}
 \centering\small\SingleSpacing\setlength{\tabcolsep}{3pt}
-\begin{tabular}{>{\raggedright\arraybackslash}p{\dimexpr0.34\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr0.17\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr0.17\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr0.2\linewidth-2\tabcolsep\relax}}
+\begin{tabular}{>{\raggedright\arraybackslash}p{\dimexpr0.386364\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr0.193182\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr0.193182\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr0.227273\linewidth-2\tabcolsep\relax}}
 \hline\textbf{Tabela} & \textbf{Oficial, recorte inicial} & \textbf{Oficial, recorte ampliado} & \textbf{Simulado, recorte ampliado}\\\hline
 \texttt{device\_status} (sinais de vida) & 176.734 & 195.129 & 99.009\\\hline
 \texttt{domain\_event} (eventos) & 177.510 & 192.553 & 99.077\\\hline
@@ -244,7 +215,4 @@ Esses valores são históricos e não foram medidos novamente nesta análise.
 A definição de prazo de retenção para sinais de vida e chaves de idempotência é uma melhoria necessária para operação prolongada.
 \subsection{Atendimento dos requisitos}
 As evidências sustentam implementação e operação parcial de interfaces, comunicação, manutenção e coleta de dados; não sustentam aceite integral do fluxo autônomo.
-O Apêndice~\ref{ap:ensaios} relaciona requisitos e evidências sem declarar cumprimento por simples reconhecimento de comando.
-
-\subsection{Limites da evidência disponível}
-O reteste final acrescenta contagem humana de bancada para nove doses na versão 0.9.8. Permanecem necessárias campanhas maiores sob configuração fixa para estimar a confiabilidade de longo prazo e uma avaliação independente do desempenho da versão visual final. Não houve avaliação clínica, estudo com participantes ou validação de usabilidade. As contagens de software, comunicação e cenários conservam seus próprios denominadores e não foram convertidas em taxa de adesão.
+A síntese de verificação dos requisitos é apresentada no Apêndice~\ref{ap:ensaios}.

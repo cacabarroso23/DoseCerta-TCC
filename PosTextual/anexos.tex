@@ -1,19 +1,20 @@
 \chapter{Documentação técnica dos fabricantes}\label{an:fabricantes}
 \section{Critério de seleção}
-São transcritas em forma de síntese apenas informações necessárias para compreender interfaces e limitações. Dados de fabricante não são valores medidos no DoseCerta. A consulta não identifica automaticamente o fabricante da peça instalada nem autoriza aplicar a um módulo comercial todos os limites do circuito integrado isolado.
+Este anexo reúne as especificações de fabricante utilizadas no projeto. Os valores de referência devem ser aplicados à variante correta e não representam medições realizadas no protótipo.
 \section{Componentes com fonte primária consultada}
-\begin{longtable}{p{0.23\linewidth}p{0.36\linewidth}p{0.30\linewidth}}
-\caption{Especificações externas relevantes e limites de aplicação}\\
-\toprule Componente & Informação de referência & Uso e ressalva\\\midrule\endfirsthead
-\toprule Componente & Informação de referência & Uso e ressalva\\\midrule\endhead
-Raspberry Pi Zero 2 W & Processador Arm Cortex-A53 de quatro núcleos; memória de 512 MB; conector CSI para câmera. & Recursos da plataforma central, não medição de latência da aplicação \cite{RPI_ZERO2}.\\
-ESP32 & SoC com periféricos de comunicação e conversão analógico-digital; a folha consultada é da família ESP32, versão 5.3. & Identificar SoC, módulo e placa exatos; não extrapolar a pinagem para outra família ESP32 \cite{ESPRESSIF_ESP32}.\\
-ULN2003A & Sete estágios Darlington; diodos de proteção; corrente de coletor nominal de até 500 mA para uma saída, conforme condições da especificação. & O valor de uma saída não equivale a corrente simultânea de todas; limites térmicos e placa precisam ser considerados \cite{TI_ULN2003}.\\
-TCRT5000/TCRT5000L & Emissor infravermelho e fototransistor; distância de pico indicada de 2,5 mm; características dependentes do alvo e das condições de ensaio. & A distância de pico não é tolerância de montagem nem garantia de detecção de todo comprimido. Folha 83760, revisão 1.7 \cite{VISHAY_TCRT}.\\
-Barramento I\textsuperscript{2}C & Linhas SDA e SCL; interface e requisitos elétricos definidos na UM10204, revisão 7.0. & Resistores equivalentes e capacitância da montagem devem ser verificados; o barramento não certifica inserção energizada \cite{NXP_I2C}.\\\bottomrule
-\end{longtable}
+\begin{quadrolongo}{|>{\raggedright\arraybackslash}p{\dimexpr0.258427\linewidth-2\tabcolsep-2\arrayrulewidth\relax}|>{\raggedright\arraybackslash}p{\dimexpr0.404494\linewidth-2\tabcolsep-2\arrayrulewidth\relax}|>{\raggedright\arraybackslash}p{\dimexpr0.337079\linewidth-2\tabcolsep-2\arrayrulewidth\relax}|}
+\caption{Especificações externas relevantes e limites de aplicação}\label{qua:especificacoes-externas}\\
+\hline Componente & Informação de referência & Uso e ressalva\\\hline\endfirsthead
+\multicolumn{3}{p{\dimexpr\linewidth-2\tabcolsep\relax}}{\footnotesize Quadro~\thequadro{} -- Especificações externas relevantes e limites de aplicação (continuação)}\\
+\hline Componente & Informação de referência & Uso e ressalva\\\hline\endhead
+Raspberry Pi Zero 2 W & Processador Arm Cortex-A53 de quatro núcleos; memória de 512 MB; conector CSI para câmera. & Recursos da plataforma central, não medição de latência da aplicação \cite{RPI_ZERO2}.\\\hline
+ESP32 & SoC com periféricos de comunicação e conversão analógico-digital; a folha consultada é da família ESP32, versão 5.3. & Identificar SoC, módulo e placa exatos; não extrapolar a pinagem para outra família ESP32 \cite{ESPRESSIF_ESP32}.\\\hline
+ULN2003A & Sete estágios Darlington; diodos de proteção; corrente de coletor nominal de até 500 mA para uma saída, conforme condições da especificação. & O valor de uma saída não equivale a corrente simultânea de todas; limites térmicos e placa precisam ser considerados \cite{TI_ULN2003}.\\\hline
+TCRT5000/TCRT5000L & Emissor infravermelho e fototransistor; distância de pico indicada de 2,5 mm; características dependentes do alvo e das condições de ensaio. & A distância de pico não é tolerância de montagem nem garantia de detecção de todo comprimido. Folha 83760, revisão 1.7 \cite{VISHAY_TCRT}.\\\hline
+Barramento I\textsuperscript{2}C & Linhas SDA e SCL; interface e requisitos elétricos definidos na UM10204, revisão 7.0. & Resistores equivalentes e capacitância da montagem devem ser verificados; o barramento não certifica inserção energizada \cite{NXP_I2C}.\\\hline
+\end{quadrolongo}
 \section{Itens cuja especificação final não foi presumida}
 O motor denominado 28BYJ-48, a placa de acionamento, o buzzer, o LED RGB, o módulo HW-084/DS3231M, o transistor 2N7000, a fonte e os contatos precisam ser vinculados à identificação efetiva instalada. Para esses itens, a denominação genérica não comprova fabricante, revisão, corrente, pinagem física ou capacidade da montagem. As especificações do DS3231M e do 2N7000 devem ser conferidas nas folhas correspondentes aos componentes efetivamente instalados antes do dimensionamento final.
-Os valores de resistores e alimentação apresentados no apêndice são os registrados no projeto, não uma recomendação universal de fabricante. Não foi inventado consumo total nem considerado o valor nominal da fonte como consumo do equipamento.
-\section{Localização das fontes}
-As referências bibliográficas fornecem os endereços oficiais consultados. Esta síntese não reproduz páginas integrais nem substitui as condições, limites absolutos e advertências das folhas originais. A ficha técnica V75 mantida na pasta \texttt{Documentacao} é autoral, não documento de fabricante nem certificado de conformidade.
+Os valores de resistores e alimentação apresentados no apêndice são os registrados no projeto, não uma recomendação universal de fabricante. O consumo total do equipamento não foi medido.
+\section{Referências técnicas}
+As fontes oficiais constam das referências bibliográficas. As especificações devem ser consultadas com suas condições de operação e limites absolutos. Os desenhos autorais do protótipo são apresentados separadamente e não constituem certificação de conformidade.

@@ -68,7 +68,7 @@ A Figura~\ref{fig:circuito_intermediario} apresenta a topologia funcional, e o Q
 \captionsetup{type=quadro,position=top}
 \caption{GPIO dos canais luminosos do intermediário}\label{qua:eletrica-gpio}
 \centering\small\SingleSpacing\setlength{\tabcolsep}{3pt}
-\begin{tabular}{|>{\raggedright\arraybackslash}p{\dimexpr0.22\linewidth-2\tabcolsep-2\arrayrulewidth\relax}|>{\raggedright\arraybackslash}p{\dimexpr0.22\linewidth-2\tabcolsep-2\arrayrulewidth\relax}|>{\raggedright\arraybackslash}p{\dimexpr0.22\linewidth-2\tabcolsep-2\arrayrulewidth\relax}|>{\raggedright\arraybackslash}p{\dimexpr0.22\linewidth-2\tabcolsep-2\arrayrulewidth\relax}|}
+\begin{tabular}{|>{\raggedright\arraybackslash}p{\dimexpr0.250000\linewidth-2\tabcolsep-2\arrayrulewidth\relax}|>{\raggedright\arraybackslash}p{\dimexpr0.250000\linewidth-2\tabcolsep-2\arrayrulewidth\relax}|>{\raggedright\arraybackslash}p{\dimexpr0.250000\linewidth-2\tabcolsep-2\arrayrulewidth\relax}|>{\raggedright\arraybackslash}p{\dimexpr0.250000\linewidth-2\tabcolsep-2\arrayrulewidth\relax}|}
 \hline\textbf{Canal} & \textbf{Vermelho} & \textbf{Verde} & \textbf{Azul}\\\hline
 L1 & 27 & 26 & 25\\\hline
 L2 & 33 & 32 & 23\\\hline
@@ -100,7 +100,7 @@ A configuração de bancada considerada utiliza uma central, um INT01 e um SUB01
 Quantidades de expansão, itens apenas orçados e alterações ainda propostas não são apresentados como instalação efetiva.
 Onde falta identificação comercial ou contagem, a lacuna é mantida explicitamente.
 {\small\SingleSpacing\setlength{\tabcolsep}{3pt}
-\begin{quadrolongo}{|>{\raggedright\arraybackslash}p{\dimexpr0.21\linewidth-2\tabcolsep-2\arrayrulewidth\relax}|>{\raggedright\arraybackslash}p{\dimexpr0.31\linewidth-2\tabcolsep-2\arrayrulewidth\relax}|>{\raggedright\arraybackslash}p{\dimexpr0.36\linewidth-2\tabcolsep-2\arrayrulewidth\relax}|}
+\begin{quadrolongo}{|>{\raggedright\arraybackslash}p{\dimexpr0.238636\linewidth-2\tabcolsep-2\arrayrulewidth\relax}|>{\raggedright\arraybackslash}p{\dimexpr0.352273\linewidth-2\tabcolsep-2\arrayrulewidth\relax}|>{\raggedright\arraybackslash}p{\dimexpr0.409091\linewidth-2\tabcolsep-2\arrayrulewidth\relax}|}
 
 \caption{Lista técnica dos elementos da montagem de referência}\label{qua:materiais-instalados}\\
 \hline\textbf{Unidade} & \textbf{Elemento / quantidade} & \textbf{Função e identificação}\\\hline\endfirsthead
@@ -172,6 +172,6 @@ Esses registros vinculam a descrição aos componentes montados, sem substituir 
 \end{figure}
 
 \subsection{Limites da evidência disponível}
-As ligações funcionais e os GPIO descritos são um registro documental do projeto, não uma netlist conferida ponto a ponto na montagem. A posição física das vias pogo, a variante de cada placa e as medidas sob carga não foram presumidas. O Apêndice~\ref{ap:eletrico} reúne o esquema documental e distingue informação registrada de conferência física ainda necessária.
+Os esquemas representam as ligações funcionais do projeto. Ainda é necessário conferir a continuidade ponto a ponto, a ordem dos contatos pogo e a variante das placas na montagem final.
 
-A planilha de aquisição conservada em \path{Dados/complementos20261130/Lista_de_materiais.xlsx}, aba Plan1, linha 21, identifica o filamento PLA branco de 1 kg. Na linha 20 consta uma fonte chaveada de 5 V e 10 A. Essas especificações são da lista de compra; não comprovam a identificação da fonte montada nem uma medição de corrente. A leitura de bancada disponível é de 5 V DC na alimentação do driver, com o motor parado; consumo e transientes continuam sem registro.
+A lista de aquisição prevê filamento PLA branco em embalagem de 1 kg e fonte chaveada de 5 V e 10 A. A massa da embalagem não corresponde ao consumo na fabricação, e a capacidade nominal da fonte não corresponde à corrente do aparelho. A medição de bancada foi de 5 V DC na alimentação do driver, com o motor parado; não foram registrados corrente nem transientes.

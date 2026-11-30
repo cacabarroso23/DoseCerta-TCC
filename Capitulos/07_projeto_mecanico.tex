@@ -40,82 +40,86 @@ A imagem explica como o conjunto pode ser desmontado para acesso ao mecanismo.}
 \fonte{Elaboração própria.}
 \end{figure}
 A revisão final V75 adota inclinação do eixo do disco de 30° em relação à vertical.
-Esse valor nominal substitui a indicação de 35° da etapa anterior; as dimensões de projeto são apresentadas no Quadro~\ref{qua:v75-dimensoes}.
+Esse valor nominal substitui a indicação de 35° da etapa anterior; as dimensões de projeto são apresentadas na Tabela~\ref{tab:v75-dimensoes}.
 A inclinação auxilia o deslocamento das unidades por gravidade, mas sua escolha não dispensa a verificação de atrito, retenção e captura múltipla.
 A geometria da cavidade deve ser compatível com o medicamento de teste; por isso, o disco é tratado como peça personalizável, e não como solução universal para todos os formatos.
 \subsection{Acionamento e percurso do medicamento}
 O eixo do motor transmite a rotação ao disco por acoplamento. Durante o movimento, a posição relativa entre disco, reservatório e apoio define quando a cavidade pode receber, transportar ou liberar uma unidade. O alinhamento precisa impedir atrito excessivo sem criar uma passagem pela qual o comprimido escape fora da região prevista. O sensor fica uma cavidade antes da saída, cerca de 72 graus nominais. Com a referência válida, o transporte utiliza avanço nominal de 820 fases e retorno de 820 fases para releitura; procurar uma cavidade pelo sensor é procedimento reservado à localização com disco vazio.
 
-A releitura após o retorno é uma observação do disco, não uma contagem no coletor. O sensor observa o disco, enquanto a inspeção física avalia a correspondência entre essa leitura e a unidade no coletor. Essa combinação evita tratar o avanço comandado como confirmação automática de dose.
+A releitura informa o estado da cavidade após o retorno. A correspondência entre esse estado e a quantidade coletada depende de conferência física.
 \subsection{Fabricação, montagem e manutenção}
-A fabricação por impressão 3D permite ajustar a geometria e produzir componentes substituíveis. O planejamento de materiais inclui PLA branco, fixadores M3 e ímãs. A lista de aquisição orienta os recursos previstos; o registro de fabricação identifica o material e os parâmetros efetivamente empregados em cada peça. Na montagem, os pontos críticos são a concentricidade do disco, o assentamento do motor, a retenção do reservatório e o alinhamento dos contatos. A remoção para reabastecimento deve conservar a identidade do módulo e permitir restabelecer a referência de operação.
+A fabricação por impressão 3D permite ajustar a geometria e produzir componentes substituíveis. A planilha de aquisição identifica filamento PLA branco, em embalagem de 1 kg, além de fixadores M3 e ímãs. Essa embalagem é uma quantidade prevista de compra, não a massa consumida pelo protótipo. A identificação do polímero efetivamente utilizado em cada peça, do lote e dos parâmetros de impressão depende de registro de fabricação; não é certificada pela lista de aquisição. Na montagem, os pontos críticos são a concentricidade do disco, o assentamento do motor, a retenção do reservatório e o alinhamento dos contatos. A remoção para reabastecimento deve conservar a identidade do módulo e permitir restabelecer a referência de operação.
 
-As superfícies em contato com medicamentos também exigem procedimento de limpeza e avaliação de retenção de resíduos; o nome do polímero não estabelece, por si, adequação sanitária. A verificação mecânica relaciona dimensões, folgas, inclinação, desgaste e comportamento com cada unidade de teste. Seus resultados integram a avaliação descrita na Seção~\ref{cap:testes}, em conjunto com alimentação e controle.
+As superfícies em contato com medicamentos também exigem procedimento de limpeza e avaliação de retenção de resíduos; o nome do polímero não estabelece, por si, adequação sanitária. A verificação mecânica relaciona dimensões, folgas, inclinação, desgaste e comportamento com cada unidade de teste. A verificação é realizada em conjunto com a alimentação e o controle.
 \subsection{Registro fotográfico da montagem}
-\chamadafigura{As vistas da Figura~\ref{fig:montagem_2026} documentam o conjunto fechado e o acesso ao intermediário.
-A sequência (a)--(c) relaciona as vistas frontal, oblíqua e sem tampa superior aos desenhos do projeto, permitindo identificar o arranjo fabricado sem atribuir às fotografias uma precisão dimensional que elas não oferecem.}
+\chamadafigura{A Figura~\ref{fig:montagem_2026} documenta o conjunto fechado em vista frontal oblíqua.
+A fotografia permite relacionar a base, o intermediário e o submódulo aos desenhos do projeto, sem atribuir ao registro uma precisão dimensional.}
 \begin{figure}[H]
 \centering
-\caption{Protótipo montado: (a) vista frontal; (b) três quartos; (c) conjunto sem a tampa superior}\label{fig:montagem_2026}
+\caption{Protótipo montado em vista frontal oblíqua}\label{fig:montagem_2026}
 \includegraphics[width=0.90\textwidth,height=0.43\textheight,keepaspectratio]{Figuras/Validacao20261126/conjunto.jpg}
 \fonte{Elaboração própria.}
 \end{figure}
-\chamadafigura{A Figura~\ref{fig:central_fisica_2026} apresenta a central, a retirada do copinho, o coletor separado, a face de contato e o acesso USB.
+\chamadafigura{A Figura~\ref{fig:central_fisica_2026} apresenta a central com a abertura de coleta, o recipiente alojado e os contatos superiores visíveis. A imagem não é uma sequência de retirada do coletor.
 O copinho é um elemento removível do percurso de coleta; a presença de uma cavidade vazia no disco não determina, por si só, a quantidade depositada nesse recipiente.}
 \begin{figure}[H]
 \centering
-\caption{Central fabricada: (a) conjunto; (b) retirada do copinho; (c) copinho removido; (d) contatos superiores; (e) acesso USB; (f) face inferior}\label{fig:central_fisica_2026}
+\caption{Central fabricada: região de coleta e contatos superiores}\label{fig:central_fisica_2026}
 \includegraphics[width=0.90\textwidth,height=0.43\textheight,keepaspectratio]{Figuras/Validacao20261126/central_externa.jpg}
 \fonte{Elaboração própria.}
 \end{figure}
-\chamadafigura{As Figuras~\ref{fig:sub_fisico_2026} e~\ref{fig:mecanismo_fisico_2026} mostram o reservatório, o disco removível, o conector e o apoio do mecanismo.
+\chamadafigura{As Figuras~\ref{fig:sub_fisico_2026} e~\ref{fig:mecanismo_fisico_2026} mostram, respectivamente, o corpo do submódulo e uma vista superior do disco e de suas cavidades. Esses registros não apresentam uma sequência de desmontagem nem detalham o conector inferior.
 As unidades visíveis nas imagens documentam a ocupação fotografada, mas não identificam medicamento, material de ensaio ou repetição experimental.
 A classificação farmacológica das unidades não foi inferida por aparência.}
 \begin{figure}[H]
 \centering
-\caption{Submódulo: (a--b) corpo; (c) reservatório; (d) disco de cinco cavidades; (e) componentes separados; (f) conector inferior}\label{fig:sub_fisico_2026}
+\caption{Submódulo montado: corpo e abertura lateral}\label{fig:sub_fisico_2026}
 \includegraphics[width=0.90\textwidth,height=0.43\textheight,keepaspectratio]{Figuras/Validacao20261126/submodulo.jpg}
 \fonte{Elaboração própria.}
 \end{figure}
 \begin{figure}[H]
 \centering
-\caption{Detalhes do mecanismo: (a--b) desmontagem; (c) disco; (d) apoio e sensor; (e) fixação do motor; (f) conector}\label{fig:mecanismo_fisico_2026}
+\caption{Vista superior do disco dosador e das cavidades}\label{fig:mecanismo_fisico_2026}
 \includegraphics[width=0.90\textwidth,height=0.43\textheight,keepaspectratio]{Figuras/Validacao20261126/mecanismo.jpg}
 \fonte{Elaboração própria.}
 \end{figure}
 \subsection{Dimensões nominais da revisão final V75}
-O Quadro~\ref{qua:v75-dimensoes} reúne as cotas funcionais do modelo final.
+A Tabela~\ref{tab:v75-dimensoes} reúne as cotas funcionais do modelo final.
 As dimensões vêm da geometria digital exportada do Fusion 360 e definem o projeto, não uma inspeção dimensional das peças impressas.
 A envolvente considera o painel frontal; o modelo representa um submódulo em um dos quatro assentos.
 Os desenhos próprios são apresentados no Apêndice~\ref{ap:desenhos}.
 {\small\SingleSpacing\setlength{\tabcolsep}{3pt}
-\begin{quadrolongo}{|>{\raggedright\arraybackslash}p{\dimexpr0.29\linewidth-2\tabcolsep-2\arrayrulewidth\relax}|>{\raggedright\arraybackslash}p{\dimexpr0.37\linewidth-2\tabcolsep-2\arrayrulewidth\relax}|>{\raggedright\arraybackslash}p{\dimexpr0.24\linewidth-2\tabcolsep-2\arrayrulewidth\relax}|}
+\begin{longtable}{>{\raggedright\arraybackslash}p{\dimexpr0.322222\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr0.411111\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr0.266667\linewidth-2\tabcolsep\relax}}
 
-\caption{Dimensões e características nominais do modelo V75}\label{qua:v75-dimensoes}\\
-\hline\textbf{Elemento} & \textbf{Grandeza} & \textbf{Valor nominal}\\\hline\endfirsthead
-\multicolumn{3}{l}{\footnotesize Quadro~\thequadro{} (continuação)}\\
+\caption{Dimensões e características nominais do modelo V75}\label{tab:v75-dimensoes}\\
+\toprule
+\textbf{Elemento} & \textbf{Grandeza} & \textbf{Valor nominal}\\\midrule\endfirsthead
+\multicolumn{3}{p{\dimexpr\linewidth-2\tabcolsep\relax}}{\footnotesize Tabela~\thetable{} -- Dimensões e características nominais do modelo V75 (continuação)}\\
 
-\hline\textbf{Elemento} & \textbf{Grandeza} & \textbf{Valor nominal}\\\hline\endhead
+\toprule
+\textbf{Elemento} & \textbf{Grandeza} & \textbf{Valor nominal}\\\midrule\endhead
+\bottomrule
 \multicolumn{3}{r}{\footnotesize Continua na próxima página}\\
 \endfoot
+\bottomrule
 \multicolumn{3}{p{\dimexpr\linewidth-2\tabcolsep\relax}}{\fontsize{10}{12}\selectfont\raggedright\arraybackslash Fonte: Elaboração própria.}\\
 \endlastfoot
 
-Conjunto & Largura $\times$ profundidade $\times$ altura & $133{,}7\times149{,}4\times186{,}5$ mm\\\hline
-Carcaça & Alturas: base / faixa / superior & 69 / 25 / 92,5 mm\\\hline
-Intermediário & Parede / passagem central & 3,6 mm / diâmetro de 30 mm\\\hline
-Assentos & Quantidade / distância ao eixo central & 4 / 45,5 mm\\\hline
-Abertura frontal & Largura $\times$ altura / elevação & $60\times35$ mm / 11 mm\\\hline
-Copo coletor & Diâmetro $\times$ altura / parede & $\varnothing38\times34$ mm / 1,5 mm\\\hline
-Corpo do submódulo & Envolvente / parede & $82{,}5\times57{,}2\times85$ mm / 2,6 mm\\\hline
-Eixo do disco & Inclinação em relação à vertical & 30°\\\hline
-Disco & Diâmetro externo / espessura total & 57,3 mm / 6,4 mm\\\hline
-Cavidades & Quantidade / diâmetro / passo angular & 5 / 11 mm / 72°\\\hline
-Cavidades & Diâmetro do círculo de centros & 39,6 mm\\\hline
-Base magnética & Diâmetro / altura total & 15 mm / 9 mm\\\hline
-Acoplamento & Furo do eixo / planos & 5,2 mm / 3,2 mm\\\hline
-Suporte do pogo & Envolvente & $9{,}3\times9{,}6\times5{,}4$ mm\\\hline
-\end{quadrolongo}
+Conjunto & Largura $\times$ profundidade $\times$ altura & $133{,}7\times149{,}4\times186{,}5$ mm\\
+Carcaça & Alturas: base / faixa / superior & 69 / 25 / 92,5 mm\\
+Intermediário & Parede / passagem central & 3,6 mm / diâmetro de 30 mm\\
+Assentos & Quantidade / distância ao eixo central & 4 / 45,5 mm\\
+Abertura frontal & Largura $\times$ altura / elevação & $60\times35$ mm / 11 mm\\
+Copo coletor & Diâmetro $\times$ altura / parede & $\varnothing38\times34$ mm / 1,5 mm\\
+Corpo do submódulo & Envolvente / parede & $82{,}5\times57{,}2\times85$ mm / 2,6 mm\\
+Eixo do disco & Inclinação em relação à vertical & 30°\\
+Disco & Diâmetro externo / espessura total & 57,3 mm / 6,4 mm\\
+Cavidades & Quantidade / diâmetro / passo angular & 5 / 11 mm / 72°\\
+Cavidades & Diâmetro do círculo de centros & 39,6 mm\\
+Base magnética & Diâmetro / altura total & 15 mm / 9 mm\\
+Acoplamento & Furo do eixo / planos & 5,2 mm / 3,2 mm\\
+Suporte do pogo & Envolvente & $9{,}3\times9{,}6\times5{,}4$ mm\\
+\end{longtable}
 }
 
 As peças de fabricação compreendem sete corpos da carcaça (corpo superior do intermediário, corpo central, tampa superior, fundo, tampa central, anel intermediário e rampa), copo coletor, cinco peças do cilindro (bases inferior e superior, suporte inclinado e duas tampas inferiores), anel e tampa do reservatório, disco, base magnética e suporte do pogo.

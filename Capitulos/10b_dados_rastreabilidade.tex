@@ -11,7 +11,7 @@ As restrições de domínio ficam no próprio esquema: posição do módulo entr
 \captionsetup{type=quadro,position=top}
 \caption{Tabelas do banco local da central (SQLite)}\label{qua:dados-local}
 \centering\small\SingleSpacing\setlength{\tabcolsep}{3pt}
-\begin{tabular}{|>{\raggedright\arraybackslash}p{\dimexpr0.24\linewidth-2\tabcolsep-2\arrayrulewidth\relax}|>{\raggedright\arraybackslash}p{\dimexpr0.66\linewidth-2\tabcolsep-2\arrayrulewidth\relax}|}
+\begin{tabular}{|>{\raggedright\arraybackslash}p{\dimexpr0.266667\linewidth-2\tabcolsep-2\arrayrulewidth\relax}|>{\raggedright\arraybackslash}p{\dimexpr0.733333\linewidth-2\tabcolsep-2\arrayrulewidth\relax}|}
 \hline\textbf{Tabela} & \textbf{Função}\\\hline
 \texttt{config\_\allowbreak{}snapshots} & Versões da configuração recebida do servidor; somente uma ativa por vez.\\\hline
 \texttt{schedules} & Agenda local: horários fixos ou sob demanda, posição, dose, intervalo mínimo e tolerâncias.\\\hline
@@ -38,7 +38,7 @@ O Quadro~\ref{qua:dados-central} agrupa as tabelas por função.
 \captionsetup{type=quadro,position=top}
 \caption{Tabelas do banco central agrupadas por função}\label{qua:dados-central}
 \centering\small\SingleSpacing\setlength{\tabcolsep}{3pt}
-\begin{tabular}{|>{\raggedright\arraybackslash}p{\dimexpr0.2\linewidth-2\tabcolsep-2\arrayrulewidth\relax}|>{\raggedright\arraybackslash}p{\dimexpr0.4\linewidth-2\tabcolsep-2\arrayrulewidth\relax}|>{\raggedright\arraybackslash}p{\dimexpr0.3\linewidth-2\tabcolsep-2\arrayrulewidth\relax}|}
+\begin{tabular}{|>{\raggedright\arraybackslash}p{\dimexpr0.222222\linewidth-2\tabcolsep-2\arrayrulewidth\relax}|>{\raggedright\arraybackslash}p{\dimexpr0.444444\linewidth-2\tabcolsep-2\arrayrulewidth\relax}|>{\raggedright\arraybackslash}p{\dimexpr0.333333\linewidth-2\tabcolsep-2\arrayrulewidth\relax}|}
 \hline\textbf{Grupo} & \textbf{Tabelas} & \textbf{Função}\\\hline
 Pessoas e acesso & \texttt{patient}, \path{patient_responsible}, \texttt{app\_\allowbreak{}user\_\allowbreak{}profile}, \path{device_caregiver_access} & Pacientes, responsáveis e quem pode ver o quê\\\hline
 Tratamento & \texttt{medication}, \path{medication_schedule}, \texttt{intake\_event} & Medicamentos, horários e registros de tomada\\\hline

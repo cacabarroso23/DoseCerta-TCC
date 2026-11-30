@@ -66,6 +66,24 @@ O controle conserva a exclusão do barramento durante essa troca, de modo que a 
 \includegraphics[width=0.86\textwidth,height=0.58\textheight,keepaspectratio]{Figuras/SharePoint/consulta_adc.png}
 \fonte{Elaboração própria.}
 \end{figure}
+\subsection{Inventário de software e firmware}
+O Quadro~\ref{qua:inventario-firmware} apresenta a configuração de software e firmware informada pela equipe em 30/11/2026. As versões anteriores são mantidas na análise dos respectivos ensaios.
+{\small\SingleSpacing\setlength{\tabcolsep}{3pt}
+\begin{quadrolongo}{|>{\raggedright\arraybackslash}p{\dimexpr0.26\linewidth-2\tabcolsep-2\arrayrulewidth\relax}|>{\raggedright\arraybackslash}p{\dimexpr0.39\linewidth-2\tabcolsep-2\arrayrulewidth\relax}|>{\raggedright\arraybackslash}p{\dimexpr0.35\linewidth-2\tabcolsep-2\arrayrulewidth\relax}|}
+\caption{Inventário documental de software e firmware em 30/11/2026}\label{qua:inventario-firmware}\\
+\hline\textbf{Componente} & \textbf{Versão ou ambiente} & \textbf{Função}\\\hline\endfirsthead
+\multicolumn{3}{p{\dimexpr\linewidth-2\tabcolsep\relax}}{\footnotesize Quadro~\thequadro{} -- Inventário documental de software e firmware em 30/11/2026 (continuação)}\\
+\hline\textbf{Componente} & \textbf{Versão ou ambiente} & \textbf{Função}\\\hline\endhead
+\multicolumn{3}{r}{\footnotesize Continua na próxima página}\\\endfoot
+\multicolumn{3}{p{\dimexpr\linewidth-2\tabcolsep\relax}}{\fontsize{10}{12}\selectfont\raggedright\arraybackslash Fonte: documento da equipe \emph{Software e firmware do DoseCerta} (2026).}\\\endlastfoot
+Central & Raspberry Pi Zero 2 W Rev. 1.0; Raspberry Pi OS 64 bits & Coordenação e persistência local\\\hline
+Sistema operacional & Debian GNU/Linux 13.5 (Trixie); kernel \texttt{6.18.38+rpt-rpi-v8} & Imagem de referência de 18/06/2026; conferência em 30/11\\\hline
+Programa da central & Runtime 0.9.8; release \texttt{2026.11.29-rede-9}; Python 3.13.5 & Agenda e coordenação pelo I²C\\\hline
+INT-01 & Firmware 0.3.1 & Sinalização luminosa dos encaixes\\\hline
+SUB-01 & Firmware 0.6.1 & Motor e sensor óptico\\\hline
+Ambiente ESP32 & C++; Arduino-ESP32 3.3.11; ESP-IDF 5.5.5 & Desenvolvimento das ESP32-WROOM\\\hline
+Camadas digitais & TypeScript/React; Python/FastAPI; SQL & SQLite na central; PostgreSQL/Supabase no servidor\\\hline
+\end{quadrolongo}}
 \subsection{Atualização pelo barramento}
 \chamadafigura{A manutenção das ESP32 utiliza o mesmo barramento modular para transferir a imagem de firmware.
 A estrutura reúne o cliente da central, os registros de manutenção e as partições de atualização da placa, conforme a Figura~\ref{fig:ota_blocos}.
@@ -87,10 +105,13 @@ A retenção do estado de manutenção evita que a interrupção da sessão seja
 \includegraphics[width=0.77\textwidth,height=0.58\textheight,keepaspectratio]{Figuras/SharePoint/ota_sequencia.png}
 \fonte{Elaboração própria.}
 \end{figure}
+Segundo o documento da equipe, a primeira gravação de cada ESP32 foi feita pela USB da própria placa, com o módulo removido. As atualizações posteriores foram realizadas tanto no INT-01 quanto no SUB-01 pelos contatos do encaixe. A central identifica a placa de destino e transfere pelo I²C o arquivo colocado na Raspberry Pi; duas vias fornecem +5 V e GND e as outras duas conduzem SDA e SCL. A imagem é gravada na partição inativa, sua integridade é conferida por SHA-256 e a central confirma a versão após o reinício. Essa sequência informada não substitui ensaios de imagem corrompida ou de interrupção durante a gravação.
+Na manutenção remota, o técnico acessa a central por túnel SSH autenticado entre Raspberry e VPS e pode iniciar a atualização da ESP32 pelos mesmos contatos físicos. Para o programa da própria central, o documento informa assinatura do pacote na VPS e verificação dessa assinatura pelo instalador da Raspberry antes da aplicação. Integridade por SHA-256 e autenticidade por assinatura são mecanismos distintos.
+A porta USB-A traseira opera como host USB na configuração informada. Levar um firmware e seu manifesto em pendrive e iniciar localmente o atualizador é uma possibilidade de manutenção ainda sem ensaio documentado; não é apresentada como procedimento validado.
 A configuração instalada deve ser identificada por versão e manifesto de gravação.
 Essa identificação conecta o firmware às rotinas da central, apresentadas no item seguinte, e aos testes de interrupção, duplicata e recuperação.
 \subsection{Calibração ativa, persistência de posição e retomada}
-A calibração relaciona posições e leituras, incluindo amostragem parada na cavidade de referência. Durante a varredura, acesso ao cartão, observadores e abertura de bancos são evitados no caminho crítico; a sinalização interna não deve concorrer com a aquisição. Os valores obtidos e suas limitações são apresentados na Seção~\ref{cap:resultados}. A posição fica no arquivo \texttt{slot\_pose.json}. Antes do movimento é marcada como em andamento; após o reconhecimento, a referência é atualizada pela contagem devolvida pelo firmware. A restauração depende da identidade da placa, versão, modelo, calibração e encerramento conhecido da sessão anterior. Movimento sem contagem confirmada, troca incompatível ou referência inconsistente impedem sua reutilização.
+A calibração relaciona posições e leituras, incluindo amostragem parada na cavidade de referência. Durante a varredura, acesso ao cartão, observadores e abertura de bancos são evitados no caminho crítico; a sinalização interna não deve concorrer com a aquisição. Os valores obtidos e suas limitações são apresentados na Seção~\ref{cap:resultados}. A posição é persistida localmente. Antes do movimento é marcada como em andamento; após o reconhecimento, a referência é atualizada pela contagem devolvida pelo firmware. A restauração depende da identidade da placa, versão, modelo, calibração e encerramento conhecido da sessão anterior. Movimento sem contagem confirmada, troca incompatível ou referência inconsistente impedem sua reutilização.
 
 Giro manual, travamento com perda de passos e erro acumulado do período permanecem limites dessa estratégia sem encoder. Na configuração documentada, a saída está uma cavidade à frente do sensor: o ciclo avança 820 fases e retorna para releitura. Se a unidade permanecer retida, podem ocorrer até duas tentativas com balanço de $-80/+80$ fases e pausa de 0,5 s, respeitando o tempo disponível da sessão. O retorno do sensor a vazio não mede a queda no coletor. A pergunta ``Quantos caíram?'' e a resposta humana permanecem independentes; a redução do estoque não deve ser inferida apenas da câmera ou do ADC.
 \subsection{Manutenção e sinalização na configuração atual}

@@ -20,7 +20,7 @@ test_snapshot_original_integro (__main__.RevisaoEditorial.test_snapshot_original
 test_textos_autorais_preservados (__main__.RevisaoEditorial.test_textos_autorais_preservados) ... ok
 
 ----------------------------------------------------------------------
-Ran 19 tests in 0.133s
+Ran 19 tests in 0.090s
 
 OK
 

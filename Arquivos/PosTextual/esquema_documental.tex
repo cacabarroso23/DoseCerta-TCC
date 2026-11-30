@@ -1,6 +1,6 @@
 \chapter{Esquema de interligação e registro elétrico}\label{ap:eletrico}
-\section{Natureza do esquema}
-Esta prancha consolida ligações registradas nos materiais do projeto. É um \textbf{esquema documental, não uma certificação da fiação instalada}. Linhas contínuas representam relações descritas; a distribuição física nos conectores, a identificação dos terminais e a continuidade precisam ser confrontadas com a montagem. Não se utiliza esta prancha isoladamente como instrução de fabricação ou energização.
+\section{Visão geral das interligações}
+O esquema apresenta a distribuição funcional de alimentação e comunicação entre central, intermediário e submódulo. As ligações detalhadas e os componentes são apresentados nas seções seguintes. A continuidade e a ordem física dos contatos ainda precisam ser conferidas na montagem final.
 \begin{figure}[H]\centering
 \caption{Interligação documental entre central, interface e submódulo}\label{fig:esquema_documental}
 \resizebox{\linewidth}{!}{%
@@ -26,20 +26,4 @@ Esta prancha consolida ligações registradas nos materiais do projeto. É um \t
 \fonte{Elaboração a partir da documentação técnica do DoseCerta (2026).}
 \end{figure}
 A ligação a +5 V refere-se à alimentação documentada das placas, não a uma autorização para aplicar essa tensão em um GPIO ou diretamente no circuito integrado ESP32. O ponto de entrada e o regulador da variante efetivamente instalada precisam ser identificados. A ordem física das quatro vias não é inferida da ordem em que os sinais aparecem no texto.
-\section{Correspondências de sinal registradas}
-\begin{quadrolongo}{|>{\raggedright\arraybackslash}p{\dimexpr0.280899\linewidth-2\tabcolsep-2\arrayrulewidth\relax}|>{\raggedright\arraybackslash}p{\dimexpr0.337079\linewidth-2\tabcolsep-2\arrayrulewidth\relax}|>{\raggedright\arraybackslash}p{\dimexpr0.382022\linewidth-2\tabcolsep-2\arrayrulewidth\relax}|}
-\caption{Pinos e interfaces documentados; conferência física não presumida}\label{qua:pinagem_documental}\\
-\hline Unidade & Registro do projeto & Restrição de interpretação\\\hline\endfirsthead
-\hline Unidade & Registro do projeto & Restrição de interpretação\\\hline\endhead
-Central & GPIO2: SDA; GPIO3: SCL & Numeração BCM; não confundir com número físico do cabeçalho.\\\hline
-Central & GPIO17: comando do buzzer por transistor & Terminais do transistor e comportamento com a carga instalada não conferidos ponto a ponto.\\\hline
-Submódulo & GPIO27, 26, 25 e 33: sinais de acionamento do motor & A sequência para entradas da placa e bobinas deve corresponder ao firmware e ao chicote real.\\\hline
-Submódulo & GPIO32: leitura óptica & Não comprova unidade no coletor.\\\hline
-Submódulo & GPIO13 e GPIO14: barramento & A relação individual SDA/SCL não é fixada por mera enumeração; exige conferir configuração do firmware.\\\hline
-Intermediário & Canais RGB no Quadro~\ref{qua:eletrica-gpio} & Pinos SDA/SCL e ordem dos contatos não foram completados por analogia com o submódulo.\\\hline
-Interface & +5 V, GND, SDA e SCL & Ordem, orientação e continuidade dos contatos não certificadas.\\\hline
-\end{quadrolongo}
-\noindent Fonte: documentação autoral do projeto (2026).
-\section{Verificações não substituídas pelo desenho}
-Antes de considerar a montagem verificada, é necessário confrontar esquema, variante das placas, firmware e continuidade. Proteção, capacidade de condutores, estabilidade sob carga e compatibilidade dos níveis lógicos exigem análise e medição próprias. Os resultados do comissionamento devem ser registrados antes do aceite da montagem.
 \input{PosTextual/eletrica_detalhada}

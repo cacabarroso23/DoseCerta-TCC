@@ -1,4 +1,4 @@
-DOSECERTA — ZIP DE ATUALIZAÇÃO DOS FONTES — 30/11/2026
+DOSECERTA — REVISÃO DE QUADROS E TABELAS V3 — 30/11/2026
 
 IMPORTANTE: ESTE NÃO É UM PROJETO AUTÔNOMO NEM UM ZIP COMPLETO DO REPOSITÓRIO.
 Use sobre uma cópia do projeto original. O pacote contém os arquivos alterados,
@@ -12,14 +12,57 @@ Commit: fd17fa01c2cdc931feedee703f0bc7073aa0e754 (v103).
 Se sua cópia já avançou, não substitua diferenças sem revisar. O aplicador aborta
 se algum arquivo a atualizar divergir da base ou da própria versão corrigida.
 
-O QUE FOI REVISADO
+REVISÃO CUMULATIVA
+Este pacote inclui as correções das duas entregas anteriores. Aplique apenas
+este ZIP. O aplicador aceita a base v103, a primeira atualização ou a revisão
+editorial V2, além dos arquivos que já estejam iguais aos desta revisão.
+Não combine alterações mais recentes sem revisão dos conflitos.
+
+REVISÃO INTEGRAL DA CLASSIFICAÇÃO
+* Verificados os 56 fontes .tex disponíveis, sendo 52 ativos na compilação.
+* Os 34 elementos tabulados do texto ativo estão inventariados individualmente:
+  23 quadros e 11 tabelas numéricas, cada qual com justificativa de classificação.
+* O comparativo de soluções da imagem é QUADRO: o ambiente, o rótulo, a chamada
+  e o encaminhamento à lista de quadros estão configurados nos fontes.
+* Registros descritivos de ensaios oficiais e simulados agora são quadros.
+  As 15 linhas de resultados foram preservadas integralmente.
+* A síntese mista da atualização de perfis foi separada: tabela de contagens
+  das suítes e quadro dos comportamentos de contexto/autenticação.
+* Corrigidas três chamadas “A Quadro” para “O Quadro”. Revisadas as demais
+  chamadas, seus rótulos e a concordância, sem substituições cegas.
+* Todos os quadros longos repetem “Quadro N (continuação)” e o cabeçalho nas
+  páginas seguintes. Bordas de quadros e tabelas permanecem distintas.
+* Mantidos os termos técnicos corretos: tabelas de banco de dados e quadros
+  de vídeo/protocolo não são nomes de ilustrações e não foram alterados.
+* Dimensões nominais, parâmetros, versões e números de GPIO permanecem em
+  quadros de especificações/mapeamento. Ter algarismos não basta para ser tabela.
+* Listas e contadores são separados (.loq/.lot); a confirmação dos números
+  efetivamente impressos depende de recompilar do zero o projeto corrigido.
+
+AJUSTES EDITORIAIS ANTERIORES, PRESERVADOS
+* Retiradas da redação as menções a pastas, caminhos e nomes de arquivos internos.
+  As referências técnicas e bibliográficas necessárias foram preservadas.
+* Reduzidas repetições entre desenvolvimento, resultados, discussão e conclusão.
+* Removidos pares de telas que repetiam funções já apresentadas.
+* Apêndices: mantidos matriz resumida dos 25 requisitos, registros exploratórios,
+  interligações elétricas, desenhos V75 e complemento instrucional do manual.
+* Excluída do apêndice a campanha apenas proposta e suas metas não executadas.
+* Os oito registros oficiais e sete simulados ficaram concentrados no apêndice.
+* Quadro de sete colunas em página horizontal; distribuição por toda a largura,
+  sem fonte minúscula nem encolhimento. Cabeçalhos curtos e alinhamento à esquerda.
+* Lighthouse: pontuações e tempos de carregamento em tabelas distintas, preservando
+  as medições. Os caminhos dos recursos permanecem apenas nos comandos LaTeX.
+* A redação informa a existência e o alcance dos testes sem guiar o leitor pelos
+  arquivos internos. As limitações experimentais não foram apagadas.
+
+CORREÇÕES DA PRIMEIRA ENTREGA, TAMBÉM INCLUÍDAS
 * Matriz: 25 requisitos, casos de verificação, caminhos de evidência e limites.
 * Inventário de software/firmware e distinção de versões por ensaio.
 * Duas capturas no capítulo do aplicativo: validação de e-mail e falha no login.
   As telas não são apresentadas como prova de HTTP 403 ou isolamento por paciente.
 * Materiais: PLA branco previsto na aquisição não comprova polímero/lote por peça;
   embalagem de 1 kg não é massa consumida. A medição de 5 V não mede corrente.
-* Reclassificação de 10 estruturas descritivas como quadros, larguras e referências.
+* Classificação integral de quadros/tabelas, larguras e referências, atualizada nesta V3.
 * Distinção entre início local, sincronização, saída física e contagem humana.
 As limitações sem evidência não foram convertidas em aprovação de requisitos.
 Não foram executados novos ensaios físicos nem a suíte dos produtos embarcados.
@@ -52,6 +95,8 @@ no GitHub/SharePoint e não apaga arquivos. Conflitos interrompem a aplicação.
 VALIDAÇÕES DOCUMENTAIS
 No projeto completo já corrigido:
 python verificar_complementos_20261130.py
+python verificar_editorial_20261130.py
+python verificar_quadros_tabelas_20261130.py
 python testar_revisao.py
 python verificar_fontes.py
 

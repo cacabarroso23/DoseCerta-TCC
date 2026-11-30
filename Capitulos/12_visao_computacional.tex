@@ -28,7 +28,7 @@ a_b=\|\mathbf{p}_{13}-\mathbf{p}_{14}\|_2,\quad
 d_p=\|\mathbf{p}_{4}-\mathbf{p}_{8}\|_2,\quad
 d_b=\|\mathbf{p}_{8}-\mathbf{c}_b\|_2.
 \end{equation}
-Essas distâncias sustentam os limiares do Quadro~\ref{qua:vis-parametros}.
+Essas distâncias sustentam os limiares da Tabela~\ref{tab:vis-parametros}.
 \subsection{Identificação e acompanhamento do objeto}
 A ROI acompanha o ponto médio entre os dedos.
 O processamento converte a região para cinza, aplica filtro gaussiano $5\times5$, limiarização adaptativa gaussiana com vizinhança $11\times11$ e abertura e fechamento com elemento $3\times3$.
@@ -51,21 +51,23 @@ A evidência de desaparecimento é acompanhada em paralelo e exigida para a deci
 O tempo máximo intermediário é de 2,5 s; quando excedido, a máquina retorna ao início.
 \par\addvspace{\intextsep}
 \noindent\begin{minipage}{\linewidth}
-\captionsetup{type=quadro,position=top}
-\caption{Parâmetros documentados de vision-v3}\label{qua:vis-parametros}
+\captionsetup{type=table,position=top}
+\caption{Parâmetros documentados de vision-v3}\label{tab:vis-parametros}
 \centering\small\SingleSpacing\setlength{\tabcolsep}{3pt}
-\begin{tabular}{|>{\raggedright\arraybackslash}p{\dimexpr0.65\linewidth-2\tabcolsep-2\arrayrulewidth\relax}|>{\raggedright\arraybackslash}p{\dimexpr0.25\linewidth-2\tabcolsep-2\arrayrulewidth\relax}|}
-\hline\textbf{Parâmetro} & \textbf{Valor}\\\hline
-Abertura da boca & $>7$ pixels\\\hline
-Proximidade mão--boca & $<50$ pixels\\\hline
-Pinça & $5<d<60$ pixels\\\hline
-Área elegível de contorno & 20 a 3.000 pixels$^2$\\\hline
-Área absoluta de desaparecimento & 12 pixels$^2$\\\hline
-Redução da área & Menos de 45\%\\\hline
-Diferença média da ROI & 12 níveis de intensidade\\\hline
-Confirmação de objeto / desaparecimento & 1 quadro / 1 quadro\\\hline
-Janela de monitoramento do objeto & 25 quadros\\\hline
-Prazo intermediário / observação padrão & 2,5 s / 30 s\\\hline
+\begin{tabular}{>{\raggedright\arraybackslash}p{\dimexpr0.722222\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr0.277778\linewidth-2\tabcolsep\relax}}
+\toprule
+\textbf{Parâmetro} & \textbf{Valor}\\\midrule
+Abertura da boca & $>7$ pixels\\
+Proximidade mão--boca & $<50$ pixels\\
+Pinça & $5<d<60$ pixels\\
+Área elegível de contorno & 20 a 3.000 pixels$^2$\\
+Área absoluta de desaparecimento & 12 pixels$^2$\\
+Redução da área & Menos de 45\%\\
+Diferença média da ROI & 12 níveis de intensidade\\
+Confirmação de objeto / desaparecimento & 1 quadro / 1 quadro\\
+Janela de monitoramento do objeto & 25 quadros\\
+Prazo intermediário / observação padrão & 2,5 s / 30 s\\
+\bottomrule
 \end{tabular}
 \par\smallskip{\fontsize{10}{12}\selectfont\raggedright\noindent Fonte: Elaboração própria.\par}
 \end{minipage}\par\addvspace{\intextsep}

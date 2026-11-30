@@ -12,3 +12,17 @@ Conflito detectado e aplicação bloqueada: OK.
 Arquivo diverge da base conferida; integração manual necessária: Capitulos/02d_armazenamento.tex
 
 Preservação da origem e hashes do destino: OK.
+
+Aplicação cumulativa sobre a entrega anterior: OK.
+Integridade do pacote e compatibilidade dos arquivos a atualizar: OK.
+Isto não comprova completude de todos os recursos originais nem compilação do PDF.
+Nova cópia corrigida criada em: /home/user/work/teste_pacote_v2_sobre_anterior
+Origem preservada. Nenhum upload, commit ou exclusão foi executado.
+Compile main.tex em pdfLaTeX e revise visualmente o PDF antes de entregar.
+
+Aplicação cumulativa sobre V2: OK.
+Integridade do pacote e compatibilidade dos arquivos a atualizar: OK.
+Isto não comprova completude de todos os recursos originais nem compilação do PDF.
+Nova cópia corrigida criada em: /home/user/work/teste_pacote_v3_sobre_v2
+Origem preservada. Nenhum upload, commit ou exclusão foi executado.
+Compile main.tex em pdfLaTeX e revise visualmente o PDF antes de entregar.

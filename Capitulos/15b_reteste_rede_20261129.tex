@@ -1,8 +1,24 @@
-% Inserir na seção de resultados por \input{Capitulos/15b_reteste_rede_20261129}.
-\subsection{Complemento dos ensaios de rede e de dispensação de 29/11/2026}\label{sec:reteste-rede-2911}
-O complemento de 29/11/2026 reúne ensaios executados entre 27 e 29/11 e distingue indisponibilidade do servidor, desligamento efetivo do Wi-Fi e relógio sem comprovação. Esses ensaios substituem a indicação genérica de ausência de avaliação sem rede, mas não representam ensaio de recuperação de falta física de energia.
-Foram documentados o início pela agenda local, o desfecho físico da tentativa e a entrega do registro após a reconexão. Nas dez tentativas agendadas sem rede, o início ocorreu em 10/10 e os registros chegaram ao servidor em 10/10. Esse resultado de comunicação não significa dez dispensações fisicamente corretas: as primeiras rodadas apresentaram bloqueios e falhas que motivaram correções.
-Na sequência de avaliação, o runtime 0.9.4 apresentou uma dispensação correta em quatro tentativas (25\%), e o primeiro reteste, com o runtime 0.9.5, apresentou uma em duas (50\%). A rodada final P1--P5, com o runtime 0.9.6, apresentou cinco em cinco (100\%), com contagem humana de uma unidade no copo em cada tentativa. Três dessas cinco tentativas ocorreram sem rede. Os cinco casos finais não são agregados às configurações anteriores para apresentar uma taxa única da versão final.
-Os casos V1 e V2 avaliaram o silo vazio: a ausência de unidades foi reconhecida em 2/2, sem liberação. Eles são separados das cinco dispensações P1--P5; somá-los como sete doses entregues produziria um denominador incorreto. Não houve relato de liberação acima da quantidade solicitada na amostra documentada, o que não comprova taxa de sobredose nula fora desses ensaios.
-A amostra final é pequena e não estabelece confiabilidade de longo prazo nem eficácia clínica. Não foram repetidos, após as correções, lotes de duas e três unidades. Falta física de energia, comando de parada durante a dose e troca ou recadastramento de rede não são declarados concluídos com base neste complemento. A continuidade após reinício sem internet permanece limitada pela ausência de referência temporal comprovada por RTC com bateria.
-\par\noindent\textbf{Rastreabilidade dos dados.} O complemento está documentado em \path{Dados/validacao20261129/RETESTE_E_EFICACIA_2026-11-29.pdf}, \path{Dados/validacao20261129/eficacia_doses_28-29_11.csv} e \path{Dados/validacao20261129/matriz_testes_caixa_branca_preta.csv}. O relatório \path{ENSAIO_PERDA_DE_REDE.pdf} conserva os cenários anteriores e seus resultados, que não devem ser substituídos retroativamente pelo reteste final.
+% Atualizado pelo complemento recebido em 30/11/2026; histórico anterior preservado em Dados.
+\subsection{Ensaios de rede e de dispensação}\label{sec:reteste-rede-2911}
+Os ensaios de bancada foram realizados entre 27 e 29/11/2026 e abrangeram indisponibilidade do servidor, desligamento do Wi-Fi e recuperação após falta de energia. As rodadas usaram versões sucessivas do runtime e são analisadas separadamente.
+\subsubsection{Dispensação por versão}
+A Tabela~\ref{tab:eficacia-por-versao} resume as três rodadas finais. Houve correções entre elas; por isso, o resultado agregado não caracteriza uma configuração única.
+\par\addvspace{\intextsep}
+\noindent\begin{minipage}{\linewidth}
+\captionsetup{type=table,position=top}
+\caption{Resultados da dispensação por versão do runtime}\label{tab:eficacia-por-versao}
+\centering\small\SingleSpacing\setlength{\tabcolsep}{3pt}
+\begin{tabular}{>{\raggedright\arraybackslash}p{\dimexpr0.22\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr0.25\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr0.23\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr0.30\linewidth-2\tabcolsep\relax}}
+\hline\textbf{Runtime} & \textbf{Doses corretas / tentativas} & \textbf{Unidades solicitadas} & \textbf{Unidades de saída relatadas}\\\hline
+0.9.6 & 5/7 & 7 & 5\\\hline
+0.9.7 & 4/6 & 7 & 4\\\hline
+0.9.8 & 9/9 & 15 & 15\\\hline
+\end{tabular}
+\par\smallskip{\fontsize{10}{12}\selectfont\raggedright\noindent Fonte: ensaios de bancada realizados em 28 e 29/11/2026.\par}
+\end{minipage}\par\addvspace{\intextsep}
+Na 0.9.8, o relatório classifica nove de nove doses como corretas, totalizando 15 comprimidos em pedidos de uma, duas e três unidades; três doses ocorreram sem rede. A conferência humana do copo foi registrada por etapas e inclui uma contagem acumulada de 19 unidades, correspondente às quatro da etapa anterior e às 15 da amostra final. A conferência agregada não corresponde a nove contagens humanas independentes e individualizadas. Os 16 comprimidos do teste de giro contínuo de três minutos não são doses e ficaram fora dessa contagem.
+Nas três configurações, 18 de 22 doses foram classificadas como corretas, sem relato de saída acima do pedido. As quatro falhas permanecem no denominador; a amostra de nove doses da versão final é insuficiente para estimar a confiabilidade em uso prolongado.
+Foram registrados 16/16 inícios locais sem rede e envio posterior dos resultados, incluindo dois casos com silo vazio. Na versão 0.9.8, as três doses sem rede foram classificadas como corretas. O início da agenda, a entrega física e a sincronização foram avaliados como eventos distintos; a partida sem internet permanece condicionada à referência temporal.
+\subsubsection{Parada e falta física de energia}
+No caso S2 do complemento, o botão Parar foi acionado cerca de quatro segundos depois do início da dose; não houve saída de comprimido nem revisão pendente. Quatro segundos é o instante de acionamento em relação ao início, não uma medição de latência comando--parada. Falta medir essa latência e ampliar as condições de falha.
+No ensaio de falta física de energia, o relatório registra boot em 37 s, retorno do servidor em 33 s e confiança do relógio em aproximadamente 40 s, com placas prontas e sem perda de registros relatada. A posição exigiu nova calibração com o disco vazio. Esse reinício comum não é ensaio de interrupção durante a gravação de firmware nem prova de restauração automática da posição.

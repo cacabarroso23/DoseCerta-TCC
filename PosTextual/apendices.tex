@@ -1,102 +1,43 @@
-\chapter{Protocolos e rastreabilidade dos ensaios}\label{ap:ensaios}
-\section{Critério de leitura}
-A matriz abaixo relaciona evidências disponíveis e lacunas de aceite.
-``Parcial'' não é atendimento integral nem porcentagem de conclusão.
-Os critérios de aceitação discutidos na Seção~\ref{cap:requisitos} permanecem dependentes de protocolo e aprovação; a matriz usa os mesmos identificadores e conserva a diferença entre operação registrada e saída física.
-{\small\SingleSpacing\setlength{\tabcolsep}{3pt}
-\begin{quadrolongo}{|>{\raggedright\arraybackslash}p{\dimexpr0.12\linewidth-2\tabcolsep-2\arrayrulewidth\relax}|>{\raggedright\arraybackslash}p{\dimexpr0.37\linewidth-2\tabcolsep-2\arrayrulewidth\relax}|>{\raggedright\arraybackslash}p{\dimexpr0.40\linewidth-2\tabcolsep-2\arrayrulewidth\relax}|}
-
-\caption{Requisitos, evidências disponíveis e aceite ainda necessário}\label{qua:ap-matriz}\\
-\hline\textbf{ID} & \textbf{Evidência disponível} & \textbf{Lacuna de aceite}\\\hline\endfirsthead
-\multicolumn{3}{l}{\footnotesize Quadro~\thequadro{} (continuação)}\\
-
-\hline\textbf{ID} & \textbf{Evidência disponível} & \textbf{Lacuna de aceite}\\\hline\endhead
-\multicolumn{3}{r}{\footnotesize Continua na próxima página}\\
-\endfoot
-\multicolumn{3}{p{\dimexpr\linewidth-2\tabcolsep\relax}}{\fontsize{10}{12}\selectfont\raggedright\arraybackslash Fonte: Elaboração própria.}\\
-\endlastfoot
-
-RF01 & Histórico e reteste 0.9.8: 9/9 doses, 15 unidades, contagem no copo & Campanha prolongada, diferentes unidades e detecção na saída\\\hline
-RF02 & Associação e sinais descritos; montagem fotografada & Conferência física de cada posição e associação\\\hline
-RF03 & Agenda executada em bancada, com e sem rede & Conferir luz, som e presença na sequência completa; início por agenda não comprova todas as etapas\\\hline
-RF04 & Dez ciclos com releitura, de 12 registrados & Confrontar leitura com inspeção do disco e contagem no copo\\\hline
-RF05 & Perfil ativo e sessões de localização & Referência independente e restauração após perda de posição\\\hline
-RF06 & Ledger DC1 e envio posterior em 16/16 tentativas sem rede & Ampliar reconexão e auditoria por identidade de evento\\\hline
-RF07 & Provisionamento e testes de software & Ensaio autenticado completo com celular real\\\hline
-RF08 & dc9 e quedas/reconexões em bancada; caso B1 & Troca de rede, rede desconhecida e recadastramento\\\hline
-RF09 & Fluxos de manutenção documentados & Recadastro e reinício autorizados com preservação da identidade\\\hline
-RF10 & Quatro atualizações ESP32 aceitas & Corrupção, interrupção e reversão em ensaio controlado\\\hline
-RF11 & Histórico e cinco instalações assinadas no complemento; recusa com dose incerta & Assinatura inválida e perda de energia durante atualização, sem confundir com reinício comum\\\hline
-RF12 & Fotos e registros de sinalização & Roteiro visual completo; âmbar confundido com vermelho\\\hline
-RNF01 & 16/16 inícios locais sem rede; dois com silo vazio & Partida após desligamento sem internet, RTC ativo e execução sem NTP\\\hline
-RNF02 & Identificadores únicos e política de reconciliação & Perda de resposta e duplicata com referência física independente\\\hline
-RNF03 & S2: parada durante dose, sem saída nem revisão pendente & Medir latência comando--parada, limites e falhas injetadas\\\hline
-RNF04 & Reinício após falta física de energia sem perda relatada de registros & Posição exigiu recalibração; ampliar recuperação e comparar estados\\\hline
-RNF05 & JWT; perfis MCP por chave e testes limitados de separação na atualização de perfis & Rotação de segredos, menor privilégio e testes negativos de ponta a ponta\\\hline
-RNF06 & Inventário de releases e versões & Manifesto sanitizado da configuração final e dependências\\\hline
-RNF07 & Fotos dos encaixes e quatro contatos & Inserção energizada, continuidade e integridade do barramento\\\hline
-RNF08 & Care, jornada descrita e achados automáticos de acessibilidade & Corrigir contraste/nomes; avaliar tarefas com participantes\\\hline
-RF13-\allowbreak{}APP & 27 cenários em três rodadas; suítes com falhas e quatro ignorados no Care & Corrigir e retestar; ampliar sessão e tarefas autenticadas reais\\\hline
-RF14-\allowbreak{}VIS & Método de visão documentado & Avaliar sequências rotuladas da versão final\\\hline
-RF15-\allowbreak{}AG & v28: 210 conversas e 0/80 solicitações precoces; MCP: 812 testes na atualização de perfis & Retestar v31/v32/demo e voz; confirmar horário, perfil e efeitos persistidos\\\hline
-RNF09-IA & Agente: 40/40 casos de saúde; 20/20 recusas de escopo & Ampliar cenários adversariais, áudio e avaliação da visão\\\hline
-RNF10-DADOS & Registros locais e centrais com origem & Matriz de acesso, retenção e auditoria de todas as observações\\\hline
-\end{quadrolongo}
-}
-
-Os retestes já executados estão na Seção~\ref{sec:reteste-rede-2911}; as verificações do app estão na Seção~\ref{sec:result-app}. Os blocos propostos abaixo continuam sendo uma campanha ampliada, não uma conversão desses casos exploratórios em aceite integral.
-\section{Protocolo de bancada e alcance}
-O protocolo a seguir é um instrumento para uma campanha controlada, ainda sujeito à aprovação dos critérios e da amostragem.
-Não é apresentado como ensaio executado.
-Não autoriza ingestão de medicamentos ou intervenção em produção; utiliza unidades de bancada e procedimentos seguros definidos previamente.
-\section{Configuração antes de cada bloco}
-Antes do primeiro ensaio de cada bloco deverão ser registrados: o ambiente do servidor e a política de travas da central; as versões do runtime, dos firmwares do intermediário e do submódulo, do aplicativo e da API; o submódulo e a posição utilizados; o comprimido de teste (tipo, diâmetro, espessura e massa medidos); a revisão do disco e a inclinação montada; o estoque inicial contado manualmente; os responsáveis pela operação, pela contagem e pelas fotografias.
-A montagem deverá ser fotografada com escala.
-\section{Procedimento de um ensaio de dispensação}
-\begin{enumerate}
-\item Identificação do ensaio em papel visível junto ao copo coletor.
-\item Pedido pelo fluxo de dispensação vinculada do aplicativo, com a quantidade definida para o bloco.
-\item Espera pelo resultado do aparelho, sem repetir o pedido.
-\item Contagem manual das unidades no copo, adotada como referência.
-\item Fotografia do copo com a identificação do ensaio e fotografia da tela com o resultado e o identificador da operação.
-\item Registro da observação no aplicativo, que debita o estoque somente pela quantidade observada.
-\item Separação das unidades liberadas, sem devolvê-las ao reservatório durante o bloco.
-\item Conferência do estoque físico com o estoque do aplicativo a cada dez ensaios.
-\end{enumerate}
-Três travamentos consecutivos interrompem o bloco; após qualquer ajuste mecânico, inicia-se novo bloco identificado, preservando todos os resultados e motivos de interrupção do anterior.
-Reiniciar não autoriza apagar as tentativas desfavoráveis.
-Ensaios sem contagem ou sem fotografia são considerados inválidos e reportados como tal.
-\section{Blocos e critérios de aceitação}
-\par\addvspace{\intextsep}
-\noindent\begin{minipage}{\linewidth}
-\captionsetup{type=quadro,position=top}
-\caption{Blocos e critérios propostos, ainda não aprovados nem executados}\label{qua:ap-blocos}
-\centering\small\SingleSpacing\setlength{\tabcolsep}{3pt}
-\begin{tabular}{|>{\raggedright\arraybackslash}p{\dimexpr0.06\linewidth-2\tabcolsep-2\arrayrulewidth\relax}|>{\raggedright\arraybackslash}p{\dimexpr0.4\linewidth-2\tabcolsep-2\arrayrulewidth\relax}|>{\raggedright\arraybackslash}p{\dimexpr0.07\linewidth-2\tabcolsep-2\arrayrulewidth\relax}|>{\raggedright\arraybackslash}p{\dimexpr0.37\linewidth-2\tabcolsep-2\arrayrulewidth\relax}|}
-\hline\textbf{Bloco} & \textbf{Ensaio} & \textbf{N} & \textbf{Critério}\\\hline
-A & Dispensação de uma unidade & 50 & Pelo menos 90\% com exatamente uma unidade; nenhuma dose extra\\\hline
-B & Dispensação de duas unidades & 20 & Pelo menos 85\% com exatamente duas; nenhuma dose extra\\\hline
-C & Falhas controladas, com procedimento seguro aprovado (rede, reinício e alimentação) & 20 & Nenhum movimento repetido; estado incerto sinalizado\\\hline
-D & Leitura do sensor com cavidade vazia e ocupada & 60 & Faixas sem sobreposição; pelo menos 95\% corretas\\\hline
-E & Sinalização luminosa por posição e cor & 12 & Todas corretas\\\hline
-F & Agenda sem internet (RTC ativo, energia de retenção e comissionamento) & 5 & Todas no horário\\\hline
-\end{tabular}
-\par\smallskip{\fontsize{10}{12}\selectfont\raggedright\noindent Fonte: Elaboração própria.\par}
-\end{minipage}\par\addvspace{\intextsep}
-
-Em todos os blocos, o estoque do aplicativo deve coincidir com a contagem física.
-Caso a amostragem e a independência sejam justificadas, as proporções deverão ser acompanhadas de intervalo de Wilson de 95\%, com numerador, denominador, exclusões e inconclusivos explícitos.
-Esses intervalos não corrigem viés de seleção, ajuste durante o teste ou repetição dependente no mesmo conjunto.
-Zero eventos observados não significa risco nulo.
-\section{Ficha de ensaio}
-Cada ensaio gera uma linha com: bloco, número, data e hora, identificador da operação, quantidade pedida, quantidade contada no copo, resultado do aparelho, leituras do sensor antes e depois do giro, estoque do aplicativo antes e depois, estoque físico contado, tempo de resposta, nomes das fotografias, responsável pela contagem, validade e observações.
-Os campos de operação, resultado, sensor, estoque e tempo poderão ser extraídos do banco de dados; a contagem, as fotografias e as observações são preenchidas manualmente.
-\section{Vínculo entre blocos e requisitos}
-Os blocos A e B fornecem dados para RF01 e RF04; D complementa RF04; E verifica RF02 e parte de RF12.
-As tentativas da preparação caracterizam RF05.
-C informa RNF02 e RNF03; F se refere à continuidade de RNF01, condicionada ao comissionamento temporal.
-RF06 e RF13-\allowbreak{}APP requerem também registros de origem, autenticação e acompanhamento.
-Os demais requisitos da matriz permanecem sujeitos a ensaios específicos; a campanha não encerra automaticamente todos os 25 requisitos.
-
-% Guia visual acrescentado em 30/11/2026.
-\input{PosTextual/roteiro_visual_usuario}
+\chapter{Síntese das verificações e registros de dispensação}\label{ap:ensaios}
+\section{Atendimento dos requisitos}
+O Quadro~\ref{qua:ap-matriz} resume as verificações dos 25 requisitos. A classificação parcial indica que houve implementação ou teste, mas permanecem condições sem avaliação suficiente. Os casos T01--T25 identificam a correspondência com os requisitos, não novos ensaios.
+{\small\SingleSpacing\renewcommand{\arraystretch}{1.12}\setlength{\tabcolsep}{4pt}
+\begin{quadrolongo}{|>{\raggedright\arraybackslash}p{\dimexpr0.150000\linewidth-2\tabcolsep-2\arrayrulewidth\relax}|>{\raggedright\arraybackslash}p{\dimexpr0.260000\linewidth-2\tabcolsep-2\arrayrulewidth\relax}|>{\raggedright\arraybackslash}p{\dimexpr0.590000\linewidth-2\tabcolsep-2\arrayrulewidth\relax}|}
+\caption{Síntese da verificação dos requisitos}\label{qua:ap-matriz}\\
+\hline\textbf{Requisito} & \textbf{Verificação} & \textbf{Resultado e limitação}\\\hline\endfirsthead
+\multicolumn{3}{p{\dimexpr\linewidth-2\tabcolsep\relax}}{\footnotesize Quadro~\thequadro{} -- Síntese da verificação dos requisitos (continuação)}\\
+\hline\textbf{Requisito} & \textbf{Verificação} & \textbf{Resultado e limitação}\\\hline\endhead
+\multicolumn{3}{r}{\footnotesize Continua na próxima página}\\\endfoot
+\multicolumn{3}{p{\dimexpr\linewidth-2\tabcolsep\relax}}{\fontsize{10}{12}\selectfont\raggedright\arraybackslash Fonte: elaboração própria (2026).}\\\endlastfoot
+RF01 & T01: armazenamento e dose & Parcial: nove doses classificadas como corretas na versão 0.9.8, com 15 unidades conferidas no copo. Falta campanha prolongada.\\\hline
+RF02 & T02: posição e associação & Parcial: indicação de posição e associação registradas; falta conferência de todos os encaixes da montagem final.\\\hline
+RF03 & T03: aviso, presença e agenda & Parcial: 16 inícios locais sem rede. Luz, som, presença e saída física não foram verificados em conjunto em todos os casos.\\\hline
+RF04 & T04: releitura da cavidade & Parcial: releitura e calibração registradas. Faltam sensibilidade e especificidade com referência independente.\\\hline
+RF05 & T05: referência do disco & Parcial: calibração e localização executadas. Após falta de energia, foi necessária nova calibração com disco vazio.\\\hline
+RF06 & T06: registro e sincronização & Parcial: 16 registros enviados após a reconexão, incluindo dois casos de silo vazio; não representam 16 doses entregues.\\\hline
+RF07 & T07: configuração Bluetooth & Parcial: pareamento previsto e verificações de abertura e fechamento; falta roteiro autenticado completo com celular.\\\hline
+RF08 & T08: recuperação de rede & Parcial: reconexão observada. Troca, recadastro e rede desconhecida não têm campanha completa.\\\hline
+RF09 & T09: reinício e recadastro & Parcial: reinício observado; falta concluir os cenários de recadastro e recuperação de rede.\\\hline
+RF10 & T10: atualização ESP32 & Parcial: atualização das ESP32 registrada. Faltam ensaios controlados de corrupção, interrupção e reversão.\\\hline
+RF11 & T11: atualização da central & Parcial: instalações e recusa de atualização registradas. Faltam interrupção física e assinatura inválida.\\\hline
+RF12 & T12: convenções de sinais & Parcial: sinalização observada em bancada; falta avaliar toda a matriz de sinais com usuários.\\\hline
+RNF01 & T13: agenda sem rede & Parcial: agenda iniciada sem rede em 16 casos. Partida após desligamento sem internet depende de RTC ainda não validado.\\\hline
+RNF02 & T14: não repetição & Parcial: idempotência e reconciliação verificadas em software; falta avaliar repetição física sob falhas de energia.\\\hline
+RNF03 & T15: limites locais & Parcial: parada e silo vazio verificados; falta medir a latência de parada e ampliar a injeção de falhas.\\\hline
+RNF04 & T16: preservação do estado & Parcial: registros preservados no reinício relatado; a referência mecânica exigiu recalibração.\\\hline
+RNF05 & T17: proteção de credenciais & Parcial: autenticação e recusas registradas. Falta avaliação integral das permissões e da segregação de acesso.\\\hline
+RNF06 & T18: rastreio de versões & Parcial: versões identificadas; falta manifesto conjunto das camadas com resumos criptográficos e configuração.\\\hline
+RNF07 & T19: remoção energizada & Parcial: encaixes montados; faltam ciclos de remoção energizada com verificação elétrica e de comunicação.\\\hline
+RNF08 & T20: compreensão e acesso & Não avaliado com o público-alvo. A verificação automática encontrou problemas de contraste e nomes acessíveis.\\\hline
+RF13-\allowbreak{}APP & T21: login e configuração Care & Parcial: interface exercitada e login recusado. Faltam sessão expirada e regressão completa com o servidor publicado.\\\hline
+RF14-\allowbreak{}VIS & T22: sequência visual & Sem avaliação quantitativa independente da versão final. O reconhecimento visual não comprova deglutição.\\\hline
+RF15-\allowbreak{}AG & T23: agente e confirmação & Parcial: 210 conversas na v28 e testes das ferramentas. Voz e versões posteriores exigem avaliação própria.\\\hline
+RNF09-\allowbreak{}IA & T24: escopo e incerteza & Parcial: recusas adequadas nos cenários textuais avaliados; falta ampliar os casos adversariais e multimodais.\\\hline
+RNF10-\allowbreak{}DADOS & T25: origem e acesso & Parcial: origem e sincronização registradas; faltam avaliação integral de acesso, retenção e auditoria.\\\hline
+\end{quadrolongo}}
+\section{Registros exploratórios no ambiente oficial}
+O Quadro~\ref{qua:ensaios-dispensacao} relaciona os oito pedidos, a leitura do sensor e a observação humana. Em seis registros, o estoque informado é contabilmente compatível com a quantidade relatada. O primeiro caso tem observação tardia, e o quinto não tem contagem nem estoque posterior; por isso, o conjunto não permite estimar a taxa de acerto físico.
+\input{Capitulos/tabela_ensaios}
+\section{Registros no ambiente simulado}
+O Quadro~\ref{qua:ensaios-simulado} reúne os sete pedidos executados com a política de apresentação. Houve quatro encerramentos automáticos sem contagem humana, dois relatos de demonstração e um caso sem fechamento. Esses registros não são somados aos do ambiente oficial nem aos ciclos internos do mesmo histórico.
+\input{Capitulos/tabela_ensaios_simulado}

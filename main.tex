@@ -47,9 +47,11 @@
 \usepackage{multicol}
 \usepackage{multirow}
 \usepackage{longtable}
-% Quadros extensos: o caption/longtable usa o contador e a lista do tipo quadro.
+\usepackage{ltcaption} % contador próprio de quadros em longtable
+\usepackage{pdflscape}
+% Quadros extensos: LTcaptype=quadro seleciona nome, contador e lista .loq.
+% A mudança é local ao ambiente; longtable numérico continua usando table/.lot.
 % Não se coloca longtable dentro de um float, para preservar quebras de página.
-\providecommand{\LTcaptype}{table}
 \newenvironment{quadrolongo}[1]{%
   \renewcommand{\LTcaptype}{quadro}%
   \begin{longtable}{#1}%
@@ -64,6 +66,7 @@
 \Urlmuskip=0mu plus 1mu
 \expandafter\def\expandafter\UrlBreaks\expandafter{\UrlBreaks\do\/\do\_\do\-\do\.}
 \input{FEI-pre-textual}
+\AtBeginDocument{\captionsetup{font=footnotesize,labelfont=normalfont,textfont=normalfont,justification=raggedright,singlelinecheck=false,skip=6pt}}
 \providecommand{\chamadafigura}[1]{#1\par}
 % Compatibilidade com capítulos de entregas anteriores que usavam este ambiente.
 % Não se coloca texto extenso em caixa indivisível.
@@ -131,6 +134,7 @@
 \input{referencias}
 \begin{apendicesenv}
 \input{PosTextual/apendices}
+\input{PosTextual/roteiro_visual_usuario}
 \input{PosTextual/esquema_documental}
 \input{PosTextual/desenhos_v75}
 \end{apendicesenv}

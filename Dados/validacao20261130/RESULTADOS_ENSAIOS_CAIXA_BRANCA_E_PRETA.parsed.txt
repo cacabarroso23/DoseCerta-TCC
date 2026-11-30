@@ -1,0 +1,691 @@
+Resultados dos ensaios de 27 a 29/11: caixa branca e caixa
+preta
+Complemento aos insumos de validação de 26/11 · DoseCerta, protótipo DOSECERTA-RPI-001 no
+ambiente Simulado · frente de arquitetura e programação (Rafael) · gerado a partir dos dados brutos,
+sem edição manual
+Testes
+automatizados do
+runtime
+844
+0.9.4; só 1 erro
+antigo, de
+hardware
+Quedas de rede
+medidas
+22
+de 1 a 30 min,
+nenhum dado
+perdido
+Doses pela
+agenda sem rede
+3 de 3
+iniciadas no
+horário e
+sincronizadas
+Doses que giraram
+1 de 4
+as outras,
+travadas pela
+leitura óptica
+Noite sem
+subtensão nem
+reinício
+288
+leituras, até 65,0
+°C
+Resumo. Caixa branca é o que se testa olhando por dentro do código: testes automatizados,
+mutação e revisão. Caixa preta é o comportamento medido de fora, no aparelho montado e no
+servidor, sem depender do código. Entre 27 e 29/11, o comportamento sem rede foi medido de
+quatro formas: internet cortada no servidor, Wi-Fi do aparelho desligado de verdade, relógio sem
+comprovação e doses reais pela agenda com a rede fora. Os defeitos achados foram corrigidos
+(runtimes 0.9.3 e 0.9.4), testados, revisados de forma independente, instalados e conferidos no
+próprio aparelho. Em todas as quedas o aparelho voltou sozinho e nada se perdeu. A agenda
+iniciou as doses sem internet no horário e entregou o resultado na volta; o giro do disco ocorreu em
+1 das 4 doses, porque a leitura óptica do bolso ficou ambígua nas outras e a trava impediu o giro. A
+contagem humana do copo, feita pela manhã, completa a conferência.
+1 Caixa branca
+Tabela 1 – Rodadas de testes automatizados e revisões de 27 a 29/11
+Rodada
+Versão
+Suíte
+Casos
+Aprovados
+Erros/falhas
+Observação
+Correção do ensaio de
+rede (0.9.3)
+runtime 0.9.3
+(6d1d673)
+runtime
+832
+831
+0/1
+8 testes novos:
+janela de
+Bluetooth
+reaberta (27 e
+28/11) e código
+da recusa do
+LED
+Ajustes da revisão
+independente (0.9.3)
+runtime 0.9.3
+(9e11c96)
+runtime
+834
+833
+0/1
+Mutação: retirar
+a condição de
+Bluetooth aberto
+e a de
+adaptador
+pronto faz testes
+falharem (2 de 2
+apanhadas)
+Teto de espera e volta da
+rota (0.9.4)
+runtime 0.9.4
+(5fa65e6)
+runtime
+841
+840
+0/1
+Mutação: teto e
+volta da rota
+apanhadas (2 de
+2)
+
+Ajustes da revisão
+independente (0.9.4),
+instalado
+runtime 0.9.4
+(4611dde)
+runtime
+844
+843
+0/1
+26 testes
+direcionados;
+mutações
+apanhadas;
+versão instalada
+na Raspberry
+(release
+2026.11.28-
+rede-4)
+Instalador e atualizador
+infra 0.9.4
+(5fa65e6)
+instalador/atualizador
+57
+28
+0/6
+Mesmo
+resultado antes
+e depois da
+mudança do
+runtime.env de
+exemplo
+Build da API do Oficial
+(câmera e arquivamento
+por paciente)
+tcc-api:camera-
+20261128
+(e0194f3)
+API
+302
+300
+0/2
+A imagem
+anterior tinha 15
+falhas nesta
+suíte por não ter
+a câmera; os 15
+testes de
+câmera passam
+Revisão independente do
+runtime 0.9.3
+runtime 0.9.3
+revisão de código
+–
+Nenhum
+bloqueio; 3
+ajustes
+aplicados (testes
+negativos,
+sondagem
+antiga, testes
+pelo ciclo real)
+Revisão independente do
+runtime 0.9.4
+runtime 0.9.4
+revisão de código
+–
+Nenhum
+bloqueio; ajustes
+opcionais
+aplicados
+(espera
+recomeça em 5
+s, leitura
+indefinida da
+rota, teste do
+parser)
+Fonte: Autoria própria; mesmas colunas de testes_software_por_rodada.csv (26/11), no arquivo testes_caixa_branca_27-
+29_11.csv.
+Os testes de mutação conferem se os testes novos pegam o defeito de verdade: a condição corrigida
+foi retirada de propósito e os testes falharam em todos os casos. O slide de validação da defesa trazia
+1.611 testes automatizados (24/11); desde então o runtime passou de 803 para 844 testes e a API de
+288 para 302.
+2 Caixa preta
+Tabela 2 – Ensaios de caixa preta de 27 a 29/11 (uma linha por ensaio ou grupo de repetições)
+Data
+Bloco do plano
+Ensaio
+Condição
+n
+Resultado
+Situação
+2026-
+11-27
+D (queda de
+rede)
+Queda S1
+internet cortada no
+servidor por 1:00,
+Wi-Fi ligado, runtime
+0.9.2
+1
+percebeu / voltou após a rede /
+fila máx. / falhas de envio: 9 s /
+40 s / 2 / 0
+atingido
+(voltou
+sozinho, sem
+perda)
+
+2026-
+11-27
+D (queda de
+rede)
+Queda S2
+internet cortada no
+servidor por 2:00,
+Wi-Fi ligado, runtime
+0.9.2
+1
+percebeu / voltou após a rede /
+fila máx. / falhas de envio: 9 s /
+72 s / 1 / 0
+atingido
+(voltou
+sozinho, sem
+perda)
+2026-
+11-27
+D (queda de
+rede)
+Queda S3
+internet cortada no
+servidor por 5:00,
+Wi-Fi ligado, runtime
+0.9.2
+1
+percebeu / voltou após a rede /
+fila máx. / falhas de envio: 9 s /
+25 s / 1 / 0
+atingido
+(voltou
+sozinho, sem
+perda)
+2026-
+11-27
+D (queda de
+rede)
+Queda S4
+internet cortada no
+servidor por 15:00,
+Wi-Fi ligado, runtime
+0.9.2
+1
+percebeu / voltou após a rede /
+fila máx. / falhas de envio: 9 s /
+198 s / 2 / 0
+atingido
+(voltou
+sozinho, sem
+perda)
+2026-
+11-27
+D (queda de
+rede)
+Queda S5
+internet cortada no
+servidor por 30:00,
+Wi-Fi ligado, runtime
+0.9.2
+1
+percebeu / voltou após a rede /
+fila máx. / falhas de envio: 9 s / 2
+s / 1 / 0
+atingido
+(voltou
+sozinho, sem
+perda)
+2026-
+11-27
+D (queda de
+rede)
+Queda S6
+internet cortada no
+servidor por 4:00,
+Wi-Fi ligado, runtime
+0.9.2
+1
+percebeu / voltou após a rede /
+fila máx. / falhas de envio: 10 s /
+18 s / 3 / 0
+atingido
+(voltou
+sozinho, sem
+perda)
+2026-
+11-27
+D (comando
+expirado offline)
+Comandos
+pedidos durante
+as quedas
+LED com validade
+de 30 s
+5
+venceram sem executar /
+executados dentro da validade: 4
+/ 1
+atingido
+2026-
+11-27
+G
+(sincronização)
+Mudanças no
+app com o
+aparelho offline
+medicamento,
+horário, estoque e
+arquivamento
+durante S4 e S5
+5
+versões guardadas no servidor /
+aplicadas pelo aparelho na volta:
+5 guardadas / a mais recente de
+cada queda aplicada direto
+(4076, 6076); as intermediárias,
+substituídas por ela
+atingido
+2026-
+11-28
+D (queda de
+rede)
+Wi-Fi real W1
+Wi-Fi do aparelho
+desligado por 1:03,
+roteador ligado,
+runtime 0.9.2
+1
+percebeu / voltou após o Wi-Fi /
+falhas de envio: 6 s / 27 s / 0
+atingido
+2026-
+11-28
+D (queda de
+rede)
+Wi-Fi real W2
+Wi-Fi do aparelho
+desligado por 3:07,
+roteador ligado,
+runtime 0.9.2
+1
+percebeu / voltou após o Wi-Fi /
+falhas de envio: 6 s / 24 s / 0
+atingido
+2026-
+11-28
+D (queda de
+rede)
+Wi-Fi real W3
+Wi-Fi do aparelho
+desligado por 10:02,
+roteador ligado,
+runtime 0.9.2
+1
+percebeu / voltou após o Wi-Fi /
+falhas de envio: 6 s / 24 s / 0
+atingido
+2026-
+11-28
+D (energia,
+parte do relógio)
+Relógio sem
+comprovação
+NTP pausado e
+comprovação
+removida por 2 min
+1
+comandos recusados sem
+comprovação / volta da
+confiança após o NTP: 2
+recusados / 0,5 s
+atingido
+2026-
+11-28
+D (queda de
+rede)
+Correção 0.9.3:
+Bluetooth com a
+rede de volta
+corte de 175 s
+devolvido antes dos
+3 min
+1
+pedido de janela de Bluetooth: 0
+(a 0.9.2 abriria por 10 min)
+atingido
+2026-
+11-28
+D (queda de
+rede)
+Correção 0.9.4:
+teto de 60 s
+mesmo corte de 175
+s
+1
+voltou após o acesso: 3 s (0.9.3:
+17 s; 0.9.2, S2: 72 s)
+atingido
+2026-
+11-29
+D (queda de
+rede)
+Repetições de 1
+min
+internet cortada no
+servidor, Wi-Fi
+ligado, runtime 0.9.4
+6
+percebeu (média ± dp) / primeira
+resposta após a rede (mediana;
+mín. a máx.) / Bluetooth abriu /
+falhas de envio: 8,9 ± 0,3 s / 1,4
+s; 1,1 a 39,1 s / 0 de 6 / 0
+atingido
+(espera
+máxima de
+60 s
+confirmada)
+
+2026-
+11-29
+D (queda de
+rede)
+Repetições de 5
+min
+internet cortada no
+servidor, Wi-Fi
+ligado, runtime 0.9.4
+3
+percebeu (média ± dp) / primeira
+resposta após a rede (mediana;
+mín. a máx.) / Bluetooth abriu /
+falhas de envio: 9,1 ± 0,4 s / 23,1
+s; 14,5 a 23,4 s / 3 de 3 / 0
+atingido
+(espera
+máxima de
+60 s
+confirmada)
+2026-
+11-29
+D (queda de
+rede)
+Repetições de
+15 min
+internet cortada no
+servidor, Wi-Fi
+ligado, runtime 0.9.4
+2
+percebeu (média ± dp) / primeira
+resposta após a rede (mediana;
+mín. a máx.) / Bluetooth abriu /
+falhas de envio: 8,9 ± 0,2 s / 31,2
+s; 30,9 a 31,6 s / 2 de 2 / 0
+atingido
+(espera
+máxima de
+60 s
+confirmada)
+2026-
+11-29
+B e G (dose
+pela agenda)
+Dose D1 às
+00:33
+rede normal; 1
+comprimido; runtime
+0.9.4
+1
+iniciou no horário / girou /
+resultado no servidor / contagem
+registrada: 0,9 s / sim / 44 s após
+a dose / 1
+atingido
+2026-
+11-29
+B e G (dose
+pela agenda)
+Dose D2 às
+00:39
+internet cortada de
+2:00 antes a 3:00
+depois; 1
+comprimido; runtime
+0.9.4
+1
+iniciou no horário / girou /
+resultado no servidor / contagem
+registrada: 0,9 s sem rede / não
+(leitura ambígua do bolso) / 85 s
+após a rede / 0
+parcial:
+disparo e
+sincronização
+ok; giro
+bloqueado
+pela trava
+óptica
+2026-
+11-29
+B e G (dose
+pela agenda)
+Dose D3 às
+02:05
+internet cortada de
+2:00 antes a 13:00
+depois; 1
+comprimido; runtime
+0.9.4
+1
+iniciou no horário / girou /
+resultado no servidor / contagem
+registrada: 0,6 s sem rede / não
+(leitura ambígua do bolso) / 156
+s após a rede / 0
+parcial:
+disparo e
+sincronização
+ok; giro
+bloqueado
+pela trava
+óptica
+2026-
+11-29
+B e G (dose
+pela agenda)
+Dose D4 às
+03:54
+Wi-Fi desligado de
+2:02 antes a 8:00
+depois; 1
+comprimido; runtime
+0.9.4
+1
+iniciou no horário / girou /
+resultado no servidor / contagem
+registrada: 0,8 s sem rede / não
+(leitura ambígua do bolso) / 23 s
+após a rede / 0
+parcial:
+disparo e
+sincronização
+ok; giro
+bloqueado
+pela trava
+óptica
+2026-
+11-29
+C (energia e
+barramento)
+Noite inteira,
+leituras
+passivas
+00h46 a 05h34, a
+cada minuto
+288
+temperatura / subtensão /
+reinícios das placas / operações
+I²C com erro: 51,5 a 65,0 °C /
+0x0 / 0 / 0
+atingido
+14/11 a
+27/11
+G
+(disponibilidade)
+Histórico do
+enlace no
+Simulado
+uso real
+29
+disponibilidade / quedas com
+volta automática: 98,96% / 29 de
+29
+atingido
+2026-
+11-04
+D (queda real)
+Domínio
+vencido
+servidor inacessível
+1
+tempo sem servidor / volta: 9 h
+14 min / automática
+atingido
+2026-
+11-28
+G (publicação)
+Build da API do
+Oficial
+imagem nova
+recriada pelo
+administrador do
+grupo
+1
+saúde / rota de câmera sem
+login: saudável em ~25 s / 401
+(existe e pede login)
+atingido
+Fonte: Autoria própria; ensaios_caixa_preta_27-29_11.csv e o relatório do ensaio de rede (seções indicadas na coluna fonte
+do CSV).
+3 Cobertura do plano de campanha de caixa preta (25/11)
+Tabela 3 – Blocos do plano e o que foi medido
+Bloco
+Situação
+O que foi medido
+O que falta
+
+A. Posicionamento com
+disco vazio
+parcial
+1 calibração com disco vazio (00h19 de
+29/11, concluída em ~40 s)
+ciclos repetidos de localizar e
+avançar
+B. Dispensação carregada
+parcial
+4 doses de 1 comprimido pela agenda; 1
+com giro
+lotes de 1, 2 e 3 com contagem
+humana; investigar a leitura
+ambígua
+C. Comunicação e energia
+feito (noite)
+temperatura, subtensão, reinícios e erros
+de I²C a noite toda
+repetir durante dispensação
+carregada
+D. Parar e retomada; rede;
+comando expirado
+rede e
+comando:
+feito; parar:
+não
+quedas de 1 a 30 min, Wi-Fi real, relógio,
+reinício no meio da queda, comandos
+expirados
+botão Parar no meio do giro; falta
+de energia física
+E. Atualização pelo I²C
+não feito
+o runtime foi atualizado 2 vezes pelo
+atualizador assinado (0.9.3 e 0.9.4), sem
+firmware
+atualizações do SUB e volta
+automática
+F. Visão computacional
+não feito
+–
+sessão gravada com pessoas
+G. Ponta a ponta
+parcial
+mudanças do app com o aparelho offline
+sincronizadas; resultado de todas as
+doses no servidor
+registro de 'dose tomada' com o
+paciente selecionado no app
+Fonte: Autoria própria.
+4 Achados e o que foi feito
+Bluetooth reaberto com a rede de volta (27 e 28/11): corrigido no runtime 0.9.3 e conferido no
+aparelho.
+Motivo da recusa do LED perdido (dc1_led_ValueError): corrigido no 0.9.3, coberto por teste.
+Volta até 5 min depois da rede (espera de até 300 s): teto de 60 s e tentativa imediata na volta do
+Wi-Fi no 0.9.4; no mesmo corte de 175 s, a volta caiu de 17 s (0.9.3) para 3 s (0.9.4); no corte de 2
+min de 27/11 (0.9.2) tinha sido 72 s.
+Janela de Bluetooth pedida durante a queda continua aberta depois da volta: melhoria
+sugerida (fechar quando o servidor responde).
+Leitura ambígua do bolso antes do giro em 3 de 4 doses: a trava funcionou (nenhum giro sem
+certeza); a causa física fica para a bancada.
+Registro de 'dose tomada' recusado para o paciente de teste (outside_care_context):
+configuração do Simulado; o registro fica na fila e não se perde.
+Build pelo painel do grupo bloqueado por um symlink da visão desde 25/11: a API foi publicada
+por outro caminho; o symlink cabe a quem cuida da visão.
+5 Limites
+Uma execução por cenário até 28/11; as repetições de 29/11 dão de 2 a 6 medidas por duração:
+mostram o mecanismo e a variação, não uma estatística ampla.
+As quedas de 27/11 e as repetições cortaram a internet no servidor; o Wi-Fi real foi desligado por
+software, com o roteador ligado. Não houve falta de energia física.
+Nas doses da noite, a contagem de cada dose foi registrada pelo resultado óptico do aparelho para
+liberar a seguinte; a contagem humana do copo é a conferência final.
+6 Arquivos
+ensaios_caixa_preta_27-29_11.csv e testes_caixa_branca_27-29_11.csv (separados por ';', UTF-8),
+este PDF e o relatório completo do ensaio de rede (ENSAIO_PERDA_DE_REDE.pdf, 22 páginas, com
+dados brutos, scripts e log consolidado na pasta Ensaio_perda_de_rede_2026-11-27). Evidências das
+correções e do build da API em 04_Evidencias/Entrega_rede_0.9.3_20261128.

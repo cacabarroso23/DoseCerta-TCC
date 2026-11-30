@@ -1,22 +1,13 @@
 % Jornada ilustrada a partir das capturas TCC fluxo.zip, recebidas em 30/11/2026.
 \subsection{Rotina de uso: do primeiro acesso ao acompanhamento da dose}\label{sec:app-rotina-usuario}
-A rotina de uso reúne o que o responsável faz no aplicativo, a preparação do aparelho e o acompanhamento do cuidado. O percurso foi organizado a partir das capturas fornecidas pela equipe em 30/11/2026, que preservam o guia de navegação do Care e as 16 etapas do manual tridimensional \cite{DOSECERTA_FLUXO_USUARIO_20261130}. Trata-se de documentação da interface e de um cenário operacional do protótipo, não de observação de participantes, ensaio de usabilidade ou prescrição. A preparação é atribuída ao responsável; a participação da pessoa em tratamento depende das condições de uso.
+A rotina de uso reúne o que o responsável faz no aplicativo, a preparação do aparelho e o acompanhamento do cuidado. O percurso acompanha o guia de navegação do Care e as 16 etapas do manual tridimensional \cite{DOSECERTA_FLUXO_USUARIO_20261130}. As telas ilustram o uso previsto do protótipo; não foram obtidas em estudo com participantes. A preparação é atribuída ao responsável; a participação da pessoa em tratamento depende das condições de uso.
 
 \subsubsection{Primeiro acesso, contexto e orientação inicial}
 O responsável entra com e-mail e senha, confere o contexto selecionado e consulta a apresentação inicial do aplicativo. O guia distingue Painel, Rotinas, Observações e Manual, permitindo avançar, voltar ou escolher um tópico. Durante essa apresentação, os botões destacados apenas indicam onde fica cada recurso: para executar uma ação, é necessário encerrar o tutorial. A opção \emph{Como usar o app}, na engrenagem, permite consultar o guia novamente.
 
 Cuidador, familiar e paciente são apresentados como visões de uma mesma conta. A mudança de visão não deve ser interpretada como uma autenticação independente ou como comprovação de isolamento de permissões. Antes de registrar uma informação ou solicitar uma ação, o responsável confere a pessoa e o aparelho em foco. O cadastro de medicamentos reproduz uma orientação profissional já existente; aplicativo e agente não escolhem a terapia, e miligramas não são convertidos automaticamente em número de comprimidos.
 
-\chamadafigura{A Figura~\ref{fig:rotina-acesso-painel} aproxima o primeiro acesso da consulta cotidiana: após entrar, o responsável localiza a próxima dose, os horários previstos, o plano do dia e as observações.}
-\begin{figure}[H]
-\centering
-\caption{Entrada no aplicativo e painel utilizado no acompanhamento diário}\label{fig:rotina-acesso-painel}
-\includegraphics[width=0.98\textwidth,height=0.31\textheight,keepaspectratio]{Figuras/RotinaUsuario20261130/tela_52.png}
-\par\vspace{0.25cm}
-\includegraphics[width=0.98\textwidth,height=0.31\textheight,keepaspectratio]{Figuras/RotinaUsuario20261130/tela_25.png}
-\fonte{Acervo do projeto DoseCerta, capturas fornecidas em 30/11/2026.}
-\par{\footnotesize Nota: As capturas mostram telas distintas, não uma sequência de autenticação gravada. O painel está sem conexão e exibe horários e medicamentos de exemplo do acervo; não comprova configuração aplicada ao aparelho.\par}
-\end{figure}
+
 
 \chamadafigura{A Figura~\ref{fig:rotina-guia-inicial} apresenta o acolhimento, o caminho pelo menu e a distinção entre criar uma observação e consultar relatos. Os demais tópicos preservados estão no Apêndice~\ref{ap:roteiro-visual-usuario}.}
 \begin{figure}[H]
@@ -24,7 +15,6 @@ Cuidador, familiar e paciente são apresentados como visões de uma mesma conta.
 \caption{Acolhimento e orientação sobre navegação e relatos de cuidado}\label{fig:rotina-guia-inicial}
 \includegraphics[width=0.98\textwidth,height=0.70\textheight,keepaspectratio]{Figuras/RotinaUsuario20261130/guia_app_01.png}
 \fonte{Acervo do projeto DoseCerta, capturas fornecidas em 30/11/2026.}
-\par{\footnotesize Nota: Recortes das capturas 011058, 011119, 011146 e 011159. O acervo não contém capturas dos passos numerados 2 e 3; não se presume sua redação.\par}
 \end{figure}
 
 \subsubsection{Preparação do aparelho: identificar, encaixar e somente depois abastecer}
@@ -59,18 +49,9 @@ Somente depois da indicação de prontidão o responsável abastece o cilindro e
 \subsubsection{Consulta do dia e momento da dose}
 No começo do acompanhamento, o responsável consulta o Painel e abre \emph{Rotinas}. Medicamentos e atividades do dia a dia ficam em abas distintas, e o seletor de data permite consultar outros dias. Cada horário de medicamento deve ser lido com sua quantidade, situação, instruções e origem do resultado. O guia distingue \emph{Tomada registrada}, \emph{Não tomada} e \emph{Inconclusivo}; ausência de retorno não é automaticamente uma dose esquecida.
 
-O exemplo preservado mostra Losartana às 08:00, mas a própria tela informa que a quantidade de comprimidos ainda não foi cadastrada. Portanto, essa captura é útil para explicar a leitura da agenda, não para apresentar uma programação pronta para dispensação. O plano cotidiano, como uma atividade de alimentação, também expressa intenção de cuidado: seu cadastro não confirma que a atividade aconteceu.
+Antes da dispensação, devem estar preenchidas a quantidade de unidades e a data de início da rotina. O cadastro de uma atividade representa planejamento, não confirmação de execução.
 
-\chamadafigura{A Figura~\ref{fig:rotina-agenda-relatos} mostra a separação entre o planejamento de horários e os relatos sobre o que ocorreu, evitando tratar agenda como histórico de execução.}
-\begin{figure}[H]
-\centering
-\caption{Consulta de horários e espaço para observações do cuidado}\label{fig:rotina-agenda-relatos}
-\includegraphics[width=0.98\textwidth,height=0.31\textheight,keepaspectratio]{Figuras/RotinaUsuario20261130/tela_26.png}
-\par\vspace{0.25cm}
-\includegraphics[width=0.98\textwidth,height=0.31\textheight,keepaspectratio]{Figuras/RotinaUsuario20261130/tela_28.png}
-\fonte{Acervo do projeto DoseCerta, capturas fornecidas em 30/11/2026.}
-\par{\footnotesize Nota: A agenda informa quantidade ainda não cadastrada; a página de observações está vazia. As telas não demonstram uma tomada nem um relato salvo.\par}
-\end{figure}
+
 
 Na hora prevista, o roteiro do manual descreve o par do encaixe em azul e a luz externa com lembretes. O responsável confirma no aplicativo que está com a pessoa antes de a dispensação prosseguir. Os prazos e bipes exibidos são parâmetros da versão representada no manual, não resultados medidos nesta jornada. A execução efetiva continua dependendo de configuração aplicada, relógio confiável, referência mecânica e ausência de operação incerta.
 
@@ -106,28 +87,19 @@ O responsável consulta o registro correspondente e, quando necessário, acresce
 Ao encerrar o acompanhamento, o responsável consulta avisos e histórico, verifica necessidade de reposição e registra intercorrências. Marcar um aviso como lido ou limpar a central de notificações não apaga o registro de cuidado. A função \emph{Histórico de medicamentos} permite consultar resultados e revisões por medicamento e período, mantendo a diferença entre rotina prevista e evento observado.
 
 \subsubsection{Ajuda, conexão e continuidade do cuidado}
-O atalho do assistente oferece ajuda por texto ou voz. Nas capturas, a conversa textual informa que está \emph{offline}, e a conversa por voz permanece preparando uma resposta; essas telas mostram os controles oferecidos, não uma tarefa de cadastro concluída. A pessoa deve conferir o efeito de qualquer ação solicitada na interface e no registro correspondente; uma resposta falada ou escrita não comprova persistência.
+O atalho do assistente oferece ajuda por texto ou voz. O responsável confere no cadastro e no histórico o efeito das ações solicitadas ao assistente.
 
-\chamadafigura{A Figura~\ref{fig:rotina-assistente-ajuda} inclui a ajuda no percurso sem atribuir às capturas um resultado funcional que elas não mostram.}
-\begin{figure}[H]
-\centering
-\caption{Acesso à conversa textual e aos controles de voz}\label{fig:rotina-assistente-ajuda}
-\includegraphics[width=0.98\textwidth,height=0.31\textheight,keepaspectratio]{Figuras/RotinaUsuario20261130/tela_34.png}
-\par\vspace{0.25cm}
-\includegraphics[width=0.98\textwidth,height=0.31\textheight,keepaspectratio]{Figuras/RotinaUsuario20261130/tela_35.png}
-\fonte{Acervo do projeto DoseCerta, capturas fornecidas em 30/11/2026.}
-\par{\footnotesize Nota: A primeira captura informa estado offline; a segunda mostra uma solicitação de cadastro de receita ainda sem resposta concluída. Não comprovam leitura de receita, escrita no banco ou integração de voz concluídas.\par}
-\end{figure}
+
 
 O indicador de conexão abre a situação do aparelho. No exemplo, há ausência de retorno e uma data antiga de última comunicação; o responsável deve verificar a conexão antes de interpretar o painel como estado atual do equipamento. A janela oferece configuração de Wi-Fi por Bluetooth e gerenciamento de redes, enquanto a engrenagem reúne opções do cuidado e o retorno ao tutorial. A abertura dessas janelas não demonstra pareamento nem recuperação de conexão.
 
-Na ausência de internet, a agenda já aplicada pode continuar sob as condições locais de segurança e sincronizar registros posteriormente. Isso é diferente de partir após desligamento sem internet: sem RTC ativo com bateria, é necessário recuperar uma referência temporal confiável. A falta de energia testada também exigiu nova calibração com disco vazio. Os ensaios e limites estão na Seção~\ref{sec:reteste-rede-2911}. Não se repete uma dose apenas porque a interface demorou a atualizar; uma execução incerta exige conferência e reconciliação do ocorrido.
+Na ausência de internet, a agenda já aplicada pode continuar sob as condições locais de segurança e sincronizar registros posteriormente. Isso é diferente de partir após desligamento sem internet: sem RTC ativo com bateria, é necessário recuperar uma referência temporal confiável. A falta de energia testada também exigiu nova calibração com disco vazio. Não se repete uma dose apenas porque a interface demorou a atualizar; uma execução incerta exige conferência e reconciliação do ocorrido.
 
 O Quadro~\ref{qua:app-jornada} sintetiza o percurso e a evidência que o responsável precisa conferir em cada momento. O Apêndice~\ref{ap:roteiro-visual-usuario} preserva os demais tópicos do tutorial e as etapas de reconhecimento físico do manual, sem repetir no texto principal todas as telas de navegação.
 \begin{quadro}[H]
 \caption{Jornada operacional e evidência a conferir em cada etapa}\label{qua:app-jornada}
 \centering\small
-\begin{tabular}{|p{0.19\textwidth}|p{0.34\textwidth}|p{0.34\textwidth}|}
+\begin{tabular}{|>{\raggedright\arraybackslash}p{\dimexpr0.220000\linewidth-2\tabcolsep-2\arrayrulewidth\relax}|>{\raggedright\arraybackslash}p{\dimexpr0.390000\linewidth-2\tabcolsep-2\arrayrulewidth\relax}|>{\raggedright\arraybackslash}p{\dimexpr0.390000\linewidth-2\tabcolsep-2\arrayrulewidth\relax}|}
 \hline
 \textbf{Momento} & \textbf{Ação do responsável} & \textbf{Conferência necessária}\\\hline
 Primeiro acesso & Entrar, conferir contexto e consultar o guia & Pessoa e aparelho em foco; tutorial não executa as ações destacadas\\\hline

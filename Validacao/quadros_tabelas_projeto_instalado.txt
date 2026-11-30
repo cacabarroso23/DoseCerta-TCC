@@ -1,0 +1,19 @@
+test_ausencia_de_compilacao_e_explicita (__main__.QuadrosTabelas.test_ausencia_de_compilacao_e_explicita) ... ok
+test_cada_estrutura_tabular_tem_classificacao (__main__.QuadrosTabelas.test_cada_estrutura_tabular_tem_classificacao) ... ok
+test_chamadas_nunca_trocam_tipo (__main__.QuadrosTabelas.test_chamadas_nunca_trocam_tipo) ... ok
+test_concordancia_nas_chamadas (__main__.QuadrosTabelas.test_concordancia_nas_chamadas) ... ok
+test_contagens_separadas_de_comportamentos (__main__.QuadrosTabelas.test_contagens_separadas_de_comportamentos) ... ok
+test_fontes_inventariados_com_hash_atual (__main__.QuadrosTabelas.test_fontes_inventariados_com_hash_atual) ... ok
+test_inventario_cobre_todos_os_elementos_ativos (__main__.QuadrosTabelas.test_inventario_cobre_todos_os_elementos_ativos) ... ok
+test_legendas_e_rotulos_compativeis (__main__.QuadrosTabelas.test_legendas_e_rotulos_compativeis) ... ok
+test_quadro_da_imagem_e_descritivo (__main__.QuadrosTabelas.test_quadro_da_imagem_e_descritivo) ... ok
+test_quadrolongo_separa_contador_e_lista (__main__.QuadrosTabelas.test_quadrolongo_separa_contador_e_lista) ... ok
+test_quadros_fechados_com_cabecalho_repetido (__main__.QuadrosTabelas.test_quadros_fechados_com_cabecalho_repetido) ... ok
+test_registros_descritivos_sao_quadros (__main__.QuadrosTabelas.test_registros_descritivos_sao_quadros) ... ok
+test_sem_rotulos_antigos_de_tabela_qualitativa (__main__.QuadrosTabelas.test_sem_rotulos_antigos_de_tabela_qualitativa) ... ok
+test_tabelas_numericas_sem_bordas_verticais (__main__.QuadrosTabelas.test_tabelas_numericas_sem_bordas_verticais) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 1.044s
+
+OK

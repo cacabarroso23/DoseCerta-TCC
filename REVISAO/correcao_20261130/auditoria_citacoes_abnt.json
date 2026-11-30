@@ -1,9 +1,9 @@
 {
   "tipo": "auditoria_estatica_citacoes_abnt",
   "entradas_bibtex": 79,
-  "chaves_citadas": 73,
+  "chaves_citadas": 72,
   "chamadas_narrativas": 54,
-  "chamadas_parenteticas": 64,
+  "chamadas_parenteticas": 63,
   "erros": [],
   "compilacao_executada": false,
   "limites": [
@@ -205,17 +205,17 @@
     {
       "arquivo": "Capitulos/03_estado_da_arte.tex",
       "comando": "cite",
-      "chave": "HERO_PRODUTO"
-    },
-    {
-      "arquivo": "Capitulos/03_estado_da_arte.tex",
-      "comando": "cite",
       "chave": "HERO_MECANISMO"
     },
     {
       "arquivo": "Capitulos/03_estado_da_arte.tex",
       "comando": "cite",
       "chave": "HERO_RESTRICOES"
+    },
+    {
+      "arquivo": "Capitulos/03_estado_da_arte.tex",
+      "comando": "cite",
+      "chave": "HERO_PRODUTO"
     },
     {
       "arquivo": "Capitulos/03_estado_da_arte.tex",
@@ -315,12 +315,12 @@
     {
       "arquivo": "Capitulos/02d_armazenamento.tex",
       "comando": "cite",
-      "chave": "FDA2020"
+      "chave": "USP_HISTORICO"
     },
     {
       "arquivo": "Capitulos/02d_armazenamento.tex",
       "comando": "cite",
-      "chave": "USP_HISTORICO"
+      "chave": "FDA2020"
     },
     {
       "arquivo": "Capitulos/02d_armazenamento.tex",
@@ -365,12 +365,12 @@
     {
       "arquivo": "Capitulos/02d_armazenamento.tex",
       "comando": "cite",
-      "chave": "LLEWELYN2010"
+      "chave": "RAIMI2017"
     },
     {
       "arquivo": "Capitulos/02d_armazenamento.tex",
       "comando": "cite",
-      "chave": "RAIMI2017"
+      "chave": "LLEWELYN2010"
     },
     {
       "arquivo": "Capitulos/02d_armazenamento.tex",
@@ -460,6 +460,11 @@
     {
       "arquivo": "Capitulos/02_fundamentacao.tex",
       "comando": "cite",
+      "chave": "WCAG22"
+    },
+    {
+      "arquivo": "Capitulos/02_fundamentacao.tex",
+      "comando": "cite",
       "chave": "CZAJA2019"
     },
     {
@@ -469,23 +474,18 @@
     },
     {
       "arquivo": "Capitulos/02_fundamentacao.tex",
-      "comando": "cite",
-      "chave": "WCAG22"
-    },
-    {
-      "arquivo": "Capitulos/02_fundamentacao.tex",
       "comando": "citeonline",
       "chave": "LITWIN2020"
     },
     {
       "arquivo": "Capitulos/02_fundamentacao.tex",
       "comando": "cite",
-      "chave": "MEDIAPIPE_FACE"
+      "chave": "MEDIAPIPE_HAND"
     },
     {
       "arquivo": "Capitulos/02_fundamentacao.tex",
       "comando": "cite",
-      "chave": "MEDIAPIPE_HAND"
+      "chave": "MEDIAPIPE_FACE"
     },
     {
       "arquivo": "Capitulos/02_fundamentacao.tex",
@@ -535,12 +535,12 @@
     {
       "arquivo": "Capitulos/02c_diretrizes.tex",
       "comando": "cite",
-      "chave": "CZAJA2019"
+      "chave": "PATEL2020"
     },
     {
       "arquivo": "Capitulos/02c_diretrizes.tex",
       "comando": "cite",
-      "chave": "PATEL2020"
+      "chave": "CZAJA2019"
     },
     {
       "arquivo": "Capitulos/02c_diretrizes.tex",
@@ -555,12 +555,12 @@
     {
       "arquivo": "Capitulos/02c_diretrizes.tex",
       "comando": "cite",
-      "chave": "MCP_SPEC"
+      "chave": "NIST_GENAI"
     },
     {
       "arquivo": "Capitulos/02c_diretrizes.tex",
       "comando": "cite",
-      "chave": "NIST_GENAI"
+      "chave": "MCP_SPEC"
     },
     {
       "arquivo": "Capitulos/04_metodologia.tex",
@@ -648,11 +648,6 @@
       "chave": "DOSECERTA_APP_TESTES_20261129"
     },
     {
-      "arquivo": "Capitulos/15b_reteste_rede_20261129.tex",
-      "comando": "cite",
-      "chave": "DOSECERTA_RETESTE_20261129_FINAL"
-    },
-    {
       "arquivo": "Capitulos/15c_resultados_app.tex",
       "comando": "cite",
       "chave": "DOSECERTA_APP_TESTES_20261129"
@@ -670,7 +665,7 @@
     {
       "arquivo": "Capitulos/17a_validacao_armazenamento.tex",
       "comando": "cite",
-      "chave": "ANVISA_RDC318"
+      "chave": "RAIMI2017"
     },
     {
       "arquivo": "Capitulos/17a_validacao_armazenamento.tex",
@@ -680,12 +675,12 @@
     {
       "arquivo": "Capitulos/17a_validacao_armazenamento.tex",
       "comando": "cite",
-      "chave": "RAIMI2017"
+      "chave": "REDMAYNE2015"
     },
     {
       "arquivo": "Capitulos/17a_validacao_armazenamento.tex",
       "comando": "cite",
-      "chave": "REDMAYNE2015"
+      "chave": "ANVISA_RDC318"
     },
     {
       "arquivo": "PosTextual/roteiro_visual_usuario.tex",

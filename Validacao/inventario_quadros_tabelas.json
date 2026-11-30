@@ -1,0 +1,346 @@
+{
+  "escopo": "Todos os fontes .tex disponíveis, com inventário de cada estrutura tabulada do texto ativo e revisão de suas chamadas.",
+  "fontes_tex_verificados": 56,
+  "fontes_ativos": 52,
+  "fontes_inativos": [
+    "Capitulos/05_consideracoes_finais.tex",
+    "PreTextual/fichacatalografica.tex",
+    "PreTextual/pendencias_revisao.tex",
+    "pendencias_dosecerta.tex"
+  ],
+  "criterio": "Quadro: síntese descritiva, características, requisitos, mapeamentos e registros de casos. Tabela: dados numéricos como informação central. Dígitos isolados, versões, identificadores e códigos HTTP não determinam a classificação.",
+  "compilacao_executada": false,
+  "revisao_visual_pdf": false,
+  "elementos": [
+    {
+      "arquivo": "Capitulos/03_estado_da_arte.tex",
+      "rotulo": "qua:solucoes-existentes",
+      "titulo": "Soluções de dispensação e verificação medicamentosa",
+      "tipo": "quadro",
+      "ambiente": "quadrolongo",
+      "justificativa": "Comparação funcional de soluções, vantagens e limitações; números são atributos contextuais, não o objeto central."
+    },
+    {
+      "arquivo": "Capitulos/02d_armazenamento.tex",
+      "rotulo": "qua:restricoes-armazenamento",
+      "titulo": "Exemplos de restrições à retirada da embalagem original",
+      "tipo": "quadro",
+      "ambiente": "quadrolongo",
+      "justificativa": "Restrições de embalagem e consequências descritas por apresentação medicamentosa."
+    },
+    {
+      "arquivo": "Capitulos/05_requisitos.tex",
+      "rotulo": "qua:05-1",
+      "titulo": "Requisitos funcionais da linha de base",
+      "tipo": "quadro",
+      "ambiente": "quadrolongo",
+      "justificativa": "Requisitos funcionais e formas previstas de verificação."
+    },
+    {
+      "arquivo": "Capitulos/05_requisitos.tex",
+      "rotulo": "qua:05-2",
+      "titulo": "Requisitos não funcionais da linha de base",
+      "tipo": "quadro",
+      "ambiente": "quadrolongo",
+      "justificativa": "Requisitos não funcionais e formas previstas de verificação."
+    },
+    {
+      "arquivo": "Capitulos/05_requisitos.tex",
+      "rotulo": "qua:05-3",
+      "titulo": "Requisitos complementares das frentes digitais",
+      "tipo": "quadro",
+      "ambiente": "quadrolongo",
+      "justificativa": "Requisitos das frentes digitais e verificações previstas."
+    },
+    {
+      "arquivo": "Capitulos/07_projeto_mecanico.tex",
+      "rotulo": "qua:v75-dimensoes",
+      "titulo": "Dimensões e características nominais do modelo V75",
+      "tipo": "quadro",
+      "ambiente": "quadrolongo",
+      "justificativa": "Especificações nominais do projeto por componente; não resultados estatísticos nem medições da peça fabricada."
+    },
+    {
+      "arquivo": "Capitulos/07a_proposta_armazenamento.tex",
+      "rotulo": "qua:horizontes-armazenamento",
+      "titulo": "Horizontes propostos para investigação do armazenamento",
+      "tipo": "quadro",
+      "ambiente": "quadrolongo",
+      "justificativa": "Propostas de horizontes e suas condições de validação; não prazos de estabilidade demonstrados."
+    },
+    {
+      "arquivo": "Capitulos/09_embarcados.tex",
+      "rotulo": "qua:inventario-firmware",
+      "titulo": "Inventário documental de software e firmware em 30/11/2026",
+      "tipo": "quadro",
+      "ambiente": "quadrolongo",
+      "justificativa": "Inventário de componentes, versões e suas funções; versões não são grandezas medidas."
+    },
+    {
+      "arquivo": "Capitulos/10b_dados_rastreabilidade.tex",
+      "rotulo": "qua:dados-local",
+      "titulo": "Tabelas do banco local da central (SQLite)",
+      "tipo": "quadro",
+      "ambiente": "minipage",
+      "justificativa": "Catálogo funcional de entidades do banco local. A palavra tabela no título é termo de banco de dados."
+    },
+    {
+      "arquivo": "Capitulos/10b_dados_rastreabilidade.tex",
+      "rotulo": "qua:dados-central",
+      "titulo": "Tabelas do banco central agrupadas por função",
+      "tipo": "quadro",
+      "ambiente": "minipage",
+      "justificativa": "Catálogo de tabelas do banco central agrupado por função; não apresentação estatística."
+    },
+    {
+      "arquivo": "Capitulos/11b_rotina_usuario.tex",
+      "rotulo": "qua:app-jornada",
+      "titulo": "Jornada operacional e evidência a conferir em cada etapa",
+      "tipo": "quadro",
+      "ambiente": "quadro",
+      "justificativa": "Etapas de uso, ações do responsável e conferências necessárias."
+    },
+    {
+      "arquivo": "Capitulos/12_visao_computacional.tex",
+      "rotulo": "qua:vis-parametros",
+      "titulo": "Parâmetros documentados de vision-v3",
+      "tipo": "quadro",
+      "ambiente": "minipage",
+      "justificativa": "Catálogo de parâmetros configurados, não desempenho experimental medido."
+    },
+    {
+      "arquivo": "Capitulos/13_agente_ia.tex",
+      "rotulo": "qua:13-versoes",
+      "titulo": "Marcos de desenvolvimento e identificação das configurações do agente",
+      "tipo": "quadro",
+      "ambiente": "quadrolongo",
+      "justificativa": "Marcos e identificação de versões; os números são identificadores históricos."
+    },
+    {
+      "arquivo": "Capitulos/13_agente_ia.tex",
+      "rotulo": "qua:13-1",
+      "titulo": "Ferramentas do servidor MCP do agente",
+      "tipo": "quadro",
+      "ambiente": "minipage",
+      "justificativa": "Ferramentas MCP, tipo de operação e papel no sistema."
+    },
+    {
+      "arquivo": "Capitulos/15_resultados.tex",
+      "rotulo": "tab:result-sessoes",
+      "titulo": "Conclusão da localização e da calibração nas fases de desenvolvimento",
+      "tipo": "tabela",
+      "ambiente": "minipage",
+      "justificativa": "Contagens de sessões concluídas e registradas por fase de desenvolvimento."
+    },
+    {
+      "arquivo": "Capitulos/15_resultados.tex",
+      "rotulo": "tab:result-software",
+      "titulo": "Rodadas de software e seus desfechos",
+      "tipo": "tabela",
+      "ambiente": "minipage",
+      "justificativa": "Contagens de casos e desfechos por suíte de software."
+    },
+    {
+      "arquivo": "Capitulos/15_resultados.tex",
+      "rotulo": "tab:agente-mcp-latencia",
+      "titulo": "Latência de leitura direta das ferramentas MCP, sem a resposta do modelo",
+      "tipo": "tabela",
+      "ambiente": "minipage",
+      "justificativa": "Medições de latência e contagens de chamadas e erros."
+    },
+    {
+      "arquivo": "Capitulos/15_resultados.tex",
+      "rotulo": "tab:agente-comportamento",
+      "titulo": "Resultados comportamentais da v28 na rodada principal",
+      "tipo": "tabela",
+      "ambiente": "minipage",
+      "justificativa": "Taxas, contagens, intervalo de confiança e latências dos ensaios comportamentais; a interpretação acompanha as medidas."
+    },
+    {
+      "arquivo": "Capitulos/15_resultados.tex",
+      "rotulo": "tab:dados-volume",
+      "titulo": "Volume de registros nos bancos do servidor",
+      "tipo": "tabela",
+      "ambiente": "minipage",
+      "justificativa": "Volumes de registros por entidade e recorte de observação."
+    },
+    {
+      "arquivo": "Capitulos/15b_reteste_rede_20261129.tex",
+      "rotulo": "tab:eficacia-por-versao",
+      "titulo": "Resultados da dispensação por versão do runtime",
+      "tipo": "tabela",
+      "ambiente": "minipage",
+      "justificativa": "Contagens de doses, tentativas e unidades por versão do runtime."
+    },
+    {
+      "arquivo": "Capitulos/15c_resultados_app.tex",
+      "rotulo": "tab:app-suites",
+      "titulo": "Testes de unidade e de componentes do aplicativo",
+      "tipo": "tabela",
+      "ambiente": "minipage",
+      "justificativa": "Contagens de suítes, casos e desfechos do aplicativo."
+    },
+    {
+      "arquivo": "Capitulos/15c_resultados_app.tex",
+      "rotulo": "tab:app-axe",
+      "titulo": "Avaliação automática de acessibilidade (WCAG 2.0, 2.1 e 2.2, níveis A e AA)",
+      "tipo": "tabela",
+      "ambiente": "minipage",
+      "justificativa": "Contagens de regras aprovadas e elementos com violações de acessibilidade."
+    },
+    {
+      "arquivo": "Capitulos/15c_resultados_app.tex",
+      "rotulo": "tab:app-lighthouse",
+      "titulo": "Avaliação das telas de entrada pelo Lighthouse",
+      "tipo": "tabela",
+      "ambiente": "minipage",
+      "justificativa": "Pontuações quantitativas de desempenho, acessibilidade e boas práticas."
+    },
+    {
+      "arquivo": "Capitulos/15c_resultados_app.tex",
+      "rotulo": "tab:app-carregamento",
+      "titulo": "Tempos de carregamento e peso das telas de entrada",
+      "tipo": "tabela",
+      "ambiente": "minipage",
+      "justificativa": "Medições de tempos de carregamento e tamanho de recursos."
+    },
+    {
+      "arquivo": "Capitulos/18_atualizacoes_demo.tex",
+      "rotulo": "tab:resultados-2811",
+      "titulo": "Contagens relatadas das suítes na atualização de perfis",
+      "tipo": "tabela",
+      "ambiente": "longtable",
+      "justificativa": "Contagens relatadas de aprovações, falhas e casos ignorados por suíte; cenários qualitativos separados em quadro."
+    },
+    {
+      "arquivo": "Capitulos/18_atualizacoes_demo.tex",
+      "rotulo": "qua:contexto-2811",
+      "titulo": "Verificações de separação de contexto e autenticação",
+      "tipo": "quadro",
+      "ambiente": "quadrolongo",
+      "justificativa": "Cenários, comportamentos e limites de interpretação; a contagem contextual não transforma a síntese em tabela."
+    },
+    {
+      "arquivo": "Capitulos/18_atualizacoes_demo.tex",
+      "rotulo": "qua:arquivamento-2811",
+      "titulo": "Evidências e regras do arquivamento com contexto de paciente",
+      "tipo": "quadro",
+      "ambiente": "quadrolongo",
+      "justificativa": "Condições, respostas e origem da evidência; códigos HTTP são categorias de resposta, não grandezas."
+    },
+    {
+      "arquivo": "Capitulos/18_atualizacoes_demo.tex",
+      "rotulo": "qua:implantacao-2811",
+      "titulo": "Estado documentado e limitações de implantação na atualização de perfis",
+      "tipo": "quadro",
+      "ambiente": "quadrolongo",
+      "justificativa": "Estados de implantação e limites documentados."
+    },
+    {
+      "arquivo": "PosTextual/apendices.tex",
+      "rotulo": "qua:ap-matriz",
+      "titulo": "Síntese da verificação dos requisitos",
+      "tipo": "quadro",
+      "ambiente": "quadrolongo",
+      "justificativa": "Correspondência requisito, verificação, resultado qualitativo e limitação."
+    },
+    {
+      "arquivo": "Capitulos/tabela_ensaios.tex",
+      "rotulo": "qua:ensaios-dispensacao",
+      "titulo": "Ensaios de dispensação integrada no submódulo SUB01 (aplicativo, API, central e ESP32)",
+      "tipo": "quadro",
+      "ambiente": "quadrolongo",
+      "justificativa": "Registro de casos com estados, observações e lacunas; quantidades e ADC contextualizam a análise descritiva."
+    },
+    {
+      "arquivo": "Capitulos/tabela_ensaios_simulado.tex",
+      "rotulo": "qua:ensaios-simulado",
+      "titulo": "Ensaios de dispensação no ambiente simulado (política de apresentação)",
+      "tipo": "quadro",
+      "ambiente": "quadrolongo",
+      "justificativa": "Registro descritivo de casos, estado do controlador e forma de fechamento."
+    },
+    {
+      "arquivo": "PosTextual/eletrica_detalhada.tex",
+      "rotulo": "qua:eletrica-gpio",
+      "titulo": "GPIO dos canais luminosos do intermediário",
+      "tipo": "quadro",
+      "ambiente": "minipage",
+      "justificativa": "Mapeamento de canais e pinos; números de GPIO são identificadores."
+    },
+    {
+      "arquivo": "PosTextual/eletrica_detalhada.tex",
+      "rotulo": "qua:materiais-instalados",
+      "titulo": "Lista técnica dos elementos da montagem de referência",
+      "tipo": "quadro",
+      "ambiente": "quadrolongo",
+      "justificativa": "Lista técnica funcional de componentes, identificação e ressalvas; quantidades são atributos do inventário."
+    },
+    {
+      "arquivo": "PosTextual/anexos.tex",
+      "rotulo": "qua:especificacoes-externas",
+      "titulo": "Especificações externas relevantes e limites de aplicação",
+      "tipo": "quadro",
+      "ambiente": "quadrolongo",
+      "justificativa": "Características de referência e limites de aplicação das especificações dos fabricantes."
+    }
+  ],
+  "sha256_fontes": {
+    "Capitulos/01_introducao.tex": "8771849852d34f4ff52a470cc6e5d8feee77aa751e77d7709009f33c98faa806",
+    "Capitulos/02_base_teorica.tex": "3a2f35b8765e3adb44027faa22412754ff82da5a7d5821da13ae7cb61a1a3332",
+    "Capitulos/02_fundamentacao.tex": "40ecd0900c66ee8605b0f27d2e3bf17daece89ba72274f4ca182e78cda421758",
+    "Capitulos/02a_problematica.tex": "d692393868508d915f97f45b7351a6887d5ebdd4a90c038f20cec64848b4a9ab",
+    "Capitulos/02c_diretrizes.tex": "c823c22bdd341657fc1a3184a879e6eb5856b90f79860903e35248e10dceb035",
+    "Capitulos/02d_armazenamento.tex": "542e90173f0bc390c5ef09e197b56037f120bc82148a097e0c9bf1061d4ad9e9",
+    "Capitulos/03_estado_da_arte.tex": "a8521022e111a69b72fc0278e87f3c6171fb95fbf1ed91dc9ac881d875e571e4",
+    "Capitulos/03_metodo_integrado.tex": "375adc43d1ded3cb486780aa50c66d88b4b48c2eeb34e5c90239693d138ee1fc",
+    "Capitulos/04_metodologia.tex": "2f7d1b1810e7267fa4f4464d230cd9d4c1e5c42dd092d2880c34581d7acdf5f9",
+    "Capitulos/04_resultados_discussao.tex": "33e2ab74a0c283f8c79c2ff28ae8279cc3379c4c93f011bf0afb5deec83f8a82",
+    "Capitulos/05_consideracoes_finais.tex": "d950d602e74acc6c4bcf33c3e3b864dfd598106489fc2ac93533c910025937ee",
+    "Capitulos/05_requisitos.tex": "592d280944e79c4f3b6f8e7c540be3d939b012bc4d5f8a7a9602ac2d539d7dc7",
+    "Capitulos/06_arquitetura.tex": "e13c32b0e7b3c722175514257884829a5616b15cd483da1b5c11c5bd77036128",
+    "Capitulos/07_projeto_mecanico.tex": "50548c25f77e70700c901edb11486f8e044022fab682f05ad965765fc7a625d3",
+    "Capitulos/07a_proposta_armazenamento.tex": "2dea9706d413e8ff5421f570572f2318a20726e551eb005403790670d8a973ec",
+    "Capitulos/08_projeto_eletronico.tex": "1f6099969b3113bb2fc26a8d3e5a2b40bb2dbc47fe6281d8450c6759cc18725f",
+    "Capitulos/09_embarcados.tex": "dd1d628791088408f16e029a1cbe5f3c2b2d7926310492ca16d2af0cd3266288",
+    "Capitulos/10_backend.tex": "023102ea915a5951e79609f23118f29882b2f591611579b62b9b3bed6edd8fcc",
+    "Capitulos/10b_dados_rastreabilidade.tex": "b16217fbe2294aad4b0bf91b8768bed2bca98a3f7dab3abb5ca08eb371bc74a2",
+    "Capitulos/11_aplicativo.tex": "720c01cfa38d127309f08272a4a92663701f3985796aabc0f528f6009beb493c",
+    "Capitulos/11a_concepcao_visual.tex": "7f53c92da1856801ceeff5b3203c9cac5feb15a6260b26077c124bdf2526ea99",
+    "Capitulos/11b_rotina_usuario.tex": "ce28f2fb38734ac34db04bca5929464d68f26c5ae585b8769c74905a96afc992",
+    "Capitulos/12_visao_computacional.tex": "60cc4218df46e5fdc284cf5e8e0e07544f63327e6b864286ce02209ecbcfd138",
+    "Capitulos/13_agente_ia.tex": "4202f970beb966fae53547999d54805920804ebf61962b8200592fea177aeb00",
+    "Capitulos/14_testes.tex": "dfdb7dd90c85ee042eae88024009574573cb38a8305841960585e48be3a3cbc8",
+    "Capitulos/14b_metodo_app.tex": "ede05516f53c7a0726a9f5967cf117aa1d3ad3484f6c32331d4cce8b227da8f4",
+    "Capitulos/15_resultados.tex": "7a277d3dad9d09733ee811eba99c2e86204b9d40067739352225451924fcc15c",
+    "Capitulos/15b_reteste_rede_20261129.tex": "5bc1988f9d6b27ae72c3bd29fb7bbc92ec3407cfe9d0b6e38ec30abb4e1b5ce8",
+    "Capitulos/15c_resultados_app.tex": "c98a22730ee4e0bcfa3acbe00a75ce4fe91303eed79012e3cb8b6e63d8c3183a",
+    "Capitulos/16_discussao.tex": "ce75315384d6b033ccb3279e8c4999752a3eabc8a27f0e49e8d37f4992cd01b6",
+    "Capitulos/17_conclusao.tex": "a8c2fc4816f9262478f8468edcbec619a85299919d8b6e5a39a80291142ed2e2",
+    "Capitulos/17a_validacao_armazenamento.tex": "fc1d5ca2146dcb36f7596f238349df38ef16471bcc0ab32e19fa6c381b733ec2",
+    "Capitulos/18_atualizacoes_demo.tex": "9933e3b53e0ca441e2dd770d87908fc5f40fbd7eb22d66467291165bde12eece",
+    "Capitulos/tabela_ensaios.tex": "62ede3f3f58a6f343136eca3d52d11b910d1b496dffee7ad4c55a50e3dd6854d",
+    "Capitulos/tabela_ensaios_simulado.tex": "04b141def71260ec90d7b136651947b4908779acffffe6d11e9e0f80afefe594",
+    "FEI-pre-textual.tex": "9eaf190304fc0c450cd85a1d7b66a2402e84880c1e2884a804b7da67de1a85fe",
+    "PosTextual/anexos.tex": "1ab2bb70f32371ca137306bf95260dfac3afa1dfb8d6a6cad494d14603fee60e",
+    "PosTextual/apendices.tex": "6d0b7c269576f7a26ef7b154e1e0e474e452b6b8d76400af3ea59f277e1f4295",
+    "PosTextual/desenhos_v75.tex": "59e15149ca8871d13e8e9dabb48dfd2f847b5efac533966c173829d225f54008",
+    "PosTextual/eletrica_detalhada.tex": "fb3faa8bc073895f2189b1bb5fd6b574fe05f7047f8768f5f5b80f109aefae6e",
+    "PosTextual/esquema_documental.tex": "712b5cb42a095049485fc4cc16c78c1e4826c4487f591f0b79c2e81e7214010a",
+    "PosTextual/roteiro_visual_usuario.tex": "764b293ecded3821c4fbfcb3d2efcfcc90711d5216857c1a12ed9c6ff7e29906",
+    "PreTextual/abreviaturas_siglas.tex": "cba2d31fc68d44d916c6f046bdfc2a2b3b3a4e7480751f9a396d95e8a2f35662",
+    "PreTextual/abstract.tex": "e4eb870a62b2f2761df33da69c75b93037e6c71c21ca8385ecf771ee89c191a1",
+    "PreTextual/agradecimentos.tex": "1afed0594be745533ed658dc2a6c372557780cb7fe2fe35b5a41ff91df66ec42",
+    "PreTextual/dedicatoria.tex": "6b2a91fb14dbbb65945fbfe6266ef27276702f8c492290f041ae84460fd6965f",
+    "PreTextual/epigrafe.tex": "0436a12f838626069c55c84b99efc758a699839edf028386b7d5634b33462c20",
+    "PreTextual/fichacatalografica.tex": "ea9227c428feb71344d7a0d69dcefc788206b5e6e78ffca2c6350ace8482b434",
+    "PreTextual/folhadeaprovacao.tex": "361cb685cbfd11e4212b5419c282fbdc1d1e1cf038f2621a88e5a165525e8921",
+    "PreTextual/pendencias_revisao.tex": "b012ca1fe37a0a7537dd983b9fbe9ec98a44bf6e70e87d998d1fc1d85b7259d4",
+    "PreTextual/resumo.tex": "4e0db83c748f2a8e06c702780bc5531d89a4f419073729458ef6d8a2d0213ed8",
+    "PreTextual/simbolos.tex": "c698b044b2a5add8aeb86f37b9c60633352869fa73cea33082db15e94c86efad",
+    "dosecerta_estrutura_capitulos.tex": "eb360bfa7079fd215e97dfccf7967eed871edce531c1b7557efb25b8a08f8c98",
+    "main.tex": "53ec05831924ca44312c03abd335a0e1573d16ef5aa09433a8ed7e4f9bd8fa84",
+    "pendencias_dosecerta.tex": "e07b799339a3dfe612ca2a60bacf3a184413ce6fbfd36ef9af3ca6e5203fc8b4",
+    "referencias.tex": "4512ddc87f5972ac98935e3f1560c669ab397f918ac89150a73d1c1871d8090d"
+  }
+}

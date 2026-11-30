@@ -1,0 +1,16 @@
+{
+  "tipo": "revisao_editorial",
+  "base": "fd17fa01c2cdc931feedee703f0bc7073aa0e754",
+  "inclui_revisao_anterior": true,
+  "mudancas": [
+    "Remoção de caminhos internos da redação e notas bibliográficas",
+    "Supressão da campanha não executada no apêndice",
+    "Matriz resumida com os 25 requisitos",
+    "Detalhamento dos oito pedidos oficiais e sete simulados concentrado no apêndice",
+    "Tabela larga em página paisagem, sem redução de fonte",
+    "Separação das notas Lighthouse dos tempos e tamanho das telas",
+    "Remoção de repetição entre descrição, tabelas, discussão e conclusão"
+  ],
+  "compilacao_executada": false,
+  "revisao_visual_pdf": false
+}

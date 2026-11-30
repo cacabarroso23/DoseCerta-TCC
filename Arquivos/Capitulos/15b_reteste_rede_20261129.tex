@@ -1,14 +1,12 @@
 % Atualizado pelo complemento recebido em 30/11/2026; histórico anterior preservado em Dados.
-\subsection{Complemento dos ensaios de rede e de dispensação de 29/11/2026}\label{sec:reteste-rede-2911}
-Os complementos reúnem ensaios de bancada no ambiente Simulado entre 27 e 29/11 e distinguem indisponibilidade do servidor, desligamento efetivo do Wi-Fi e relógio sem comprovação. O complemento recebido em 30/11 amplia o recorte anterior; não se somam recortes sobrepostos.
-Na sequência histórica, o runtime 0.9.4 teve uma dispensação correta em quatro tentativas e o primeiro reteste 0.9.5 teve uma em duas. P1--P5, na 0.9.6, tiveram cinco saídas de uma unidade, conferidas no copo como bloco de cinco; três ocorreram sem rede. V1 e V2 avaliaram silo vazio e são contados separadamente, não como doses entregues.
-Os quatro inícios históricos D1--D4 não são quatro saídas físicas: D2, D3 e D4 foram bloqueados pela leitura óptica ambígua, enquanto D1 teve uma unidade relatada. Esses registros históricos não substituem o complemento mais recente, descrito a seguir.
-\subsubsection{Complemento de eficácia: rodadas 0.9.6 a 0.9.8}
-O complemento recebido em 30/11, conservado em \path{Dados/validacao20261130/RETESTE_E_EFICACIA_2026-11-29.pdf} e no CSV de doses da mesma pasta, amplia os cinco casos 0.9.6 da entrega anterior. A Tabela~\ref{tab:eficacia-por-versao} separa as configurações; ela não deve ser somada aos recortes sobrepostos anteriores.
+\subsection{Ensaios de rede e de dispensação}\label{sec:reteste-rede-2911}
+Os ensaios de bancada foram realizados entre 27 e 29/11/2026 e abrangeram indisponibilidade do servidor, desligamento do Wi-Fi e recuperação após falta de energia. As rodadas usaram versões sucessivas do runtime e são analisadas separadamente.
+\subsubsection{Dispensação por versão}
+A Tabela~\ref{tab:eficacia-por-versao} resume as três rodadas finais. Houve correções entre elas; por isso, o resultado agregado não caracteriza uma configuração única.
 \par\addvspace{\intextsep}
 \noindent\begin{minipage}{\linewidth}
 \captionsetup{type=table,position=top}
-\caption{Doses corretas relatadas no complemento, por versão do runtime}\label{tab:eficacia-por-versao}
+\caption{Resultados da dispensação por versão do runtime}\label{tab:eficacia-por-versao}
 \centering\small\SingleSpacing\setlength{\tabcolsep}{3pt}
 \begin{tabular}{>{\raggedright\arraybackslash}p{\dimexpr0.22\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr0.25\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr0.23\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr0.30\linewidth-2\tabcolsep\relax}}
 \hline\textbf{Runtime} & \textbf{Doses corretas / tentativas} & \textbf{Unidades solicitadas} & \textbf{Unidades de saída relatadas}\\\hline
@@ -16,11 +14,11 @@ O complemento recebido em 30/11, conservado em \path{Dados/validacao20261130/RET
 0.9.7 & 4/6 & 7 & 4\\\hline
 0.9.8 & 9/9 & 15 & 15\\\hline
 \end{tabular}
-\par\smallskip{\fontsize{10}{12}\selectfont\raggedright\noindent Fonte: complemento de reteste da equipe e CSV de doses recebido em 30/11/2026.\par}
+\par\smallskip{\fontsize{10}{12}\selectfont\raggedright\noindent Fonte: ensaios de bancada realizados em 28 e 29/11/2026.\par}
 \end{minipage}\par\addvspace{\intextsep}
-Na 0.9.8, o relatório classifica nove de nove doses como corretas, totalizando 15 comprimidos em pedidos de uma, duas e três unidades; três doses ocorreram sem rede. A conferência humana do copo foi registrada por etapas e inclui uma contagem acumulada de 19 unidades, correspondente às quatro da etapa anterior e às 15 da amostra final. Portanto, essa evidência não deve ser descrita como nove contagens humanas independentes e individualizadas. Os 16 comprimidos do teste de giro contínuo de três minutos não são doses e ficaram fora dessa contagem.
-Nas três configurações, o complemento classifica 18 de 22 doses como corretas e não relata saída acima do pedido; as quatro falhas permanecem no denominador. Como houve correções entre rodadas, 18/22 não é eficácia da configuração final e 9/9 não demonstra desempenho prolongado, risco nulo ou validação clínica.
-O mesmo relatório registra 16/16 inícios locais sem rede e envio posterior do resultado; dois casos utilizaram silo vazio. Início no horário, reconhecimento de silo vazio e saída de unidades são desfechos distintos. O reteste final 0.9.8 relata 3/3 doses sem rede corretas. A dependência de referência temporal e a partida sem NTP continuam sujeitas às limitações do RTC.
+Na 0.9.8, o relatório classifica nove de nove doses como corretas, totalizando 15 comprimidos em pedidos de uma, duas e três unidades; três doses ocorreram sem rede. A conferência humana do copo foi registrada por etapas e inclui uma contagem acumulada de 19 unidades, correspondente às quatro da etapa anterior e às 15 da amostra final. A conferência agregada não corresponde a nove contagens humanas independentes e individualizadas. Os 16 comprimidos do teste de giro contínuo de três minutos não são doses e ficaram fora dessa contagem.
+Nas três configurações, 18 de 22 doses foram classificadas como corretas, sem relato de saída acima do pedido. As quatro falhas permanecem no denominador; a amostra de nove doses da versão final é insuficiente para estimar a confiabilidade em uso prolongado.
+Foram registrados 16/16 inícios locais sem rede e envio posterior dos resultados, incluindo dois casos com silo vazio. Na versão 0.9.8, as três doses sem rede foram classificadas como corretas. O início da agenda, a entrega física e a sincronização foram avaliados como eventos distintos; a partida sem internet permanece condicionada à referência temporal.
 \subsubsection{Parada e falta física de energia}
 No caso S2 do complemento, o botão Parar foi acionado cerca de quatro segundos depois do início da dose; não houve saída de comprimido nem revisão pendente. Quatro segundos é o instante de acionamento em relação ao início, não uma medição de latência comando--parada. Falta medir essa latência e ampliar as condições de falha.
 No ensaio de falta física de energia, o relatório registra boot em 37 s, retorno do servidor em 33 s e confiança do relógio em aproximadamente 40 s, com placas prontas e sem perda de registros relatada. A posição exigiu nova calibração com o disco vazio. Esse reinício comum não é ensaio de interrupção durante a gravação de firmware nem prova de restauração automática da posição.

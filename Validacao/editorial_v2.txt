@@ -1,0 +1,16 @@
+test_bibliografia_sem_nomes_de_pacotes_internos (__main__.Editorial.test_bibliografia_sem_nomes_de_pacotes_internos) ... ok
+test_lighthouse_dividido_sem_perder_medidas (__main__.Editorial.test_lighthouse_dividido_sem_perder_medidas) ... ok
+test_limitacoes_de_validacao_preservadas (__main__.Editorial.test_limitacoes_de_validacao_preservadas) ... ok
+test_matriz_resumida_e_sem_campanha_proposta (__main__.Editorial.test_matriz_resumida_e_sem_campanha_proposta) ... ok
+test_sem_capturas_de_funcoes_repetidas_na_jornada (__main__.Editorial.test_sem_capturas_de_funcoes_repetidas_na_jornada) ... ok
+test_sem_pastas_ou_arquivos_internos_no_texto (__main__.Editorial.test_sem_pastas_ou_arquivos_internos_no_texto) ... ok
+test_sem_tabela_e_grafico_redundantes_de_ciclos (__main__.Editorial.test_sem_tabela_e_grafico_redundantes_de_ciclos) ... ok
+test_tabela_ampla_sem_reducao_de_fonte (__main__.Editorial.test_tabela_ampla_sem_reducao_de_fonte) ... ok
+test_tabelas_exploratorias_apenas_no_apendice (__main__.Editorial.test_tabelas_exploratorias_apenas_no_apendice) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.071s
+
+OK
+
+Código de saída: 0

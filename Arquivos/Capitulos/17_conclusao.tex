@@ -1,0 +1,17 @@
+\chapter{Conclusão}\label{cap:conclusao}
+\section{Síntese e resposta aos objetivos}
+O DoseCerta foi desenvolvido como protótipo modular que integra mecanismo dosador, eletrônica, controle embarcado e acompanhamento digital pelo Care. A câmera no dispositivo e o agente de inteligência artificial complementam a proposta de acompanhar a rotina de cuidado. O objetivo de construir e integrar os subsistemas foi atendido no nível do protótipo; a validação operacional integral permanece parcial.
+
+Os testes demonstraram comunicação entre camadas, funcionamento da agenda sem rede nas condições avaliadas e sincronização posterior dos registros. A versão final de bancada apresentou nove doses classificadas como corretas, com 15 unidades conferidas no copo. O resultado indica evolução do dosador, mas a amostra e a contagem agregada não permitem estimar sua confiabilidade em uso prolongado.
+
+\section{Contribuições e limitações}
+As principais contribuições são a arquitetura modular, o protocolo local, a persistência das operações e a integração com aplicativo, visão e agente. A distinção entre comando, movimento, quantidade coletada e resultado de tomada permite acompanhar falhas sem transformar estados intermediários em confirmação de sucesso.
+
+Permanecem limitações na recuperação após falta de energia, na caracterização elétrica sob carga e na detecção independente de rotação e saída. A versão final da visão não possui avaliação quantitativa consolidada. Os testes textuais do agente não validam a cadeia de voz nem suas versões posteriores, e o aplicativo ainda exige correções de acessibilidade e revisão de testes. Não foram realizados estudos clínicos ou avaliações de usabilidade com o público-alvo; portanto, não se conclui melhora de adesão ou segurança para uso assistencial.
+
+\section{Trabalhos futuros}
+As prioridades são ativar e validar o RTC, ampliar a campanha de dispensação com contagem independente e verificar recuperação de energia, rede e atualização sob configuração fixa. Também são necessárias medições elétricas da montagem final e avaliação da visão com sequências rotuladas.
+
+Nas camadas digitais, devem ser corrigidos contraste, nomes acessíveis e peso das imagens, além de incorporar as alterações de integração a versões reproduzíveis. A correspondência entre interface, perfil do agente e aparelho precisa ser verificada antes de ampliar a demonstração. Uma etapa posterior pode avaliar usabilidade, isolamento multipaciente e desfechos de cuidado, com o enquadramento institucional e ético pertinente.
+
+\input{Capitulos/17a_validacao_armazenamento}

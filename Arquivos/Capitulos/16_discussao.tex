@@ -1,0 +1,31 @@
+\section{Discussão}\label{cap:discussao}
+\subsection{Integração e desempenho do dosador}
+A integração permitiu acompanhar a comunicação entre central e placas, os estados do mecanismo e os relatos de dispensação. Esses registros tornam possível investigar recusas e interrupções, mas a conclusão de uma sessão de software não informa, sozinha, quantas unidades chegaram ao coletor. A conferência física continua necessária para avaliar o dosador.
+
+A reflexão infravermelha na base do reservatório alterou a leitura da cavidade e exigiu ajuste físico e nova calibração. As retenções observadas mostram que reconhecer a ocupação e transportar a unidade são problemas distintos. Da mesma forma, o fechamento do perfil em uma volta de 4.096 fases explica a média dos intervalos, mas não demonstra precisão angular sem referência independente.
+
+A rodada final da versão 0.9.8 apresentou melhora em relação às configurações anteriores. Sua amostra, entretanto, é pequena e teve contagem humana agregada. A ausência de unidades extras relatadas não permite dispensar a detecção de saída nem uma campanha prolongada sob configuração fixa. Os registros oficiais e os do ambiente simulado também exigem análises separadas, pois suas políticas de execução e de fechamento são diferentes.
+
+\subsection{Continuidade e recuperação de falhas}
+Os ensaios sem rede demonstraram início local da agenda e sincronização posterior nas condições avaliadas. A recuperação após falta de energia exigiu referência temporal pela internet e nova calibração com disco vazio. Assim, a continuidade durante uma desconexão não equivale à partida autônoma após desligamento sem internet. Esse segundo caso depende da ativação e validação do RTC com bateria.
+
+A telemetria sem atuação do motor não caracteriza a estabilidade elétrica sob carga. As ocorrências de perda de comunicação justificam medir tensão e corrente durante o movimento e verificar contatos e desacoplamento. A caracterização deve distinguir falha elétrica, indisponibilidade de comunicação e estado mecânico incerto, evitando repetir uma atuação sem reconciliar seu resultado.
+
+\subsection{Aplicativo, visão e agente}
+O roteiro automatizado do Care mostrou repetição estável dos cenários nos perfis avaliados. Esse resultado não substitui a correção das falhas unitárias nem a avaliação de uso com idosos e cuidadores. Os problemas de contraste e de nomes acessíveis indicam ajustes concretos de interface; a organização visual adotada permanece uma decisão de projeto, não uma melhora de usabilidade demonstrada.
+
+Na visão computacional, os testes exploratórios orientaram as regras, mas não fornecem métricas independentes da versão final. O reconhecimento de uma sequência compatível com a tomada também não comprova deglutição. É necessário avaliar sequências rotuladas, incluindo gestos semelhantes, oclusões e condições de iluminação variadas.
+
+A avaliação textual do agente mostrou redução de solicitações de escrita antes da confirmação e identificou erro de horário que o primeiro verificador automático não detectou. O resultado reforça a necessidade de avaliar tanto o controle das ações quanto a exatidão das respostas. A revisão de \citeonline{LARANJO2018} também aponta limitações na avaliação da segurança de agentes conversacionais. Alterações de instrução, modelo ou esforço de raciocínio exigem nova verificação; os resultados da v28 não são automaticamente transferíveis a versões posteriores ou à cadeia de voz.
+
+A política de aprovação usada na avaliação bloqueava as escritas, enquanto o caminho de produção possuía condições diferentes. Por isso, a ausência de escrita precoce observada não constitui garantia geral. Os testes das ferramentas MCP verificam outra camada e não podem ser convertidos em número de conversas, doses ou usuários.
+
+\subsection{Implantação e proteção dos dados}
+Os perfis por chave e o arquivamento com contexto explícito melhoram a organização do acesso, mas a validação integral requer conferir a correspondência entre pessoa selecionada, relay e conexão MCP. Conta compartilhada, privilégios que contornam políticas por linha e avaliação concentrada em um paciente restringem as conclusões sobre isolamento individual.
+
+A correção aplicada diretamente ao contêiner precisa integrar uma imagem versionada para que sua implantação seja reproduzível. A demonstração também requer segregação do aparelho real e restauração previsível dos cadastros. O uso de paciente fictício não elimina o risco de publicar uma configuração no mesmo equipamento.
+
+Conversas e receitas podem ser processadas no Azure, enquanto a análise visual ocorre localmente. Finalidade e retenção precisam considerar esses caminhos distintos. Houve relato de exposição de credenciais em uma saída de ferramenta, sem comprovação de rotação concluída no material analisado; portanto, não se caracteriza o ambiente como auditado.
+
+\subsection{Alcance do trabalho}
+Os resultados caracterizam um protótipo em desenvolvimento, com versões sucessivas e ensaios exploratórios. A comparação com a literatura situa suas escolhas de integração, mas não demonstra superioridade em adesão, autonomia ou segurança clínica. Permanecem prioritárias a contagem independente sob configuração fixa, a avaliação quantitativa da visão e os testes de ponta a ponta nas versões publicadas. Estudos com pessoas dependem de planejamento e aprovação institucional e ética antes da coleta.

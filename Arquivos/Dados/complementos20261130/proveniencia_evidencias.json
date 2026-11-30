@@ -3,8 +3,9 @@
     "id": "E01",
     "arquivo": "Capitulos/15_resultados.tex",
     "alcance": "Histórico de ensaios e resultados; não é a configuração final única.",
-    "sha256": "1f7b1e833e3dd1374d5dbfc06d82401e24e0afc85f16a8b9c440be10da144803",
-    "tipo": "arquivo"
+    "sha256": "7a277d3dad9d09733ee811eba99c2e86204b9d40067739352225451924fcc15c",
+    "tipo": "arquivo",
+    "sha256_antes_revisao_editorial": "1f7b1e833e3dd1374d5dbfc06d82401e24e0afc85f16a8b9c440be10da144803"
   },
   {
     "id": "E01",

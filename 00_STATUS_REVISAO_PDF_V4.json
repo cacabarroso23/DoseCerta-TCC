@@ -1,0 +1,27 @@
+{
+  "revisao": "PDF recebido em 2026-11-30; alterações nos fontes, sem recompilação",
+  "compilacao_executada": false,
+  "pdf_revisado_gerado": false,
+  "motivo": "pdfLaTeX e BibTeX indisponíveis",
+  "alteracoes": [
+    "Classificação das estruturas pelo conteúdo central: 21 quadros e 13 tabelas",
+    "Títulos completos nos cabeçalhos de continuação",
+    "Concordância das chamadas e legendas ajustadas ao conteúdo das fotografias",
+    "Cinco montagens do guia reorganizadas, sem redimensionar as capturas individuais"
+  ],
+  "testes": {
+    "quadros_tabelas": 15,
+    "editorial": 9,
+    "complementos": 15,
+    "regressao": 19,
+    "integridade_estatica": "sem erros"
+  },
+  "conferencia_visual_limitada": "Prancha de miniaturas dos 23 desenhos recuperados e montagens 1 e 3 inspecionadas; não substitui conferência de detalhes nem revisão do PDF recompilado",
+  "recuperacao": "Sete imagens raster recuperadas do PDF; 23 desenhos reconstruídos de objetos vetoriais incorporados. Não se afirma identidade binária com o CAD original.",
+  "manifestos": "Manifestos anteriores preservados como históricos; MANIFESTO_ENTREGA_V4_SHA256.json identifica o conteúdo atual.",
+  "pendente": [
+    "Compilar LaTeX/BibTeX",
+    "Conferir paginação, listas, referências e quebras após compilação",
+    "Conferir cotas e detalhes dos desenhos recuperados com o original CAD"
+  ]
+}
