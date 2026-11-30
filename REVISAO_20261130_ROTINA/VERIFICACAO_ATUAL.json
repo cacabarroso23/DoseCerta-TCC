@@ -1,0 +1,34 @@
+{
+  "reachable_tex_files": 53,
+  "modified_tex_files": 19,
+  "missing_inputs": [],
+  "duplicate_labels": {},
+  "undefined_references": [],
+  "missing_graphics": [],
+  "undefined_citations": [],
+  "brace_errors": [],
+  "environment_errors": [],
+  "new_or_modified_tex_not_reachable": [],
+  "all_delivery_files": 49,
+  "data_aprovacao": "02 de dezembro de 2026",
+  "ordem_pre_textual": [
+    "folhadeaprovacao",
+    "dedicatoria",
+    "agradecimentos"
+  ],
+  "estruturas_reclassificadas_como_quadros": 22,
+  "tabelas_numericas_mantidas": 14,
+  "imagens_novas_incorporadas": 29,
+  "capturas_originais_no_acervo": 52,
+  "etapas_manual_preservadas": 16,
+  "passos_numerados_guia_preservados": 19,
+  "passos_guia_nao_presentes_no_acervo": [
+    2,
+    3
+  ],
+  "bibliografia_anterior_preservada": true,
+  "imagens_integrais_identicas_a_origem": true,
+  "compilacao_latex_executada": false,
+  "motivo_nao_compilado": "Nenhum motor TeX disponível no ambiente. Não há PDF recompilado nem validação visual de paginação.",
+  "escopo_verificacao_imagens": "As imagens novas foram decodificadas e validadas; caminhos preexistentes também foram comparados com a árvore do repositório, sem obter novamente esses binários."
+}

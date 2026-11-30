@@ -1,0 +1,219 @@
+{
+  "total_recebido": 52,
+  "recortes_guia": {
+    "1": {
+      "origem": "Screenshot 2026-11-30 011058.png",
+      "caixa_pixels": [
+        696,
+        124,
+        1204,
+        744
+      ]
+    },
+    "2": {
+      "origem": "Screenshot 2026-11-30 011119.png",
+      "caixa_pixels": [
+        696,
+        416,
+        1204,
+        868
+      ]
+    },
+    "3": {
+      "origem": "Screenshot 2026-11-30 011146.png",
+      "caixa_pixels": [
+        692,
+        364,
+        1200,
+        864
+      ]
+    },
+    "4": {
+      "origem": "Screenshot 2026-11-30 011159.png",
+      "caixa_pixels": [
+        696,
+        388,
+        1204,
+        860
+      ]
+    },
+    "5": {
+      "origem": "Screenshot 2026-11-30 011216.png",
+      "caixa_pixels": [
+        696,
+        364,
+        1204,
+        864
+      ]
+    },
+    "6": {
+      "origem": "Screenshot 2026-11-30 011228.png",
+      "caixa_pixels": [
+        696,
+        332,
+        1204,
+        860
+      ]
+    },
+    "8": {
+      "origem": "Screenshot 2026-11-30 011252.png",
+      "caixa_pixels": [
+        696,
+        360,
+        1204,
+        864
+      ]
+    },
+    "9": {
+      "origem": "Screenshot 2026-11-30 011302.png",
+      "caixa_pixels": [
+        696,
+        388,
+        1204,
+        860
+      ]
+    },
+    "10": {
+      "origem": "Screenshot 2026-11-30 011312.png",
+      "caixa_pixels": [
+        696,
+        336,
+        1204,
+        864
+      ]
+    },
+    "11": {
+      "origem": "Screenshot 2026-11-30 011326.png",
+      "caixa_pixels": [
+        696,
+        336,
+        1204,
+        864
+      ]
+    },
+    "14": {
+      "origem": "Screenshot 2026-11-30 011359.png",
+      "caixa_pixels": [
+        696,
+        336,
+        1204,
+        864
+      ]
+    },
+    "15": {
+      "origem": "Screenshot 2026-11-30 011410.png",
+      "caixa_pixels": [
+        696,
+        336,
+        1204,
+        864
+      ]
+    },
+    "16": {
+      "origem": "Screenshot 2026-11-30 011424.png",
+      "caixa_pixels": [
+        696,
+        368,
+        1204,
+        868
+      ]
+    },
+    "17": {
+      "origem": "Screenshot 2026-11-30 011436.png",
+      "caixa_pixels": [
+        696,
+        336,
+        1204,
+        864
+      ]
+    },
+    "18": {
+      "origem": "Screenshot 2026-11-30 011452.png",
+      "caixa_pixels": [
+        696,
+        336,
+        1204,
+        864
+      ]
+    },
+    "19": {
+      "origem": "Screenshot 2026-11-30 011502.png",
+      "caixa_pixels": [
+        696,
+        308,
+        1204,
+        856
+      ]
+    },
+    "20": {
+      "origem": "Screenshot 2026-11-30 011512.png",
+      "caixa_pixels": [
+        696,
+        308,
+        1204,
+        860
+      ]
+    },
+    "21": {
+      "origem": "Screenshot 2026-11-30 011523.png",
+      "caixa_pixels": [
+        696,
+        120,
+        1204,
+        648
+      ]
+    },
+    "22": {
+      "origem": "Screenshot 2026-11-30 011535.png",
+      "caixa_pixels": [
+        696,
+        360,
+        1204,
+        860
+      ]
+    },
+    "23": {
+      "origem": "Screenshot 2026-11-30 011544.png",
+      "caixa_pixels": [
+        696,
+        168,
+        1204,
+        704
+      ]
+    }
+  },
+  "telas_integrais": {
+    "tela_25.png": "Screenshot 2026-11-30 011604.png",
+    "tela_26.png": "Screenshot 2026-11-30 011628.png",
+    "tela_28.png": "Screenshot 2026-11-30 011651.png",
+    "tela_29.png": "Screenshot 2026-11-30 011701.png",
+    "tela_31.png": "Screenshot 2026-11-30 011734.png",
+    "tela_32.png": "Screenshot 2026-11-30 011746.png",
+    "tela_34.png": "Screenshot 2026-11-30 011815.png",
+    "tela_35.png": "Screenshot 2026-11-30 011842.png",
+    "tela_37.png": "Screenshot 2026-11-30 012346.png",
+    "tela_38.png": "Screenshot 2026-11-30 012355.png",
+    "tela_39.png": "Screenshot 2026-11-30 012405.png",
+    "tela_40.png": "Screenshot 2026-11-30 012414.png",
+    "tela_41.png": "Screenshot 2026-11-30 012423.png",
+    "tela_42.png": "Screenshot 2026-11-30 012430.png",
+    "tela_43.png": "Screenshot 2026-11-30 012439.png",
+    "tela_44.png": "Screenshot 2026-11-30 012452.png",
+    "tela_45.png": "Screenshot 2026-11-30 012501.png",
+    "tela_46.png": "Screenshot 2026-11-30 012512.png",
+    "tela_47.png": "Screenshot 2026-11-30 012520.png",
+    "tela_48.png": "Screenshot 2026-11-30 012528.png",
+    "tela_49.png": "Screenshot 2026-11-30 012540.png",
+    "tela_50.png": "Screenshot 2026-11-30 012552.png",
+    "tela_51.png": "Screenshot 2026-11-30 012618.png",
+    "tela_52.png": "Screenshot 2026-11-30 012717.png"
+  },
+  "nao_incorporados": {
+    "7, 12, 13": "Repetições dos passos de sininho e revisão de tomada",
+    "24": "Fragmento de 35 x 3 pixels",
+    "27": "Repetição da tela de rotinas",
+    "30": "Versão parcial do painel de conexão, preservado integralmente na tela 31",
+    "33": "Recorte isolado do ícone do assistente, já presente nas telas",
+    "36": "Recorte isolado do cabeçalho do manual"
+  }
+}

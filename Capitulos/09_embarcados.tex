@@ -90,18 +90,9 @@ A retenção do estado de manutenção evita que a interrupção da sessão seja
 A configuração instalada deve ser identificada por versão e manifesto de gravação.
 Essa identificação conecta o firmware às rotinas da central, apresentadas no item seguinte, e aos testes de interrupção, duplicata e recuperação.
 \subsection{Calibração ativa, persistência de posição e retomada}
-A calibração relaciona posições e leituras, incluindo amostragem parada na cavidade de referência.
-Durante a varredura, acesso ao cartão, observadores e abertura de bancos são evitados no caminho crítico; a sinalização interna não deve concorrer com a aquisição.
-Os valores obtidos e suas limitações são apresentados na Seção~\ref{cap:resultados}.
-A posição fica no arquivo \texttt{slot\_pose.json}.
-Antes do movimento é marcada como em andamento; após o reconhecimento, a referência é atualizada pela contagem devolvida pelo firmware.
-A restauração depende da identidade da placa, versão, modelo, calibração e encerramento conhecido da sessão anterior.
-Movimento sem contagem confirmada, troca incompatível ou referência inconsistente impedem sua reutilização.
-Giro manual, travamento com perda de passos e erro acumulado do período permanecem limites dessa estratégia sem encoder.
-Na configuração documentada, a saída está uma cavidade à frente do sensor: o ciclo avança 820 fases e retorna para releitura.
-Se a unidade permanecer retida, podem ocorrer até duas tentativas com balanço de $-80/+80$ fases e pausa de 0,5 s, respeitando o tempo disponível da sessão.
-O retorno do sensor a vazio não mede a queda no coletor.
-A pergunta ``Quantos caíram?'' e a resposta humana permanecem independentes; a redução do estoque não deve ser inferida apenas da câmera ou do ADC.
+A calibração relaciona posições e leituras, incluindo amostragem parada na cavidade de referência. Durante a varredura, acesso ao cartão, observadores e abertura de bancos são evitados no caminho crítico; a sinalização interna não deve concorrer com a aquisição. Os valores obtidos e suas limitações são apresentados na Seção~\ref{cap:resultados}. A posição fica no arquivo \texttt{slot\_pose.json}. Antes do movimento é marcada como em andamento; após o reconhecimento, a referência é atualizada pela contagem devolvida pelo firmware. A restauração depende da identidade da placa, versão, modelo, calibração e encerramento conhecido da sessão anterior. Movimento sem contagem confirmada, troca incompatível ou referência inconsistente impedem sua reutilização.
+
+Giro manual, travamento com perda de passos e erro acumulado do período permanecem limites dessa estratégia sem encoder. Na configuração documentada, a saída está uma cavidade à frente do sensor: o ciclo avança 820 fases e retorna para releitura. Se a unidade permanecer retida, podem ocorrer até duas tentativas com balanço de $-80/+80$ fases e pausa de 0,5 s, respeitando o tempo disponível da sessão. O retorno do sensor a vazio não mede a queda no coletor. A pergunta ``Quantos caíram?'' e a resposta humana permanecem independentes; a redução do estoque não deve ser inferida apenas da câmera ou do ADC.
 \subsection{Manutenção e sinalização na configuração atual}
 No Oficial, uma saída sem resposta bloqueia novos giros, mas não os testes sem motor nem a liberação sem giro.
 A liberação de uma dispensação em revisão não executa movimento e pode invalidar a posição, exigindo posterior localização com disco vazio.

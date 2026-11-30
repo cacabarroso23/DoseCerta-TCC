@@ -3,11 +3,19 @@
 A matriz abaixo relaciona evidências disponíveis e lacunas de aceite.
 ``Parcial'' não é atendimento integral nem porcentagem de conclusão.
 Os critérios de aceitação discutidos na Seção~\ref{cap:requisitos} permanecem dependentes de protocolo e aprovação; a matriz usa os mesmos identificadores e conserva a diferença entre operação registrada e saída física.
-{\small\setlength{\tabcolsep}{3pt}
-\begin{longtable}{p{\dimexpr0.12\linewidth-2\tabcolsep\relax}p{\dimexpr0.37\linewidth-2\tabcolsep\relax}p{\dimexpr0.40\linewidth-2\tabcolsep\relax}}
-\caption{Requisitos, evidências disponíveis e aceite ainda necessário}\label{tab:ap-matriz}\\
+{\small\SingleSpacing\setlength{\tabcolsep}{3pt}
+\begin{quadrolongo}{|>{\raggedright\arraybackslash}p{\dimexpr0.12\linewidth-2\tabcolsep-2\arrayrulewidth\relax}|>{\raggedright\arraybackslash}p{\dimexpr0.37\linewidth-2\tabcolsep-2\arrayrulewidth\relax}|>{\raggedright\arraybackslash}p{\dimexpr0.40\linewidth-2\tabcolsep-2\arrayrulewidth\relax}|}
+
+\caption{Requisitos, evidências disponíveis e aceite ainda necessário}\label{qua:ap-matriz}\\
 \hline\textbf{ID} & \textbf{Evidência disponível} & \textbf{Lacuna de aceite}\\\hline\endfirsthead
+\multicolumn{3}{l}{\footnotesize Quadro~\thequadro{} (continuação)}\\
+
 \hline\textbf{ID} & \textbf{Evidência disponível} & \textbf{Lacuna de aceite}\\\hline\endhead
+\multicolumn{3}{r}{\footnotesize Continua na próxima página}\\
+\endfoot
+\multicolumn{3}{p{\dimexpr\linewidth-2\tabcolsep\relax}}{\fontsize{10}{12}\selectfont\raggedright\arraybackslash Fonte: Elaboração própria.}\\
+\endlastfoot
+
 RF01 & Histórico e reteste 0.9.8: 9/9 doses, 15 unidades, contagem no copo & Campanha prolongada, diferentes unidades e detecção na saída\\\hline
 RF02 & Associação e sinais descritos; montagem fotografada & Conferência física de cada posição e associação\\\hline
 RF03 & Agenda executada em bancada, com e sem rede & Conferir luz, som e presença na sequência completa; início por agenda não comprova todas as etapas\\\hline
@@ -28,12 +36,14 @@ RNF05 & JWT; perfis MCP por chave e testes limitados de separação na atualiza�
 RNF06 & Inventário de releases e versões & Manifesto sanitizado da configuração final e dependências\\\hline
 RNF07 & Fotos dos encaixes e quatro contatos & Inserção energizada, continuidade e integridade do barramento\\\hline
 RNF08 & Care, jornada descrita e achados automáticos de acessibilidade & Corrigir contraste/nomes; avaliar tarefas com participantes\\\hline
-RF13-APP & 27 cenários em três rodadas; suítes com falhas e quatro ignorados no Care & Corrigir e retestar; ampliar sessão e tarefas autenticadas reais\\\hline
-RF14-VIS & Método de visão documentado & Avaliar sequências rotuladas da versão final\\\hline
-RF15-AG & v28: 210 conversas e 0/80 solicitações precoces; MCP: 812 testes na atualização de perfis & Retestar v31/v32/demo e voz; confirmar horário, perfil e efeitos persistidos\\\hline
+RF13-\allowbreak{}APP & 27 cenários em três rodadas; suítes com falhas e quatro ignorados no Care & Corrigir e retestar; ampliar sessão e tarefas autenticadas reais\\\hline
+RF14-\allowbreak{}VIS & Método de visão documentado & Avaliar sequências rotuladas da versão final\\\hline
+RF15-\allowbreak{}AG & v28: 210 conversas e 0/80 solicitações precoces; MCP: 812 testes na atualização de perfis & Retestar v31/v32/demo e voz; confirmar horário, perfil e efeitos persistidos\\\hline
 RNF09-IA & Agente: 40/40 casos de saúde; 20/20 recusas de escopo & Ampliar cenários adversariais, áudio e avaliação da visão\\\hline
 RNF10-DADOS & Registros locais e centrais com origem & Matriz de acesso, retenção e auditoria de todas as observações\\\hline
-\end{longtable}\noindent Fonte: Elaboração própria.\par}
+\end{quadrolongo}
+}
+
 Os retestes já executados estão na Seção~\ref{sec:reteste-rede-2911}; as verificações do app estão na Seção~\ref{sec:result-app}. Os blocos propostos abaixo continuam sendo uma campanha ampliada, não uma conversão desses casos exploratórios em aceite integral.
 \section{Protocolo de bancada e alcance}
 O protocolo a seguir é um instrumento para uma campanha controlada, ainda sujeito à aprovação dos critérios e da amostragem.
@@ -57,17 +67,23 @@ Três travamentos consecutivos interrompem o bloco; após qualquer ajuste mecân
 Reiniciar não autoriza apagar as tentativas desfavoráveis.
 Ensaios sem contagem ou sem fotografia são considerados inválidos e reportados como tal.
 \section{Blocos e critérios de aceitação}
-{\small\setlength{\tabcolsep}{3pt}\begin{longtable}{p{\dimexpr0.06\linewidth-2\tabcolsep\relax}p{\dimexpr0.4\linewidth-2\tabcolsep\relax}p{\dimexpr0.07\linewidth-2\tabcolsep\relax}p{\dimexpr0.37\linewidth-2\tabcolsep\relax}}
-\caption{Blocos e critérios propostos, ainda não aprovados nem executados}\label{tab:ap-blocos}\\
-\hline\textbf{Bloco} & \textbf{Ensaio} & \textbf{N} & \textbf{Critério}\\\hline\endfirsthead
-\hline\textbf{Bloco} & \textbf{Ensaio} & \textbf{N} & \textbf{Critério}\\\hline\endhead
+\par\addvspace{\intextsep}
+\noindent\begin{minipage}{\linewidth}
+\captionsetup{type=quadro,position=top}
+\caption{Blocos e critérios propostos, ainda não aprovados nem executados}\label{qua:ap-blocos}
+\centering\small\SingleSpacing\setlength{\tabcolsep}{3pt}
+\begin{tabular}{|>{\raggedright\arraybackslash}p{\dimexpr0.06\linewidth-2\tabcolsep-2\arrayrulewidth\relax}|>{\raggedright\arraybackslash}p{\dimexpr0.4\linewidth-2\tabcolsep-2\arrayrulewidth\relax}|>{\raggedright\arraybackslash}p{\dimexpr0.07\linewidth-2\tabcolsep-2\arrayrulewidth\relax}|>{\raggedright\arraybackslash}p{\dimexpr0.37\linewidth-2\tabcolsep-2\arrayrulewidth\relax}|}
+\hline\textbf{Bloco} & \textbf{Ensaio} & \textbf{N} & \textbf{Critério}\\\hline
 A & Dispensação de uma unidade & 50 & Pelo menos 90\% com exatamente uma unidade; nenhuma dose extra\\\hline
 B & Dispensação de duas unidades & 20 & Pelo menos 85\% com exatamente duas; nenhuma dose extra\\\hline
 C & Falhas controladas, com procedimento seguro aprovado (rede, reinício e alimentação) & 20 & Nenhum movimento repetido; estado incerto sinalizado\\\hline
 D & Leitura do sensor com cavidade vazia e ocupada & 60 & Faixas sem sobreposição; pelo menos 95\% corretas\\\hline
 E & Sinalização luminosa por posição e cor & 12 & Todas corretas\\\hline
 F & Agenda sem internet (RTC ativo, energia de retenção e comissionamento) & 5 & Todas no horário\\\hline
-\end{longtable}}{\small\noindent Fonte: Elaboração própria.\par}
+\end{tabular}
+\par\smallskip{\fontsize{10}{12}\selectfont\raggedright\noindent Fonte: Elaboração própria.\par}
+\end{minipage}\par\addvspace{\intextsep}
+
 Em todos os blocos, o estoque do aplicativo deve coincidir com a contagem física.
 Caso a amostragem e a independência sejam justificadas, as proporções deverão ser acompanhadas de intervalo de Wilson de 95\%, com numerador, denominador, exclusões e inconclusivos explícitos.
 Esses intervalos não corrigem viés de seleção, ajuste durante o teste ou repetição dependente no mesmo conjunto.
@@ -79,8 +95,11 @@ Os campos de operação, resultado, sensor, estoque e tempo poderão ser extraí
 Os blocos A e B fornecem dados para RF01 e RF04; D complementa RF04; E verifica RF02 e parte de RF12.
 As tentativas da preparação caracterizam RF05.
 C informa RNF02 e RNF03; F se refere à continuidade de RNF01, condicionada ao comissionamento temporal.
-RF06 e RF13-APP requerem também registros de origem, autenticação e acompanhamento.
+RF06 e RF13-\allowbreak{}APP requerem também registros de origem, autenticação e acompanhamento.
 Os demais requisitos da matriz permanecem sujeitos a ensaios específicos; a campanha não encerra automaticamente todos os 25 requisitos.
 
 % Aviso editorial da cópia de revisão; não integra a prosa acadêmica.
 \pendencia{TST05}{Conferir a matriz requisito--teste--evidência e aprovar ou revisar os critérios propostos. Completar fichas apenas com registros reais; itens não executados devem continuar identificados como não avaliados, sem transformar a matriz em aceite integral.}
+
+% Guia visual acrescentado em 30/11/2026.
+\input{PosTextual/roteiro_visual_usuario}

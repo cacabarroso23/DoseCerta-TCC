@@ -1,0 +1,408 @@
+{
+  "tabelas_quadros_curtos_inteiros": [
+    {
+      "arquivo": "PosTextual/esquema_documental.tex",
+      "rotulo": "qua:pinagem_documental",
+      "linhas_dados": 7
+    },
+    {
+      "arquivo": "PosTextual/eletrica_detalhada.tex",
+      "rotulo": "qua:eletrica-gpio",
+      "linhas_dados": 4
+    },
+    {
+      "arquivo": "PosTextual/apendices.tex",
+      "rotulo": "qua:ap-blocos",
+      "linhas_dados": 6
+    },
+    {
+      "arquivo": "PosTextual/anexos.tex",
+      "rotulo": "qua:especificacoes-externas",
+      "linhas_dados": 5
+    },
+    {
+      "arquivo": "Capitulos/tabela_ensaios_simulado.tex",
+      "rotulo": "tab:ensaios-simulado",
+      "linhas_dados": 7
+    },
+    {
+      "arquivo": "Capitulos/tabela_ensaios.tex",
+      "rotulo": "tab:ensaios-dispensacao",
+      "linhas_dados": 8
+    },
+    {
+      "arquivo": "Capitulos/tabela_ensaios.tex",
+      "rotulo": "tab:indicadores-dispensacao",
+      "linhas_dados": 10
+    },
+    {
+      "arquivo": "Capitulos/18_atualizacoes_demo.tex",
+      "rotulo": "tab:resultados-2811",
+      "linhas_dados": 6
+    },
+    {
+      "arquivo": "Capitulos/18_atualizacoes_demo.tex",
+      "rotulo": "qua:arquivamento-2811",
+      "linhas_dados": 6
+    },
+    {
+      "arquivo": "Capitulos/18_atualizacoes_demo.tex",
+      "rotulo": "qua:implantacao-2811",
+      "linhas_dados": 5
+    },
+    {
+      "arquivo": "Capitulos/15c_resultados_app.tex",
+      "rotulo": "tab:app-suites",
+      "linhas_dados": 4
+    },
+    {
+      "arquivo": "Capitulos/15c_resultados_app.tex",
+      "rotulo": "qua:app-falhas",
+      "linhas_dados": 8
+    },
+    {
+      "arquivo": "Capitulos/15c_resultados_app.tex",
+      "rotulo": "tab:app-axe",
+      "linhas_dados": 8
+    },
+    {
+      "arquivo": "Capitulos/15c_resultados_app.tex",
+      "rotulo": "tab:app-lighthouse",
+      "linhas_dados": 4
+    },
+    {
+      "arquivo": "Capitulos/15b_reteste_rede_20261129.tex",
+      "rotulo": "tab:reteste-etapas-final",
+      "linhas_dados": 6
+    },
+    {
+      "arquivo": "Capitulos/15_resultados.tex",
+      "rotulo": "tab:result-sessoes",
+      "linhas_dados": 2
+    },
+    {
+      "arquivo": "Capitulos/15_resultados.tex",
+      "rotulo": "tab:result-ciclos",
+      "linhas_dados": 4
+    },
+    {
+      "arquivo": "Capitulos/15_resultados.tex",
+      "rotulo": "tab:result-software",
+      "linhas_dados": 7
+    },
+    {
+      "arquivo": "Capitulos/15_resultados.tex",
+      "rotulo": "tab:agente-mcp-latencia",
+      "linhas_dados": 2
+    },
+    {
+      "arquivo": "Capitulos/15_resultados.tex",
+      "rotulo": "tab:agente-comportamento",
+      "linhas_dados": 8
+    },
+    {
+      "arquivo": "Capitulos/15_resultados.tex",
+      "rotulo": "tab:dados-volume",
+      "linhas_dados": 4
+    },
+    {
+      "arquivo": "Capitulos/13_agente_ia.tex",
+      "rotulo": "qua:13-1",
+      "linhas_dados": 8
+    },
+    {
+      "arquivo": "Capitulos/12_visao_computacional.tex",
+      "rotulo": "qua:vis-parametros",
+      "linhas_dados": 10
+    },
+    {
+      "arquivo": "Capitulos/10b_dados_rastreabilidade.tex",
+      "rotulo": "qua:dados-local",
+      "linhas_dados": 7
+    },
+    {
+      "arquivo": "Capitulos/10b_dados_rastreabilidade.tex",
+      "rotulo": "qua:dados-central",
+      "linhas_dados": 7
+    },
+    {
+      "arquivo": "Capitulos/07a_proposta_armazenamento.tex",
+      "rotulo": "qua:horizontes-armazenamento",
+      "linhas_dados": 3
+    },
+    {
+      "arquivo": "Capitulos/05_requisitos.tex",
+      "rotulo": "qua:05-2",
+      "linhas_dados": 8
+    },
+    {
+      "arquivo": "Capitulos/05_requisitos.tex",
+      "rotulo": "qua:05-3",
+      "linhas_dados": 5
+    },
+    {
+      "arquivo": "Capitulos/03_estado_da_arte.tex",
+      "rotulo": "qua:solucoes-existentes",
+      "linhas_dados": 5
+    },
+    {
+      "arquivo": "Capitulos/02d_armazenamento.tex",
+      "rotulo": "qua:restricoes-armazenamento",
+      "linhas_dados": 5
+    }
+  ],
+  "estruturas_extensas_com_continuacao": [
+    {
+      "arquivo": "PosTextual/eletrica_detalhada.tex",
+      "rotulo": "qua:materiais-instalados",
+      "linhas_dados": 17
+    },
+    {
+      "arquivo": "PosTextual/apendices.tex",
+      "rotulo": "qua:ap-matriz",
+      "linhas_dados": 25
+    },
+    {
+      "arquivo": "Capitulos/15c_resultados_app.tex",
+      "rotulo": "qua:app-e2e",
+      "linhas_dados": 27
+    },
+    {
+      "arquivo": "Capitulos/13_agente_ia.tex",
+      "rotulo": "qua:13-versoes",
+      "linhas_dados": 13
+    },
+    {
+      "arquivo": "Capitulos/07_projeto_mecanico.tex",
+      "rotulo": "qua:v75-dimensoes",
+      "linhas_dados": 14
+    },
+    {
+      "arquivo": "Capitulos/05_requisitos.tex",
+      "rotulo": "qua:05-1",
+      "linhas_dados": 12
+    }
+  ],
+  "paragrafos_divididos": [
+    {
+      "arquivo": "Capitulos/04_metodologia.tex",
+      "palavras_antes": 190,
+      "paragrafos_depois": 2
+    },
+    {
+      "arquivo": "Capitulos/04_metodologia.tex",
+      "palavras_antes": 168,
+      "paragrafos_depois": 2
+    },
+    {
+      "arquivo": "Capitulos/04_metodologia.tex",
+      "palavras_antes": 147,
+      "paragrafos_depois": 2
+    },
+    {
+      "arquivo": "Capitulos/05_requisitos.tex",
+      "palavras_antes": 153,
+      "paragrafos_depois": 2
+    },
+    {
+      "arquivo": "Capitulos/06_arquitetura.tex",
+      "palavras_antes": 134,
+      "paragrafos_depois": 2
+    },
+    {
+      "arquivo": "Capitulos/06_arquitetura.tex",
+      "palavras_antes": 141,
+      "paragrafos_depois": 2
+    },
+    {
+      "arquivo": "Capitulos/07_projeto_mecanico.tex",
+      "palavras_antes": 144,
+      "paragrafos_depois": 2
+    },
+    {
+      "arquivo": "Capitulos/07_projeto_mecanico.tex",
+      "palavras_antes": 143,
+      "paragrafos_depois": 2
+    },
+    {
+      "arquivo": "Capitulos/08_projeto_eletronico.tex",
+      "palavras_antes": 286,
+      "paragrafos_depois": 3
+    },
+    {
+      "arquivo": "Capitulos/09_embarcados.tex",
+      "palavras_antes": 203,
+      "paragrafos_depois": 2
+    },
+    {
+      "arquivo": "Capitulos/10_backend.tex",
+      "palavras_antes": 287,
+      "paragrafos_depois": 3
+    },
+    {
+      "arquivo": "Capitulos/10_backend.tex",
+      "palavras_antes": 174,
+      "paragrafos_depois": 2
+    },
+    {
+      "arquivo": "Capitulos/10b_dados_rastreabilidade.tex",
+      "palavras_antes": 131,
+      "paragrafos_depois": 2
+    },
+    {
+      "arquivo": "Capitulos/10b_dados_rastreabilidade.tex",
+      "palavras_antes": 176,
+      "paragrafos_depois": 2
+    },
+    {
+      "arquivo": "Capitulos/10b_dados_rastreabilidade.tex",
+      "palavras_antes": 290,
+      "paragrafos_depois": 3
+    },
+    {
+      "arquivo": "Capitulos/11_aplicativo.tex",
+      "palavras_antes": 211,
+      "paragrafos_depois": 3
+    },
+    {
+      "arquivo": "Capitulos/11_aplicativo.tex",
+      "palavras_antes": 139,
+      "paragrafos_depois": 2
+    },
+    {
+      "arquivo": "Capitulos/11_aplicativo.tex",
+      "palavras_antes": 262,
+      "paragrafos_depois": 3
+    },
+    {
+      "arquivo": "Capitulos/11_aplicativo.tex",
+      "palavras_antes": 147,
+      "paragrafos_depois": 2
+    },
+    {
+      "arquivo": "Capitulos/12_visao_computacional.tex",
+      "palavras_antes": 192,
+      "paragrafos_depois": 3
+    },
+    {
+      "arquivo": "Capitulos/12_visao_computacional.tex",
+      "palavras_antes": 175,
+      "paragrafos_depois": 2
+    },
+    {
+      "arquivo": "Capitulos/12_visao_computacional.tex",
+      "palavras_antes": 210,
+      "paragrafos_depois": 3
+    },
+    {
+      "arquivo": "Capitulos/13_agente_ia.tex",
+      "palavras_antes": 241,
+      "paragrafos_depois": 3
+    },
+    {
+      "arquivo": "Capitulos/14_testes.tex",
+      "palavras_antes": 177,
+      "paragrafos_depois": 2
+    },
+    {
+      "arquivo": "Capitulos/14_testes.tex",
+      "palavras_antes": 169,
+      "paragrafos_depois": 2
+    },
+    {
+      "arquivo": "Capitulos/15_resultados.tex",
+      "palavras_antes": 175,
+      "paragrafos_depois": 2
+    },
+    {
+      "arquivo": "Capitulos/15_resultados.tex",
+      "palavras_antes": 175,
+      "paragrafos_depois": 2
+    },
+    {
+      "arquivo": "Capitulos/15_resultados.tex",
+      "palavras_antes": 167,
+      "paragrafos_depois": 2
+    },
+    {
+      "arquivo": "Capitulos/15_resultados.tex",
+      "palavras_antes": 144,
+      "paragrafos_depois": 2
+    },
+    {
+      "arquivo": "Capitulos/15_resultados.tex",
+      "palavras_antes": 140,
+      "paragrafos_depois": 2
+    },
+    {
+      "arquivo": "Capitulos/15_resultados.tex",
+      "palavras_antes": 146,
+      "paragrafos_depois": 2
+    },
+    {
+      "arquivo": "Capitulos/15_resultados.tex",
+      "palavras_antes": 134,
+      "paragrafos_depois": 2
+    },
+    {
+      "arquivo": "Capitulos/15_resultados.tex",
+      "palavras_antes": 142,
+      "paragrafos_depois": 2
+    },
+    {
+      "arquivo": "Capitulos/15_resultados.tex",
+      "palavras_antes": 186,
+      "paragrafos_depois": 2
+    },
+    {
+      "arquivo": "Capitulos/15_resultados.tex",
+      "palavras_antes": 139,
+      "paragrafos_depois": 2
+    },
+    {
+      "arquivo": "Capitulos/15c_resultados_app.tex",
+      "palavras_antes": 169,
+      "paragrafos_depois": 2
+    },
+    {
+      "arquivo": "Capitulos/16_discussao.tex",
+      "palavras_antes": 182,
+      "paragrafos_depois": 2
+    },
+    {
+      "arquivo": "Capitulos/16_discussao.tex",
+      "palavras_antes": 305,
+      "paragrafos_depois": 4
+    },
+    {
+      "arquivo": "Capitulos/16_discussao.tex",
+      "palavras_antes": 147,
+      "paragrafos_depois": 2
+    },
+    {
+      "arquivo": "Capitulos/16_discussao.tex",
+      "palavras_antes": 234,
+      "paragrafos_depois": 3
+    },
+    {
+      "arquivo": "Capitulos/17_conclusao.tex",
+      "palavras_antes": 153,
+      "paragrafos_depois": 2
+    },
+    {
+      "arquivo": "Capitulos/17_conclusao.tex",
+      "palavras_antes": 307,
+      "paragrafos_depois": 4
+    },
+    {
+      "arquivo": "Capitulos/17_conclusao.tex",
+      "palavras_antes": 180,
+      "paragrafos_depois": 2
+    },
+    {
+      "arquivo": "Capitulos/17a_validacao_armazenamento.tex",
+      "palavras_antes": 358,
+      "paragrafos_depois": 4
+    }
+  ]
+}

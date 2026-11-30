@@ -47,6 +47,13 @@
 \usepackage{multicol}
 \usepackage{multirow}
 \usepackage{longtable}
+% Quadros extensos: o caption/longtable usa o contador e a lista do tipo quadro.
+% Não se coloca longtable dentro de um float, para preservar quebras de página.
+\providecommand{\LTcaptype}{table}
+\newenvironment{quadrolongo}[1]{%
+  \renewcommand{\LTcaptype}{quadro}%
+  \begin{longtable}{#1}%
+}{\end{longtable}}
 \usepackage{threeparttablex}
 \usepackage{array}
 % Suporte ao conteúdo técnico, sem substituir a tipografia institucional.
@@ -54,26 +61,17 @@
 \usepackage{tabularx}
 \usepackage{amsmath}
 \usepackage{classe/ABNT6023-10520}
+\Urlmuskip=0mu plus 1mu
+\expandafter\def\expandafter\UrlBreaks\expandafter{\UrlBreaks\do\/\do\_\do\-\do\.}
 \input{FEI-pre-textual}
 \definecolor{DCPendente}{RGB}{180,0,0}
 \providecommand{\chamadafigura}[1]{#1\par}
-% Uma chamada curta, a imagem, a legenda, a fonte e as notas formam um
-% único bloco não flutuante. Se faltar espaço, o bloco inteiro passa à
-% página seguinte; não se intercala no meio de outro parágrafo ou subseção.
-% As explicações extensas ficam na prosa anterior, sem aumentar o bloco.
+% Compatibilidade com capítulos de entregas anteriores que usavam este ambiente.
+% Não se coloca texto extenso em caixa indivisível.
 \newenvironment{figuracontextual}[1]{%
-  \par\addvspace{\intextsep}%
-  \noindent\begin{minipage}{\linewidth}%
-  \captionsetup{type=figure,position=top}%
-  \setlength{\parindent}{1.25cm}%
-  #1\par\medskip
-  \begingroup\centering\SingleSpacing
-}{%
-  \par\endgroup
-  \end{minipage}%
-  \par\addvspace{\intextsep}\ignorespacesafterend
-}
-
+  \par #1\par
+  \begin{figure}[!htbp]\centering
+}{\end{figure}}
 \input{pendencias_dosecerta}
 \input{dosecerta_estrutura_capitulos}
 \hypersetup{
@@ -84,12 +82,20 @@
  colorlinks=true,linkcolor=black,citecolor=black,filecolor=black,urlcolor=black,
  bookmarksdepth=4}
 \setlength{\parindent}{1.25cm}
+% Flexibilidade de composição; não ocultar avisos de extravasamento.
+\setlength{\emergencystretch}{2em}
+\widowpenalty=10000
+\clubpenalty=10000
+\setcounter{topnumber}{3}
+\setcounter{totalnumber}{5}
+\renewcommand{\topfraction}{0.9}
+\renewcommand{\textfraction}{0.08}
+\renewcommand{\floatpagefraction}{0.75}
 \makeindex
 \usepackage{amssymb}
 \begin{document}
 \selectlanguage{brazil}
 \frenchspacing
-% Não esticar os espaços entre parágrafos para preencher páginas com figuras.
 \raggedbottom
 % Hierarquia de títulos transcrita do template FEI, sem fonte sans-serif.
 \renewcommand{\ABNTEXchapterfontsize}{\fontsize{12}{12}\bfseries}
@@ -100,8 +106,10 @@
 \pretextual
 % Capa e folha de rosto são as rotinas do modelo classe/USPSC.cls.
 % Não se redefine seu desenho ou espaçamento em main.tex.
+\hypersetup{pageanchor=false}
 \imprimircapa
 \imprimirfolhaderosto*
+\hypersetup{pageanchor=true}
 % Elementos reabertos como páginas de revisão, com avisos visíveis.
 \input{PreTextual/folhadeaprovacao}
 \input{PreTextual/dedicatoria}
@@ -111,6 +119,7 @@
 \input{PreTextual/abstract}
 \pdfbookmark[0]{Lista de figuras}{lof}\listoffigures*\cleardoublepage
 \pdfbookmark[0]{Lista de tabelas}{lot}\listoftables*\cleardoublepage
+\pdfbookmark[0]{Lista de quadros}{loq}\listofquadro*\cleardoublepage
 \input{PreTextual/abreviaturas_siglas}
 \input{PreTextual/simbolos}
 \pdfbookmark[0]{Sumário}{toc}\tableofcontents*\cleardoublepage

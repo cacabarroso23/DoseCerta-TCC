@@ -18,12 +18,21 @@ A Figura~\ref{fig:agente_arquitetura} representa essa etapa e explica por que ac
 Na evolução seguinte, o agente de conversa também passou a dispor de MCP; o diagrama não descreve a configuração v28 avaliada.\par}
 \end{figure}
 Posteriormente, o aplicativo incorporou o servidor MCP ao caminho do agente e utilizou Azure Voice Live para interação em tempo real.
-A Tabela~\ref{tab:13-versoes} relaciona os marcos históricos e a configuração documentada na atualização de perfis. A v28 permanece sendo a configuração da avaliação sistemática principal; a v31, a v32 relatada na nota de 29/11 e o agente dedicado à demonstração não receberam a mesma bateria comportamental.
+O Quadro~\ref{qua:13-versoes} relaciona os marcos históricos e a configuração documentada na atualização de perfis. A v28 permanece sendo a configuração da avaliação sistemática principal; a v31, a v32 relatada na nota de 29/11 e o agente dedicado à demonstração não receberam a mesma bateria comportamental.
 O identificador da versão do agente não equivale ao nome público do modelo de linguagem: instruções, ferramentas e modelo precisam ser identificados separadamente.
-{\small\setlength{\tabcolsep}{3pt}\begin{longtable}{p{\dimexpr0.20\linewidth-2\tabcolsep\relax}p{\dimexpr0.20\linewidth-2\tabcolsep\relax}p{\dimexpr0.50\linewidth-2\tabcolsep\relax}}
-\caption{Marcos de desenvolvimento e identificação das configurações do agente}\label{tab:13-versoes}\\
+{\small\SingleSpacing\setlength{\tabcolsep}{3pt}
+\begin{quadrolongo}{|>{\raggedright\arraybackslash}p{\dimexpr0.20\linewidth-2\tabcolsep-2\arrayrulewidth\relax}|>{\raggedright\arraybackslash}p{\dimexpr0.20\linewidth-2\tabcolsep-2\arrayrulewidth\relax}|>{\raggedright\arraybackslash}p{\dimexpr0.50\linewidth-2\tabcolsep-2\arrayrulewidth\relax}|}
+
+\caption{Marcos de desenvolvimento e identificação das configurações do agente}\label{qua:13-versoes}\\
 \hline\textbf{Etapa/configuração} & \textbf{Marco} & \textbf{Caracterização}\\\hline\endfirsthead
+\multicolumn{3}{l}{\footnotesize Quadro~\thequadro{} (continuação)}\\
+
 \hline\textbf{Etapa/configuração} & \textbf{Marco} & \textbf{Caracterização}\\\hline\endhead
+\multicolumn{3}{r}{\footnotesize Continua na próxima página}\\
+\endfoot
+\multicolumn{3}{p{\dimexpr\linewidth-2\tabcolsep\relax}}{\fontsize{10}{12}\selectfont\raggedright\arraybackslash Fonte: elaboração própria.}\\
+\endlastfoot
+
 Concepção e exploração & Ao longo do projeto & Proposta no Copilot Studio e migração para o Foundry; revisão das interfaces conforme a evolução das tecnologias disponíveis\\\hline
 Agente de teste v1--v8 & Desenvolvimento inicial & Desenvolvimento incremental de ferramentas, edição, leituras e aprovação de escritas\\\hline
 \texttt{tcc-agent} v18 e seguintes & Integração MCP & Inclusão do MCP no agente associado à conversa; a separação inicial deixa de representar todas as configurações\\\hline
@@ -37,37 +46,42 @@ Agente de teste v20 & Reteste de horário & Variante da v28 com instrução temp
 Relay de voz oficial & Inspeção histórica & Versão fixada em 28 naquela inspeção; não acompanha automaticamente a v31\\\hline
 \texttt{tcc-agent} v32 & Nota de 29/11 & Relatada como equivalente à v31, com voz Yara; sem nova bateria comportamental ou comprovação de voz no pacote\\\hline
 Agente de teste & Encerramento da avaliação & Agente de teste removido; resultados anteriores preservados como históricos\\\hline
-\end{longtable}\noindent Fonte: elaboração própria.\par}
+\end{quadrolongo}
+}
+
 As versões dos agentes de conversa e de teste possuem numerações próprias: a v18 do agente de teste espelha a v28 do agente de conversa, enquanto a v18 do agente de conversa marca uma etapa anterior da integração.
 O modelo foi registrado no ambiente como \texttt{gpt-6-luna}; esse identificador de implantação não é tratado como denominação pública verificada do fornecedor.
 A identificação da configuração reúne agente, versão, modelo, instruções, esforço de raciocínio, manual e política de aprovação.
 \subsection{Arquitetura integrada e contexto do paciente}
-Na integração mais recente, o percurso compreende Care, relay da API, serviço de conversa e ferramentas MCP, cujas operações passam pela API do DoseCerta.
-O aplicativo não recebe as credenciais do serviço de IA.
-A pesquisa em arquivos recupera conhecimento de referência do projeto; ferramentas consultam ou alteram dados atuais do cuidado.
-A base de referência precisa ser mantida compatível com o aparelho e não substitui a consulta ao estado persistido.
-Até a avaliação principal, o MCP utilizava um único paciente fixo. Na atualização de perfis, \texttt{MCP\_PROFILES} passou a associar cada chave de API a paciente, visão e modo \texttt{dry\_run}; sem essa configuração, permanece o comportamento anterior. O middleware determina o perfil da requisição e o cliente da API é separado por perfil. As ferramentas não receberam parâmetro para o modelo escolher o paciente.
-Foram configurados um perfil principal e um perfil de demonstração, este associado a uma paciente fictícia no mesmo banco oficial. O \texttt{tcc-agent-demo} utiliza uma conexão própria e a visão \texttt{family}. Esses perfis do MCP não são os três perfis de empacotamento do Care, nem as três visões da interface.
+Na integração mais recente, o percurso compreende Care, relay da API, serviço de conversa e ferramentas MCP, cujas operações passam pela API do DoseCerta. O aplicativo não recebe as credenciais do serviço de IA. A pesquisa em arquivos recupera conhecimento de referência do projeto; ferramentas consultam ou alteram dados atuais do cuidado. A base de referência precisa ser mantida compatível com o aparelho e não substitui a consulta ao estado persistido. Até a avaliação principal, o MCP utilizava um único paciente fixo.
+
+Na atualização de perfis, \texttt{MCP\_PROFILES} passou a associar cada chave de API a paciente, visão e modo \texttt{dry\_run}; sem essa configuração, permanece o comportamento anterior. O middleware determina o perfil da requisição e o cliente da API é separado por perfil. As ferramentas não receberam parâmetro para o modelo escolher o paciente. Foram configurados um perfil principal e um perfil de demonstração, este associado a uma paciente fictícia no mesmo banco oficial. O \texttt{tcc-agent-demo} utiliza uma conexão própria e a visão \texttt{family}. Esses perfis do MCP não são os três perfis de empacotamento do Care, nem as três visões da interface.
+
 A validação do paciente pelo relay não equivale à propagação desse contexto ao MCP. A versão e a conexão fixadas no servidor precisam corresponder ao paciente pretendido. A atualização documenta testes de separação entre duas chaves e doze requisições simultâneas sem mistura de contexto, mas não constitui auditoria de todos os acessos nem avaliação multiusuário em ambiente real.
 \subsection{Ferramentas e operações}
-O servidor MCP define duas ferramentas de leitura e seis de escrita, apresentadas na Tabela~\ref{tab:13-1}.
+O servidor MCP define duas ferramentas de leitura e seis de escrita, apresentadas no Quadro~\ref{qua:13-1}.
 As ferramentas mantêm a separação entre interpretar a solicitação e executar regras de negócio; o modelo não deve alterar o banco fora desse caminho.
 O uso de um servidor de ferramentas segue a especificação do \citeonline{MCP_SPEC}, que descreve a exposição de operações e esquemas ao cliente.
-{\small\setlength{\tabcolsep}{3pt}\begin{longtable}{p{\dimexpr0.44\linewidth-2\tabcolsep\relax}p{\dimexpr0.12\linewidth-2\tabcolsep\relax}p{\dimexpr0.32\linewidth-2\tabcolsep\relax}}\caption{Ferramentas do servidor MCP do agente}\label{tab:13-1}\\
+\par\addvspace{\intextsep}
+\noindent\begin{minipage}{\linewidth}
+\captionsetup{type=quadro,position=top}
+\caption{Ferramentas do servidor MCP do agente}\label{qua:13-1}
+\centering\small\SingleSpacing\setlength{\tabcolsep}{3pt}
+\begin{tabular}{|>{\raggedright\arraybackslash}p{\dimexpr0.44\linewidth-2\tabcolsep-2\arrayrulewidth\relax}|>{\raggedright\arraybackslash}p{\dimexpr0.12\linewidth-2\tabcolsep-2\arrayrulewidth\relax}|>{\raggedright\arraybackslash}p{\dimexpr0.32\linewidth-2\tabcolsep-2\arrayrulewidth\relax}|}
 \hline
 \textbf{Ferramenta} & \textbf{Tipo} & \textbf{Papel}\\\hline
-\endfirsthead\hline
-\textbf{Ferramenta} & \textbf{Tipo} & \textbf{Papel}\\\hline
-\endhead
-\texttt{get\_care\_context} & Leitura & Contexto de cuidado\\\hline
-\texttt{list\_care\_records} & Leitura & Registros de cuidado e histórico\\\hline
+\texttt{get\_\allowbreak{}care\_\allowbreak{}context} & Leitura & Contexto de cuidado\\\hline
+\texttt{list\_\allowbreak{}care\_\allowbreak{}records} & Leitura & Registros de cuidado e histórico\\\hline
 \path{create_medication_schedule} & Escrita & Criação de rotina\\\hline
 \path{update_medication_schedule} & Escrita & Alteração de rotina\\\hline
-\texttt{update\_medication} & Escrita & Alteração de medicamento\\\hline
+\texttt{update\_\allowbreak{}medication} & Escrita & Alteração de medicamento\\\hline
 \path{add_care_observation} & Escrita & Registro de observação\\\hline
 \path{create_daily_activity} & Escrita & Criação de atividade\\\hline
 \path{update_daily_activity} & Escrita & Alteração de atividade\\\hline
-\end{longtable}}{\small\noindent Fonte: Elaboração própria.\par}
+\end{tabular}
+\par\smallskip{\fontsize{10}{12}\selectfont\raggedright\noindent Fonte: Elaboração própria.\par}
+\end{minipage}\par\addvspace{\intextsep}
+
 As oito ferramentas mantiveram seus nomes na atualização de perfis. Isso não significa disponibilidade idêntica em todos os perfis: o arquivamento passou a aceitar o contexto explícito, mas outras operações \path{/v1/ops} continuam limitadas ao paciente padrão. Um pedido com vários horários para um medicamento novo pode ter resultado parcial no perfil de demonstração. A resposta precisa explicitar a parte efetivada, sem declarar sucesso integral.
 \subsection{Confirmação e execução de alterações}
 \chamadafigura{O fluxo de escrita é projetado para consultar o contexto, esclarecer ambiguidades, apresentar ação e argumentos e obter confirmação antes de executar.

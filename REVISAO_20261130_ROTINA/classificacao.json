@@ -1,0 +1,230 @@
+{
+  "convertidos_em_quadros": [
+    {
+      "arquivo": "Capitulos/15c_resultados_app.tex",
+      "titulo": "Classificação das falhas das suítes do aplicativo",
+      "rotulo_anterior": "tab:app-falhas",
+      "rotulo_novo": "qua:app-falhas",
+      "motivo": "Síntese descritiva, especificação nominal, parâmetro configurado ou correspondência, sem tratamento estatístico; segue a distinção do guia FEI (2025)."
+    },
+    {
+      "arquivo": "Capitulos/15c_resultados_app.tex",
+      "titulo": "Cenários do roteiro funcional de ponta a ponta e resultado nas três rodadas",
+      "rotulo_anterior": "tab:app-e2e",
+      "rotulo_novo": "qua:app-e2e",
+      "motivo": "Síntese descritiva, especificação nominal, parâmetro configurado ou correspondência, sem tratamento estatístico; segue a distinção do guia FEI (2025)."
+    },
+    {
+      "arquivo": "PosTextual/esquema_documental.tex",
+      "titulo": "Pinos e interfaces documentados; conferência física não presumida",
+      "rotulo_anterior": "tab:pinagem_documental",
+      "rotulo_novo": "qua:pinagem_documental",
+      "motivo": "Síntese descritiva, especificação nominal, parâmetro configurado ou correspondência, sem tratamento estatístico; segue a distinção do guia FEI (2025)."
+    },
+    {
+      "arquivo": "PosTextual/apendices.tex",
+      "titulo": "Requisitos, evidências disponíveis e aceite ainda necessário",
+      "rotulo_anterior": "tab:ap-matriz",
+      "rotulo_novo": "qua:ap-matriz",
+      "motivo": "Síntese descritiva, especificação nominal, parâmetro configurado ou correspondência, sem tratamento estatístico; segue a distinção do guia FEI (2025)."
+    },
+    {
+      "arquivo": "PosTextual/apendices.tex",
+      "titulo": "Blocos e critérios propostos, ainda não aprovados nem executados",
+      "rotulo_anterior": "tab:ap-blocos",
+      "rotulo_novo": "qua:ap-blocos",
+      "motivo": "Síntese descritiva, especificação nominal, parâmetro configurado ou correspondência, sem tratamento estatístico; segue a distinção do guia FEI (2025)."
+    },
+    {
+      "arquivo": "PosTextual/anexos.tex",
+      "titulo": "Especificações externas relevantes e limites de aplicação",
+      "rotulo_anterior": null,
+      "rotulo_novo": "qua:especificacoes-externas",
+      "motivo": "Síntese descritiva, especificação nominal, parâmetro configurado ou correspondência, sem tratamento estatístico; segue a distinção do guia FEI (2025)."
+    },
+    {
+      "arquivo": "PosTextual/eletrica_detalhada.tex",
+      "titulo": "GPIO dos canais luminosos do intermediário",
+      "rotulo_anterior": "tab:eletrica-gpio",
+      "rotulo_novo": "qua:eletrica-gpio",
+      "motivo": "Síntese descritiva, especificação nominal, parâmetro configurado ou correspondência, sem tratamento estatístico; segue a distinção do guia FEI (2025)."
+    },
+    {
+      "arquivo": "PosTextual/eletrica_detalhada.tex",
+      "titulo": "Lista técnica dos elementos da montagem de referência",
+      "rotulo_anterior": "tab:materiais-instalados",
+      "rotulo_novo": "qua:materiais-instalados",
+      "motivo": "Síntese descritiva, especificação nominal, parâmetro configurado ou correspondência, sem tratamento estatístico; segue a distinção do guia FEI (2025)."
+    },
+    {
+      "arquivo": "Capitulos/18_atualizacoes_demo.tex",
+      "titulo": "Evidências e regras do arquivamento com contexto de paciente",
+      "rotulo_anterior": "tab:arquivamento-2811",
+      "rotulo_novo": "qua:arquivamento-2811",
+      "motivo": "Síntese descritiva, especificação nominal, parâmetro configurado ou correspondência, sem tratamento estatístico; segue a distinção do guia FEI (2025)."
+    },
+    {
+      "arquivo": "Capitulos/18_atualizacoes_demo.tex",
+      "titulo": "Estado documentado e limitações de implantação na atualização de perfis",
+      "rotulo_anterior": "tab:implantacao-2811",
+      "rotulo_novo": "qua:implantacao-2811",
+      "motivo": "Síntese descritiva, especificação nominal, parâmetro configurado ou correspondência, sem tratamento estatístico; segue a distinção do guia FEI (2025)."
+    },
+    {
+      "arquivo": "Capitulos/13_agente_ia.tex",
+      "titulo": "Marcos de desenvolvimento e identificação das configurações do agente",
+      "rotulo_anterior": "tab:13-versoes",
+      "rotulo_novo": "qua:13-versoes",
+      "motivo": "Síntese descritiva, especificação nominal, parâmetro configurado ou correspondência, sem tratamento estatístico; segue a distinção do guia FEI (2025)."
+    },
+    {
+      "arquivo": "Capitulos/13_agente_ia.tex",
+      "titulo": "Ferramentas do servidor MCP do agente",
+      "rotulo_anterior": "tab:13-1",
+      "rotulo_novo": "qua:13-1",
+      "motivo": "Síntese descritiva, especificação nominal, parâmetro configurado ou correspondência, sem tratamento estatístico; segue a distinção do guia FEI (2025)."
+    },
+    {
+      "arquivo": "Capitulos/10b_dados_rastreabilidade.tex",
+      "titulo": "Tabelas do banco local da central (SQLite)",
+      "rotulo_anterior": "tab:dados-local",
+      "rotulo_novo": "qua:dados-local",
+      "motivo": "Síntese descritiva, especificação nominal, parâmetro configurado ou correspondência, sem tratamento estatístico; segue a distinção do guia FEI (2025)."
+    },
+    {
+      "arquivo": "Capitulos/10b_dados_rastreabilidade.tex",
+      "titulo": "Tabelas do banco central agrupadas por função",
+      "rotulo_anterior": "tab:dados-central",
+      "rotulo_novo": "qua:dados-central",
+      "motivo": "Síntese descritiva, especificação nominal, parâmetro configurado ou correspondência, sem tratamento estatístico; segue a distinção do guia FEI (2025)."
+    },
+    {
+      "arquivo": "Capitulos/12_visao_computacional.tex",
+      "titulo": "Parâmetros documentados de vision-v3",
+      "rotulo_anterior": "tab:vis-parametros",
+      "rotulo_novo": "qua:vis-parametros",
+      "motivo": "Síntese descritiva, especificação nominal, parâmetro configurado ou correspondência, sem tratamento estatístico; segue a distinção do guia FEI (2025)."
+    },
+    {
+      "arquivo": "Capitulos/05_requisitos.tex",
+      "titulo": "Requisitos funcionais da linha de base",
+      "rotulo_anterior": "tab:05-1",
+      "rotulo_novo": "qua:05-1",
+      "motivo": "Síntese descritiva, especificação nominal, parâmetro configurado ou correspondência, sem tratamento estatístico; segue a distinção do guia FEI (2025)."
+    },
+    {
+      "arquivo": "Capitulos/05_requisitos.tex",
+      "titulo": "Requisitos não funcionais da linha de base",
+      "rotulo_anterior": "tab:05-2",
+      "rotulo_novo": "qua:05-2",
+      "motivo": "Síntese descritiva, especificação nominal, parâmetro configurado ou correspondência, sem tratamento estatístico; segue a distinção do guia FEI (2025)."
+    },
+    {
+      "arquivo": "Capitulos/05_requisitos.tex",
+      "titulo": "Requisitos complementares das frentes digitais",
+      "rotulo_anterior": "tab:05-3",
+      "rotulo_novo": "qua:05-3",
+      "motivo": "Síntese descritiva, especificação nominal, parâmetro configurado ou correspondência, sem tratamento estatístico; segue a distinção do guia FEI (2025)."
+    },
+    {
+      "arquivo": "Capitulos/07a_proposta_armazenamento.tex",
+      "titulo": "Horizontes propostos para investigação do armazenamento",
+      "rotulo_anterior": "tab:horizontes-armazenamento",
+      "rotulo_novo": "qua:horizontes-armazenamento",
+      "motivo": "Síntese descritiva, especificação nominal, parâmetro configurado ou correspondência, sem tratamento estatístico; segue a distinção do guia FEI (2025)."
+    },
+    {
+      "arquivo": "Capitulos/07_projeto_mecanico.tex",
+      "titulo": "Dimensões e características nominais do modelo V75",
+      "rotulo_anterior": "tab:v75-dimensoes",
+      "rotulo_novo": "qua:v75-dimensoes",
+      "motivo": "Síntese descritiva, especificação nominal, parâmetro configurado ou correspondência, sem tratamento estatístico; segue a distinção do guia FEI (2025)."
+    },
+    {
+      "arquivo": "Capitulos/03_estado_da_arte.tex",
+      "titulo": "Soluções de dispensação e verificação medicamentosa",
+      "rotulo_anterior": "tab:solucoes-existentes",
+      "rotulo_novo": "qua:solucoes-existentes",
+      "motivo": "Síntese descritiva, especificação nominal, parâmetro configurado ou correspondência, sem tratamento estatístico; segue a distinção do guia FEI (2025)."
+    },
+    {
+      "arquivo": "Capitulos/02d_armazenamento.tex",
+      "titulo": "Exemplos de restrições à retirada da embalagem original",
+      "rotulo_anterior": "tab:restricoes-armazenamento",
+      "rotulo_novo": "qua:restricoes-armazenamento",
+      "motivo": "Síntese descritiva, especificação nominal, parâmetro configurado ou correspondência, sem tratamento estatístico; segue a distinção do guia FEI (2025)."
+    }
+  ],
+  "mantidos_como_tabelas": [
+    {
+      "arquivo": "Capitulos/15_resultados.tex",
+      "titulo": "Volume de registros nos bancos do servidor",
+      "rotulo": "tab:dados-volume"
+    },
+    {
+      "arquivo": "Capitulos/15_resultados.tex",
+      "titulo": "Resultados comportamentais da v28 na rodada principal",
+      "rotulo": "tab:agente-comportamento"
+    },
+    {
+      "arquivo": "Capitulos/15_resultados.tex",
+      "titulo": "Latência de leitura direta das ferramentas MCP, sem a resposta do modelo",
+      "rotulo": "tab:agente-mcp-latencia"
+    },
+    {
+      "arquivo": "Capitulos/15_resultados.tex",
+      "titulo": "Rodadas de software e seus desfechos",
+      "rotulo": "tab:result-software"
+    },
+    {
+      "arquivo": "Capitulos/15_resultados.tex",
+      "titulo": "Desfechos registrados dos 12 ciclos de dispensação",
+      "rotulo": "tab:result-ciclos"
+    },
+    {
+      "arquivo": "Capitulos/15_resultados.tex",
+      "titulo": "Localização e calibração por fase do software",
+      "rotulo": "tab:result-sessoes"
+    },
+    {
+      "arquivo": "Capitulos/15b_reteste_rede_20261129.tex",
+      "titulo": "Resultado correto por etapa nos ensaios com comprimidos",
+      "rotulo": "tab:reteste-etapas-final"
+    },
+    {
+      "arquivo": "Capitulos/tabela_ensaios.tex",
+      "titulo": "Qualidade e elegibilidade dos oito registros do Oficial",
+      "rotulo": "tab:indicadores-dispensacao"
+    },
+    {
+      "arquivo": "Capitulos/tabela_ensaios.tex",
+      "titulo": "Ensaios de dispensação integrada no submódulo SUB01 (aplicativo, API, central e ESP32)",
+      "rotulo": "tab:ensaios-dispensacao"
+    },
+    {
+      "arquivo": "Capitulos/tabela_ensaios_simulado.tex",
+      "titulo": "Ensaios de dispensação no ambiente simulado (política de apresentação)",
+      "rotulo": "tab:ensaios-simulado"
+    },
+    {
+      "arquivo": "Capitulos/18_atualizacoes_demo.tex",
+      "titulo": "Resultados de software por configuração, camada e alcance",
+      "rotulo": "tab:resultados-2811"
+    },
+    {
+      "arquivo": "Capitulos/15c_resultados_app.tex",
+      "titulo": "Avaliação das telas de entrada pelo Lighthouse",
+      "rotulo": "tab:app-lighthouse"
+    },
+    {
+      "arquivo": "Capitulos/15c_resultados_app.tex",
+      "titulo": "Avaliação automática de acessibilidade (WCAG 2.0, 2.1 e 2.2, níveis A e AA)",
+      "rotulo": "tab:app-axe"
+    },
+    {
+      "arquivo": "Capitulos/15c_resultados_app.tex",
+      "titulo": "Testes de unidade, de componentes e verificação de tipos do aplicativo",
+      "rotulo": "tab:app-suites"
+    }
+  ]
+}

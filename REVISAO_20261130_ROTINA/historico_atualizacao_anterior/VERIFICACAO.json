@@ -1,0 +1,93 @@
+{
+  "estrutura_latex": {
+    "reachable_tex_files": 52,
+    "modified_tex_files": 20,
+    "missing_inputs": [],
+    "duplicate_labels": {},
+    "undefined_references": [],
+    "missing_graphics": [],
+    "undefined_citations": [],
+    "brace_errors": [],
+    "environment_errors": [],
+    "new_or_modified_tex_not_reachable": [],
+    "all_delivery_files": 51
+  },
+  "dados_recebidos": {
+    "physical": {
+      "rows": 31,
+      "dose_attempts": 28,
+      "final_correct": 9,
+      "final_attempts": 9,
+      "final_tablets": 15,
+      "post_correct": 18,
+      "post_attempts": 22,
+      "offline_starts": 16,
+      "offline_empty_cases": 2
+    },
+    "unit_tests": {
+      "care": {
+        "counts": [
+          359,
+          341,
+          14,
+          4
+        ],
+        "files": 27,
+        "passed_files": 24
+      },
+      "geral": {
+        "counts": [
+          240,
+          224,
+          16,
+          0
+        ],
+        "files": 43,
+        "passed_files": 25
+      }
+    },
+    "e2e": [
+      {
+        "file": "e2e_1.json",
+        "scenarios": 27,
+        "passed": 27
+      },
+      {
+        "file": "e2e_2.json",
+        "scenarios": 27,
+        "passed": 27
+      },
+      {
+        "file": "e2e_3.json",
+        "scenarios": 27,
+        "passed": 27
+      }
+    ],
+    "lighthouse": {
+      "lh_demo_desktop.json": {
+        "performance": 0.91,
+        "accessibility": 1,
+        "best-practices": 1
+      },
+      "lh_demo_mobile.json": {
+        "performance": 0.63,
+        "accessibility": 1,
+        "best-practices": 1
+      },
+      "lh_login_desktop.json": {
+        "performance": 0.71,
+        "accessibility": 1,
+        "best-practices": 1
+      },
+      "lh_login_mobile.json": {
+        "performance": 0.58,
+        "accessibility": 1,
+        "best-practices": 1
+      }
+    },
+    "note": "Conferência das evidências recebidas; não é reexecução dos ensaios."
+  },
+  "compilacao_latex_realizada": false,
+  "inspecao_pdf_recompilado_realizada": false,
+  "figuras_verificadas": 8
+}

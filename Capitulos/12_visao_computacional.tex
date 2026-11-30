@@ -1,7 +1,9 @@
 \section{Visão computacional}\label{cap:visao}
-A visão computacional realiza a verificação do processo de tomada no DoseCerta. A câmera integrada ao dispositivo observa o usuário após a disponibilização do medicamento, e o algoritmo reconhece a sequência de manipulação do objeto e aproximação da boca. Quando as condições temporais e visuais são atendidas, o módulo produz o registro de tomada observada, identificado no software como \texttt{ingestao\_provavel}. Esse registro é a origem automática da informação de tomada e deve permanecer vinculado à rotina e à solicitação de observação correspondentes.
-O reconhecimento considera o objeto entre os dedos, a mão próxima à boca, a abertura e o fechamento da boca e o desaparecimento aparente do objeto. A combinação das etapas permite ir além do registro de retirada do copo. Se a sequência não puder ser reconhecida, o módulo retorna uma observação inconclusiva; uma falha de câmera ou processamento é registrada separadamente.
-A integração compartilha a câmera com outros serviços e delimita aquisição, processamento e publicação do resultado. A observação verifica o processo visível de ingestão, mas não confirma diretamente deglutição, identidade química ou efeito terapêutico. As próximas subseções descrevem o método implementado, seus parâmetros, a integração e a avaliação necessária.
+A visão computacional realiza a verificação do processo de tomada no DoseCerta. A câmera integrada ao dispositivo observa o usuário após a disponibilização do medicamento, e o algoritmo reconhece a sequência de manipulação do objeto e aproximação da boca. Quando as condições temporais e visuais são atendidas, o módulo produz o registro de tomada observada, identificado no software como \texttt{ingestao\_\allowbreak{}provavel}. Esse registro é a origem automática da informação de tomada e deve permanecer vinculado à rotina e à solicitação de observação correspondentes.
+
+O reconhecimento considera o objeto entre os dedos, a mão próxima à boca, a abertura e o fechamento da boca e o desaparecimento aparente do objeto. A combinação das etapas permite ir além do registro de retirada do copo. Se a sequência não puder ser reconhecida, o módulo retorna uma observação inconclusiva; uma falha de câmera ou processamento é registrada separadamente. A integração compartilha a câmera com outros serviços e delimita aquisição, processamento e publicação do resultado. A observação verifica o processo visível de ingestão, mas não confirma diretamente deglutição, identidade química ou efeito terapêutico.
+
+As próximas subseções descrevem o método implementado, seus parâmetros, a integração e a avaliação necessária.
 
 \subsection{Aquisição e arquitetura}
 O método utiliza Python, OpenCV, MediaPipe e NumPy. As interfaces de detecção de pontos de referência são descritas na documentação do Google \cite{MEDIAPIPE_FACE,MEDIAPIPE_HAND}. O desenvolvimento inicial foi realizado com webcam em computador e posteriormente adaptado à Raspberry Pi Zero 2 W.
@@ -26,7 +28,7 @@ a_b=\|\mathbf{p}_{13}-\mathbf{p}_{14}\|_2,\quad
 d_p=\|\mathbf{p}_{4}-\mathbf{p}_{8}\|_2,\quad
 d_b=\|\mathbf{p}_{8}-\mathbf{c}_b\|_2.
 \end{equation}
-Essas distâncias sustentam os limiares da Tabela~\ref{tab:vis-parametros}.
+Essas distâncias sustentam os limiares do Quadro~\ref{qua:vis-parametros}.
 \subsection{Identificação e acompanhamento do objeto}
 A ROI acompanha o ponto médio entre os dedos.
 O processamento converte a região para cinza, aplica filtro gaussiano $5\times5$, limiarização adaptativa gaussiana com vizinhança $11\times11$ e abertura e fechamento com elemento $3\times3$.
@@ -47,11 +49,13 @@ A decisão utiliza seis estados: aguardando objeto, objeto confirmado, mão na b
 Nesta monografia, o último é entendido como sequência visual compatível com a tomada, sem confirmação clínica.
 A evidência de desaparecimento é acompanhada em paralelo e exigida para a decisão final; não é uma etapa que obrigatoriamente ocorra depois do fechamento da boca.
 O tempo máximo intermediário é de 2,5 s; quando excedido, a máquina retorna ao início.
-{\small\setlength{\tabcolsep}{3pt}
-\begin{longtable}{p{\dimexpr0.65\linewidth-2\tabcolsep\relax}p{\dimexpr0.25\linewidth-2\tabcolsep\relax}}
-\caption{Parâmetros documentados de vision-v3}\label{tab:vis-parametros}\\
-\hline\textbf{Parâmetro} & \textbf{Valor}\\\hline\endfirsthead
-\hline\textbf{Parâmetro} & \textbf{Valor}\\\hline\endhead
+\par\addvspace{\intextsep}
+\noindent\begin{minipage}{\linewidth}
+\captionsetup{type=quadro,position=top}
+\caption{Parâmetros documentados de vision-v3}\label{qua:vis-parametros}
+\centering\small\SingleSpacing\setlength{\tabcolsep}{3pt}
+\begin{tabular}{|>{\raggedright\arraybackslash}p{\dimexpr0.65\linewidth-2\tabcolsep-2\arrayrulewidth\relax}|>{\raggedright\arraybackslash}p{\dimexpr0.25\linewidth-2\tabcolsep-2\arrayrulewidth\relax}|}
+\hline\textbf{Parâmetro} & \textbf{Valor}\\\hline
 Abertura da boca & $>7$ pixels\\\hline
 Proximidade mão--boca & $<50$ pixels\\\hline
 Pinça & $5<d<60$ pixels\\\hline
@@ -62,8 +66,10 @@ Diferença média da ROI & 12 níveis de intensidade\\\hline
 Confirmação de objeto / desaparecimento & 1 quadro / 1 quadro\\\hline
 Janela de monitoramento do objeto & 25 quadros\\\hline
 Prazo intermediário / observação padrão & 2,5 s / 30 s\\\hline
-\end{longtable}
-\noindent Fonte: Elaboração própria.\par}
+\end{tabular}
+\par\smallskip{\fontsize{10}{12}\selectfont\raggedright\noindent Fonte: Elaboração própria.\par}
+\end{minipage}\par\addvspace{\intextsep}
+
 \subsection{Integração, cancelamento e falhas técnicas}
 A configuração prevê MediaPipe 0.10.18 na plataforma embarcada e 0.10.32 no computador.
 O módulo recebe solicitação e devolve classificação, quadros processados, estado final e informações de tempo.
@@ -72,8 +78,8 @@ Indisponibilidade da câmera, interrupção de captura ou falha dos modelos são
 A comprovação desses caminhos na configuração instalada depende dos registros correspondentes.
 
 \subsection{Dados e metodologia de avaliação}
-O método utiliza os modelos pré-treinados do MediaPipe para pontos faciais e das mãos; não houve treinamento de uma rede própria nem de um classificador de ingestão. Os limiares e a pontuação geométrica são parâmetros determinísticos da implementação, não probabilidades de tomada.
-A referência experimental proposta distingue execução completa da sequência simulada e ausência dessa sequência. Os ensaios devem contemplar mão vazia próxima da boca, objeto manipulado sem aproximação, aproximação sem completar a sequência e abertura da boca sem objeto, além de variações de iluminação, distância e oclusão. As condições, a versão e cada tentativa devem ser registradas antes da análise conjunta.
+O método utiliza os modelos pré-treinados do MediaPipe para pontos faciais e das mãos; não houve treinamento de uma rede própria nem de um classificador de ingestão. Os limiares e a pontuação geométrica são parâmetros determinísticos da implementação, não probabilidades de tomada. A referência experimental proposta distingue execução completa da sequência simulada e ausência dessa sequência. Os ensaios devem contemplar mão vazia próxima da boca, objeto manipulado sem aproximação, aproximação sem completar a sequência e abertura da boca sem objeto, além de variações de iluminação, distância e oclusão. As condições, a versão e cada tentativa devem ser registradas antes da análise conjunta.
+
 Um verdadeiro positivo (VP) é uma classificação de ingestão provável em sequência positiva de referência; falso positivo (FP), a mesma classificação em sequência negativa. Falso negativo (FN) e verdadeiro negativo (VN) correspondem à ausência de classificação positiva nas respectivas referências positiva e negativa. Para essa comparação, inconclusivos são tratados como não positivos, sem significar confirmação de ausência de ingestão. Falhas operacionais devem ser contabilizadas separadamente, com seu denominador e motivo, sem exclusão silenciosa.
 \begin{equation}\label{eq:vis-metricas-modulo}
 \begin{aligned}
@@ -84,10 +90,11 @@ Um verdadeiro positivo (VP) é uma classificação de ingestão provável em seq
 \end{equation}
 Além dessas métricas, devem ser apresentadas as proporções de observações inconclusivas e de falhas operacionais em relação ao total de tentativas, preservando as contagens absolutas. As métricas devem ser calculadas somente quando os denominadores forem não nulos. A frequência efetiva corresponde ao número de quadros processados dividido pelo tempo de análise; deve ser acompanhada por latência de classificação e consumo de memória na plataforma embarcada. Valores configurados de resolução e frequência não substituem essas medições.
 \subsection{Resultados de desenvolvimento e limites da evidência}
-O resultado de desenvolvimento é a implementação da cadeia de pontos de referência, análise de objeto e decisão sequencial, com interface de acompanhamento e mecanismos de integração da versão \texttt{vision-v3}, identificada como 3.0.0. A interface de desenvolvimento permite inspecionar pontos, distâncias, contornos e estado da máquina. Testes automatizados de estados, protocolo, cancelamento e câmera verificam comportamento de software, não a capacidade de reconhecimento em situações reais.
-Não foi consolidada uma avaliação quantitativa da versão visual final com referência independente. Assim, não são atribuídas taxas de acerto, sensibilidade ou confirmação de ingestão a essa configuração.
-A confirmação de objeto e a evidência de desaparecimento podem ocorrer com um único quadro processado, tornando-as sensíveis a variações momentâneas. A ausência temporária de pontos faciais pode ser interpretada como ausência de abertura da boca e favorecer transições incorretas. Oclusões pelos dedos, contornos de outros objetos e perda de quadros também podem comprometer a sequência. Esses são riscos identificados na implementação, cujo impacto ainda precisa ser medido.
-Como continuidade, propõem-se limiares proporcionais às dimensões corporais, confirmação em múltiplos quadros, tratamento explícito da perda de pontos e melhoria da seleção de objetos. Tais melhorias não são descritas como já implantadas. O módulo reconhece o processo visual, mas não identifica composição, dose química, deglutição ou resposta terapêutica.
+O resultado de desenvolvimento é a implementação da cadeia de pontos de referência, análise de objeto e decisão sequencial, com interface de acompanhamento e mecanismos de integração da versão \texttt{vision-v3}, identificada como 3.0.0. A interface de desenvolvimento permite inspecionar pontos, distâncias, contornos e estado da máquina. Testes automatizados de estados, protocolo, cancelamento e câmera verificam comportamento de software, não a capacidade de reconhecimento em situações reais. Não foi consolidada uma avaliação quantitativa da versão visual final com referência independente. Assim, não são atribuídas taxas de acerto, sensibilidade ou confirmação de ingestão a essa configuração.
+
+A confirmação de objeto e a evidência de desaparecimento podem ocorrer com um único quadro processado, tornando-as sensíveis a variações momentâneas. A ausência temporária de pontos faciais pode ser interpretada como ausência de abertura da boca e favorecer transições incorretas. Oclusões pelos dedos, contornos de outros objetos e perda de quadros também podem comprometer a sequência. Esses são riscos identificados na implementação, cujo impacto ainda precisa ser medido. Como continuidade, propõem-se limiares proporcionais às dimensões corporais, confirmação em múltiplos quadros, tratamento explícito da perda de pontos e melhoria da seleção de objetos. Tais melhorias não são descritas como já implantadas.
+
+O módulo reconhece o processo visual, mas não identifica composição, dose química, deglutição ou resposta terapêutica.
 
 % Aviso editorial da cópia de revisão; não integra a prosa acadêmica.
 \pendencia{VIS02}{Acrescentar capturas reais da versão final mostrando aquisição, pontos de referência, ROI, segmentação e interface, caso existam e possam ser divulgadas. Não substituir essas evidências por imagens geradas ou fotografias das soluções comerciais.}

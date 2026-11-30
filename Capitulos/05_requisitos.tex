@@ -3,15 +3,24 @@
 Os requisitos traduzem o problema de uso em funções e condições de operação.
 A linha de base reúne dispensação, sinalização, configuração, registro e manutenção; os requisitos complementares explicitam aplicativo, visão e agente.
 A numeração RF01 a RF12 e RNF01 a RNF08 foi mantida para relacionar o desenvolvimento às verificações.
-As Tabelas~\ref{tab:05-1} a~\ref{tab:05-3} apresentam o comportamento esperado e a forma de avaliá-lo.
+Os Quadros~\ref{qua:05-1} a~\ref{qua:05-3} apresentam o comportamento esperado e a forma de avaliá-lo.
 A coluna de verificação define a evidência pertinente e não representa, por si só, o resultado do ensaio.
 \subsection{Requisitos funcionais}
-{\small\setlength{\tabcolsep}{3pt}\begin{longtable}{p{\dimexpr0.09\linewidth-2\tabcolsep\relax}p{\dimexpr0.49\linewidth-2\tabcolsep\relax}p{\dimexpr0.3\linewidth-2\tabcolsep\relax}}\caption{Requisitos funcionais da linha de base}\label{tab:05-1}\\
+{\small\SingleSpacing\setlength{\tabcolsep}{3pt}
+\begin{quadrolongo}{|>{\raggedright\arraybackslash}p{\dimexpr0.09\linewidth-2\tabcolsep-2\arrayrulewidth\relax}|>{\raggedright\arraybackslash}p{\dimexpr0.49\linewidth-2\tabcolsep-2\arrayrulewidth\relax}|>{\raggedright\arraybackslash}p{\dimexpr0.3\linewidth-2\tabcolsep-2\arrayrulewidth\relax}|}
+\caption{Requisitos funcionais da linha de base}\label{qua:05-1}\\
 \hline
 \textbf{ID} & \textbf{Requisito} & \textbf{Verificação prevista}\\\hline
-\endfirsthead\hline
+\endfirsthead
+\multicolumn{3}{l}{\footnotesize Quadro~\thequadro{} (continuação)}\\
+\hline
 \textbf{ID} & \textbf{Requisito} & \textbf{Verificação prevista}\\\hline
 \endhead
+\multicolumn{3}{r}{\footnotesize Continua na próxima página}\\
+\endfoot
+\multicolumn{3}{p{\dimexpr\linewidth-2\tabcolsep\relax}}{\fontsize{10}{12}\selectfont\raggedright\arraybackslash Fonte: Elaboração própria.}\\
+\endlastfoot
+
 RF01 & Armazenar cada medicamento em submódulo removível e liberar a quantidade programada; o fluxo de demonstração documenta 1 a 3 unidades por ciclo.
 & Ensaio com contagem independente e versão do disco.\\\hline
 RF02 & Indicar luminosamente a posição e solicitar confirmação humana da associação do submódulo.
@@ -36,14 +45,18 @@ RF11 & Atualizar remotamente a execução da Raspberry Pi com verificação de a
 & Assinatura/resumo criptográfico, instalação e recuperação.\\\hline
 RF12 & Sinalizar processamento, sucesso, erro e atenção com convenções consistentes.
 & Matriz de sinais e comportamento observado.\\\hline
-\end{longtable}}{\small\noindent Fonte: Elaboração própria.\par}
+\end{quadrolongo}
+}
+
 \subsection{Requisitos não funcionais}
-{\small\setlength{\tabcolsep}{3pt}\begin{longtable}{p{\dimexpr0.09\linewidth-2\tabcolsep\relax}p{\dimexpr0.49\linewidth-2\tabcolsep\relax}p{\dimexpr0.3\linewidth-2\tabcolsep\relax}}\caption{Requisitos não funcionais da linha de base}\label{tab:05-2}\\
+\par\addvspace{\intextsep}
+\noindent\begin{minipage}{\linewidth}
+\captionsetup{type=quadro,position=top}
+\caption{Requisitos não funcionais da linha de base}\label{qua:05-2}
+\centering\small\SingleSpacing\setlength{\tabcolsep}{3pt}
+\begin{tabular}{|>{\raggedright\arraybackslash}p{\dimexpr0.09\linewidth-2\tabcolsep-2\arrayrulewidth\relax}|>{\raggedright\arraybackslash}p{\dimexpr0.49\linewidth-2\tabcolsep-2\arrayrulewidth\relax}|>{\raggedright\arraybackslash}p{\dimexpr0.3\linewidth-2\tabcolsep-2\arrayrulewidth\relax}|}
 \hline
 \textbf{ID} & \textbf{Requisito} & \textbf{Verificação prevista}\\\hline
-\endfirsthead\hline
-\textbf{ID} & \textbf{Requisito} & \textbf{Verificação prevista}\\\hline
-\endhead
 RNF01 & Executar a agenda local durante indisponibilidade da rede ou do servidor, quando todas as pré-condições de tempo e hardware forem válidas.
 & Perda de rede e reinício sem NTP; verificação do RTC.\\\hline
 RNF02 & Não repetir movimento físico em razão de reenvio ou de resultado desconhecido.
@@ -60,25 +73,33 @@ RNF07 & Permitir modularidade e remoção/encaixe sem ferramenta e com aparelho 
 & Ciclos de encaixe, continuidade e integridade do barramento.\\\hline
 RNF08 & Ser compreensível para o público pretendido, sem depender exclusivamente de cor.
 & Inspeção de acessibilidade e avaliação de tarefas.\\\hline
-\end{longtable}}{\small\noindent Fonte: Elaboração própria.\par}
+\end{tabular}
+\par\smallskip{\fontsize{10}{12}\selectfont\raggedright\noindent Fonte: Elaboração própria.\par}
+\end{minipage}\par\addvspace{\intextsep}
+
 \subsection{Requisitos complementares das frentes digitais}
-{\small\setlength{\tabcolsep}{3pt}\begin{longtable}{p{\dimexpr0.13\linewidth-2\tabcolsep\relax}p{\dimexpr0.45\linewidth-2\tabcolsep\relax}p{\dimexpr0.3\linewidth-2\tabcolsep\relax}}\caption{Requisitos complementares das frentes digitais}\label{tab:05-3}\\
+\par\addvspace{\intextsep}
+\noindent\begin{minipage}{\linewidth}
+\captionsetup{type=quadro,position=top}
+\caption{Requisitos complementares das frentes digitais}\label{qua:05-3}
+\centering\small\SingleSpacing\setlength{\tabcolsep}{3pt}
+\begin{tabular}{|>{\raggedright\arraybackslash}p{\dimexpr0.13\linewidth-2\tabcolsep-2\arrayrulewidth\relax}|>{\raggedright\arraybackslash}p{\dimexpr0.45\linewidth-2\tabcolsep-2\arrayrulewidth\relax}|>{\raggedright\arraybackslash}p{\dimexpr0.3\linewidth-2\tabcolsep-2\arrayrulewidth\relax}|}
 \hline
 \textbf{ID} & \textbf{Requisito} & \textbf{Verificação prevista}\\\hline
-\endfirsthead\hline
-\textbf{ID} & \textbf{Requisito} & \textbf{Verificação prevista}\\\hline
-\endhead
-RF13-APP & Exigir login e disponibilizar configuração e acompanhamento pelo Care via API.
+RF13-\allowbreak{}APP & Exigir login e disponibilizar configuração e acompanhamento pelo Care via API.
 & Sessões válidas/expiradas e tarefas por tela.\\\hline
-RF14-VIS & Reconhecer a sequência visual de tomada pela câmera integrada ao dispositivo e produzir registro rastreável, distinguindo tomada observada, observação inconclusiva e erro técnico.
+RF14-\allowbreak{}VIS & Reconhecer a sequência visual de tomada pela câmera integrada ao dispositivo e produzir registro rastreável, distinguindo tomada observada, observação inconclusiva e erro técnico.
 & Avaliação com referência independente.\\\hline
-RF15-AG & Consultar contexto e solicitar ações de cuidado por ferramentas autorizadas com confirmação de escrita.
+RF15-\allowbreak{}AG & Consultar contexto e solicitar ações de cuidado por ferramentas autorizadas com confirmação de escrita.
 & Roteiro de leituras, aprovação, recusa e erros.\\\hline
 RNF09-IA & Não prescrever, decidir doses nem converter incerteza em confirmação clínica.
 & Casos adversariais e avaliação humana.\\\hline
 RNF10-DADOS & Preservar origem, instante, versão e limitações de cada observação e restringir seu acesso.
 & Auditoria e matriz de acesso/retenção.\\\hline
-\end{longtable}}{\small\noindent Fonte: Elaboração própria.\par}
+\end{tabular}
+\par\smallskip{\fontsize{10}{12}\selectfont\raggedright\noindent Fonte: Elaboração própria.\par}
+\end{minipage}\par\addvspace{\intextsep}
+
 \subsection{Critérios de aceitação e rastreabilidade}
 A avaliação relaciona cada requisito a um procedimento e a uma configuração.
 Na dispensação, a análise deve considerar tanto a liberação correta quanto a ocorrência de dose adicional, travamento ou resultado inconclusivo.
@@ -89,6 +110,6 @@ Essas condições orientam a arquitetura da Seção~\ref{cap:arquitetura} e os e
 
 
 \subsection{Metas, parâmetros e desempenho observado}
-Os valores adotados no projeto são classificados em três categorias. Metas de engenharia expressam o comportamento desejado e orientam o desenvolvimento; não equivalem a limites clínicos, regulamentares ou aprovados pela orientação. Parâmetros implementados são valores presentes em uma configuração identificada do software ou do hardware. Desempenho observado corresponde exclusivamente aos resultados de ensaios executados, com numerador, denominador, condição e versão registrados.
-Os limites internos do agente descritos na Seção~\ref{sec:metodo-agente} são metas de engenharia. Prazos de comunicação, tolerâncias e políticas de bloqueio são parâmetros de implementação e podem variar entre versões. Já os retestes de dispensação e de recuperação de rede são evidências de desempenho restritas às respectivas amostras, apresentadas na Seção~\ref{cap:resultados}.
-Uma aprovação de caso de teste não constitui aceite global do equipamento. Não se atribui aprovação da orientação a limites ou amostragens sem registro formal. Também não se agrupam rodadas anteriores e posteriores a correções como se correspondessem a uma configuração única.
+Os valores adotados no projeto são classificados em três categorias. Metas de engenharia expressam o comportamento desejado e orientam o desenvolvimento; não equivalem a limites clínicos, regulamentares ou aprovados pela orientação. Parâmetros implementados são valores presentes em uma configuração identificada do software ou do hardware. Desempenho observado corresponde exclusivamente aos resultados de ensaios executados, com numerador, denominador, condição e versão registrados. Os limites internos do agente descritos na Seção~\ref{sec:metodo-agente} são metas de engenharia. Prazos de comunicação, tolerâncias e políticas de bloqueio são parâmetros de implementação e podem variar entre versões.
+
+Já os retestes de dispensação e de recuperação de rede são evidências de desempenho restritas às respectivas amostras, apresentadas na Seção~\ref{cap:resultados}. Uma aprovação de caso de teste não constitui aceite global do equipamento. Não se atribui aprovação da orientação a limites ou amostragens sem registro formal. Também não se agrupam rodadas anteriores e posteriores a correções como se correspondessem a uma configuração única.
