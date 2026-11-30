@@ -1,13 +1,15 @@
+\FloatBarrier
 \section{Desenvolvimento elétrico e eletrônico}\label{ap:detalhe_eletrico}
 A organização elétrica acompanha a divisão modular do aparelho.
 A central distribui alimentação e coordena o barramento; o intermediário controla a sinalização; e o submódulo reúne o acionamento e a leitura óptica.
 O projeto separa os ramais de potência de 5 V da lógica de 3,3 V e mantém referência de terra comum.
+\FloatBarrier
 \subsection{Distribuição da alimentação}
 \chamadafigura{Foi prevista uma fonte regulada de 5 V com capacidade nominal de 10 A.
 A distribuição utiliza ramais para a Raspberry Pi, o buzzer e a cadeia de módulos.
 No submódulo, a alimentação atende à ESP32 e à placa de acionamento do motor, enquanto o circuito óptico utiliza a referência de 3,3 V.
 A Figura~\ref{fig:distribuicao_alimentacao} apresenta a organização funcional.}
-\begin{figure}[H]
+\begin{figure}[!htbp]
 \centering
 \caption{Distribuição funcional da alimentação de 5 V e da referência comum}\label{fig:distribuicao_alimentacao}
 \includegraphics[width=0.94\textwidth,height=0.58\textheight,keepaspectratio]{Figuras/SharePoint/distribuicao_alimentacao.png}
@@ -16,6 +18,7 @@ A Figura~\ref{fig:distribuicao_alimentacao} apresenta a organização funcional.
 A corrente nominal da fonte não corresponde ao consumo do aparelho.
 A avaliação do fornecimento considera queda de tensão e corrente durante repouso, comunicação e atuação.
 O retorno comum também precisa manter referência adequada entre os sinais, evitando que o acionamento do motor comprometa as leituras e o barramento.
+\FloatBarrier
 \subsection{Unidade central}
 \chamadafigura{A Raspberry Pi Zero 2 W utiliza GPIO2 para SDA e GPIO3 para SCL, com lógica de 3,3 V.
 A central também reúne o módulo de relógio HW-084 com DS3231M, o buzzer e os sinais luminosos.
@@ -23,7 +26,7 @@ A utilização do RTC exige habilitação no Linux e bateria compatível.
 Seu estado no ensaio é apresentado na Seção~\ref{cap:resultados}.
 A Figura~\ref{fig:circuito_central} apresenta as ligações por função.
 A interface de quatro vias deve ser identificada por continuidade, pois uma relação textual de sinais não determina sua ordem física no conector.}
-\begin{figure}[H]
+\begin{figure}[!htbp]
 \centering
 \caption{Ligações funcionais da unidade central}\label{fig:circuito_central}
 \includegraphics[width=0.94\textwidth,height=0.58\textheight,keepaspectratio]{Figuras/SharePoint/circuito_central.png}
@@ -33,18 +36,19 @@ A interface de quatro vias deve ser identificada por continuidade, pois uma rela
 O GPIO17 atua na porta, e o resistor de 10 k\ensuremath{\Omega} entre porta e fonte mantém a condição de desligamento.
 A Figura~\ref{fig:buzzer} detalha esse estágio.
 A identificação dos terminais e a condução com 3,3 V devem ser conferidas para o componente instalado.}
-\begin{figure}[H]
+\begin{figure}[!htbp]
 \centering
 \caption{Estágio de acionamento do buzzer com transistor 2N7000}\label{fig:buzzer}
 \includegraphics[width=0.91\textwidth,height=0.58\textheight,keepaspectratio]{Figuras/SharePoint/buzzer.png}
 \fonte{Elaboração própria.}
 \end{figure}
+\FloatBarrier
 \subsection{Submódulo dosador}
 \chamadafigura{No submódulo, a ESP32 controla o 28BYJ-48 por meio da placa ULN2003 e lê o TCRT5000 no ADC1.
 Os sinais do motor utilizam GPIO27, GPIO26, GPIO25 e GPIO33, e a leitura óptica utiliza GPIO32.
 O barramento chega aos GPIO13 e GPIO14.
 A Figura~\ref{fig:circuito_submodulo} reúne essas ligações.}
-\begin{figure}[H]
+\begin{figure}[!htbp]
 \centering
 \caption{Ligações funcionais do submódulo dosador}\label{fig:circuito_submodulo}
 \includegraphics[width=0.94\textwidth,height=0.58\textheight,keepaspectratio]{Figuras/SharePoint/circuito_submodulo.png}
@@ -53,11 +57,12 @@ A Figura~\ref{fig:circuito_submodulo} reúne essas ligações.}
 O emissor infravermelho utiliza resistor de 220\ensuremath{\Omega}; o fototransistor é lido com resistor de 10 k\ensuremath{\Omega} para 3,3 V.
 A leitura é interpretada em conjunto com o movimento e a calibração, não como um detector independente de ingestão.
 O acionamento do motor utiliza a alimentação de potência, sem retirar corrente das saídas lógicas do microcontrolador.
+\FloatBarrier
 \subsection{Intermediário e sinalização}
 \chamadafigura{O intermediário utiliza quatro LEDs RGB 5050, associados aos canais L1 a L4.
 Os sinais são chaveados por dois ULN2003A, com resistores de 330\ensuremath{\Omega} nos canais de cor.
-A Figura~\ref{fig:circuito_intermediario} apresenta a topologia funcional, e o Quadro~\ref{qua:eletrica-gpio} relaciona os GPIO.}
-\begin{figure}[H]
+A Figura~\ref{fig:circuito_intermediario} apresenta a topologia funcional, e a Tabela~\ref{tab:eletrica-gpio} relaciona os GPIO.}
+\begin{figure}[!htbp]
 \centering
 \caption{Ligações funcionais dos LEDs e dos drivers do intermediário}\label{fig:circuito_intermediario}
 \includegraphics[width=0.94\textwidth,height=0.58\textheight,keepaspectratio]{Figuras/SharePoint/circuito_intermediario.png}
@@ -65,15 +70,15 @@ A Figura~\ref{fig:circuito_intermediario} apresenta a topologia funcional, e o Q
 \end{figure}
 \par\addvspace{\intextsep}
 \noindent\begin{minipage}{\linewidth}
-\captionsetup{type=quadro,position=top}
-\caption{GPIO dos canais luminosos do intermediário}\label{qua:eletrica-gpio}
+\captionsetup{type=table,position=top}
+\caption{GPIO dos canais luminosos do intermediário}\label{tab:eletrica-gpio}
 \centering\small\SingleSpacing\setlength{\tabcolsep}{3pt}
-\begin{tabular}{|>{\raggedright\arraybackslash}p{\dimexpr0.250000\linewidth-2\tabcolsep-2\arrayrulewidth\relax}|>{\raggedright\arraybackslash}p{\dimexpr0.250000\linewidth-2\tabcolsep-2\arrayrulewidth\relax}|>{\raggedright\arraybackslash}p{\dimexpr0.250000\linewidth-2\tabcolsep-2\arrayrulewidth\relax}|>{\raggedright\arraybackslash}p{\dimexpr0.250000\linewidth-2\tabcolsep-2\arrayrulewidth\relax}|}
-\hline\textbf{Canal} & \textbf{Vermelho} & \textbf{Verde} & \textbf{Azul}\\\hline
-L1 & 27 & 26 & 25\\\hline
-L2 & 33 & 32 & 23\\\hline
-L3 & 22 & 21 & 19\\\hline
-L4 & 18 & 17 & 16\\\hline
+\begin{tabular}{>{\raggedright\arraybackslash}p{\dimexpr0.250000\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr0.250000\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr0.250000\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr0.250000\linewidth-2\tabcolsep\relax}}
+\toprule\textbf{Canal} & \textbf{Vermelho} & \textbf{Verde} & \textbf{Azul}\\\midrule
+L1 & 27 & 26 & 25\\
+L2 & 33 & 32 & 23\\
+L3 & 22 & 21 & 19\\
+L4 & 18 & 17 & 16\\\bottomrule
 \end{tabular}
 \par\smallskip{\fontsize{10}{12}\selectfont\raggedright\noindent Fonte: Elaboração própria.\par}
 \end{minipage}\par\addvspace{\intextsep}
@@ -81,12 +86,13 @@ L4 & 18 & 17 & 16\\\hline
 \chamadafigura{A disposição dos encaixes e dos canais é mostrada na Figura~\ref{fig:encaixes_intermediario}.
 Cada posição fica entre dois LEDs, permitindo identificá-la pelo par adjacente.
 Assim, a confirmação visual de uma posição não depende de um LED instalado no submódulo.}
-\begin{figure}[H]
+\begin{figure}[!htbp]
 \centering
 \caption{Disposição funcional dos encaixes e canais luminosos do intermediário}\label{fig:encaixes_intermediario}
 \includegraphics[width=0.94\textwidth,height=0.58\textheight,keepaspectratio]{Figuras/SharePoint/encaixes_intermediario.png}
 \fonte{Elaboração própria.}
 \end{figure}
+\FloatBarrier
 \subsection{Barramento, contatos e verificações}
 As vias de alimentação e comunicação atravessam os encaixes no mesmo nó elétrico.
 Os níveis das linhas SDA e SCL devem permanecer compatíveis com a lógica de 3,3 V; resistores em paralelo e capacitância da montagem alteram os tempos de subida.
@@ -94,83 +100,98 @@ O ensaio dos contatos inclui continuidade, resistência e estabilidade durante i
 A seleção de capacitores, proteções e condutores deve considerar a montagem final.
 A avaliação de tensão no ponto de carga e de comportamento durante o motor fornece a base para esses ajustes.
 As pranchas apresentadas descrevem a distribuição funcional e devem permanecer vinculadas à revisão da fiação ensaiada.
+\FloatBarrier
 \subsection{Lista técnica da montagem e orçamento}
-O Quadro~\ref{qua:materiais-instalados} organiza a lista técnica por função.
+A Tabela~\ref{tab:materiais-instalados} organiza a lista técnica por função.
 A configuração de bancada considerada utiliza uma central, um INT01 e um SUB01.
 Quantidades de expansão, itens apenas orçados e alterações ainda propostas não são apresentados como instalação efetiva.
 Onde falta identificação comercial ou contagem, a lacuna é mantida explicitamente.
 {\small\SingleSpacing\setlength{\tabcolsep}{3pt}
-\begin{quadrolongo}{|>{\raggedright\arraybackslash}p{\dimexpr0.238636\linewidth-2\tabcolsep-2\arrayrulewidth\relax}|>{\raggedright\arraybackslash}p{\dimexpr0.352273\linewidth-2\tabcolsep-2\arrayrulewidth\relax}|>{\raggedright\arraybackslash}p{\dimexpr0.409091\linewidth-2\tabcolsep-2\arrayrulewidth\relax}|}
+\begin{longtable}{>{\raggedright\arraybackslash}p{\dimexpr0.238636\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr0.352273\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr0.409091\linewidth-2\tabcolsep\relax}}
 
-\caption{Lista técnica dos elementos da montagem de referência}\label{qua:materiais-instalados}\\
-\hline\textbf{Unidade} & \textbf{Elemento / quantidade} & \textbf{Função e identificação}\\\hline\endfirsthead
-\multicolumn{3}{p{\dimexpr\linewidth-2\tabcolsep\relax}}{\footnotesize Quadro~\thequadro{} -- Lista técnica dos elementos da montagem de referência (continuação)}\\
+\caption{Lista técnica dos elementos da montagem de referência}\label{tab:materiais-instalados}\\
+\toprule\textbf{Unidade} & \textbf{Elemento / quantidade} & \textbf{Função e identificação}\\\midrule\endfirsthead
+\multicolumn{3}{p{\dimexpr\linewidth-2\tabcolsep\relax}}{\footnotesize Tabela~\thetable{} -- Lista técnica dos elementos da montagem de referência (continuação)}\\
 
-\hline\textbf{Unidade} & \textbf{Elemento / quantidade} & \textbf{Função e identificação}\\\hline\endhead
+\toprule\textbf{Unidade} & \textbf{Elemento / quantidade} & \textbf{Função e identificação}\\\midrule\endhead
+\bottomrule
 \multicolumn{3}{r}{\footnotesize Continua na próxima página}\\
 \endfoot
+\bottomrule
 \multicolumn{3}{p{\dimexpr\linewidth-2\tabcolsep\relax}}{\fontsize{10}{12}\selectfont\raggedright\arraybackslash Fonte: Elaboração própria.}\\
 \endlastfoot
 
-Central & Raspberry Pi Zero 2 W / 1 & Coordenação, rede, banco local e câmera\\\hline
-Central & Cartão microSD / 1 & Sistema e persistência; marca, capacidade e classe a confirmar\\\hline
-Central & Raspberry Pi Camera Module 3 / 1 & Aquisição de imagem; variante óptica a confirmar\\\hline
-Central & Cabo flexível da câmera / 1 & Ligação CSI; comprimento e adaptação a confirmar\\\hline
-Central & HW-084 com DS3231M / 1 & Referência temporal; bateria e habilitação a conferir\\\hline
-Alimentação & Fonte de 5 V / 1 & Alimentação do conjunto; corrente nominal da unidade instalada a confirmar\\\hline
-Intermediário & ESP32 INT01 / 1 & Sinalização e identificação; endereço I²C \texttt{0x20}\\\hline
-Intermediário & LED RGB 5050 comum, 6 terminais / 4 & Associação dos encaixes; resistores de 330~$\Omega$ por canal\\\hline
-Intermediário & ULN2003A / 2 & Chaveamento dos canais dos quatro LEDs RGB\\\hline
-Submódulo & ESP32 SUB01 / 1 & Motor, sensor e controle local; endereço \texttt{0x30}\\\hline
-Submódulo & Motor 28BYJ-48 / 1 & Acionamento do disco; ligação ao estágio ULN2003\\\hline
-Submódulo & Placa ULN2003 / 1 & Interface de potência das bobinas\\\hline
-Submódulo & Sensor TCRT5000 / 1 & Leitura reflexiva da cavidade; resistor de 220~$\Omega$ no emissor e de 10~k$\Omega$ no fototransistor\\\hline
-Sinalização & Buzzer / 1; MOSFET 2N7000 / 1 & Acionamento no GPIO17, resistor de 10 k$\Omega$ entre porta e fonte; conferir modelo do buzzer\\\hline
-Interface modular & Contatos pogo e chicote de quatro vias & +5 V, GND, SDA e SCL; conferir quantidade de contatos e bitolas instaladas\\\hline
-Montagem elétrica & Resistores de 220~$\Omega$, 330~$\Omega$ e 10 k$\Omega$ & Sensor, LEDs e polarização conforme esquema; conferir contagem e potência instaladas\\\hline
-Montagem mecânica & Peças impressas V75, acoplamento e fixadores & Estrutura detalhada na Tabela~\ref{tab:v75-dimensoes}; rastreabilidade do material e fixadores por peça não conferida\\\hline
-Aquisição mecânica & Filamento PLA branco / embalagem de 1 kg na lista & Material previsto na planilha, não massa consumida nem comprovação do lote das peças instaladas\\\hline
-\end{quadrolongo}
+Central & Raspberry Pi Zero 2 W / 1 & Coordenação, rede, banco local e câmera\\
+Central & Cartão microSD / 1 & Sistema e persistência; marca, capacidade e classe a confirmar\\
+Central & Raspberry Pi Camera Module 3 / 1 & Aquisição de imagem; variante óptica a confirmar\\
+Central & Cabo flexível da câmera / 1 & Ligação CSI; comprimento e adaptação a confirmar\\
+Central & HW-084 com DS3231M / 1 & Referência temporal; bateria e habilitação a conferir\\
+Alimentação & Fonte de 5 V / 1 & Alimentação do conjunto; corrente nominal da unidade instalada a confirmar\\
+Intermediário & ESP32 INT01 / 1 & Sinalização e identificação; endereço I²C \texttt{0x20}\\
+Intermediário & LED RGB 5050 comum, 6 terminais / 4 & Associação dos encaixes; resistores de 330~$\Omega$ por canal\\
+Intermediário & ULN2003A / 2 & Chaveamento dos canais dos quatro LEDs RGB\\
+Submódulo & ESP32 SUB01 / 1 & Motor, sensor e controle local; endereço \texttt{0x30}\\
+Submódulo & Motor 28BYJ-48 / 1 & Acionamento do disco; ligação ao estágio ULN2003\\
+Submódulo & Placa ULN2003 / 1 & Interface de potência das bobinas\\
+Submódulo & Sensor TCRT5000 / 1 & Leitura reflexiva da cavidade; resistor de 220~$\Omega$ no emissor e de 10~k$\Omega$ no fototransistor\\
+Sinalização & Buzzer / 1; MOSFET 2N7000 / 1 & Acionamento no GPIO17, resistor de 10 k$\Omega$ entre porta e fonte; conferir modelo do buzzer\\
+Interface modular & Contatos pogo e chicote de quatro vias & +5 V, GND, SDA e SCL; conferir quantidade de contatos e bitolas instaladas\\
+Montagem elétrica & Resistores de 220~$\Omega$, 330~$\Omega$ e 10 k$\Omega$ & Sensor, LEDs e polarização conforme esquema; conferir contagem e potência instaladas\\
+Montagem mecânica & Peças impressas V75, acoplamento e fixadores & Estrutura detalhada na Tabela~\ref{tab:v75-dimensoes}; rastreabilidade do material e fixadores por peça não conferida\\
+Aquisição mecânica & Filamento PLA branco / embalagem de 1 kg na lista & Material previsto na planilha, não massa consumida nem comprovação do lote das peças instaladas\\
+\end{longtable}
 }
 
 A capacidade nominal da fonte não é o consumo medido.
 Capacitores sugeridos para desacoplamento, expansão de módulos e componentes de propostas anteriores não foram incorporados à lista como se sua instalação estivesse confirmada.
 O custo realizado deve ser apurado por item efetivamente adquirido e utilizado, separadamente do orçamento inicial.
 
+\FloatBarrier
 \subsection{Correspondência com a montagem fotografada}
 \chamadafigura{A Figura~\ref{fig:central_interna_2026} mostra o interior da central, com placas e cabeamento visíveis.
 O enquadramento geral não permite conferir todos os terminais nem identificar de forma independente cada componente do módulo de relógio.
 A habilitação, o ajuste e a retenção de tempo após retirada da alimentação são verificados por ensaio, descrito na Seção~\ref{cap:testes}; seus resultados não são deduzidos da presença do componente.}
-\begin{figure}[H]
+\begin{figure}[!htbp]
 \centering
 \caption{Interior da central: placas, cabos e conexões da montagem}\label{fig:central_interna_2026}
-\includegraphics[width=0.94\textwidth,height=0.58\textheight,keepaspectratio]{Figuras/Validacao20261126/central_eletronica.jpg}
+\includegraphics[width=0.58\linewidth,height=0.32\textheight,keepaspectratio,trim={237bp 26bp 237bp 26bp},clip]{Figuras/Validacao20261126/central_eletronica.jpg}
 \fonte{Elaboração própria.}
 \end{figure}
 \chamadafigura{As Figuras~\ref{fig:int_fisico_2026} e~\ref{fig:int_chicote_2026} mostram os encaixes e o chicote em duas fotografias. Não apresentam subfiguras separadas de LEDs acesos nem demonstram seu funcionamento.
 O I²C comum identifica a placa, não a posição física do encaixe; a associação continua dependente de cadastro e confirmação humana.
 A orientação dos canais não foi deduzida das cores aparentes nas fotos.}
-\begin{figure}[H]
+
+\begin{figure}[!htbp]
 \centering
+\begin{minipage}[t]{0.47\linewidth}\vspace{0pt}
+\captionsetup{width=\linewidth}
+\begin{minipage}[t][60pt][t]{\linewidth}
 \caption{Intermediário aberto: posições de encaixe e contatos superiores}\label{fig:int_fisico_2026}
-\includegraphics[width=0.94\textwidth,height=0.58\textheight,keepaspectratio]{Figuras/Validacao20261126/intermediario.jpg}
-\fonte{Elaboração própria.}
-\end{figure}
-\begin{figure}[H]
+\end{minipage}\par\smallskip
 \centering
-\caption{Face interna do intermediário: chicote e ligações}\label{fig:int_chicote_2026}
-\includegraphics[width=0.94\textwidth,height=0.58\textheight,keepaspectratio]{Figuras/Validacao20261126/intermediario_chicote.jpg}
+\includegraphics[width=\linewidth,height=0.32\textheight,keepaspectratio,trim={243bp 26bp 244bp 26bp},clip]{Figuras/Validacao20261126/intermediario.jpg}
 \fonte{Elaboração própria.}
+\end{minipage}\hfill%
+\begin{minipage}[t]{0.47\linewidth}\vspace{0pt}
+\captionsetup{width=\linewidth}
+\begin{minipage}[t][60pt][t]{\linewidth}
+\caption{Face interna do intermediário: chicote e ligações}\label{fig:int_chicote_2026}
+\end{minipage}\par\smallskip
+\centering
+\includegraphics[width=\linewidth,height=0.32\textheight,keepaspectratio,trim={272bp 26bp 273bp 26bp},clip]{Figuras/Validacao20261126/intermediario_chicote.jpg}
+\fonte{Elaboração própria.}
+\end{minipage}
 \end{figure}
 \chamadafigura{A Figura~\ref{fig:sub_eletronica_2026} documenta a placa e o chicote associados ao acionamento do submódulo. O enquadramento não permite identificar de modo independente todos os circuitos integrados ou a inscrição do motor.
 Esses registros vinculam a descrição aos componentes montados, sem substituir medições de tensão, corrente ou temperatura sob carga.}
-\begin{figure}[H]
+\begin{figure}[!htbp]
 \centering
 \caption{Placa e chicote de acionamento do submódulo}\label{fig:sub_eletronica_2026}
-\includegraphics[width=0.94\textwidth,height=0.58\textheight,keepaspectratio]{Figuras/Validacao20261126/sub_eletronica.jpg}
+\includegraphics[width=0.58\linewidth,height=0.32\textheight,keepaspectratio,trim={261bp 26bp 262bp 26bp},clip]{Figuras/Validacao20261126/sub_eletronica.jpg}
 \fonte{Elaboração própria.}
 \end{figure}
 
+\FloatBarrier
 \subsection{Limites da evidência disponível}
 Os esquemas representam as ligações funcionais do projeto. Ainda é necessário conferir a continuidade ponto a ponto, a ordem dos contatos pogo e a variante das placas na montagem final.
 

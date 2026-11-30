@@ -21,6 +21,19 @@ def blocks():
    result.append({'arquivo':name,'rotulo':label,'titulo':cap,'tipo':kind,'ambiente':m[1],'bloco':b})
  return result
 
+CONVERTIDOS=['tab:solucoes-existentes', 'tab:05-1', 'tab:05-2', 'tab:05-3', 'tab:horizontes-armazenamento', 'tab:inventario-firmware', 'tab:13-versoes', 'tab:contexto-2811', 'tab:arquivamento-2811', 'tab:ap-matriz', 'tab:ensaios-dispensacao', 'tab:ensaios-simulado', 'tab:eletrica-gpio', 'tab:materiais-instalados', 'tab:especificacoes-externas']
+
+def linhas_conteudo(b):
+ if r'\endhead' in b:b=b.split(r'\endhead',1)[1]
+ if r'\endlastfoot' in b:b=b.split(r'\endlastfoot',1)[1]
+ lines=[]
+ for line in b.splitlines():
+  if '&' not in line or r'\multicolumn' in line:continue
+  line=re.sub(r'\\(?:hline|toprule|midrule|bottomrule)\b','',line)
+  for label in CONVERTIDOS:line=line.replace('qua:'+label[4:],label)
+  lines.append(re.sub(r'\s+',' ',line).strip())
+ return '\n'.join(lines)
+
 class QuadrosTabelas(unittest.TestCase):
  def test_inventario_cobre_todos_os_elementos_ativos(self):
   rows=json.loads(INVENTARIO.read_text())['elementos'];bylabel={r['rotulo']:r for r in rows}
@@ -51,9 +64,9 @@ class QuadrosTabelas(unittest.TestCase):
   for n,s in active_texts():
    self.assertNotRegex(s,r'\b(?:[Aa]|[Uu]ma|[Nn]a|[Dd]a|[Pp]ela|[Ee]sta|[Ee]ssa) Quadro(?=~|\s)',n)
    self.assertNotRegex(s,r'\b(?:[Oo]|[Uu]m|[Nn]o|[Dd]o|[Pp]elo|[Ee]ste|[Ee]sse) Tabela(?=~|\s)',n)
- def test_quadro_da_imagem_e_descritivo(self):
-  r=next(r for r in blocks() if r['rotulo']=='qua:solucoes-existentes')
-  self.assertEqual(r['tipo'],'quadro');self.assertEqual(r['ambiente'],'quadrolongo')
+ def test_comparativo_com_numeros_e_tabela(self):
+  r=next(r for r in blocks() if r['rotulo']=='tab:solucoes-existentes')
+  self.assertEqual(r['tipo'],'tabela');self.assertEqual(r['ambiente'],'longtable')
   self.assertIn('Pontos favoráveis',r['bloco']);self.assertIn('Limitações e aplicação',r['bloco'])
   for nome in ['Pivotell Advance','Hero','MedaCube','AiCure','DoseCerta']:self.assertIn(nome,r['bloco'])
  def test_quadros_fechados_com_cabecalho_repetido(self):
@@ -84,23 +97,35 @@ class QuadrosTabelas(unittest.TestCase):
   for label in ['tab:v75-dimensoes','tab:vis-parametros']:
    self.assertEqual(rs[label]['tipo'],'tabela')
    self.assertIn(r'\toprule',rs[label]['bloco'])
- def test_registros_descritivos_sao_quadros(self):
+ def test_registros_de_ensaios_sao_tabelas(self):
   rs={r['rotulo']:r for r in blocks()}
-  for label in ['qua:ensaios-dispensacao','qua:ensaios-simulado']:
-   self.assertEqual(rs[label]['tipo'],'quadro')
-  a=rs['qua:ensaios-dispensacao']['bloco'];b=rs['qua:ensaios-simulado']['bloco']
+  for label in ['tab:ensaios-dispensacao','tab:ensaios-simulado']:
+   self.assertEqual(rs[label]['tipo'],'tabela')
+  a=rs['tab:ensaios-dispensacao']['bloco'];b=rs['tab:ensaios-simulado']['bloco']
   self.assertEqual(len(re.findall(r'(?m)^\d+ &',a)),8)
   self.assertEqual(len(re.findall(r'(?m)^\d+ &',b)),7)
  def test_contagens_separadas_de_comportamentos(self):
   rs={r['rotulo']:r for r in blocks()}
-  a=rs['tab:resultados-2811']['bloco'];b=rs['qua:contexto-2811']['bloco']
+  a=rs['tab:resultados-2811']['bloco'];b=rs['tab:contexto-2811']['bloco']
   for row in ['MCP com perfis & 812 & -- & --','API com contexto & 301 & 3 & 1']:self.assertIn(row,a)
   self.assertNotIn('Chave MCP desconhecida',a);self.assertIn('Chave MCP desconhecida',b)
   self.assertIn('12 requisições simultâneas',b)
- def test_sem_rotulos_antigos_de_tabela_qualitativa(self):
-  old=['solucoes-existentes','restricoes-armazenamento','05-1','05-2','05-3','horizontes-armazenamento','arquivamento-2811','implantacao-2811','pinagem_documental','ensaios-dispensacao','ensaios-simulado']
-  for n,s in active_texts():
-   for label in old:self.assertNotIn('{tab:'+label+'}',s,n)
+ def test_numeros_ids_casos_e_ensaios_exigem_tabela(self):
+  expected=CONVERTIDOS
+  rs={r['rotulo']:r for r in blocks()}
+  for label in expected:
+   self.assertEqual(rs[label]['tipo'],'tabela')
+   for name,text in active_texts():self.assertNotIn('{qua:'+label[4:]+'}',text,name)
+ def test_quadros_restantes_nao_contem_dados_numericos(self):
+  for r in blocks():
+   if r['tipo']!='quadro':continue
+   for line in linhas_conteudo(r['bloco']).splitlines():
+    self.assertNotRegex(line,r'\d',r['rotulo'])
+ def test_dados_tabulares_preservados(self):
+  inv={r['rotulo']:r for r in json.loads(INVENTARIO.read_text())['elementos']}
+  for r in blocks():
+   actual=hashlib.sha256(linhas_conteudo(r['bloco']).encode()).hexdigest()
+   self.assertEqual(actual,inv[r['rotulo']]['sha256_linhas_conteudo_antes_v5'],r['rotulo'])
  def test_fontes_inventariados_com_hash_atual(self):
   inv=json.loads(INVENTARIO.read_text())
   for n,sha in inv['sha256_fontes'].items():self.assertEqual(hashlib.sha256((R/n).read_bytes()).hexdigest(),sha,n)

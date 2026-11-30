@@ -64,7 +64,7 @@ class Complementos(unittest.TestCase):
    with self.subTest(file=name):
     self.assertNotRegex(s,r'\\{4,}hline|hlinehline')
  def test_referencia_gpio_corrigida(self):
-  s=text('PosTextual/eletrica_detalhada.tex');self.assertIn(r'Quadro~\ref{qua:eletrica-gpio}',s);self.assertNotIn('tab:eletrica-gpio',s)
+  s=text('PosTextual/eletrica_detalhada.tex');self.assertIn(r'Tabela~\ref{tab:eletrica-gpio}',s);self.assertNotIn('qua:eletrica-gpio',s)
  def test_usb_traseira_sem_promessa_de_validacao(self):
   s=text('Capitulos/09_embarcados.tex');self.assertIn('ainda sem ensaio documentado',s);self.assertIn('host USB',s)
  def test_nao_cria_avisos_editoriais(self):

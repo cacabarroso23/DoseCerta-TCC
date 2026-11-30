@@ -1,35 +1,39 @@
+\FloatBarrier
 \section{Aplicativo Care}\label{cap:aplicativo}
 O Care é a interface web pela qual cuidadores, familiares e a própria pessoa em tratamento configuram e acompanham a rotina de cuidado.
 O aplicativo concentra o cadastro de medicamentos e horários, o registro de tomadas e observações, a consulta ao estado do aparelho e o acesso ao assistente de inteligência artificial.
 As regras de negócio permanecem na API; o aplicativo apresenta os estados recebidos e preserva a diferença entre o que foi planejado e o que de fato ocorreu.
+\FloatBarrier
 \subsection{Um aplicativo, três perfis}
 O mesmo código-fonte é compilado em três perfis, definidos no momento do empacotamento. O perfil \emph{oficial} é destinado à integração autenticada com o protótipo e aplica a política de operação rigorosa; essa designação não representa certificação para uso assistencial. O perfil \emph{simulado} conversa com uma instância separada do servidor e do banco de dados, destinada a apresentações e ensaios com o protótipo, e acrescenta uma área de testes do aparelho. O perfil \emph{demonstração} mantém telas e cadastros simulados no navegador, com uma paciente fictícia.
 
 O caminho do assistente, porém, não é inteiramente local: na atualização de perfis foi criado um agente dedicado ligado ao banco oficial por MCP. A troca do relay publicado continua sem comprovação; a simulação da tela e o estado persistido consultado pelo agente podem divergir. A separação por perfis busca manter as funções de teste fora do uso real e permite apresentar a interface com dados fictícios. As diferenças entre os perfis estão reunidas em um único módulo de configuração; as telas são as mesmas.
 
 As capturas utilizam dados fictícios: o login foi obtido no perfil Oficial; as demais telas usam a Demonstração ou uma cópia local de apresentação. Os três prints do assistente têm respostas roteirizadas, como explicitado na legenda, e não comprovam execução do agente.
+\FloatBarrier
 \subsection{Da referência visual ao protótipo navegável}
 \chamadafigura{A primeira etapa utilizou o Google Stitch para elaborar a composição visual, apresentada na Figura~\ref{fig:app_stitch}, com destaque para a próxima dose e os indicadores do painel.
 Em seguida, o Google AI Studio foi utilizado para experimentar navegação, animações e alertas com relógio acelerado e ocorrências simuladas.
 A sequência da Figura~\ref{fig:app_etapas} resume a passagem do desenho à aplicação integrada, na qual os estados em memória foram substituídos por operações autenticadas na API.}
-\begin{figure}[H]
+\begin{figure}[!htbp]
 \centering
 \caption{Referência inicial de interface criada no Google Stitch}\label{fig:app_stitch}
 \includegraphics[width=0.94\textwidth,height=0.6\textheight,keepaspectratio]{Figuras/SharePoint/app_stitch.png}
 \fonte{Elaboração própria.}
 \end{figure}
-\begin{figure}[H]
+\begin{figure}[!htbp]
 \centering
 \caption{Evolução do desenvolvimento: desenho, navegação e implementação}\label{fig:app_etapas}
 \includegraphics[width=0.94\textwidth,height=0.6\textheight,keepaspectratio]{Figuras/SharePoint/app_etapas.png}
 \fonte{Elaboração própria.}
 \end{figure}
 \input{Capitulos/11a_concepcao_visual}
+\FloatBarrier
 \subsection{Arquitetura do frontend}
 \chamadafigura{O frontend foi implementado em React com TypeScript, empacotado com Vite e estilizado com Tailwind CSS.
 A interface organiza componentes e estados de apresentação, enquanto a API FastAPI concentra validação, autorização e persistência.
 A Figura~\ref{fig:app_camadas} apresenta essa separação e as interfaces com o aparelho e com o assistente.}
-\begin{figure}[H]
+\begin{figure}[!htbp]
 \centering
 \caption{Responsabilidades da interface, da API e da persistência}\label{fig:app_camadas}
 \includegraphics[width=0.94\textwidth,height=0.6\textheight,keepaspectratio]{Figuras/SharePoint/app_camadas.png}
@@ -38,19 +42,20 @@ A Figura~\ref{fig:app_camadas} apresenta essa separação e as interfaces com o 
 A implementação descrita associa às operações de escrita uma chave de idempotência gerada no navegador. Se a resposta se perde e a solicitação é reenviada, o servidor reconhece a chave e devolve o resultado original, em vez de criar um segundo registro. O mesmo princípio, descrito na Seção~\ref{cap:backend}, busca impedir duplicação quando o reenvio mantém a mesma identidade; não prova por si que duas solicitações independentes não produzam dois comandos. A conversa com o assistente utiliza um canal WebSocket com a API, que atua como intermediária entre o aplicativo e o serviço de voz; o aplicativo nunca recebe as credenciais do serviço de IA.
 
 O aplicativo é responsivo. No celular, a navegação fica em abas no topo e o assistente em um botão flutuante; em telas largas, as mesmas funções se reorganizam em uma barra horizontal, como na Figura~\ref{fig:app_desktop}.
+\FloatBarrier
 \subsection{Autenticação, visões e pacientes}
 \chamadafigura{O acesso exige login com e-mail e senha (Figura~\ref{fig:app_login_painel}).
 O serviço de identidade emite um token de sessão, enviado em cada solicitação à API; a API valida o token e verifica o contexto de cuidado. Quando o aparelho possui mais de um paciente ativo, o identificador explícito é necessário nas operações que exigem seleção.
 A sessão identifica a conta autenticada, não necessariamente a pessoa física em uma conta compartilhada.
 A avaliação de autenticação considera sessão válida, expiração e recusa de credenciais inválidas dentro desse escopo.}
-\begin{figure}[H]
+\begin{figure}[!htbp]
 \centering
 \caption{Tela de entrada do perfil oficial e painel inicial do cuidador}\label{fig:app_login_painel}
-\begin{minipage}[t]{0.42\textwidth}\centering
-\includegraphics[width=\textwidth,height=0.55\textheight,keepaspectratio]{Figuras/App/00_login.jpg}\par\small (a) Login
-\end{minipage}\hfill
-\begin{minipage}[t]{0.42\textwidth}\centering
-\includegraphics[width=\textwidth,height=0.55\textheight,keepaspectratio]{Figuras/App/02_painel.jpg}\par\small (b) Painel
+\begin{minipage}[t]{0.40\textwidth}\vspace{0pt}\centering
+\includegraphics[width=\textwidth,height=0.46\textheight,keepaspectratio]{Figuras/App/00_login.jpg}\par\small (a) Login
+\end{minipage}\hspace{0.04\textwidth}%
+\begin{minipage}[t]{0.40\textwidth}\vspace{0pt}\centering
+\includegraphics[width=\textwidth,height=0.46\textheight,keepaspectratio]{Figuras/App/02_painel.jpg}\par\small (b) Painel
 \end{minipage}
 \fonte{Elaboração própria.}
 \end{figure}
@@ -58,34 +63,36 @@ A avaliação de autenticação considera sessão válida, expiração e recusa 
 São formas de apresentação do mesmo contexto, não três contas independentes.
 Na visão do paciente, o painel utiliza a expressão ``Seu dia''.
 A avaliação principal foi realizada com um único contexto. Na atualização de perfis, a documentação registra três pacientes ativos no aparelho, seletor no aplicativo e dois perfis MCP com paciente fixado por chave. São mecanismos distintos: selecionar um paciente na tela não modifica automaticamente o perfil usado pelo agente. A presença do seletor não comprova isolamento de permissões ou propagação ponta a ponta da identidade. }
-\begin{figure}[H]
+\begin{figure}[!htbp]
 \centering
 \caption{Visões do aplicativo: seleção da visão e painel na visão do paciente}\label{fig:app_visoes}
-\begin{minipage}[t]{0.42\textwidth}\centering
-\includegraphics[width=\textwidth,height=0.55\textheight,keepaspectratio]{Figuras/App/13_visoes_cuidador_familiar_paciente.jpg}\par\small (a) Seleção da visão
-\end{minipage}\hfill
-\begin{minipage}[t]{0.42\textwidth}\centering
-\includegraphics[width=\textwidth,height=0.55\textheight,keepaspectratio]{Figuras/App/14_painel_visao_paciente.jpg}\par\small (b) Visão do paciente
+\begin{minipage}[t]{0.40\textwidth}\vspace{0pt}\centering
+\includegraphics[width=\textwidth,height=0.46\textheight,keepaspectratio]{Figuras/App/13_visoes_cuidador_familiar_paciente.jpg}\par\small (a) Seleção da visão
+\end{minipage}\hspace{0.04\textwidth}%
+\begin{minipage}[t]{0.40\textwidth}\vspace{0pt}\centering
+\includegraphics[width=\textwidth,height=0.46\textheight,keepaspectratio]{Figuras/App/14_painel_visao_paciente.jpg}\par\small (b) Visão do paciente
 \end{minipage}
 \fonte{Elaboração própria.}
 \end{figure}
+\FloatBarrier
 \subsubsection{Registros de validação e falha de autenticação}
 As Figuras~\ref{fig:app-validacao-email} e~\ref{fig:app-falha-login} mostram a validação do campo de e-mail e a recusa de entrada. As telas não apresentam o código HTTP nem avaliam acesso cruzado entre pacientes; a verificação de autorização exige testes específicos.
-\begin{figure}[H]\centering
+\begin{figure}[!htbp]\centering
 \caption{Mensagem de validação do campo de e-mail na entrada do Care}\label{fig:app-validacao-email}
-\includegraphics[width=0.94\textwidth,height=0.55\textheight,keepaspectratio]{Figuras/complementos20261130/acesso_negado_email.png}
+\includegraphics[width=0.94\textwidth,height=0.46\textheight,keepaspectratio]{Figuras/complementos20261130/acesso_negado_email.png}
 \fonte{Captura de tela fornecida pela equipe em 30/11/2026.}
 \end{figure}
-\begin{figure}[H]\centering
+\begin{figure}[!htbp]\centering
 \caption{Mensagem de falha de autenticação na tentativa de entrada do Care}\label{fig:app-falha-login}
-\includegraphics[width=0.94\textwidth,height=0.55\textheight,keepaspectratio]{Figuras/complementos20261130/acesso_negado_login.png}
+\includegraphics[width=0.94\textwidth,height=0.46\textheight,keepaspectratio]{Figuras/complementos20261130/acesso_negado_login.png}
 \fonte{Captura de tela fornecida pela equipe em 30/11/2026.}
 \end{figure}
+\FloatBarrier
 \subsection{Organização dos dados de cuidado}
 \chamadafigura{O modelo preserva o vínculo entre paciente, medicamento, horário e evento.
 Atividades do dia a dia e observações possuem registros próprios, e o inventário associa cada medicamento a um compartimento do aparelho.
 A Figura~\ref{fig:app_dados} apresenta um recorte conceitual dessa organização; a estrutura completa do banco é descrita na Seção~\ref{sec:dados_rastreabilidade}.}
-\begin{figure}[H]
+\begin{figure}[!htbp]
 \centering
 \caption{Organização conceitual dos dados de cuidado}\label{fig:app_dados}
 \includegraphics[width=0.94\textwidth,height=0.6\textheight,keepaspectratio]{Figuras/SharePoint/app_dados.png}
@@ -94,87 +101,94 @@ A Figura~\ref{fig:app_dados} apresenta um recorte conceitual dessa organização
 A distinção entre planejar e registrar evita que uma alteração de horário seja interpretada como tomada realizada.
 Cada registro conserva sua origem (o aparelho, uma pessoa ou o sistema) e seu autor.
 O mesmo princípio orienta a apresentação do histórico e das notificações.
+\FloatBarrier
 \subsection{Funções principais}
+\FloatBarrier
 \subsubsection{Painel e rotinas}
 \chamadafigura{O painel (Figura~\ref{fig:app_login_painel}b) prioriza a próxima dose, com tempo restante, o resumo das tomadas do dia, o último registro, a próxima atividade e a última observação.
 A aba Rotinas separa os medicamentos das atividades do dia a dia, navegáveis por data (Figura~\ref{fig:app_rotinas}).
 Cada horário mostra um de oito estados: programada, tomada registrada, não tomada, não administrada, horário perdido, verificação inconclusiva, sem atualização e resultado a conferir.
 Um horário vencido nunca é convertido em tomada; a ausência de informação aparece como tal.}
-\begin{figure}[H]
+\begin{figure}[!htbp]
 \centering
 \caption{Rotinas: horários de medicamentos e atividades do dia a dia}\label{fig:app_rotinas}
-\begin{minipage}[t]{0.42\textwidth}\centering
-\includegraphics[width=\textwidth,height=0.55\textheight,keepaspectratio]{Figuras/App/03_rotinas_medicamentos.jpg}\par\small (a) Medicamentos
-\end{minipage}\hfill
-\begin{minipage}[t]{0.42\textwidth}\centering
-\includegraphics[width=\textwidth,height=0.55\textheight,keepaspectratio]{Figuras/App/04_rotinas_dia_a_dia.jpg}\par\small (b) Dia a dia
+\begin{minipage}[t]{0.40\textwidth}\vspace{0pt}\centering
+\includegraphics[width=\textwidth,height=0.46\textheight,keepaspectratio]{Figuras/App/03_rotinas_medicamentos.jpg}\par\small (a) Medicamentos
+\end{minipage}\hspace{0.04\textwidth}%
+\begin{minipage}[t]{0.40\textwidth}\vspace{0pt}\centering
+\includegraphics[width=\textwidth,height=0.46\textheight,keepaspectratio]{Figuras/App/04_rotinas_dia_a_dia.jpg}\par\small (b) Dia a dia
 \end{minipage}
 \fonte{Elaboração própria.}
 \end{figure}
+\FloatBarrier
 \subsubsection{Observações e notificações}
 \chamadafigura{As observações registram relatos do cuidado, com autor, horário e visibilidade (compartilhada ou reservada).
 As notificações reúnem registros e avisos recentes; limpar a lista afeta apenas a visualização de quem limpou e não apaga os registros (Figura~\ref{fig:app_notas}).}
-\begin{figure}[H]
+\begin{figure}[!htbp]
 \centering
 \caption{Observações do cuidado e central de notificações}\label{fig:app_notas}
-\begin{minipage}[t]{0.42\textwidth}\centering
-\includegraphics[width=\textwidth,height=0.55\textheight,keepaspectratio]{Figuras/App/05_observacoes.jpg}\par\small (a) Observações
-\end{minipage}\hfill
-\begin{minipage}[t]{0.42\textwidth}\centering
-\includegraphics[width=\textwidth,height=0.55\textheight,keepaspectratio]{Figuras/App/09_notificacoes.jpg}\par\small (b) Notificações
+\begin{minipage}[t]{0.40\textwidth}\vspace{0pt}\centering
+\includegraphics[width=\textwidth,height=0.46\textheight,keepaspectratio]{Figuras/App/05_observacoes.jpg}\par\small (a) Observações
+\end{minipage}\hspace{0.04\textwidth}%
+\begin{minipage}[t]{0.40\textwidth}\vspace{0pt}\centering
+\includegraphics[width=\textwidth,height=0.46\textheight,keepaspectratio]{Figuras/App/09_notificacoes.jpg}\par\small (b) Notificações
 \end{minipage}
 \fonte{Elaboração própria.}
 \end{figure}
+\FloatBarrier
 \subsubsection{Aparelho e estoque}
 \chamadafigura{A janela do aparelho informa o último retorno recebido da central, permite verificar a conexão e lista os medicamentos por posição com a quantidade em estoque (Figura~\ref{fig:app_aparelho}).
 A reposição é registrada pelo usuário; a baixa automática ocorre apenas quando a saída de uma unidade é confirmada, como descrito na Seção~\ref{sec:app_dispensacao}.}
-\begin{figure}[H]
+\begin{figure}[!htbp]
 \centering
 \caption{Janela do aparelho e controle de estoque por posição}\label{fig:app_aparelho}
-\begin{minipage}[t]{0.42\textwidth}\centering
-\includegraphics[width=\textwidth,height=0.55\textheight,keepaspectratio]{Figuras/App/07_aparelho.jpg}\par\small (a) Aparelho
-\end{minipage}\hfill
-\begin{minipage}[t]{0.42\textwidth}\centering
-\includegraphics[width=\textwidth,height=0.55\textheight,keepaspectratio]{Figuras/App/08_estoque_reposicao.jpg}\par\small (b) Estoque e reposição
+\begin{minipage}[t]{0.40\textwidth}\vspace{0pt}\centering
+\includegraphics[width=\textwidth,height=0.46\textheight,keepaspectratio]{Figuras/App/07_aparelho.jpg}\par\small (a) Aparelho
+\end{minipage}\hspace{0.04\textwidth}%
+\begin{minipage}[t]{0.40\textwidth}\vspace{0pt}\centering
+\includegraphics[width=\textwidth,height=0.46\textheight,keepaspectratio]{Figuras/App/08_estoque_reposicao.jpg}\par\small (b) Estoque e reposição
 \end{minipage}
 \fonte{Elaboração própria.}
 \end{figure}
+\FloatBarrier
 \subsubsection{Manual tridimensional e guia de primeiro acesso}
 \chamadafigura{O manual apresenta a montagem do aparelho em 16 etapas sobre um modelo tridimensional que pode ser girado, além de uma síntese dos sinais luminosos e sonoros e das instruções de conexão.
 O guia de primeiro acesso percorre as funções do aplicativo e pode ser reaberto pelas configurações (Figura~\ref{fig:app_manual}).
 O carregamento do modelo 3D é feito apenas quando o manual é aberto, para não atrasar a abertura do painel.}
-\begin{figure}[H]
+\begin{figure}[!htbp]
 \centering
 \caption{Manual tridimensional e guia de primeiro acesso}\label{fig:app_manual}
-\begin{minipage}[t]{0.42\textwidth}\centering
-\includegraphics[width=\textwidth,height=0.55\textheight,keepaspectratio]{Figuras/App/06_manual_3d.jpg}\par\small (a) Manual 3D
-\end{minipage}\hfill
-\begin{minipage}[t]{0.42\textwidth}\centering
-\includegraphics[width=\textwidth,height=0.55\textheight,keepaspectratio]{Figuras/App/01_guia_primeiro_acesso.jpg}\par\small (b) Guia
+\begin{minipage}[t]{0.40\textwidth}\vspace{0pt}\centering
+\includegraphics[width=\textwidth,height=0.46\textheight,keepaspectratio]{Figuras/App/06_manual_3d.jpg}\par\small (a) Manual 3D
+\end{minipage}\hspace{0.04\textwidth}%
+\begin{minipage}[t]{0.40\textwidth}\vspace{0pt}\centering
+\includegraphics[width=\textwidth,height=0.46\textheight,keepaspectratio]{Figuras/App/01_guia_primeiro_acesso.jpg}\par\small (b) Guia
 \end{minipage}
 \fonte{Elaboração própria.}
 \end{figure}
+\FloatBarrier
 \subsection{Assistente no aplicativo}
 O assistente abre em tela própria. No caminho de voz oficial, o relay valida o \texttt{patient\_id} informado na abertura da sessão, mas não o repassa ao agente: o contexto consultado pelo MCP continua determinado pela chave da conexão no Foundry. Na inspeção da atualização de perfis, o relay oficial estava fixado na versão 28, embora a versão 31 já existisse no serviço. A nota de entrega dos testes do app informa mudança para a v32, equivalente à v31, com voz Yara em 29/11 às 14h45.
 
 Essa informação posterior atualiza o relato de versão, mas não substitui a conferência da configuração efetivamente publicada nem a avaliação de voz. Paciente selecionado, paciente do perfil e versão efetiva precisam ser conferidos separadamente. A pessoa pode escrever, ditar a mensagem pelo microfone ou iniciar uma conversa por voz em tempo real, na qual a transcrição aparece enquanto se fala. Cada resposta pode ser copiada ou ouvida novamente. A Figura~\ref{fig:app_assistente} mostra uma consulta à rotina e o envio de uma receita. O anexo aceita foto da câmera, imagem da galeria ou arquivo PDF.
 
 Antes de sair do aparelho, toda imagem é reduzida para no máximo 1600 pixels no lado maior; um PDF tem suas primeiras páginas (até quatro) desenhadas como imagens no próprio navegador. Dessa forma, receitas digitais e fotografadas são lidas da mesma maneira, e o tamanho transmitido fica limitado. A API repassa as imagens ao agente, que as interpreta junto com o contexto do paciente. A leitura da receita produz uma resposta em texto; qualquer alteração no cadastro continua sujeita às regras descritas na Seção~\ref{cap:agente}.
-\begin{figure}[H]
+\begin{figure}[!htbp]
 \centering
 \caption{Assistente: consulta à rotina, menu de anexo e leitura de uma receita fictícia}\label{fig:app_assistente}
 \begin{minipage}[t]{0.31\textwidth}\centering
-\includegraphics[width=\textwidth,height=0.5\textheight,keepaspectratio]{Figuras/App/10_assistente_conversa.jpg}\par\small (a) Consulta
-\end{minipage}\hfill
+\includegraphics[width=\textwidth,height=0.43\textheight,keepaspectratio]{Figuras/App/10_assistente_conversa.jpg}\par\small (a) Consulta
+\end{minipage}\hspace{0.04\textwidth}%
 \begin{minipage}[t]{0.31\textwidth}\centering
-\includegraphics[width=\textwidth,height=0.5\textheight,keepaspectratio]{Figuras/App/11_assistente_menu_anexo.jpg}\par\small (b) Anexo
-\end{minipage}\hfill
+\includegraphics[width=\textwidth,height=0.43\textheight,keepaspectratio]{Figuras/App/11_assistente_menu_anexo.jpg}\par\small (b) Anexo
+\end{minipage}\hspace{0.04\textwidth}%
 \begin{minipage}[t]{0.31\textwidth}\centering
-\includegraphics[width=\textwidth,height=0.5\textheight,keepaspectratio]{Figuras/App/12_assistente_receita.jpg}\par\small (c) Receita
+\includegraphics[width=\textwidth,height=0.43\textheight,keepaspectratio]{Figuras/App/12_assistente_receita.jpg}\par\small (c) Receita
 \end{minipage}
 \fonte{Elaboração própria.}\par{\footnotesize Nota: dados fictícios e respostas roteirizadas para apresentação da interface; não constituem avaliação do agente.\par}
 \end{figure}
 \input{Capitulos/11b_rotina_usuario}
+\FloatBarrier
 \subsection{Integração com o aparelho: dispensação vinculada}\label{sec:app_dispensacao}
 Para os ensaios com o protótipo, o aplicativo oferece um fluxo de dispensação vinculada a um paciente, a um medicamento e a uma posição do aparelho.
 O fluxo separa quatro momentos, cada um com registro próprio no banco de dados:
@@ -187,16 +201,18 @@ O fluxo separa quatro momentos, cada um com registro próprio no banco de dados:
 Essa separação permite comparar, em cada ensaio, o que foi pedido, o que o aparelho relatou e o que a pessoa observou.
 Quando o resultado do motor é incerto, o aplicativo bloqueia um novo pedido até que a situação seja reconciliada.
 No perfil simulado, uma área de testes reúne ainda o teste das ligações (LEDs, buzzer, motor e sensor), a calibração e a localização do disco, a câmera e o modo de apresentação.
+\FloatBarrier
 \subsection{Tratamento de falhas e acessibilidade}
 A interface distingue carregamento, conclusão, recusa e resultado desconhecido. Uma consulta vazia não é tratada como estoque zero, e uma resposta do assistente não é tratada como alteração gravada. Mensagens de erro da API e do aparelho são traduzidas para frases curtas, com orientação sobre o que fazer; por exemplo, a perda de comunicação com o submódulo durante um giro gera a orientação de verificar energia e contatos. A interface adota as WCAG 2.2 do World Wide Web Consortium \cite{WCAG22} como referência: controles identificados por texto e por rótulo acessível, estados comunicados por texto além da cor, busca de legibilidade e áreas de toque amplas.
 
 A avaliação automática de 29/11 identificou contrastes insuficientes e divergências entre texto visível e nome acessível em parte das telas (Seção~\ref{sec:result-app}). São necessárias correção, avaliação manual e verificação com participantes.
-\begin{figure}[H]
+\begin{figure}[!htbp]
 \centering
 \caption{Painel em tela larga, com a navegação reorganizada em barra horizontal}\label{fig:app_desktop}
 \includegraphics[width=0.9\textwidth,keepaspectratio]{Figuras/App/15_painel_desktop.jpg}
 \fonte{Elaboração própria.}
 \end{figure}
+\FloatBarrier
 \subsection{Verificação do aplicativo}
 O aplicativo possui testes automatizados com Vitest e Testing Library, que cobrem componentes, estados e a comunicação com a API simulada.
 A verificação de tipos é feita pelo compilador TypeScript.

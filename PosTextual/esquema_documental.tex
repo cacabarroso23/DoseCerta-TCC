@@ -1,9 +1,10 @@
 \chapter{Esquema de interligação e registro elétrico}\label{ap:eletrico}
+\FloatBarrier
 \section{Visão geral das interligações}
 O esquema apresenta a distribuição funcional de alimentação e comunicação entre central, intermediário e submódulo. As ligações detalhadas e os componentes são apresentados nas seções seguintes. A continuidade e a ordem física dos contatos ainda precisam ser conferidas na montagem final.
-\begin{figure}[H]\centering
+\begin{figure}[!htbp]\centering
 \caption{Interligação documental entre central, interface e submódulo}\label{fig:esquema_documental}
-\resizebox{\linewidth}{!}{%
+\resizebox{\linewidth}{!}{
 \begin{tikzpicture}[font=\small,box/.style={draw,rounded corners,align=center,text width=3.5cm,minimum height=1.2cm},line/.style={-Latex,thick}]
 \node[box] (pi) at (0,0) {Raspberry Pi Zero 2 W\\central e persistência};
 \node[box] (int) at (5.0,0) {ESP32 intermediário\\sinalização};

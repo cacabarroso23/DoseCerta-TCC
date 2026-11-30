@@ -1,21 +1,6 @@
-\contentsline {quadro}{\numberline {1}{\ignorespaces Soluções de dispensação e verificação medicamentosa}}{33}{quadro.2.1}%
-\contentsline {quadro}{\numberline {2}{\ignorespaces Exemplos de restrições à retirada da embalagem original}}{38}{quadro.2.2}%
-\contentsline {quadro}{\numberline {3}{\ignorespaces Requisitos funcionais da linha de base}}{51}{quadro.3.3}%
-\contentsline {quadro}{\numberline {4}{\ignorespaces Requisitos não funcionais da linha de base}}{52}{quadro.3.4}%
-\contentsline {quadro}{\numberline {5}{\ignorespaces Requisitos complementares das frentes digitais}}{52}{quadro.3.5}%
-\contentsline {quadro}{\numberline {6}{\ignorespaces Horizontes propostos para investigação do armazenamento}}{68}{quadro.3.6}%
-\contentsline {quadro}{\numberline {7}{\ignorespaces Inventário documental de software e firmware em 30/11/2026}}{73}{quadro.3.7}%
-\contentsline {quadro}{\numberline {8}{\ignorespaces Tabelas do banco local da central (SQLite)}}{85}{quadro.caption.48}%
-\contentsline {quadro}{\numberline {9}{\ignorespaces Tabelas do banco central agrupadas por função}}{86}{quadro.caption.49}%
-\contentsline {quadro}{\numberline {10}{\ignorespaces Jornada operacional e evidência a conferir em cada etapa}}{113}{quadro.caption.75}%
-\contentsline {quadro}{\numberline {11}{\ignorespaces Marcos de desenvolvimento e identificação das configurações do agente}}{120}{quadro.3.11}%
-\contentsline {quadro}{\numberline {12}{\ignorespaces Ferramentas do servidor MCP do agente}}{121}{quadro.caption.79}%
-\contentsline {quadro}{\numberline {13}{\ignorespaces Verificações de separação de contexto e autenticação}}{140}{quadro.4.13}%
-\contentsline {quadro}{\numberline {14}{\ignorespaces Evidências e regras do arquivamento com contexto de paciente}}{140}{quadro.4.14}%
-\contentsline {quadro}{\numberline {15}{\ignorespaces Estado documentado e limitações de implantação na atualização de perfis}}{141}{quadro.4.15}%
-\contentsline {quadro}{\numberline {16}{\ignorespaces Síntese da verificação dos requisitos}}{154}{quadro.A.16}%
-\contentsline {quadro}{\numberline {17}{\ignorespaces Ensaios de dispensação integrada no submódulo SUB01 (aplicativo, API, central e ESP32)}}{156}{quadro.A.17}%
-\contentsline {quadro}{\numberline {18}{\ignorespaces Ensaios de dispensação no ambiente simulado (política de apresentação)}}{157}{quadro.A.18}%
-\contentsline {quadro}{\numberline {19}{\ignorespaces GPIO dos canais luminosos do intermediário}}{173}{quadro.caption.112}%
-\contentsline {quadro}{\numberline {20}{\ignorespaces Lista técnica dos elementos da montagem de referência}}{174}{quadro.C.20}%
-\contentsline {quadro}{\numberline {21}{\ignorespaces Especificações externas relevantes e limites de aplicação}}{205}{quadro.anexochapback.1.21}%
+\contentsline {quadro}{\numberline {1}{\ignorespaces Exemplos de restrições à retirada da embalagem original}}{38}{quadro.2.1}%
+\contentsline {quadro}{\numberline {2}{\ignorespaces Tabelas do banco local da central (SQLite)}}{82}{quadro.caption.46}%
+\contentsline {quadro}{\numberline {3}{\ignorespaces Tabelas do banco central agrupadas por função}}{83}{quadro.caption.47}%
+\contentsline {quadro}{\numberline {4}{\ignorespaces Jornada operacional e evidência a conferir em cada etapa}}{114}{quadro.caption.73}%
+\contentsline {quadro}{\numberline {5}{\ignorespaces Ferramentas do servidor MCP do agente}}{122}{quadro.caption.77}%
+\contentsline {quadro}{\numberline {6}{\ignorespaces Estado documentado e limitações de implantação na atualização de perfis}}{142}{quadro.4.6}%

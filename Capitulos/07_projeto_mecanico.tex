@@ -1,14 +1,16 @@
+\FloatBarrier
 \section{Desenvolvimento mecânico}\label{cap:mecanica}
 O projeto mecânico organiza o armazenamento, a seleção e o percurso do medicamento até o coletor.
 A estrutura modular permite retirar o reservatório para reabastecimento e substituir o disco conforme a geometria das unidades.
 O desenvolvimento foi concentrado no alinhamento entre essas peças e na integração com motor, sensor e contatos elétricos.
+\FloatBarrier
 \subsection{Estrutura do conjunto}
 \chamadafigura{A central forma a base do aparelho e abriga os componentes de coordenação e coleta.
 O intermediário oferece as posições de encaixe, e o submódulo reúne o reservatório e o dosador.
 A Figura~\ref{fig:prototipo_montado} mostra as carcaças impressas, o acesso superior aos componentes removíveis e a abertura frontal da região de coleta.
 A fotografia relaciona as peças ao arranjo fabricado; não serve de medição dimensional.
 Já a Figura~\ref{fig:cad_v75} identifica as peças no conjunto digital V75.}
-\begin{figure}[H]
+\begin{figure}[!htbp]
 \centering
 \caption{Protótipo impresso montado: organização física da base e do submódulo}\label{fig:prototipo_montado}
 \includegraphics[width=0.64\textwidth,height=0.52\textheight,keepaspectratio]{Figuras/SharePoint/prototipo_montado.png}
@@ -19,12 +21,13 @@ O conjunto digital constitui uma referência geométrica do desenvolvimento.
 A revisão de referência é a V75 final.
 A Figura~\ref{fig:cad_v75} identifica 01 carcaça, 02 copo coletor, 03 cilindro porta-remédio, 04 anel/tampa, 05 disco, 06 base magnética, 07 suporte do pogo e 08 corpo auxiliar do alojamento do pogo.
 A transparência revela o percurso e os apoios; os itens 07 e 08 se sobrepõem no CAD, e a instalação de ambos não é presumida.}
-\begin{figure}[H]
+\begin{figure}[!htbp]
 \centering
 \caption{Componentes do conjunto V75 em vista externa e com transparência}\label{fig:cad_v75}
 \includegraphics[width=0.88\textwidth,height=0.58\textheight,keepaspectratio]{Figuras/SharePoint/cad_v75.png}
 \fonte{Elaboração própria.}
 \end{figure}
+\FloatBarrier
 \subsection{Reservatório e disco de separação}
 O reservatório mantém várias unidades de um mesmo medicamento sobre o disco.
 As cinco cavidades distribuem as posições de captura ao longo da rotação.
@@ -33,7 +36,7 @@ A vista explodida da Figura~\ref{fig:dosador_explodido} mostra a relação entre
 \chamadafigura{A Figura~\ref{fig:dosador_explodido} apresenta a vista explodida do dosador: anel e tampa (04), disco de cavidades (05), base magnética (06) e cilindro (03).
 O afastamento das peças torna visíveis o alinhamento, o suporte e o acoplamento do motor ao disco; não representa folgas de montagem.
 A imagem explica como o conjunto pode ser desmontado para acesso ao mecanismo.}
-\begin{figure}[H]
+\begin{figure}[!htbp]
 \centering
 \caption{Vista explodida do reservatório e do disco dosador do modelo V75}\label{fig:dosador_explodido}
 \includegraphics[width=0.72\textwidth,height=0.58\textheight,keepaspectratio]{Figuras/SharePoint/dosador_explodido.png}
@@ -43,46 +46,70 @@ A revisão final V75 adota inclinação do eixo do disco de 30° em relação à
 Esse valor nominal substitui a indicação de 35° da etapa anterior; as dimensões de projeto são apresentadas na Tabela~\ref{tab:v75-dimensoes}.
 A inclinação auxilia o deslocamento das unidades por gravidade, mas sua escolha não dispensa a verificação de atrito, retenção e captura múltipla.
 A geometria da cavidade deve ser compatível com o medicamento de teste; por isso, o disco é tratado como peça personalizável, e não como solução universal para todos os formatos.
+\FloatBarrier
 \subsection{Acionamento e percurso do medicamento}
 O eixo do motor transmite a rotação ao disco por acoplamento. Durante o movimento, a posição relativa entre disco, reservatório e apoio define quando a cavidade pode receber, transportar ou liberar uma unidade. O alinhamento precisa impedir atrito excessivo sem criar uma passagem pela qual o comprimido escape fora da região prevista. O sensor fica uma cavidade antes da saída, cerca de 72 graus nominais. Com a referência válida, o transporte utiliza avanço nominal de 820 fases e retorno de 820 fases para releitura; procurar uma cavidade pelo sensor é procedimento reservado à localização com disco vazio.
 
 A releitura informa o estado da cavidade após o retorno. A correspondência entre esse estado e a quantidade coletada depende de conferência física.
+\FloatBarrier
 \subsection{Fabricação, montagem e manutenção}
 A fabricação por impressão 3D permite ajustar a geometria e produzir componentes substituíveis. A planilha de aquisição identifica filamento PLA branco, em embalagem de 1 kg, além de fixadores M3 e ímãs. Essa embalagem é uma quantidade prevista de compra, não a massa consumida pelo protótipo. A identificação do polímero efetivamente utilizado em cada peça, do lote e dos parâmetros de impressão depende de registro de fabricação; não é certificada pela lista de aquisição. Na montagem, os pontos críticos são a concentricidade do disco, o assentamento do motor, a retenção do reservatório e o alinhamento dos contatos. A remoção para reabastecimento deve conservar a identidade do módulo e permitir restabelecer a referência de operação.
 
 As superfícies em contato com medicamentos também exigem procedimento de limpeza e avaliação de retenção de resíduos; o nome do polímero não estabelece, por si, adequação sanitária. A verificação mecânica relaciona dimensões, folgas, inclinação, desgaste e comportamento com cada unidade de teste. A verificação é realizada em conjunto com a alimentação e o controle.
+\FloatBarrier
 \subsection{Registro fotográfico da montagem}
 \chamadafigura{A Figura~\ref{fig:montagem_2026} documenta o conjunto fechado em vista frontal oblíqua.
 A fotografia permite relacionar a base, o intermediário e o submódulo aos desenhos do projeto, sem atribuir ao registro uma precisão dimensional.}
-\begin{figure}[H]
-\centering
-\caption{Protótipo montado em vista frontal oblíqua}\label{fig:montagem_2026}
-\includegraphics[width=0.90\textwidth,height=0.43\textheight,keepaspectratio]{Figuras/Validacao20261126/conjunto.jpg}
-\fonte{Elaboração própria.}
-\end{figure}
+
 \chamadafigura{A Figura~\ref{fig:central_fisica_2026} apresenta a central com a abertura de coleta, o recipiente alojado e os contatos superiores visíveis. A imagem não é uma sequência de retirada do coletor.
 O copinho é um elemento removível do percurso de coleta; a presença de uma cavidade vazia no disco não determina, por si só, a quantidade depositada nesse recipiente.}
-\begin{figure}[H]
+\begin{figure}[!htbp]
 \centering
-\caption{Central fabricada: região de coleta e contatos superiores}\label{fig:central_fisica_2026}
-\includegraphics[width=0.90\textwidth,height=0.43\textheight,keepaspectratio]{Figuras/Validacao20261126/central_externa.jpg}
+\begin{minipage}[t]{0.47\linewidth}\vspace{0pt}
+\captionsetup{width=\linewidth}
+\begin{minipage}[t][60pt][t]{\linewidth}
+\caption{Protótipo montado em vista frontal oblíqua}\label{fig:montagem_2026}
+\end{minipage}\par\smallskip
+\centering
+\includegraphics[width=\linewidth,height=0.32\textheight,keepaspectratio,trim={276bp 26bp 276bp 26bp},clip]{Figuras/Validacao20261126/conjunto.jpg}
 \fonte{Elaboração própria.}
+\end{minipage}\hfill%
+\begin{minipage}[t]{0.47\linewidth}\vspace{0pt}
+\captionsetup{width=\linewidth}
+\begin{minipage}[t][60pt][t]{\linewidth}
+\caption{Central fabricada: região de coleta e contatos superiores}\label{fig:central_fisica_2026}
+\end{minipage}\par\smallskip
+\centering
+\includegraphics[width=\linewidth,height=0.32\textheight,keepaspectratio,trim={241bp 94bp 242bp 94bp},clip]{Figuras/Validacao20261126/central_externa.jpg}
+\fonte{Elaboração própria.}
+\end{minipage}
 \end{figure}
 \chamadafigura{As Figuras~\ref{fig:sub_fisico_2026} e~\ref{fig:mecanismo_fisico_2026} mostram, respectivamente, o corpo do submódulo e uma vista superior do disco e de suas cavidades. Esses registros não apresentam uma sequência de desmontagem nem detalham o conector inferior.
 As unidades visíveis nas imagens documentam a ocupação fotografada, mas não identificam medicamento, material de ensaio ou repetição experimental.
 A classificação farmacológica das unidades não foi inferida por aparência.}
-\begin{figure}[H]
+
+\begin{figure}[!htbp]
 \centering
+\begin{minipage}[t]{0.47\linewidth}\vspace{0pt}
+\captionsetup{width=\linewidth}
+\begin{minipage}[t][60pt][t]{\linewidth}
 \caption{Submódulo montado: corpo e abertura lateral}\label{fig:sub_fisico_2026}
-\includegraphics[width=0.90\textwidth,height=0.43\textheight,keepaspectratio]{Figuras/Validacao20261126/submodulo.jpg}
-\fonte{Elaboração própria.}
-\end{figure}
-\begin{figure}[H]
+\end{minipage}\par\smallskip
 \centering
-\caption{Vista superior do disco dosador e das cavidades}\label{fig:mecanismo_fisico_2026}
-\includegraphics[width=0.90\textwidth,height=0.43\textheight,keepaspectratio]{Figuras/Validacao20261126/mecanismo.jpg}
+\includegraphics[width=\linewidth,height=0.32\textheight,keepaspectratio,trim={252bp 38bp 252bp 38bp},clip]{Figuras/Validacao20261126/submodulo.jpg}
 \fonte{Elaboração própria.}
+\end{minipage}\hfill%
+\begin{minipage}[t]{0.47\linewidth}\vspace{0pt}
+\captionsetup{width=\linewidth}
+\begin{minipage}[t][60pt][t]{\linewidth}
+\caption{Vista superior do disco dosador e das cavidades}\label{fig:mecanismo_fisico_2026}
+\end{minipage}\par\smallskip
+\centering
+\includegraphics[width=\linewidth,height=0.32\textheight,keepaspectratio,trim={272bp 26bp 273bp 26bp},clip]{Figuras/Validacao20261126/mecanismo.jpg}
+\fonte{Elaboração própria.}
+\end{minipage}
 \end{figure}
+\FloatBarrier
 \subsection{Dimensões nominais da revisão final V75}
 A Tabela~\ref{tab:v75-dimensoes} reúne as cotas funcionais do modelo final.
 As dimensões vêm da geometria digital exportada do Fusion 360 e definem o projeto, não uma inspeção dimensional das peças impressas.
@@ -126,6 +153,7 @@ As peças de fabricação compreendem sete corpos da carcaça (corpo superior do
 O corpo identificado como peça C permanece distinto desse inventário até confirmar se é peça impressa ou auxiliar de modelagem.
 Massa calculada para sólido maciço não foi apresentada como massa real nem consumo de filamento.
 
+\FloatBarrier
 \subsection{Retorno dos ensaios ao desenvolvimento mecânico}\label{sec:mecanica-retorno-2911}
 Os ensaios de 28 e 29/11 relacionaram a geometria e a montagem ao comportamento do dosador. Um comprimido parcialmente assentado no bolso produziu leitura intermediária e motivou acomodação antes de uma nova avaliação. Em outra etapa, após o manuseio, o motor contou fases sem que o disco girasse; a retomada ocorreu após reiniciar o SUB01. Sem sensor de rotação, esse retorno de software não comprova deslocamento angular do disco.
 
@@ -134,5 +162,6 @@ Esses achados distinguem três verificações: ocupação óptica da cavidade, t
 O reteste final 0.9.8 acrescentou doses de uma, duas e três unidades com contagem humana, mas não substitui ensaios de desgaste, medição dimensional das peças ou qualificação do contato com medicamentos. O reinício após falta física de energia exigiu nova calibração com disco vazio. Resultados, versões e limitações estão na Seção~\ref{sec:reteste-rede-2911}.
 
 \input{Capitulos/07a_proposta_armazenamento}
+\FloatBarrier
 \subsection{Limites da evidência disponível}
 As dimensões V75 apresentadas são nominais da geometria digital. Não foram substituídas por supostas medições das peças impressas. A identificação final do polímero, as tolerâncias de fabricação e a compatibilidade de contato com medicamentos não foram comprovadas no material disponível.

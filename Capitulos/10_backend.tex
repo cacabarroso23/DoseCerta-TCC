@@ -1,13 +1,15 @@
+\FloatBarrier
 \section{Servidor e execução local}\label{cap:backend}
 A execução local e o servidor atendem a responsabilidades complementares.
 A central precisa coordenar o aparelho com os recursos disponíveis na borda; o servidor precisa validar operações e manter o histórico compartilhado.
 A comunicação entre ambos utiliza identidades e registros duráveis para conservar a continuidade do fluxo.
+\FloatBarrier
 \subsection{Serviços da central}
 \chamadafigura{Na Raspberry Pi, o runtime coordena agenda, comunicação com os módulos, sinalização e sincronização.
 Serviços específicos tratam provisionamento, câmera e interface com a visão.
 A Figura~\ref{fig:runtime_processos} apresenta esses processos e os pontos de troca.
 A separação permite controlar o acesso aos recursos compartilhados, especialmente barramento e câmera.}
-\begin{figure}[H]
+\begin{figure}[!htbp]
 \centering
 \caption{Serviços e fluxos de execução da unidade central}\label{fig:runtime_processos}
 \includegraphics[width=0.94\textwidth,height=0.58\textheight,keepaspectratio]{Figuras/SharePoint/runtime_processos.png}
@@ -16,6 +18,7 @@ A separação permite controlar o acesso aos recursos compartilhados, especialme
 As tarefas de tempo mais restrito permanecem nas ESP32.
 A central decide quando solicitar uma operação e acompanha seu resultado, enquanto cada placa aplica os limites locais.
 Essa divisão evita depender do escalonamento do Linux ou da conexão externa para produzir cada fase do motor.
+\FloatBarrier
 \subsection{Persistência e continuidade local}
 O SQLite conserva configuração, agenda e registros da operação.
 As caixas de entrada e saída separam o recebimento de comandos da transmissão dos eventos.
@@ -23,11 +26,12 @@ O registro local permite retomar a sincronização após a reconexão, mantendo 
 A execução de uma agenda sem internet exige referência temporal confiável, configuração válida, módulos associados e mecanismo pronto.
 A central deve bloquear a atuação quando essas condições não forem satisfeitas.
 A continuidade local, portanto, é uma condição do sistema completo, e não uma propriedade obtida apenas pela presença do banco embarcado.
+\FloatBarrier
 \subsection{Sinalização e identificação da posição}
 \chamadafigura{A sinalização combina canais da central e do intermediário.
 No intermediário, cada encaixe é indicado por dois LEDs adjacentes: a posição 1 utiliza L1 e L2; a posição 2, L2 e L3; a posição 3, L3 e L4; e a posição 4, L4 e L1.
 A Figura~\ref{fig:sinalizacao_posicao} apresenta o exemplo da segunda posição.}
-\begin{figure}[H]
+\begin{figure}[!htbp]
 \centering
 \caption{Identificação de um encaixe pelo par de LEDs adjacentes}\label{fig:sinalizacao_posicao}
 \includegraphics[width=0.87\textwidth,height=0.58\textheight,keepaspectratio]{Figuras/SharePoint/sinalizacao_posicao.png}
@@ -36,11 +40,12 @@ A Figura~\ref{fig:sinalizacao_posicao} apresenta o exemplo da segunda posição.
 A associação é confirmada pelo usuário e registrada no sistema.
 O estado luminoso auxilia a identificação, mas a interface deve apresentar instrução textual equivalente.
 Processamento, sucesso, atenção e falha precisam conservar significados consistentes entre as etapas da operação.
+\FloatBarrier
 \subsection{Configuração de rede por Bluetooth}
 \chamadafigura{O provisionamento permite configurar o aparelho pelo celular, sem teclado ou monitor conectados à central.
 O fluxo associa aplicativo, API e dispositivo para estabelecer o contexto autorizado de configuração.
 A sequência da Figura~\ref{fig:provisionamento_ble} separa abertura do canal, desafio, verificação e transmissão da credencial de rede.}
-\begin{figure}[H]
+\begin{figure}[!htbp]
 \centering
 \caption{Autenticação do canal Bluetooth para configuração de rede}\label{fig:provisionamento_ble}
 \includegraphics[width=0.80\textwidth,height=0.58\textheight,keepaspectratio]{Figuras/SharePoint/provisionamento_ble.png}
@@ -49,6 +54,7 @@ A sequência da Figura~\ref{fig:provisionamento_ble} separa abertura do canal, d
 A senha da rede não deve ser enviada antes da verificação prevista no fluxo.
 A recuperação das redes conhecidas também precisa preservar a identidade e os registros do aparelho.
 Essas operações pertencem à manutenção da conectividade e não devem produzir, por consequência, novo comando de dispensação.
+\FloatBarrier
 \subsection{API, autenticação e persistência central}
 A API FastAPI concentra validação de entrada, autorização e regras do cuidado.
 O PostgreSQL mantém os vínculos entre paciente, medicamento, agenda, inventário e eventos.
@@ -60,18 +66,19 @@ A conta autorizada é única: as visões de cuidador, familiar e paciente não c
 O proxy recebe as conexões externas e as encaminha ao gateway do projeto, que distribui os caminhos para aplicativo e API.
 A Figura~\ref{fig:implantacao_servidor} mostra essa organização e as redes internas.
 O banco não é acessado diretamente pelo aparelho.}
-\begin{figure}[H]
+\begin{figure}[!htbp]
 \centering
 \caption{Organização dos serviços e redes de implantação do servidor}\label{fig:implantacao_servidor}
 \includegraphics[width=0.94\textwidth,height=0.58\textheight,keepaspectratio]{Figuras/SharePoint/implantacao_servidor.png}
 \fonte{Elaboração própria.}
 \end{figure}
+\FloatBarrier
 \subsection{Ciclo de um comando}
 \chamadafigura{Uma solicitação admitida na API recebe identidade e estado próprios.
 A central obtém o comando, registra-o na caixa de entrada e realiza as verificações locais antes da execução.
 O retorno é conservado na caixa de saída e enviado ao servidor, permitindo ao aplicativo acompanhar o desfecho.
 A Figura~\ref{fig:comando_ponta_a_ponta} apresenta o percurso completo.}
-\begin{figure}[H]
+\begin{figure}[!htbp]
 \centering
 \caption{Percurso de um comando entre aplicativo, API, persistência e dispositivo}\label{fig:comando_ponta_a_ponta}
 \includegraphics[width=0.84\textwidth,height=0.58\textheight,keepaspectratio]{Figuras/SharePoint/comando_ponta_a_ponta.png}
@@ -81,18 +88,20 @@ A Figura~\ref{fig:comando_ponta_a_ponta} apresenta o percurso completo.}
 Falha, expiração e cancelamento também possuem significado próprio.
 A Figura~\ref{fig:estados_comando} mostra as transições utilizadas para representar esse ciclo.
 O recebimento de uma solicitação na API, portanto, não deve ser apresentado ao usuário como conclusão da ação física.}
-\begin{figure}[H]
+\begin{figure}[!htbp]
 \centering
 \caption{Estados de acompanhamento de um comando do dispositivo}\label{fig:estados_comando}
 \includegraphics[width=0.94\textwidth,height=0.58\textheight,keepaspectratio]{Figuras/SharePoint/estados_comando.png}
 \fonte{Elaboração própria.}
 \end{figure}
+\FloatBarrier
 \subsection{Reconciliação e integração}
 A perda de conexão pode ocorrer depois de uma operação local e antes da confirmação no servidor.
 A reconciliação utiliza identidade, registros e estado do dispositivo para resolver essa condição sem repetir o movimento.
 Uma resposta tardia deve ser relacionada ao comando original, e não registrada como evento independente.
 Essa organização fornece ao Care uma interface de acompanhamento consistente com o dispositivo.
 O item seguinte apresenta como planejamento, histórico, manual e assistente são organizados para o usuário.
+\FloatBarrier
 \subsection{Separação de ambientes e confirmação física}
 O Oficial e o Simulado executam a mesma família de código em instâncias próprias de API, autenticação e banco. O segundo pode comandar o aparelho real sob política de apresentação. A interface pública de demonstração mantém estados locais, mas o agente dedicado criado na atualização de perfis utiliza um perfil MCP associado a uma paciente fictícia no banco oficial. Como suas rotinas integram a configuração publicada ao aparelho real, a ausência de comunicação ou a simulação visual não comprova isolamento físico. A substituição do relay público da demonstração permanecia pendente na atualização de perfis.
 
@@ -102,10 +111,12 @@ A nota posterior que relata v32/Yara não comprova por si essa troca; as configu
 A documentação de segurança registra ainda o uso, pela API, de papel que pode ignorar as políticas RLS e a autenticação do MCP por chaves estáticas, uma por perfil na atualização de perfis. Assim, a proteção efetiva depende de validação no servidor e de controle dos segredos; a existência de RLS no banco não autoriza afirmar segregação de ponta a ponta. Os testes de recusa de token inválido e os testes locais não equivalem a auditoria de todas as permissões em produção. Retenção, restauração, privacidade e acesso a observações reservadas continuam sujeitos à verificação específica.
 \input{Capitulos/10b_dados_rastreabilidade}
 
+\FloatBarrier
 \subsection{Contexto explícito no arquivamento}\label{sec:backend-arquivamento}
 Na atualização documentada dos perfis, as operações \path{/v1/ops/archive_medication_schedule} e \path{/v1/ops/archive_medication} passaram a aceitar \texttt{patient\_id} no corpo. O contexto é validado pelo vínculo ativo do paciente com o aparelho e pela propriedade da rotina ou do medicamento. Um identificador de paciente inválido gera resposta 422; ausência do vínculo ativo gera 403. Sem o campo, conserva-se o paciente padrão da API. A implementação relatada utiliza \texttt{requested\_\allowbreak{}patient\_\allowbreak{}scope}, com troca temporária do contexto da transação durante a conferência de propriedade. O cliente MCP envia o identificador do perfil nas duas operações, sem permitir ao modelo escolher outro paciente como argumento da ferramenta.
 
 O alcance é restrito ao arquivamento: horário adicional, edição do medicamento, pausa e outros campos atendidos pelas demais rotas \path{/v1/ops} continuam limitados ao paciente padrão. A modificação foi aplicada diretamente no contêiner em execução, por \emph{hot patch}, e reverificada em produção. Não foi incorporada a uma imagem reconstruída nem a um commit identificado. Recriar o serviço da imagem anterior pode removê-la. A configuração deve ser incorporada a uma imagem versionada para que sua implantação seja reproduzível.
 
+\FloatBarrier
 \subsection{Limites da evidência disponível}
 A evidência de operação sem rede foi complementada pelos ensaios de 27 a 29/11/2026. A restrição histórica de agenda desabilitada não descreve a configuração do reteste final: a execução local e a sincronização posterior foram exercitadas. A continuidade permanece condicionada a agenda válida, referência temporal confiável e prontidão do hardware. Reinício por falta de energia sem internet não é equiparado à perda de rede com o aparelho já sincronizado; o protótipo ainda não dispõe de comprovação de autonomia temporal por RTC com bateria.

@@ -6,8 +6,8 @@
       1400
     ],
     "dimensoes_depois": [
-      1096,
-      1258
+      1044,
+      1216
     ],
     "redimensionamento_das_capturas": false,
     "capturas": [
@@ -15,77 +15,86 @@
         "linha": 1,
         "coluna": 1,
         "recorte_na_celula_original": [
-          12,
-          7,
-          528,
-          664
+          16,
+          40,
+          524,
+          660
         ],
         "posicao_nova": [
-          16,
-          16
+          0,
+          34
         ],
         "dimensoes_preservadas": [
-          516,
-          657
-        ]
+          508,
+          620
+        ],
+        "pixels_preservados": true,
+        "rotulo": "Acolhimento"
       },
       {
         "linha": 1,
         "coluna": 2,
         "recorte_na_celula_original": [
-          12,
-          7,
-          528,
-          496
+          16,
+          40,
+          524,
+          492
         ],
         "posicao_nova": [
-          564,
-          16
+          536,
+          34
         ],
         "dimensoes_preservadas": [
-          516,
-          489
-        ]
+          508,
+          452
+        ],
+        "pixels_preservados": true,
+        "rotulo": "Navegação"
       },
       {
         "linha": 2,
         "coluna": 1,
         "recorte_na_celula_original": [
-          12,
-          7,
-          528,
-          544
+          16,
+          40,
+          524,
+          540
         ],
         "posicao_nova": [
-          16,
-          705
+          0,
+          716
         ],
         "dimensoes_preservadas": [
-          516,
-          537
-        ]
+          508,
+          500
+        ],
+        "pixels_preservados": true,
+        "rotulo": "Registrar observações"
       },
       {
         "linha": 2,
         "coluna": 2,
         "recorte_na_celula_original": [
-          12,
-          7,
-          528,
-          516
+          16,
+          40,
+          524,
+          512
         ],
         "posicao_nova": [
-          564,
-          705
+          536,
+          716
         ],
         "dimensoes_preservadas": [
-          516,
-          509
-        ]
+          508,
+          472
+        ],
+        "pixels_preservados": true,
+        "rotulo": "Consultar relatos"
       }
     ],
     "original_preservado": "REVISAO/pdf_20261130/guias_originais/guia_app_01.png",
-    "sha256": "07f72bd5a87a194f7ea7c916f1bc0c4959a2d879b2e617620e7dac78d2f2efcc"
+    "sha256": "82537e2eae43221253b2574194903f7675dfd69de765b965a44ad31de224e1e1",
+    "revisao": "v5: alinhamento superior, espaçamento uniforme e rótulos descritivos."
   },
   {
     "arquivo": "Figuras/RotinaUsuario20261130/guia_app_02.png",
@@ -94,8 +103,8 @@
       1400
     ],
     "dimensoes_depois": [
-      1096,
-      1170
+      1044,
+      1128
     ],
     "redimensionamento_das_capturas": false,
     "capturas": [
@@ -103,77 +112,86 @@
         "linha": 1,
         "coluna": 1,
         "recorte_na_celula_original": [
-          12,
-          7,
-          528,
-          544
+          16,
+          40,
+          524,
+          540
         ],
         "posicao_nova": [
-          16,
-          16
+          0,
+          34
         ],
         "dimensoes_preservadas": [
-          516,
-          537
-        ]
+          508,
+          500
+        ],
+        "pixels_preservados": true,
+        "rotulo": "Visões do cuidado"
       },
       {
         "linha": 1,
         "coluna": 2,
         "recorte_na_celula_original": [
-          12,
-          7,
-          528,
-          572
+          16,
+          40,
+          524,
+          568
         ],
         "posicao_nova": [
-          564,
-          16
+          536,
+          34
         ],
         "dimensoes_preservadas": [
-          516,
-          565
-        ]
+          508,
+          528
+        ],
+        "pixels_preservados": true,
+        "rotulo": "Avisos"
       },
       {
         "linha": 2,
         "coluna": 1,
         "recorte_na_celula_original": [
-          12,
-          7,
-          528,
-          548
+          16,
+          40,
+          524,
+          544
         ],
         "posicao_nova": [
-          16,
-          613
+          0,
+          624
         ],
         "dimensoes_preservadas": [
-          516,
-          541
-        ]
+          508,
+          504
+        ],
+        "pixels_preservados": true,
+        "rotulo": "Rotinas do dia"
       },
       {
         "linha": 2,
         "coluna": 2,
         "recorte_na_celula_original": [
-          12,
-          7,
-          528,
-          516
+          16,
+          40,
+          524,
+          512
         ],
         "posicao_nova": [
-          564,
-          613
+          536,
+          624
         ],
         "dimensoes_preservadas": [
-          516,
-          509
-        ]
+          508,
+          472
+        ],
+        "pixels_preservados": true,
+        "rotulo": "Consulta de datas"
       }
     ],
     "original_preservado": "REVISAO/pdf_20261130/guias_originais/guia_app_02.png",
-    "sha256": "d29250c295a05486745e9b579dd652e81438a3137ca5b328109f08881287d109"
+    "sha256": "62114824c49a092ce37bedd639d189faa4d9d2c5ab1cb017082fd5cb2c38a1d6",
+    "revisao": "v5: alinhamento superior, espaçamento uniforme e rótulos descritivos."
   },
   {
     "arquivo": "Figuras/RotinaUsuario20261130/guia_app_03.png",
@@ -182,8 +200,8 @@
       1400
     ],
     "dimensoes_depois": [
-      1096,
-      1194
+      1044,
+      1152
     ],
     "redimensionamento_das_capturas": false,
     "capturas": [
@@ -191,77 +209,86 @@
         "linha": 1,
         "coluna": 1,
         "recorte_na_celula_original": [
-          12,
-          7,
-          528,
-          572
+          16,
+          40,
+          524,
+          568
         ],
         "posicao_nova": [
-          16,
-          16
+          0,
+          34
         ],
         "dimensoes_preservadas": [
-          516,
-          565
-        ]
+          508,
+          528
+        ],
+        "pixels_preservados": true,
+        "rotulo": "Estados do resultado"
       },
       {
         "linha": 1,
         "coluna": 2,
         "recorte_na_celula_original": [
-          12,
-          7,
-          528,
-          572
+          16,
+          40,
+          524,
+          568
         ],
         "posicao_nova": [
-          564,
-          16
+          536,
+          34
         ],
         "dimensoes_preservadas": [
-          516,
-          565
-        ]
+          508,
+          528
+        ],
+        "pixels_preservados": true,
+        "rotulo": "Revisão do registro"
       },
       {
         "linha": 2,
         "coluna": 1,
         "recorte_na_celula_original": [
-          12,
-          7,
-          528,
-          572
+          16,
+          40,
+          524,
+          568
         ],
         "posicao_nova": [
-          16,
-          613
+          0,
+          624
         ],
         "dimensoes_preservadas": [
-          516,
-          565
-        ]
+          508,
+          528
+        ],
+        "pixels_preservados": true,
+        "rotulo": "Medicamentos"
       },
       {
         "linha": 2,
         "coluna": 2,
         "recorte_na_celula_original": [
-          12,
-          7,
-          528,
-          572
+          16,
+          40,
+          524,
+          568
         ],
         "posicao_nova": [
-          564,
-          613
+          536,
+          624
         ],
         "dimensoes_preservadas": [
-          516,
-          565
-        ]
+          508,
+          528
+        ],
+        "pixels_preservados": true,
+        "rotulo": "Histórico"
       }
     ],
     "original_preservado": "REVISAO/pdf_20261130/guias_originais/guia_app_03.png",
-    "sha256": "38c6b9bd74c0eeb0276def337d70c5aa486bf67013739c2e6ca85d8575aa9228"
+    "sha256": "d71ab7fe1c3211f2d6fbcbb55feb56f054627824ea2a4e7db1c0bf740b996326",
+    "revisao": "v5: alinhamento superior, espaçamento uniforme e rótulos descritivos."
   },
   {
     "arquivo": "Figuras/RotinaUsuario20261130/guia_app_04.png",
@@ -270,8 +297,8 @@
       1400
     ],
     "dimensoes_depois": [
-      1096,
-      1214
+      1044,
+      1172
     ],
     "redimensionamento_das_capturas": false,
     "capturas": [
@@ -279,77 +306,86 @@
         "linha": 1,
         "coluna": 1,
         "recorte_na_celula_original": [
-          12,
-          7,
-          528,
-          544
+          16,
+          40,
+          524,
+          540
         ],
         "posicao_nova": [
-          16,
-          16
+          0,
+          34
         ],
         "dimensoes_preservadas": [
-          516,
-          537
-        ]
+          508,
+          500
+        ],
+        "pixels_preservados": true,
+        "rotulo": "Atividades"
       },
       {
         "linha": 1,
         "coluna": 2,
         "recorte_na_celula_original": [
-          12,
-          7,
-          528,
-          572
+          16,
+          40,
+          524,
+          568
         ],
         "posicao_nova": [
-          564,
-          16
+          536,
+          34
         ],
         "dimensoes_preservadas": [
-          516,
-          565
-        ]
+          508,
+          528
+        ],
+        "pixels_preservados": true,
+        "rotulo": "Edição das atividades"
       },
       {
         "linha": 2,
         "coluna": 1,
         "recorte_na_celula_original": [
-          12,
-          7,
-          528,
-          572
+          16,
+          40,
+          524,
+          568
         ],
         "posicao_nova": [
-          16,
-          613
+          0,
+          624
         ],
         "dimensoes_preservadas": [
-          516,
-          565
-        ]
+          508,
+          528
+        ],
+        "pixels_preservados": true,
+        "rotulo": "Conexão do aparelho"
       },
       {
         "linha": 2,
         "coluna": 2,
         "recorte_na_celula_original": [
-          12,
-          7,
-          528,
-          592
+          16,
+          40,
+          524,
+          588
         ],
         "posicao_nova": [
-          564,
-          613
+          536,
+          624
         ],
         "dimensoes_preservadas": [
-          516,
-          585
-        ]
+          508,
+          548
+        ],
+        "pixels_preservados": true,
+        "rotulo": "Reposição"
       }
     ],
     "original_preservado": "REVISAO/pdf_20261130/guias_originais/guia_app_04.png",
-    "sha256": "192b9f75ec26b9fee4c0457c2984e3c9b0fb35d5ff416091da16ce3965182b83"
+    "sha256": "47162c67f76e0798df7139a508872f65a2065099636f527f16ec394468ff3f10",
+    "revisao": "v5: alinhamento superior, espaçamento uniforme e rótulos descritivos."
   },
   {
     "arquivo": "Figuras/RotinaUsuario20261130/guia_app_05.png",
@@ -358,8 +394,8 @@
       1400
     ],
     "dimensoes_depois": [
-      1096,
-      1226
+      1044,
+      1184
     ],
     "redimensionamento_das_capturas": false,
     "capturas": [
@@ -367,76 +403,85 @@
         "linha": 1,
         "coluna": 1,
         "recorte_na_celula_original": [
-          12,
-          7,
-          528,
-          596
+          16,
+          40,
+          524,
+          592
         ],
         "posicao_nova": [
-          16,
-          16
+          0,
+          34
         ],
         "dimensoes_preservadas": [
-          516,
-          589
-        ]
+          508,
+          552
+        ],
+        "pixels_preservados": true,
+        "rotulo": "Manual"
       },
       {
         "linha": 1,
         "coluna": 2,
         "recorte_na_celula_original": [
-          12,
-          7,
-          528,
-          572
+          16,
+          40,
+          524,
+          568
         ],
         "posicao_nova": [
-          564,
-          16
+          536,
+          34
         ],
         "dimensoes_preservadas": [
-          516,
-          565
-        ]
+          508,
+          528
+        ],
+        "pixels_preservados": true,
+        "rotulo": "Assistente"
       },
       {
         "linha": 2,
         "coluna": 1,
         "recorte_na_celula_original": [
-          12,
-          7,
-          528,
-          544
+          16,
+          40,
+          524,
+          540
         ],
         "posicao_nova": [
-          16,
-          637
+          0,
+          648
         ],
         "dimensoes_preservadas": [
-          516,
-          537
-        ]
+          508,
+          500
+        ],
+        "pixels_preservados": true,
+        "rotulo": "Opções do cuidado"
       },
       {
         "linha": 2,
         "coluna": 2,
         "recorte_na_celula_original": [
-          12,
-          7,
-          528,
-          580
+          16,
+          40,
+          524,
+          576
         ],
         "posicao_nova": [
-          564,
-          637
+          536,
+          648
         ],
         "dimensoes_preservadas": [
-          516,
-          573
-        ]
+          508,
+          536
+        ],
+        "pixels_preservados": true,
+        "rotulo": "Conclusão do guia"
       }
     ],
     "original_preservado": "REVISAO/pdf_20261130/guias_originais/guia_app_05.png",
-    "sha256": "c1b7405f8502a61be684b5ba0c35ea7eaf89df2d7198545ac6d5c2005d9e6b81"
+    "sha256": "03142f825fe313a9d1c478f539b6906f896950886c0b1cc4789003dee838c3ab",
+    "revisao": "v5: alinhamento superior, espaçamento uniforme e rótulos descritivos."
   }
 ]

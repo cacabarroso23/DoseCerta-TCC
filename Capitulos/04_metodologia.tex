@@ -1,4 +1,6 @@
+\FloatBarrier
 \section{Planejamento e procedimentos de desenvolvimento}\label{sec:planejamento}
+\FloatBarrier
 \subsection{Abordagem do desenvolvimento}
 O trabalho caracteriza-se como desenvolvimento tecnológico aplicado, organizado pela definição de requisitos, construção incremental e verificação das interfaces.
 A decomposição do problema partiu da sequência de uso: configurar a rotina, identificar o medicamento, disponibilizar a quantidade solicitada e registrar os eventos.
@@ -6,11 +8,13 @@ Essa sequência orientou a divisão entre mecanismo, controle embarcado e servi�
 O processo foi estruturado em ciclos de especificação, implementação e revisão.
 Cada alteração passou a integrar uma configuração identificável, permitindo relacionar modelos mecânicos, circuitos e programas.
 A comparação entre versões foi utilizada para separar decisões substituídas das que compõem a solução apresentada.
+\FloatBarrier
 \subsection{Organização das frentes}
 O desenvolvimento foi organizado em frentes complementares de mecânica, elétrica, controle embarcado, arquitetura, aplicativo, visão computacional, inteligência artificial e revisão bibliográfica, articuladas no projeto integrado.
 As interfaces entre as frentes foram tratadas como parte do projeto, especialmente nos vínculos entre aplicativo, API e dispositivo.
 Essa divisão permitiu conduzir atividades em paralelo, mantendo pontos comuns de integração: identificação dos módulos, formato dos comandos, origem dos eventos, autenticação e apresentação do resultado ao usuário.
 As verificações do sistema relacionam essas interfaces às funções esperadas, conforme a Seção~\ref{cap:testes}.
+\FloatBarrier
 \subsection{Etapas de projeto e construção}
 O desenvolvimento mecânico compreendeu a organização modular, a definição do percurso do medicamento e a associação entre reservatório, disco e motor.
 A fabricação por impressão 3D permitiu trabalhar com peças substituíveis e ajustar a geometria de captura.
@@ -23,12 +27,13 @@ A comunicação entre central e módulos foi definida por protocolo próprio sob
 Nas camadas superiores, a persistência local e central, a identificação das operações e a sincronização foram tratadas em conjunto com os cenários de interrupção.
 A Figura~\ref{fig:fluxo_desenvolvimento} apresenta a separação entre desenvolvimento, conferência e implantação.
 Essa organização distingue a aprovação de uma alteração em ambiente de teste de sua instalação no servidor ou no aparelho.
-\begin{figure}[H]
+\begin{figure}[!htbp]
 \centering
 \caption{Etapas de desenvolvimento, revisão e implantação do software}\label{fig:fluxo_desenvolvimento}
 \includegraphics[width=0.94\textwidth,height=0.58\textheight,keepaspectratio]{Figuras/SharePoint/fluxo_desenvolvimento.png}
 \fonte{Elaboração própria.}
 \end{figure}
+\FloatBarrier
 \subsection{Ferramentas e ambientes}
 A modelagem e a impressão 3D foram utilizadas na construção mecânica.
 O controle dos módulos emprega ESP32, enquanto a central executa serviços Python em Linux na Raspberry Pi Zero 2 W.
@@ -36,6 +41,7 @@ A API utiliza FastAPI, o Care utiliza React e TypeScript, e a persistência comb
 A interface percorreu etapas de prototipação no Google Stitch e no Google AI Studio antes da implementação integrada.
 No agente, a proposta inicial com Microsoft Copilot Studio evoluiu para a organização em Microsoft Foundry, com recursos de voz e uma configuração separada para ferramentas MCP.
 Essas tecnologias correspondem a etapas e papéis específicos, não a produtos intercambiáveis.
+\FloatBarrier
 \subsection{Instrumentos e procedimentos efetivamente utilizados}\label{sec:instrumentos-bancada}
 A bancada utilizou um notebook e um multímetro. Pelo notebook, a equipe acessou a Raspberry Pi e executou scripts em Python para registrar quedas de conexão e medir o tempo de reconexão. Modelo, resolução e calibração dos instrumentos não foram registrados no complemento disponível.
 O multímetro foi utilizado na escala de tensão contínua; foram medidos 5 V na alimentação do driver do motor, com o motor parado. Não houve registro de corrente em ampères. Essa leitura estática não mede queda transitória de tensão durante o giro nem substitui caracterização de consumo.
@@ -43,16 +49,19 @@ Na verificação funcional do sensor óptico foi usado papel branco como alvo, c
 Nos ensaios físicos de dispensação, as unidades que chegaram ao copo foram contadas manualmente e comparadas ao registro do aparelho. A contagem independente é conservada apenas nos casos em que consta do registro, sem preencher retrospectivamente observações ausentes das rodadas históricas.
 A fabricação das peças V75 utilizou impressão 3D. A lista de aquisição identifica filamento PLA branco; ela não comprova, isoladamente, o polímero ou o lote de cada peça fabricada. A distinção entre material previsto e montagem efetiva é conservada na Seção~\ref{cap:mecanica}.
 
+\FloatBarrier
 \subsection{Uso de inteligência artificial}
 Durante a elaboração deste trabalho, foram consultados e utilizados diferentes recursos computacionais, incluindo ferramentas baseadas em inteligência artificial, como ChatGPT, OpenAI Codex, Claude Code, Google Gemini, Google AI Studio, GitHub Copilot e Glean.
 Esses recursos foram empregados de forma complementar em atividades de pesquisa, consulta técnica, organização de informações, documentação e desenvolvimento do projeto, conforme as necessidades identificadas ao longo de sua execução.
 A concepção, as decisões técnicas, a condução dos trabalhos e a avaliação dos resultados são de responsabilidade dos autores.
+\FloatBarrier
 \subsection{Identificação das versões}
 Além da versão legível, registra-se, quando disponível, um resumo criptográfico (\emph{hash}), como SHA-256: uma sequência calculada a partir do conteúdo do arquivo.
 Sua comparação ajuda a identificar se dois arquivos têm o mesmo conteúdo ou se houve alteração. O SHA-256 é definido pelo National Institute of Standards and Technology \cite{NIST_SHA}.
 Um hash não é senha, criptografia do arquivo ou assinatura de autoria; a verificação de autenticidade de uma atualização exige também um mecanismo de confiança, como assinatura digital.
 Por exemplo, calcular o SHA-256 antes de enviar uma atualização e recalculá-lo após o recebimento permite verificar se os conteúdos conferem.
 O valor precisa ser obtido de uma referência confiável; um atacante que substitua o arquivo e o resumo não é impedido por essa comparação isolada.
+\FloatBarrier
 \subsection{Estratégia de verificação}
 A verificação foi organizada em níveis: inspeção de projeto, testes de software, execução em placa e integração física.
 Essa divisão permite escolher evidências adequadas a cada requisito.
@@ -60,11 +69,13 @@ Um teste automatizado verifica o comportamento modelado no software; a separaç�
 Para cada caso, o registro reúne configuração, condição inicial, entrada, comportamento esperado, comportamento observado e evidência.
 Versões de firmware, aplicativo e componentes devem acompanhar o resultado, de forma que uma alteração posterior não seja confundida com a configuração ensaiada.
 Os critérios quantitativos e a matriz de correspondência são apresentados junto aos requisitos e ao plano de testes.
+\FloatBarrier
 \subsection{Unidade de estudo, delimitação e aspectos éticos}\label{sec:unidade_estudo}
 A avaliação do DoseCerta foi delimitada ao ambiente de bancada, tendo como objeto de estudo o protótipo físico e seus respectivos módulos de hardware e software. Os ensaios foram conduzidos em condições controladas, utilizando unidades físicas de teste e cenários computacionais simulados, conforme a natureza de cada componente avaliado.
 Não foram realizados estudos com participantes humanos, recrutamento de voluntários, aplicação de questionários, avaliação clínica ou coleta de dados de pacientes. Dessa forma, não se aplica a definição de população e amostra de participantes para a avaliação apresentada nesta etapa do desenvolvimento. A validação multiusuário, a avaliação de usabilidade com idosos e cuidadores e os estudos de eficácia clínica não integram o escopo deste trabalho, sendo considerados possibilidades para etapas futuras, mediante as autorizações institucionais e éticas pertinentes.
 As demonstrações do aplicativo utilizam dados fictícios. Dados referentes à saúde, quando vinculados a uma pessoa natural, são dados pessoais sensíveis segundo a LGPD. Finalidade, controle de acesso e retenção precisam ser definidos antes de qualquer uso com informações pessoais \cite{LGPD}.
 
+\FloatBarrier
 \subsection{Registro e análise dos ensaios}
 Cada tentativa foi identificada por operação, condição inicial, versões, entrada, resposta do sistema e observação humana, quando disponível.
 Registros de software, observação física e resultados de testes automatizados foram analisados separadamente.
@@ -77,6 +88,7 @@ O procedimento de avaliação física com contagem independente é apresentado n
 Ele é distinguido dos ensaios exploratórios já realizados; critérios ou repetições não registrados não são apresentados como ensaio executado.
 Na telemetria, foram analisados intervalos entre mensagens, falhas de consulta e indicadores locais, sem equiparar disponibilidade de comunicação a exatidão da dose.
 
+\FloatBarrier
 \subsection{Limites da evidência disponível}
 Os ensaios são identificados por rodada e por configuração, conservando as versões registradas em cada fonte. Os complementos de 29 e 30/11/2026 distinguem as rodadas com runtimes 0.9.4 a 0.9.8; o inventário de software de 30/11 identifica a configuração 0.9.8. Esses registros não são convertidos em um manifesto único de CAD, fabricação, bibliotecas e serviços. O complemento de bancada identifica notebook, multímetro, scripts Python, alvo de papel branco e contagem manual, conforme a Seção~\ref{sec:instrumentos-bancada}. Modelos, calibração instrumental e associação individual entre operador e cada tentativa não foram recuperados. A ausência de ensaios com participantes já está delimitada na introdução.
 
