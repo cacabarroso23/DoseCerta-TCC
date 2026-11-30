@@ -3,13 +3,15 @@
     "id": "E01",
     "arquivo": "Capitulos/15_resultados.tex",
     "alcance": "Histórico de ensaios e resultados; não é a configuração final única.",
-    "sha256": "2b840343bcadf73efbfb502ba2b7f48ef375a82b4b57c7d495ebae327f750128",
+    "sha256": "f294eb21dd91aaa2961606469cc188ab3c9e71f66aca1f3d4e51373d703db2eb",
     "tipo": "arquivo",
     "sha256_antes_revisao_editorial": "1f7b1e833e3dd1374d5dbfc06d82401e24e0afc85f16a8b9c440be10da144803",
     "sha256_antes_v4": "7a277d3dad9d09733ee811eba99c2e86204b9d40067739352225451924fcc15c",
     "atualizacao_v4": "Repetição do título completo no cabeçalho de continuação; valores e resultados experimentais não alterados.",
     "sha256_antes_v5": "a23b7191de8bcbf6961046a3a3dc37ac7f707b2f7ad02643125d77afda652fd2",
-    "atualizacao_v5": "Ajustes de classificação e apresentação; dados experimentais preservados."
+    "atualizacao_v5": "Ajustes de classificação e apresentação; dados experimentais preservados.",
+    "sha256_antes_v6": "2b840343bcadf73efbfb502ba2b7f48ef375a82b4b57c7d495ebae327f750128",
+    "atualizacao_v6": "Redação e evidências atualizadas pelo relatório complementar V1, sem alterar contagens dos ensaios anteriores."
   },
   {
     "id": "E01",

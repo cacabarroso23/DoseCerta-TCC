@@ -186,18 +186,7 @@ Os achados sustentam melhora do comportamento textual na configuração avaliada
 A nota posterior dos testes do app informa a adoção da v32, equivalente à v31, com voz Yara em 29/11. Não foi fornecida nova bateria comportamental da v32 nem ensaio de voz que permita transferir a ela os resultados da v28. O agente próprio da demonstração também não implica que o relay público já o utilize. Observações exploratórias de aproximadamente 11~s até a primeira palavra e 15~s para leitura de uma receita fictícia não são comparáveis à mediana de 2,3~s das chamadas textuais. São caminhos, amostras e relógios de medição diferentes.
 \input{Capitulos/18_atualizacoes_demo}
 \FloatBarrier
-\subsection{Visão computacional e avaliação de uso}
-Para a implementação vision-v3, foram definidos método, parâmetros e limites, mas ainda não há conjunto de avaliação independente para cálculo de métricas.
-Os cinco eventos históricos originados pelo dispositivo e o evento manual de demonstração não compõem um conjunto de referência independente.
-Os resultados das versões anteriores são mantidos separados dos parâmetros da vision-v3.
-\FloatBarrier
-\subsubsection{Evolução dos testes de visão}
-Em testes exploratórios, com webcam e uma pessoa, três de quatro sequências simuladas da versão 2 receberam escore entre 0,946 e 0,992; uma, com 0,884, ficou inconclusiva.
-Em outra rodada, seis sessões receberam rótulo positivo, incluindo mão apoiada na bochecha com cabeça inclinada, identificada como falso positivo.
-Um gesto de espreguiçar também levou a resposta positiva e motivou revisão das regras.
-Esses achados descrevem ajuste durante o desenvolvimento, não avaliação independente da vision-v3.
-Os escores da regressão logística, sua janela e seus limiares não foram usados como precisão da máquina de estados final.
-Para essa versão permanecem necessárias sequências rotuladas e medições no aparelho.
+\input{Capitulos/15d_visao_v1}
 
 \FloatBarrier
 \subsection{Interferência óptica do reservatório e posição do disco}
@@ -238,4 +227,4 @@ A definição de prazo de retenção para sinais de vida e chaves de idempotênc
 \FloatBarrier
 \subsection{Atendimento dos requisitos}
 As evidências sustentam implementação e operação parcial de interfaces, comunicação, manutenção e coleta de dados; não sustentam aceite integral do fluxo autônomo.
-A síntese de verificação dos requisitos é apresentada no Apêndice~\ref{ap:ensaios}.
+O Apêndice~\ref{ap:ensaios} retoma o alcance das verificações e apresenta os registros exploratórios de dispensação.

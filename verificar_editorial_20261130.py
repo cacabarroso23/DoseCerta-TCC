@@ -17,9 +17,12 @@ class Editorial(unittest.TestCase):
     self.assertNotRegex(s,r'\b(?:Dados|Figuras|Capitulos|PosTextual|Documentacao)/')
     self.assertNotRegex(s,r'(?i)\b(?:pasta|pastas|diretório|diretórios)\b')
     self.assertNotRegex(s,r'(?i)\b[\w-]+\.(?:zip|xlsx|docx|csv|json|tex|py)\b')
- def test_matriz_resumida_e_sem_campanha_proposta(self):
+ def test_apendice_a1_narrativo_sem_matriz_redundante(self):
   s=text('PosTextual/apendices.tex').replace(r'\allowbreak{}','')
-  self.assertEqual(len(re.findall(r'(?m)^(?:RF|RNF)\d+(?:-[A-Z]+)?\s*&',s)),25)
+  self.assertNotIn('tab:ap-matriz',s)
+  self.assertIn(r'\section{O que foi verificado no protótipo}',s)
+  self.assertIn('não corresponde a 16 doses entregues',s)
+  self.assertNotIn(r'\begin{longtable}',s)
   for removed in ['50 tentativas','20 por cenário','Plano de execução','Ficha de verificação','qua:ap-campanha','qua:ap-instrumentos','catálogo de evidências']:
    self.assertNotIn(removed,s)
  def test_tabelas_exploratorias_apenas_no_apendice(self):

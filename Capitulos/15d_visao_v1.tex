@@ -1,0 +1,85 @@
+\subsection{Visão computacional: avaliação de desenvolvimento da V1}\label{sec:result-visao-v1}
+O relatório complementar da V1 reúne a análise de 20 vídeos: dez com ingestão simulada e dez sem ingestão. São os mesmos vídeos utilizados para investigar e ajustar o detector. A conferência por SHA-256 identificou que o conjunto separado para uma avaliação independente continha cópias exatas dessas gravações. Por isso, os números desta seção descrevem o desempenho no desenvolvimento, e não uma validação independente \cite{DOSECERTA_VISAO_V1_20261130}.
+
+A V1 foi selecionada e arquivada como versão final experimental. A execução relatada ocorreu no Coder, com Python 3.11.2, OpenCV 4.10.0 e MediaPipe 0.10.32. Não houve medição de desempenho na Raspberry Pi. A identificação V1 pertence ao candidato avaliado nesse relatório; seus resultados não são transferidos automaticamente à configuração de integração denominada vision-v3 na descrição da implementação.
+
+\subsubsection{Alertas e matriz de confusão}
+A decisão positiva corresponde à emissão do alerta \texttt{taken}, associado ao estado \texttt{INGESTAO\_PROVAVEL}. Quando o alerta não aparece, a saída é \texttt{inconclusive}. Para montar a matriz, a ausência de alerta é tratada como decisão não positiva, sem confirmar que a pessoa não realizou o gesto. Os rótulos de referência foram atribuídos pelas categorias das gravações e ainda precisam de conferência humana individual.
+
+A Tabela~\ref{tab:vis-v1-confusao} apresenta nove verdadeiros positivos, um falso negativo, sete falsos positivos e três verdadeiros negativos. A V1 reconheceu nove das dez sequências positivas, mas também disparou em sete das dez negativas. Esse segundo resultado é o principal limite observado: o desaparecimento aparente do objeto pode decorrer de oclusão ou falha de segmentação, e não de ingestão.
+\par\addvspace{\intextsep}
+\noindent\begin{minipage}{\linewidth}
+\captionsetup{type=table,position=top}
+\caption{Matriz de confusão operacional da V1 nos vídeos de desenvolvimento}\label{tab:vis-v1-confusao}
+\centering\small\SingleSpacing\setlength{\tabcolsep}{3pt}
+\begin{tabular}{>{\raggedright\arraybackslash}p{\dimexpr0.40\linewidth-2\tabcolsep\relax}>{\centering\arraybackslash}p{\dimexpr0.22\linewidth-2\tabcolsep\relax}>{\centering\arraybackslash}p{\dimexpr0.23\linewidth-2\tabcolsep\relax}>{\centering\arraybackslash}p{\dimexpr0.15\linewidth-2\tabcolsep\relax}}
+\toprule
+\textbf{Referência} & \textbf{Alerta} & \textbf{Sem alerta} & \textbf{Total}\\\midrule
+Ingestão simulada & 9 (VP) & 1 (FN) & 10\\
+Sem ingestão & 7 (FP) & 3 (VN) & 10\\\midrule
+Total & 16 & 4 & 20\\\bottomrule
+\end{tabular}
+\par\smallskip{\fontsize{10}{12}\selectfont\raggedright\noindent Fonte: elaboração própria com base em \citeonline{DOSECERTA_VISAO_V1_20261130}.\par}
+\end{minipage}\par\addvspace{\intextsep}
+
+A acurácia foi de 60,00\%, a precisão de 56,25\% e o F1-score de 69,23\%. A sensibilidade de 90,00\% deve ser lida junto da especificidade de 30,00\%: reconhecer a maior parte dos gestos positivos não foi acompanhado de rejeição adequada dos gestos negativos. A taxa de falsos alertas nos negativos foi de 70,00\%. As quatro saídas inconclusivas representam 20\% do conjunto e se dividem em um vídeo positivo e três negativos.
+
+\subsubsection{Execução e tempo da sequência}
+Os 20 processamentos terminaram com o motivo \texttt{source\_exhausted}, isto é, o fim do arquivo. Não houve outro motivo de parada registrado nesse campo; isso não exclui exceções ou perdas de rastreamento que não tenham sido monitoradas. A Tabela~\ref{tab:vis-v1-execucao} reúne as medidas de execução do relatório.
+\par\addvspace{\intextsep}
+\noindent\begin{minipage}{\linewidth}
+\captionsetup{type=table,position=top}
+\caption{Medidas de execução da V1 no Coder}\label{tab:vis-v1-execucao}
+\centering\small\SingleSpacing\setlength{\tabcolsep}{3pt}
+\begin{tabular}{>{\raggedright\arraybackslash}p{\dimexpr0.67\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr0.33\linewidth-2\tabcolsep\relax}}
+\toprule\textbf{Medida} & \textbf{Resultado}\\\midrule
+Vídeos com alerta / sem alerta & 16 / 4\\
+Encerramentos por fim do arquivo & 20 de 20\\
+Frequência média de processamento por vídeo & 8,62 quadros/s\\
+Menor / maior frequência por vídeo & 7,03 / 10,24 quadros/s\\
+Intervalo médio entre mão na boca e alerta & 0,833 s ($n=9$)\\
+Menor / maior intervalo da sequência & 0,500 / 1,100 s\\\bottomrule
+\end{tabular}
+\par\smallskip{\fontsize{10}{12}\selectfont\raggedright\noindent Fonte: \citeonline{DOSECERTA_VISAO_V1_20261130}.\par}
+\end{minipage}\par\addvspace{\intextsep}
+
+O intervalo de 0,833 s começa no primeiro registro de \texttt{MAO\_NA\_BOCA} e termina no primeiro alerta de \texttt{INGESTAO\_PROVAVEL}, ambos produzidos pelo detector. Foram considerados os nove vídeos positivos que geraram alerta; o vídeo positivo sem disparo não recebeu um tempo artificial. A medida descreve o avanço interno da sequência reconhecida, não a latência por quadro nem o tempo de resposta de ponta a ponta no dispositivo. Da mesma forma, os 8,62 quadros/s foram medidos no Coder e não caracterizam a capacidade da Raspberry Pi.
+
+\subsubsection{O que as imagens permitem observar}
+As Figuras~\ref{fig:vis-v1-aquisicao}, \ref{fig:vis-v1-segmentacao} e~\ref{fig:vis-v1-alerta} preservam as evidências reais do relatório. No vídeo positivo utilizado como exemplo, a aquisição e os pontos de referência mostram rosto e mão enquadrados e a região de interesse próxima à pinça dos dedos. Isso demonstra a execução dessas etapas, não a identificação correta do comprimido.
+\begin{figure}[!htbp]\centering
+\caption{Aquisição e pontos de referência na execução da V1}\label{fig:vis-v1-aquisicao}
+\begin{minipage}[t]{0.35\linewidth}\vspace{0pt}\centering
+\includegraphics[width=\linewidth,height=0.30\textheight,keepaspectratio]{Figuras/VisaoV120261130/aquisicao.png}\par\small (a) Imagem de entrada
+\end{minipage}\hspace{0.04\linewidth}%
+\begin{minipage}[t]{0.35\linewidth}\vspace{0pt}\centering
+\includegraphics[width=\linewidth,height=0.30\textheight,keepaspectratio]{Figuras/VisaoV120261130/landmarks.png}\par\small (b) Pontos e região de interesse
+\end{minipage}
+\fonte{\citeonline{DOSECERTA_VISAO_V1_20261130}.}
+\par{\footnotesize Nota: gesto simulado no vídeo positivo de exemplo, em aproximadamente 2,0 s.\par}
+\end{figure}
+
+A região recortada e a máscara binária têm originalmente $40\times40$ pixels e aparecem ampliadas no relatório por vizinho mais próximo. A máscara contém vários componentes brancos e não isola inequivocamente o objeto. A sobreposição dos pontos na região de interesse também dificulta a inspeção. Assim, a Figura~\ref{fig:vis-v1-segmentacao} é evidência do processamento, não prova de segmentação correta.
+\begin{figure}[!htbp]\centering
+\caption{Região de interesse e máscara de segmentação da V1}\label{fig:vis-v1-segmentacao}
+\begin{minipage}[t]{0.25\linewidth}\vspace{0pt}\centering
+\includegraphics[width=\linewidth,keepaspectratio]{Figuras/VisaoV120261130/roi.png}\par\small (a) Região de interesse
+\end{minipage}\hspace{0.04\linewidth}%
+\begin{minipage}[t]{0.25\linewidth}\vspace{0pt}\centering
+\includegraphics[width=\linewidth,keepaspectratio]{Figuras/VisaoV120261130/mascara.png}\par\small (b) Máscara binária
+\end{minipage}
+\fonte{\citeonline{DOSECERTA_VISAO_V1_20261130}.}
+\par{\footnotesize Nota: recortes ampliados no relatório para inspeção, sem nova segmentação.\par}
+\end{figure}
+
+A interface exibiu o estado de ingestão provável em aproximadamente 3,4 s no vídeo de exemplo (Figura~\ref{fig:vis-v1-alerta}). A tela confirma que o alerta foi produzido nessa execução; não confirma deglutição nem transforma os demais vídeos em acertos.
+\begin{figure}[!htbp]\centering
+\caption{Interface da V1 no instante do alerta de ingestão provável}\label{fig:vis-v1-alerta}
+\includegraphics[width=0.48\linewidth,height=0.32\textheight,keepaspectratio]{Figuras/VisaoV120261130/alerta.png}
+\fonte{\citeonline{DOSECERTA_VISAO_V1_20261130}.}
+\end{figure}
+
+\subsubsection{Limites e continuidade}
+Quatorze vídeos foram descritos como semelhantes e seis como diferentes, sem detalhamento suficiente de iluminação, distância ou equipamento para uma comparação controlada. Além da revisão dos rótulos, permanecem necessárias uma avaliação com gravações realmente novas, a instrumentação de falhas de câmera e rastreamento e as medições no equipamento físico. A amostra contém gestos simulados com objeto e não representa validação clínica.
+
+Os testes exploratórios anteriores continuam úteis para explicar a evolução das regras, mas não são somados a esses 20 vídeos nem usados como novas tentativas independentes. A V1 reconheceu boa parte dos gestos positivos no conjunto já conhecido, porém os sete falsos alertas impedem afirmar confiabilidade para uso real.

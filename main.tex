@@ -69,7 +69,7 @@
 \expandafter\def\expandafter\UrlBreaks\expandafter{\UrlBreaks\do\/\do\_\do\-\do\.}
 \input{FEI-pre-textual}
 \AtBeginDocument{\captionsetup{font=footnotesize,labelfont=normalfont,textfont=normalfont,justification=raggedright,singlelinecheck=false,skip=6pt}}
-\providecommand{\chamadafigura}[1]{\par\Needspace{5\baselineskip}#1\par}
+\providecommand{\chamadafigura}[1]{\par\Needspace{2\baselineskip}#1\par}
 % Compatibilidade com capítulos de entregas anteriores que usavam este ambiente.
 % Não se coloca texto extenso em caixa indivisível.
 \newenvironment{figuracontextual}[1]{%
@@ -92,6 +92,7 @@
 \setcounter{topnumber}{3}
 \setcounter{totalnumber}{5}
 \renewcommand{\topfraction}{0.9}
+\renewcommand{\bottomfraction}{0.65}
 \renewcommand{\textfraction}{0.08}
 \renewcommand{\floatpagefraction}{0.60}
 \setlength{\textfloatsep}{12pt plus 3pt minus 2pt}

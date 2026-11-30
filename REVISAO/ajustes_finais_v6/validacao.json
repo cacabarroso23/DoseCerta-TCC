@@ -1,0 +1,28 @@
+{
+  "compilacao_executada": false,
+  "revisao_visual_pdf_final": false,
+  "limite": "Sem pdfLaTeX/BibTeX. Página 95/96 não validada após recomposição.",
+  "apendices_preservados": true,
+  "arquivos_apendices_sem_alteracao": [
+    "PosTextual/anexos.tex",
+    "PosTextual/eletrica_detalhada.tex",
+    "PosTextual/esquema_documental.tex",
+    "PosTextual/desenhos_v75.tex"
+  ],
+  "apendice_visual": "Somente teto de altura das imagens reduzido; textos e sequência preservados.",
+  "reclassificados": [
+    "Tabela 1 anterior: quadro comparativo funcional",
+    "Tabela 9 anterior: quadro histórico descritivo"
+  ],
+  "tabela_23_anterior": "Matriz removida; seção A.1 reescrita em prosa.",
+  "figura_48_largura_total_relativa": 0.95,
+  "figura_49": "Quatro molduras iguais, conteúdo em pixels preservado.",
+  "novas_evidencias": "Relatório V1 e cinco imagens originais; dados não representam avaliação independente.",
+  "testes_executados": 74,
+  "testes_aprovados": 74,
+  "comando_testes": "python3 -m unittest verificar_quadros_tabelas_20261130 verificar_complementos_20261130 verificar_editorial_20261130 verificar_ajustes_finais_v6 testar_revisao -q",
+  "verificar_fontes": "Executado, sem erros estáticos.",
+  "numeros_explicitos_nas_chamadas_tex": "Não encontrados; chamadas usam rótulos e ref.",
+  "conferencia_imagens": "Provas locais de geometria inspecionadas; não constituem renderização do documento.",
+  "equivalencia_v1_vision_v3_comprovada": false
+}

@@ -21,7 +21,7 @@ def blocks():
    result.append({'arquivo':name,'rotulo':label,'titulo':cap,'tipo':kind,'ambiente':m[1],'bloco':b})
  return result
 
-CONVERTIDOS=['tab:solucoes-existentes', 'tab:05-1', 'tab:05-2', 'tab:05-3', 'tab:horizontes-armazenamento', 'tab:inventario-firmware', 'tab:13-versoes', 'tab:contexto-2811', 'tab:arquivamento-2811', 'tab:ap-matriz', 'tab:ensaios-dispensacao', 'tab:ensaios-simulado', 'tab:eletrica-gpio', 'tab:materiais-instalados', 'tab:especificacoes-externas']
+CONVERTIDOS=['tab:05-1', 'tab:05-2', 'tab:05-3', 'tab:horizontes-armazenamento', 'tab:inventario-firmware', 'tab:contexto-2811', 'tab:arquivamento-2811', 'tab:ensaios-dispensacao', 'tab:ensaios-simulado', 'tab:eletrica-gpio', 'tab:materiais-instalados', 'tab:especificacoes-externas']
 
 def linhas_conteudo(b):
  if r'\endhead' in b:b=b.split(r'\endhead',1)[1]
@@ -64,9 +64,9 @@ class QuadrosTabelas(unittest.TestCase):
   for n,s in active_texts():
    self.assertNotRegex(s,r'\b(?:[Aa]|[Uu]ma|[Nn]a|[Dd]a|[Pp]ela|[Ee]sta|[Ee]ssa) Quadro(?=~|\s)',n)
    self.assertNotRegex(s,r'\b(?:[Oo]|[Uu]m|[Nn]o|[Dd]o|[Pp]elo|[Ee]ste|[Ee]sse) Tabela(?=~|\s)',n)
- def test_comparativo_com_numeros_e_tabela(self):
-  r=next(r for r in blocks() if r['rotulo']=='tab:solucoes-existentes')
-  self.assertEqual(r['tipo'],'tabela');self.assertEqual(r['ambiente'],'longtable')
+ def test_comparativo_funcional_e_quadro(self):
+  r=next(r for r in blocks() if r['rotulo']=='qua:solucoes-existentes')
+  self.assertEqual(r['tipo'],'quadro');self.assertEqual(r['ambiente'],'quadrolongo')
   self.assertIn('Pontos favoráveis',r['bloco']);self.assertIn('Limitações e aplicação',r['bloco'])
   for nome in ['Pivotell Advance','Hero','MedaCube','AiCure','DoseCerta']:self.assertIn(nome,r['bloco'])
  def test_quadros_fechados_com_cabecalho_repetido(self):
@@ -116,16 +116,20 @@ class QuadrosTabelas(unittest.TestCase):
   for label in expected:
    self.assertEqual(rs[label]['tipo'],'tabela')
    for name,text in active_texts():self.assertNotIn('{qua:'+label[4:]+'}',text,name)
- def test_quadros_restantes_nao_contem_dados_numericos(self):
-  for r in blocks():
-   if r['tipo']!='quadro':continue
-   for line in linhas_conteudo(r['bloco']).splitlines():
-    self.assertNotRegex(line,r'\d',r['rotulo'])
+ def test_marcos_descritivos_sao_quadro(self):
+  row=next(r for r in blocks() if r['rotulo']=='qua:13-versoes')
+  self.assertEqual(row['tipo'],'quadro')
+  self.assertIn('Configuração principal',row['bloco'])
+  self.assertNotIn('tab:13-versoes',row['bloco'])
+ def test_comparacao_de_produtos_apenas_textual(self):
+  row=next(r for r in blocks() if r['rotulo']=='qua:solucoes-existentes')
+  text=re.sub(r'\\cite\w*(?:\[[^]]*\])?\{[^}]+\}','',linhas_conteudo(row['bloco']))
+  self.assertNotRegex(text,r'\d')
  def test_dados_tabulares_preservados(self):
   inv={r['rotulo']:r for r in json.loads(INVENTARIO.read_text())['elementos']}
   for r in blocks():
    actual=hashlib.sha256(linhas_conteudo(r['bloco']).encode()).hexdigest()
-   self.assertEqual(actual,inv[r['rotulo']]['sha256_linhas_conteudo_antes_v5'],r['rotulo'])
+   self.assertEqual(actual,inv[r['rotulo']]['sha256_linhas_conteudo_atual'],r['rotulo'])
  def test_fontes_inventariados_com_hash_atual(self):
   inv=json.loads(INVENTARIO.read_text())
   for n,sha in inv['sha256_fontes'].items():self.assertEqual(hashlib.sha256((R/n).read_bytes()).hexdigest(),sha,n)

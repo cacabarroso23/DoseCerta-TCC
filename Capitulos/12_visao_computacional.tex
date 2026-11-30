@@ -3,7 +3,7 @@ A visão computacional realiza a verificação do processo de tomada no DoseCert
 
 O reconhecimento considera o objeto entre os dedos, a mão próxima à boca, a abertura e o fechamento da boca e o desaparecimento aparente do objeto. A combinação das etapas permite ir além do registro de retirada do copo. Se a sequência não puder ser reconhecida, o módulo retorna uma observação inconclusiva; uma falha de câmera ou processamento é registrada separadamente. A integração compartilha a câmera com outros serviços e delimita aquisição, processamento e publicação do resultado. A observação verifica o processo visível de ingestão, mas não confirma diretamente deglutição, identidade química ou efeito terapêutico.
 
-As próximas subseções descrevem o método implementado, seus parâmetros, a integração e a avaliação necessária.
+As próximas subseções descrevem a implementação e seus parâmetros. A avaliação complementar da candidata V1 é apresentada separadamente, para não confundir a configuração documentada de integração com a versão e o ambiente efetivamente avaliados.
 
 \subsection{Aquisição e arquitetura}
 O método utiliza Python, OpenCV, MediaPipe e NumPy. As interfaces de detecção de pontos de referência são descritas na documentação do Google \cite{MEDIAPIPE_FACE,MEDIAPIPE_HAND}. O desenvolvimento inicial foi realizado com webcam em computador e posteriormente adaptado à Raspberry Pi Zero 2 W.
@@ -79,21 +79,26 @@ O acesso exclusivo à câmera, o indicador luminoso, a verificação de memória
 Indisponibilidade da câmera, interrupção de captura ou falha dos modelos são erros técnicos, não evidência de ausência de tomada.
 A comprovação desses caminhos na configuração instalada depende dos registros correspondentes.
 
-\subsection{Dados e metodologia de avaliação}
-O método utiliza os modelos pré-treinados do MediaPipe para pontos faciais e das mãos; não houve treinamento de uma rede própria nem de um classificador de ingestão. Os limiares e a pontuação geométrica são parâmetros determinísticos da implementação, não probabilidades de tomada. A referência experimental proposta distingue execução completa da sequência simulada e ausência dessa sequência. Os ensaios devem contemplar mão vazia próxima da boca, objeto manipulado sem aproximação, aproximação sem completar a sequência e abertura da boca sem objeto, além de variações de iluminação, distância e oclusão. As condições, a versão e cada tentativa devem ser registradas antes da análise conjunta.
+\subsection{Dados e método da avaliação de desenvolvimento}
+O método utiliza modelos pré-treinados do MediaPipe para pontos faciais e das mãos; não houve treinamento de uma rede própria de ingestão. Os limiares e a pontuação geométrica são regras da implementação, não probabilidades de tomada.
 
-Um verdadeiro positivo (VP) é uma classificação de ingestão provável em sequência positiva de referência; falso positivo (FP), a mesma classificação em sequência negativa. Falso negativo (FN) e verdadeiro negativo (VN) correspondem à ausência de classificação positiva nas respectivas referências positiva e negativa. Para essa comparação, inconclusivos são tratados como não positivos, sem significar confirmação de ausência de ingestão. Falhas operacionais devem ser contabilizadas separadamente, com seu denominador e motivo, sem exclusão silenciosa.
+O relatório complementar identifica como V1 a candidata selecionada e arquivada ao final dos ajustes. Foram analisados 20 vídeos já utilizados no desenvolvimento, dez positivos e dez negativos. A verificação de identidade dos arquivos mostrou que o conjunto reservado para avaliação independente era uma cópia dessas mesmas gravações. Portanto, a avaliação disponível é de desenvolvimento, sem amostra independente \cite{DOSECERTA_VISAO_V1_20261130}.
+
+Os rótulos positivos e negativos foram atribuídos pelas categorias das gravações, com revisão humana individual ainda pendente. Um verdadeiro positivo (VP) corresponde ao disparo do alerta em vídeo positivo; falso positivo (FP), ao disparo em vídeo negativo. Falso negativo (FN) e verdadeiro negativo (VN) correspondem à ausência de alerta nas respectivas categorias. Nesse cálculo, \texttt{inconclusive} é uma decisão não positiva, não uma confirmação de ausência de ingestão.
 \begin{equation}\label{eq:vis-metricas-modulo}
 \begin{aligned}
 \text{Acurácia}&=\frac{VP+VN}{VP+VN+FP+FN},\\
 \text{Precisão}&=\frac{VP}{VP+FP},\\
-\text{Sensibilidade}&=\frac{VP}{VP+FN}.
+\text{Sensibilidade}&=\frac{VP}{VP+FN},\\
+\text{Especificidade}&=\frac{VN}{VN+FP}.
 \end{aligned}
 \end{equation}
-Além dessas métricas, devem ser apresentadas as proporções de observações inconclusivas e de falhas operacionais em relação ao total de tentativas, preservando as contagens absolutas. As métricas devem ser calculadas somente quando os denominadores forem não nulos. A frequência efetiva corresponde ao número de quadros processados dividido pelo tempo de análise; deve ser acompanhada por latência de classificação e consumo de memória na plataforma embarcada. Valores configurados de resolução e frequência não substituem essas medições.
-\subsection{Resultados de desenvolvimento e limites da evidência}
-O resultado de desenvolvimento é a implementação da cadeia de pontos de referência, análise de objeto e decisão sequencial, com interface de acompanhamento e mecanismos de integração da versão \texttt{vision-v3}, identificada como 3.0.0. A interface de desenvolvimento permite inspecionar pontos, distâncias, contornos e estado da máquina. Testes automatizados de estados, protocolo, cancelamento e câmera verificam comportamento de software, não a capacidade de reconhecimento em situações reais. Não foi consolidada uma avaliação quantitativa da versão visual final com referência independente. Assim, não são atribuídas taxas de acerto, sensibilidade ou confirmação de ingestão a essa configuração.
 
-A confirmação de objeto e a evidência de desaparecimento podem ocorrer com um único quadro processado, tornando-as sensíveis a variações momentâneas. A ausência temporária de pontos faciais pode ser interpretada como ausência de abertura da boca e favorecer transições incorretas. Oclusões pelos dedos, contornos de outros objetos e perda de quadros também podem comprometer a sequência. Esses são riscos identificados na implementação, cujo impacto ainda precisa ser medido. Como continuidade, propõem-se limiares proporcionais às dimensões corporais, confirmação em múltiplos quadros, tratamento explícito da perda de pontos e melhoria da seleção de objetos. Tais melhorias não são descritas como já implantadas.
+O avaliador foi executado no Coder com teto configurado de 15 quadros/s. A frequência efetiva foi medida por vídeo nesse ambiente, não na Raspberry Pi. O tempo da sequência começa no primeiro estado de mão na boca e termina no primeiro alerta, nos vídeos positivos em que ele ocorreu. Não equivale à latência ponta a ponta no equipamento. A matriz, as medidas e as capturas reais estão na Seção~\ref{sec:result-visao-v1}.
 
-O módulo reconhece o processo visual, mas não identifica composição, dose química, deglutição ou resposta terapêutica.
+\subsection{Limites da implementação e da interpretação}
+A configuração documentada acima utiliza a identificação vision-v3; o relatório experimental utiliza V1. Sem uma comprovação de equivalência entre os artefatos, as métricas são atribuídas somente à V1 avaliada. A adaptação de integração e os testes de protocolo, cancelamento e câmera não constituem, por si, avaliação de reconhecimento no dispositivo.
+
+A confirmação de objeto e a evidência de desaparecimento podem ocorrer com um único quadro processado, tornando as regras sensíveis a variações momentâneas. Oclusões pelos dedos, contornos de outros objetos e perda de pontos também podem comprometer a sequência. Como continuidade, são necessários critérios proporcionais ao enquadramento, confirmação em múltiplos quadros e tratamento explícito da perda de rastreamento, seguidos de avaliação com gravações realmente novas. Essas melhorias não são apresentadas como já implantadas.
+
+O reconhecimento visual não identifica composição, dose química, deglutição ou resposta terapêutica.

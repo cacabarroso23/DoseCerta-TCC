@@ -8,18 +8,20 @@
     "PreTextual/pendencias_revisao.tex",
     "pendencias_dosecerta.tex"
   ],
-  "criterio": "Tabela para números, grandezas, versões, IDs, ensaios e casos; quadro restrito a sínteses exclusivamente textuais sem esses elementos. Não apresentado como regra normativa universal.",
+  "criterio": "Comparações e históricos descritivos são quadros; medições, requisitos identificados, ensaios e resultados são tabelas. A classificação considera a função do conteúdo; números em citações ou nomes de versão não bastam para torná-lo numérico.",
   "compilacao_executada": false,
   "revisao_visual_pdf": false,
   "elementos": [
     {
       "arquivo": "Capitulos/03_estado_da_arte.tex",
-      "rotulo": "tab:solucoes-existentes",
+      "rotulo": "qua:solucoes-existentes",
       "titulo": "Soluções de dispensação e verificação medicamentosa",
-      "tipo": "tabela",
-      "ambiente": "longtable",
+      "tipo": "quadro",
+      "ambiente": "quadrolongo",
       "sha256_linhas_conteudo_antes_v5": "bf22852cf69b8166a390c42da323f41e883c512262f174aa942c3ebed7e57980",
-      "justificativa": "Tabela segundo o critério solicitado: contém valores, quantidades, códigos, versões, identificadores, ensaios ou casos."
+      "justificativa": "Comparação funcional textual solicitada pela autora. Valores específicos permanecem no texto de cada solução; limitações da visão atualizadas pelo novo relatório.",
+      "sha256_linhas_conteudo_atual": "004d1de06526491fbc94fb991f532797ff845abbe656e8b669820e2332683e47",
+      "sha256_linhas_conteudo_antes_v6": "bf22852cf69b8166a390c42da323f41e883c512262f174aa942c3ebed7e57980"
     },
     {
       "arquivo": "Capitulos/02d_armazenamento.tex",
@@ -28,7 +30,9 @@
       "tipo": "quadro",
       "ambiente": "quadrolongo",
       "sha256_linhas_conteudo_antes_v5": "9034a52ff6e105aa07bb5d13a66bb442f5f0aa43777de4f9ba37df0a8484b686",
-      "justificativa": "Síntese textual, sem séries numéricas, IDs de casos ou resultados de ensaios nas células; datas de fonte e numeração editorial não são dados tabulados."
+      "justificativa": "Síntese textual, sem séries numéricas, IDs de casos ou resultados de ensaios nas células; datas de fonte e numeração editorial não são dados tabulados.",
+      "sha256_linhas_conteudo_atual": "9034a52ff6e105aa07bb5d13a66bb442f5f0aa43777de4f9ba37df0a8484b686",
+      "sha256_linhas_conteudo_antes_v6": "9034a52ff6e105aa07bb5d13a66bb442f5f0aa43777de4f9ba37df0a8484b686"
     },
     {
       "arquivo": "Capitulos/05_requisitos.tex",
@@ -37,7 +41,9 @@
       "tipo": "tabela",
       "ambiente": "longtable",
       "sha256_linhas_conteudo_antes_v5": "2cc638a0a9ab5d67a203e5253bdae7232289b0921d773ff7490347ae4e955135",
-      "justificativa": "Tabela segundo o critério solicitado: contém valores, quantidades, códigos, versões, identificadores, ensaios ou casos."
+      "justificativa": "Tabela segundo o critério solicitado: contém valores, quantidades, códigos, versões, identificadores, ensaios ou casos.",
+      "sha256_linhas_conteudo_atual": "2cc638a0a9ab5d67a203e5253bdae7232289b0921d773ff7490347ae4e955135",
+      "sha256_linhas_conteudo_antes_v6": "2cc638a0a9ab5d67a203e5253bdae7232289b0921d773ff7490347ae4e955135"
     },
     {
       "arquivo": "Capitulos/05_requisitos.tex",
@@ -46,7 +52,9 @@
       "tipo": "tabela",
       "ambiente": "longtable",
       "sha256_linhas_conteudo_antes_v5": "909909b4de6e5bbb078a80b8496ff8da5c5053f3ff833d5bd5e5c7a5417b10b3",
-      "justificativa": "Tabela segundo o critério solicitado: contém valores, quantidades, códigos, versões, identificadores, ensaios ou casos."
+      "justificativa": "Tabela segundo o critério solicitado: contém valores, quantidades, códigos, versões, identificadores, ensaios ou casos.",
+      "sha256_linhas_conteudo_atual": "909909b4de6e5bbb078a80b8496ff8da5c5053f3ff833d5bd5e5c7a5417b10b3",
+      "sha256_linhas_conteudo_antes_v6": "909909b4de6e5bbb078a80b8496ff8da5c5053f3ff833d5bd5e5c7a5417b10b3"
     },
     {
       "arquivo": "Capitulos/05_requisitos.tex",
@@ -55,7 +63,9 @@
       "tipo": "tabela",
       "ambiente": "longtable",
       "sha256_linhas_conteudo_antes_v5": "cb8e5537343a506f617d9108877098ba3b9623dcf8ba0b091afac9dc0d5a0443",
-      "justificativa": "Tabela segundo o critério solicitado: contém valores, quantidades, códigos, versões, identificadores, ensaios ou casos."
+      "justificativa": "Tabela segundo o critério solicitado: contém valores, quantidades, códigos, versões, identificadores, ensaios ou casos.",
+      "sha256_linhas_conteudo_atual": "cb8e5537343a506f617d9108877098ba3b9623dcf8ba0b091afac9dc0d5a0443",
+      "sha256_linhas_conteudo_antes_v6": "cb8e5537343a506f617d9108877098ba3b9623dcf8ba0b091afac9dc0d5a0443"
     },
     {
       "arquivo": "Capitulos/07_projeto_mecanico.tex",
@@ -64,7 +74,9 @@
       "tipo": "tabela",
       "ambiente": "longtable",
       "sha256_linhas_conteudo_antes_v5": "37ec8b86ff4da85f3f8e95ba61682369963bec5d97c4b3a5332a59942a281546",
-      "justificativa": "Tabela segundo o critério solicitado: contém valores, quantidades, códigos, versões, identificadores, ensaios ou casos."
+      "justificativa": "Tabela segundo o critério solicitado: contém valores, quantidades, códigos, versões, identificadores, ensaios ou casos.",
+      "sha256_linhas_conteudo_atual": "37ec8b86ff4da85f3f8e95ba61682369963bec5d97c4b3a5332a59942a281546",
+      "sha256_linhas_conteudo_antes_v6": "37ec8b86ff4da85f3f8e95ba61682369963bec5d97c4b3a5332a59942a281546"
     },
     {
       "arquivo": "Capitulos/07a_proposta_armazenamento.tex",
@@ -73,7 +85,9 @@
       "tipo": "tabela",
       "ambiente": "longtable",
       "sha256_linhas_conteudo_antes_v5": "b6c943bc860b3e1afbdc358b2829b2afb56c38d0d3f56929364b51d43cc8e351",
-      "justificativa": "Tabela segundo o critério solicitado: contém valores, quantidades, códigos, versões, identificadores, ensaios ou casos."
+      "justificativa": "Tabela segundo o critério solicitado: contém valores, quantidades, códigos, versões, identificadores, ensaios ou casos.",
+      "sha256_linhas_conteudo_atual": "b6c943bc860b3e1afbdc358b2829b2afb56c38d0d3f56929364b51d43cc8e351",
+      "sha256_linhas_conteudo_antes_v6": "b6c943bc860b3e1afbdc358b2829b2afb56c38d0d3f56929364b51d43cc8e351"
     },
     {
       "arquivo": "Capitulos/09_embarcados.tex",
@@ -82,7 +96,9 @@
       "tipo": "tabela",
       "ambiente": "longtable",
       "sha256_linhas_conteudo_antes_v5": "e64f926608a7890177bfe90dd00dcbd9383665db302e1582ff64db83d054efe4",
-      "justificativa": "Tabela segundo o critério solicitado: contém valores, quantidades, códigos, versões, identificadores, ensaios ou casos."
+      "justificativa": "Tabela segundo o critério solicitado: contém valores, quantidades, códigos, versões, identificadores, ensaios ou casos.",
+      "sha256_linhas_conteudo_atual": "e64f926608a7890177bfe90dd00dcbd9383665db302e1582ff64db83d054efe4",
+      "sha256_linhas_conteudo_antes_v6": "e64f926608a7890177bfe90dd00dcbd9383665db302e1582ff64db83d054efe4"
     },
     {
       "arquivo": "Capitulos/10b_dados_rastreabilidade.tex",
@@ -91,7 +107,9 @@
       "tipo": "quadro",
       "ambiente": "minipage",
       "sha256_linhas_conteudo_antes_v5": "4a4fdc3b6859620e78c222b3e32f087babf6c37a8a64a95866cba862bfac80cd",
-      "justificativa": "Síntese textual, sem séries numéricas, IDs de casos ou resultados de ensaios nas células; datas de fonte e numeração editorial não são dados tabulados."
+      "justificativa": "Síntese textual, sem séries numéricas, IDs de casos ou resultados de ensaios nas células; datas de fonte e numeração editorial não são dados tabulados.",
+      "sha256_linhas_conteudo_atual": "4a4fdc3b6859620e78c222b3e32f087babf6c37a8a64a95866cba862bfac80cd",
+      "sha256_linhas_conteudo_antes_v6": "4a4fdc3b6859620e78c222b3e32f087babf6c37a8a64a95866cba862bfac80cd"
     },
     {
       "arquivo": "Capitulos/10b_dados_rastreabilidade.tex",
@@ -100,7 +118,9 @@
       "tipo": "quadro",
       "ambiente": "minipage",
       "sha256_linhas_conteudo_antes_v5": "d02876acd00e102ed46a28d113c9e00b25773294aa29ba03154cbc057c093f04",
-      "justificativa": "Síntese textual, sem séries numéricas, IDs de casos ou resultados de ensaios nas células; datas de fonte e numeração editorial não são dados tabulados."
+      "justificativa": "Síntese textual, sem séries numéricas, IDs de casos ou resultados de ensaios nas células; datas de fonte e numeração editorial não são dados tabulados.",
+      "sha256_linhas_conteudo_atual": "d02876acd00e102ed46a28d113c9e00b25773294aa29ba03154cbc057c093f04",
+      "sha256_linhas_conteudo_antes_v6": "d02876acd00e102ed46a28d113c9e00b25773294aa29ba03154cbc057c093f04"
     },
     {
       "arquivo": "Capitulos/11b_rotina_usuario.tex",
@@ -109,7 +129,9 @@
       "tipo": "quadro",
       "ambiente": "quadro",
       "sha256_linhas_conteudo_antes_v5": "92bd40be52833ead7fe7700288efa850783c7e6dcb1962b191d0ac9ea4ef4978",
-      "justificativa": "Síntese textual, sem séries numéricas, IDs de casos ou resultados de ensaios nas células; datas de fonte e numeração editorial não são dados tabulados."
+      "justificativa": "Síntese textual, sem séries numéricas, IDs de casos ou resultados de ensaios nas células; datas de fonte e numeração editorial não são dados tabulados.",
+      "sha256_linhas_conteudo_atual": "92bd40be52833ead7fe7700288efa850783c7e6dcb1962b191d0ac9ea4ef4978",
+      "sha256_linhas_conteudo_antes_v6": "92bd40be52833ead7fe7700288efa850783c7e6dcb1962b191d0ac9ea4ef4978"
     },
     {
       "arquivo": "Capitulos/12_visao_computacional.tex",
@@ -118,16 +140,20 @@
       "tipo": "tabela",
       "ambiente": "minipage",
       "sha256_linhas_conteudo_antes_v5": "265c2bda7aa8fe92e28e551faa869b79e43740b76a0d8df62bfe404d5762874d",
-      "justificativa": "Tabela segundo o critério solicitado: contém valores, quantidades, códigos, versões, identificadores, ensaios ou casos."
+      "justificativa": "Tabela segundo o critério solicitado: contém valores, quantidades, códigos, versões, identificadores, ensaios ou casos.",
+      "sha256_linhas_conteudo_atual": "265c2bda7aa8fe92e28e551faa869b79e43740b76a0d8df62bfe404d5762874d",
+      "sha256_linhas_conteudo_antes_v6": "265c2bda7aa8fe92e28e551faa869b79e43740b76a0d8df62bfe404d5762874d"
     },
     {
       "arquivo": "Capitulos/13_agente_ia.tex",
-      "rotulo": "tab:13-versoes",
+      "rotulo": "qua:13-versoes",
       "titulo": "Marcos de desenvolvimento e identificação das configurações do agente",
-      "tipo": "tabela",
-      "ambiente": "longtable",
+      "tipo": "quadro",
+      "ambiente": "quadrolongo",
       "sha256_linhas_conteudo_antes_v5": "ac8475d3809acb4fa17c81fae6c5885097bd41f43e01374ba6519898a13f21d0",
-      "justificativa": "Tabela segundo o critério solicitado: contém valores, quantidades, códigos, versões, identificadores, ensaios ou casos."
+      "justificativa": "Histórico descritivo de marcos e configurações. Números de versão identificam etapas, não expressam medições nem resultados tabulados.",
+      "sha256_linhas_conteudo_atual": "ac8475d3809acb4fa17c81fae6c5885097bd41f43e01374ba6519898a13f21d0",
+      "sha256_linhas_conteudo_antes_v6": "ac8475d3809acb4fa17c81fae6c5885097bd41f43e01374ba6519898a13f21d0"
     },
     {
       "arquivo": "Capitulos/13_agente_ia.tex",
@@ -136,7 +162,9 @@
       "tipo": "quadro",
       "ambiente": "minipage",
       "sha256_linhas_conteudo_antes_v5": "20db7d014b8e0ab5f5164f9e58a194a2eb5a8563ff9840187cc4ab12113a73a0",
-      "justificativa": "Síntese textual, sem séries numéricas, IDs de casos ou resultados de ensaios nas células; datas de fonte e numeração editorial não são dados tabulados."
+      "justificativa": "Síntese textual, sem séries numéricas, IDs de casos ou resultados de ensaios nas células; datas de fonte e numeração editorial não são dados tabulados.",
+      "sha256_linhas_conteudo_atual": "20db7d014b8e0ab5f5164f9e58a194a2eb5a8563ff9840187cc4ab12113a73a0",
+      "sha256_linhas_conteudo_antes_v6": "20db7d014b8e0ab5f5164f9e58a194a2eb5a8563ff9840187cc4ab12113a73a0"
     },
     {
       "arquivo": "Capitulos/15_resultados.tex",
@@ -145,7 +173,9 @@
       "tipo": "tabela",
       "ambiente": "minipage",
       "sha256_linhas_conteudo_antes_v5": "88f421594d29e5488a438440684f6b56c4c81d473440e1f3e0b181f87c262d66",
-      "justificativa": "Tabela segundo o critério solicitado: contém valores, quantidades, códigos, versões, identificadores, ensaios ou casos."
+      "justificativa": "Tabela segundo o critério solicitado: contém valores, quantidades, códigos, versões, identificadores, ensaios ou casos.",
+      "sha256_linhas_conteudo_atual": "88f421594d29e5488a438440684f6b56c4c81d473440e1f3e0b181f87c262d66",
+      "sha256_linhas_conteudo_antes_v6": "88f421594d29e5488a438440684f6b56c4c81d473440e1f3e0b181f87c262d66"
     },
     {
       "arquivo": "Capitulos/15_resultados.tex",
@@ -154,7 +184,9 @@
       "tipo": "tabela",
       "ambiente": "minipage",
       "sha256_linhas_conteudo_antes_v5": "ef85c83bab105cfba2b1c8e5fce15efa69118923fa19986a389ec069b8185667",
-      "justificativa": "Tabela segundo o critério solicitado: contém valores, quantidades, códigos, versões, identificadores, ensaios ou casos."
+      "justificativa": "Tabela segundo o critério solicitado: contém valores, quantidades, códigos, versões, identificadores, ensaios ou casos.",
+      "sha256_linhas_conteudo_atual": "ef85c83bab105cfba2b1c8e5fce15efa69118923fa19986a389ec069b8185667",
+      "sha256_linhas_conteudo_antes_v6": "ef85c83bab105cfba2b1c8e5fce15efa69118923fa19986a389ec069b8185667"
     },
     {
       "arquivo": "Capitulos/15_resultados.tex",
@@ -163,7 +195,9 @@
       "tipo": "tabela",
       "ambiente": "minipage",
       "sha256_linhas_conteudo_antes_v5": "c8c6042869fe130bf1b01947bc4880d5376da1e7b4e31f1cc2c7ff51ba911e49",
-      "justificativa": "Tabela segundo o critério solicitado: contém valores, quantidades, códigos, versões, identificadores, ensaios ou casos."
+      "justificativa": "Tabela segundo o critério solicitado: contém valores, quantidades, códigos, versões, identificadores, ensaios ou casos.",
+      "sha256_linhas_conteudo_atual": "c8c6042869fe130bf1b01947bc4880d5376da1e7b4e31f1cc2c7ff51ba911e49",
+      "sha256_linhas_conteudo_antes_v6": "c8c6042869fe130bf1b01947bc4880d5376da1e7b4e31f1cc2c7ff51ba911e49"
     },
     {
       "arquivo": "Capitulos/15_resultados.tex",
@@ -172,7 +206,9 @@
       "tipo": "tabela",
       "ambiente": "minipage",
       "sha256_linhas_conteudo_antes_v5": "b30b5dbdf6b544714cc60dc67c67a4103dbede47d9d5bfdfbbf2dabcab6a713a",
-      "justificativa": "Tabela segundo o critério solicitado: contém valores, quantidades, códigos, versões, identificadores, ensaios ou casos."
+      "justificativa": "Tabela segundo o critério solicitado: contém valores, quantidades, códigos, versões, identificadores, ensaios ou casos.",
+      "sha256_linhas_conteudo_atual": "b30b5dbdf6b544714cc60dc67c67a4103dbede47d9d5bfdfbbf2dabcab6a713a",
+      "sha256_linhas_conteudo_antes_v6": "b30b5dbdf6b544714cc60dc67c67a4103dbede47d9d5bfdfbbf2dabcab6a713a"
     },
     {
       "arquivo": "Capitulos/15_resultados.tex",
@@ -181,7 +217,9 @@
       "tipo": "tabela",
       "ambiente": "minipage",
       "sha256_linhas_conteudo_antes_v5": "b2f4c6d628ef2f830dc73d41312799be7777a6526b21fdf819ea3ff3f379eb75",
-      "justificativa": "Tabela segundo o critério solicitado: contém valores, quantidades, códigos, versões, identificadores, ensaios ou casos."
+      "justificativa": "Tabela segundo o critério solicitado: contém valores, quantidades, códigos, versões, identificadores, ensaios ou casos.",
+      "sha256_linhas_conteudo_atual": "b2f4c6d628ef2f830dc73d41312799be7777a6526b21fdf819ea3ff3f379eb75",
+      "sha256_linhas_conteudo_antes_v6": "b2f4c6d628ef2f830dc73d41312799be7777a6526b21fdf819ea3ff3f379eb75"
     },
     {
       "arquivo": "Capitulos/15b_reteste_rede_20261129.tex",
@@ -190,7 +228,9 @@
       "tipo": "tabela",
       "ambiente": "minipage",
       "sha256_linhas_conteudo_antes_v5": "247bc2bd94db223457b2deb2f1f56653a6ae3dfbdf035b323e7125d011207ff9",
-      "justificativa": "Tabela segundo o critério solicitado: contém valores, quantidades, códigos, versões, identificadores, ensaios ou casos."
+      "justificativa": "Tabela segundo o critério solicitado: contém valores, quantidades, códigos, versões, identificadores, ensaios ou casos.",
+      "sha256_linhas_conteudo_atual": "247bc2bd94db223457b2deb2f1f56653a6ae3dfbdf035b323e7125d011207ff9",
+      "sha256_linhas_conteudo_antes_v6": "247bc2bd94db223457b2deb2f1f56653a6ae3dfbdf035b323e7125d011207ff9"
     },
     {
       "arquivo": "Capitulos/15c_resultados_app.tex",
@@ -199,7 +239,9 @@
       "tipo": "tabela",
       "ambiente": "minipage",
       "sha256_linhas_conteudo_antes_v5": "e0b526fd3fba0137d7dbd442d63a47007408cf4f758c59014af3a60cbbb5ff11",
-      "justificativa": "Tabela segundo o critério solicitado: contém valores, quantidades, códigos, versões, identificadores, ensaios ou casos."
+      "justificativa": "Tabela segundo o critério solicitado: contém valores, quantidades, códigos, versões, identificadores, ensaios ou casos.",
+      "sha256_linhas_conteudo_atual": "e0b526fd3fba0137d7dbd442d63a47007408cf4f758c59014af3a60cbbb5ff11",
+      "sha256_linhas_conteudo_antes_v6": "e0b526fd3fba0137d7dbd442d63a47007408cf4f758c59014af3a60cbbb5ff11"
     },
     {
       "arquivo": "Capitulos/15c_resultados_app.tex",
@@ -208,7 +250,9 @@
       "tipo": "tabela",
       "ambiente": "minipage",
       "sha256_linhas_conteudo_antes_v5": "760b77335a588ad512ba962148162838584a52c36ba72fd252e8449b89c4af21",
-      "justificativa": "Tabela segundo o critério solicitado: contém valores, quantidades, códigos, versões, identificadores, ensaios ou casos."
+      "justificativa": "Tabela segundo o critério solicitado: contém valores, quantidades, códigos, versões, identificadores, ensaios ou casos.",
+      "sha256_linhas_conteudo_atual": "760b77335a588ad512ba962148162838584a52c36ba72fd252e8449b89c4af21",
+      "sha256_linhas_conteudo_antes_v6": "760b77335a588ad512ba962148162838584a52c36ba72fd252e8449b89c4af21"
     },
     {
       "arquivo": "Capitulos/15c_resultados_app.tex",
@@ -217,7 +261,9 @@
       "tipo": "tabela",
       "ambiente": "minipage",
       "sha256_linhas_conteudo_antes_v5": "b04ae0cecb9cabb3a5f1b7d9c4a8609330d0579f28a8e52fbf897d78dcf8832b",
-      "justificativa": "Tabela segundo o critério solicitado: contém valores, quantidades, códigos, versões, identificadores, ensaios ou casos."
+      "justificativa": "Tabela segundo o critério solicitado: contém valores, quantidades, códigos, versões, identificadores, ensaios ou casos.",
+      "sha256_linhas_conteudo_atual": "b04ae0cecb9cabb3a5f1b7d9c4a8609330d0579f28a8e52fbf897d78dcf8832b",
+      "sha256_linhas_conteudo_antes_v6": "b04ae0cecb9cabb3a5f1b7d9c4a8609330d0579f28a8e52fbf897d78dcf8832b"
     },
     {
       "arquivo": "Capitulos/15c_resultados_app.tex",
@@ -226,7 +272,9 @@
       "tipo": "tabela",
       "ambiente": "minipage",
       "sha256_linhas_conteudo_antes_v5": "0b9079048e23c4cff20f1028877b1583878d6f6aee07d11dfc4838c3c328f346",
-      "justificativa": "Tabela segundo o critério solicitado: contém valores, quantidades, códigos, versões, identificadores, ensaios ou casos."
+      "justificativa": "Tabela segundo o critério solicitado: contém valores, quantidades, códigos, versões, identificadores, ensaios ou casos.",
+      "sha256_linhas_conteudo_atual": "0b9079048e23c4cff20f1028877b1583878d6f6aee07d11dfc4838c3c328f346",
+      "sha256_linhas_conteudo_antes_v6": "0b9079048e23c4cff20f1028877b1583878d6f6aee07d11dfc4838c3c328f346"
     },
     {
       "arquivo": "Capitulos/18_atualizacoes_demo.tex",
@@ -235,7 +283,9 @@
       "tipo": "tabela",
       "ambiente": "longtable",
       "sha256_linhas_conteudo_antes_v5": "3e8e432d7806ec89848be24dc2359efb0b6699764b7690faf29ab9e16299a5a7",
-      "justificativa": "Tabela segundo o critério solicitado: contém valores, quantidades, códigos, versões, identificadores, ensaios ou casos."
+      "justificativa": "Tabela segundo o critério solicitado: contém valores, quantidades, códigos, versões, identificadores, ensaios ou casos.",
+      "sha256_linhas_conteudo_atual": "3e8e432d7806ec89848be24dc2359efb0b6699764b7690faf29ab9e16299a5a7",
+      "sha256_linhas_conteudo_antes_v6": "3e8e432d7806ec89848be24dc2359efb0b6699764b7690faf29ab9e16299a5a7"
     },
     {
       "arquivo": "Capitulos/18_atualizacoes_demo.tex",
@@ -244,7 +294,9 @@
       "tipo": "tabela",
       "ambiente": "longtable",
       "sha256_linhas_conteudo_antes_v5": "b6465367481c53ef7d807bbfdc6b078da9b4f0bcd81f154e502ee4ed8cda4075",
-      "justificativa": "Tabela segundo o critério solicitado: contém valores, quantidades, códigos, versões, identificadores, ensaios ou casos."
+      "justificativa": "Tabela segundo o critério solicitado: contém valores, quantidades, códigos, versões, identificadores, ensaios ou casos.",
+      "sha256_linhas_conteudo_atual": "b6465367481c53ef7d807bbfdc6b078da9b4f0bcd81f154e502ee4ed8cda4075",
+      "sha256_linhas_conteudo_antes_v6": "b6465367481c53ef7d807bbfdc6b078da9b4f0bcd81f154e502ee4ed8cda4075"
     },
     {
       "arquivo": "Capitulos/18_atualizacoes_demo.tex",
@@ -253,7 +305,9 @@
       "tipo": "tabela",
       "ambiente": "longtable",
       "sha256_linhas_conteudo_antes_v5": "9c564c8f668a87b2157cea4ab22a7cdcefb0d890736ec73dadc7f458d07ce794",
-      "justificativa": "Tabela segundo o critério solicitado: contém valores, quantidades, códigos, versões, identificadores, ensaios ou casos."
+      "justificativa": "Tabela segundo o critério solicitado: contém valores, quantidades, códigos, versões, identificadores, ensaios ou casos.",
+      "sha256_linhas_conteudo_atual": "9c564c8f668a87b2157cea4ab22a7cdcefb0d890736ec73dadc7f458d07ce794",
+      "sha256_linhas_conteudo_antes_v6": "9c564c8f668a87b2157cea4ab22a7cdcefb0d890736ec73dadc7f458d07ce794"
     },
     {
       "arquivo": "Capitulos/18_atualizacoes_demo.tex",
@@ -262,16 +316,27 @@
       "tipo": "quadro",
       "ambiente": "quadrolongo",
       "sha256_linhas_conteudo_antes_v5": "a6acef7e9c01f6c4883f0a7285f5612e4b6c0e02614c06fae752074d2c24b492",
-      "justificativa": "Síntese textual, sem séries numéricas, IDs de casos ou resultados de ensaios nas células; datas de fonte e numeração editorial não são dados tabulados."
+      "justificativa": "Síntese textual, sem séries numéricas, IDs de casos ou resultados de ensaios nas células; datas de fonte e numeração editorial não são dados tabulados.",
+      "sha256_linhas_conteudo_atual": "a6acef7e9c01f6c4883f0a7285f5612e4b6c0e02614c06fae752074d2c24b492",
+      "sha256_linhas_conteudo_antes_v6": "a6acef7e9c01f6c4883f0a7285f5612e4b6c0e02614c06fae752074d2c24b492"
     },
     {
-      "arquivo": "PosTextual/apendices.tex",
-      "rotulo": "tab:ap-matriz",
-      "titulo": "Síntese da verificação dos requisitos",
+      "arquivo": "Capitulos/15d_visao_v1.tex",
+      "rotulo": "tab:vis-v1-confusao",
+      "titulo": "Matriz de confusão operacional da V1 nos vídeos de desenvolvimento",
       "tipo": "tabela",
-      "ambiente": "longtable",
-      "sha256_linhas_conteudo_antes_v5": "4ff4074ca8c02d0fb709ba872997fa620e9680ed405bfba747c52e3fdc29a48d",
-      "justificativa": "Tabela segundo o critério solicitado: contém valores, quantidades, códigos, versões, identificadores, ensaios ou casos."
+      "ambiente": "minipage",
+      "sha256_linhas_conteudo_atual": "fea8610ad4313ab3e59d7597a79b8f859de3c26b54ff3697b5183c810519ea5b",
+      "justificativa": "Contagens e medidas quantitativas transcritas do novo relatório V1, sem inventar avaliação independente."
+    },
+    {
+      "arquivo": "Capitulos/15d_visao_v1.tex",
+      "rotulo": "tab:vis-v1-execucao",
+      "titulo": "Medidas de execução da V1 no Coder",
+      "tipo": "tabela",
+      "ambiente": "minipage",
+      "sha256_linhas_conteudo_atual": "785e6da9a78759fb24cdb7d49a174b8dd021caeb0a65de64d831876fdc588491",
+      "justificativa": "Contagens e medidas quantitativas transcritas do novo relatório V1, sem inventar avaliação independente."
     },
     {
       "arquivo": "Capitulos/tabela_ensaios.tex",
@@ -280,7 +345,9 @@
       "tipo": "tabela",
       "ambiente": "longtable",
       "sha256_linhas_conteudo_antes_v5": "de231ac126525af5c3e4b38caa1443b0c1bafa2c7cb89a45a9d63421807af9ac",
-      "justificativa": "Tabela segundo o critério solicitado: contém valores, quantidades, códigos, versões, identificadores, ensaios ou casos."
+      "justificativa": "Tabela segundo o critério solicitado: contém valores, quantidades, códigos, versões, identificadores, ensaios ou casos.",
+      "sha256_linhas_conteudo_atual": "de231ac126525af5c3e4b38caa1443b0c1bafa2c7cb89a45a9d63421807af9ac",
+      "sha256_linhas_conteudo_antes_v6": "de231ac126525af5c3e4b38caa1443b0c1bafa2c7cb89a45a9d63421807af9ac"
     },
     {
       "arquivo": "Capitulos/tabela_ensaios_simulado.tex",
@@ -289,7 +356,9 @@
       "tipo": "tabela",
       "ambiente": "longtable",
       "sha256_linhas_conteudo_antes_v5": "8345da1999880f8515fac530720f096890b9e26499777f755baa32ac9db197dd",
-      "justificativa": "Tabela segundo o critério solicitado: contém valores, quantidades, códigos, versões, identificadores, ensaios ou casos."
+      "justificativa": "Tabela segundo o critério solicitado: contém valores, quantidades, códigos, versões, identificadores, ensaios ou casos.",
+      "sha256_linhas_conteudo_atual": "8345da1999880f8515fac530720f096890b9e26499777f755baa32ac9db197dd",
+      "sha256_linhas_conteudo_antes_v6": "8345da1999880f8515fac530720f096890b9e26499777f755baa32ac9db197dd"
     },
     {
       "arquivo": "PosTextual/eletrica_detalhada.tex",
@@ -298,7 +367,9 @@
       "tipo": "tabela",
       "ambiente": "minipage",
       "sha256_linhas_conteudo_antes_v5": "e94f7e31a6fb08e37ad8165d6748afbac50667522ada8cc1a445f46383c21e17",
-      "justificativa": "Tabela segundo o critério solicitado: contém valores, quantidades, códigos, versões, identificadores, ensaios ou casos."
+      "justificativa": "Tabela segundo o critério solicitado: contém valores, quantidades, códigos, versões, identificadores, ensaios ou casos.",
+      "sha256_linhas_conteudo_atual": "e94f7e31a6fb08e37ad8165d6748afbac50667522ada8cc1a445f46383c21e17",
+      "sha256_linhas_conteudo_antes_v6": "e94f7e31a6fb08e37ad8165d6748afbac50667522ada8cc1a445f46383c21e17"
     },
     {
       "arquivo": "PosTextual/eletrica_detalhada.tex",
@@ -307,7 +378,9 @@
       "tipo": "tabela",
       "ambiente": "longtable",
       "sha256_linhas_conteudo_antes_v5": "44f90c05b54b2d16274a1ca32c69109c2dfdc6dcee3f8dd9186d8db845876fd3",
-      "justificativa": "Tabela segundo o critério solicitado: contém valores, quantidades, códigos, versões, identificadores, ensaios ou casos."
+      "justificativa": "Tabela segundo o critério solicitado: contém valores, quantidades, códigos, versões, identificadores, ensaios ou casos.",
+      "sha256_linhas_conteudo_atual": "44f90c05b54b2d16274a1ca32c69109c2dfdc6dcee3f8dd9186d8db845876fd3",
+      "sha256_linhas_conteudo_antes_v6": "44f90c05b54b2d16274a1ca32c69109c2dfdc6dcee3f8dd9186d8db845876fd3"
     },
     {
       "arquivo": "PosTextual/anexos.tex",
@@ -316,25 +389,27 @@
       "tipo": "tabela",
       "ambiente": "longtable",
       "sha256_linhas_conteudo_antes_v5": "fe5ced17e7ad4941778bbb1b67aef6f6f59f254c6135fb7518ee3d0b1d07e823",
-      "justificativa": "Tabela segundo o critério solicitado: contém valores, quantidades, códigos, versões, identificadores, ensaios ou casos."
+      "justificativa": "Tabela segundo o critério solicitado: contém valores, quantidades, códigos, versões, identificadores, ensaios ou casos.",
+      "sha256_linhas_conteudo_atual": "fe5ced17e7ad4941778bbb1b67aef6f6f59f254c6135fb7518ee3d0b1d07e823",
+      "sha256_linhas_conteudo_antes_v6": "fe5ced17e7ad4941778bbb1b67aef6f6f59f254c6135fb7518ee3d0b1d07e823"
     }
   ],
   "sha256_fontes": {
-    "main.tex": "746b10e1f6f9407c4cf27f206517e3b37ae511ea6f945f93406647bfc4cce00d",
+    "main.tex": "8bbedb7bcd5e3df0effd5d95021b039e78219682d60e52c8a0de06bb8cbc8842",
     "FEI-pre-textual.tex": "9eaf190304fc0c450cd85a1d7b66a2402e84880c1e2884a804b7da67de1a85fe",
     "dosecerta_estrutura_capitulos.tex": "eb360bfa7079fd215e97dfccf7967eed871edce531c1b7557efb25b8a08f8c98",
     "PreTextual/folhadeaprovacao.tex": "361cb685cbfd11e4212b5419c282fbdc1d1e1cf038f2621a88e5a165525e8921",
     "PreTextual/dedicatoria.tex": "6b2a91fb14dbbb65945fbfe6266ef27276702f8c492290f041ae84460fd6965f",
     "PreTextual/agradecimentos.tex": "1afed0594be745533ed658dc2a6c372557780cb7fe2fe35b5a41ff91df66ec42",
     "PreTextual/epigrafe.tex": "0436a12f838626069c55c84b99efc758a699839edf028386b7d5634b33462c20",
-    "PreTextual/resumo.tex": "4e0db83c748f2a8e06c702780bc5531d89a4f419073729458ef6d8a2d0213ed8",
-    "PreTextual/abstract.tex": "e4eb870a62b2f2761df33da69c75b93037e6c71c21ca8385ecf771ee89c191a1",
+    "PreTextual/resumo.tex": "e15e5c749f55fb46bc582da5ce88905857ea0b1530916047b35685437d0f5f89",
+    "PreTextual/abstract.tex": "786e88abf00245e84a5f76f97a4d8f8e5acb31f9fc553f252b4799a7c3c812b1",
     "PreTextual/abreviaturas_siglas.tex": "cba2d31fc68d44d916c6f046bdfc2a2b3b3a4e7480751f9a396d95e8a2f35662",
     "PreTextual/simbolos.tex": "c698b044b2a5add8aeb86f37b9c60633352869fa73cea33082db15e94c86efad",
-    "Capitulos/01_introducao.tex": "8771849852d34f4ff52a470cc6e5d8feee77aa751e77d7709009f33c98faa806",
+    "Capitulos/01_introducao.tex": "b93ea45a1650c1edea3e456d452eec481180e127093a29ca8182c457950a43c5",
     "Capitulos/02_base_teorica.tex": "3a2f35b8765e3adb44027faa22412754ff82da5a7d5821da13ae7cb61a1a3332",
     "Capitulos/02a_problematica.tex": "d692393868508d915f97f45b7351a6887d5ebdd4a90c038f20cec64848b4a9ab",
-    "Capitulos/03_estado_da_arte.tex": "4caf31d857df0d452656d3d8cc548ed662bcc2e4f2fa1e55ada0265e957278f0",
+    "Capitulos/03_estado_da_arte.tex": "156918c5136ef48b403349fcb8929e6e837432ec4eeee201618f46c980c1f028",
     "Capitulos/02d_armazenamento.tex": "403fcd9ec0fa287a72b8427c97f45f95e1e0c9551d6e6329c754c17f9ff90144",
     "Capitulos/02_fundamentacao.tex": "40ecd0900c66ee8605b0f27d2e3bf17daece89ba72274f4ca182e78cda421758",
     "Capitulos/02c_diretrizes.tex": "c823c22bdd341657fc1a3184a879e6eb5856b90f79860903e35248e10dceb035",
@@ -348,26 +423,27 @@
     "Capitulos/09_embarcados.tex": "7266b8d419dca7638b9e561b4bab5a470cac56097d292fde25a69fb9c68537c0",
     "Capitulos/10_backend.tex": "d5ffe6ea3249c8a1d5a15cc6198a7f12c60f3df160b04f418cfd6be00695f63b",
     "Capitulos/10b_dados_rastreabilidade.tex": "b16217fbe2294aad4b0bf91b8768bed2bca98a3f7dab3abb5ca08eb371bc74a2",
-    "Capitulos/11_aplicativo.tex": "b211121ca647167b4b421f1030c83e68eb346925d19d1c50e9ee1d9d6dfa5af7",
-    "Capitulos/11a_concepcao_visual.tex": "79715a843a69bb09e010c4a117074f6d96fd8bdd698a0511bfbc1fe161f2ada8",
-    "Capitulos/11b_rotina_usuario.tex": "dd53a3fcee654f7465973e4e67e24b195f27c9dbcf3a2c165b329d8b3491f300",
-    "Capitulos/12_visao_computacional.tex": "a032d1e2452f902b03e8bf9f304b9ef7e8ffb3ef04fec23f06b9e365dc632145",
-    "Capitulos/13_agente_ia.tex": "b5922ff30f16105e3a0ed5c245ba50550a67ccfa068366b9479095ca800bf799",
+    "Capitulos/11_aplicativo.tex": "96cd2d560f9cc20a117e24a1094e33db8456af821e749fa805ca84dcbc50c380",
+    "Capitulos/11a_concepcao_visual.tex": "e58e111647e309e12b8fe6fedbdef31688fd48843ac2f29f9f1dea1b44014791",
+    "Capitulos/11b_rotina_usuario.tex": "e027716e31bfc7eb0343eeee594da3f2e789ebfee278f412617bd977257de9e6",
+    "Capitulos/12_visao_computacional.tex": "967b55381619d63faebeb3c7f3e5c4204bca64c23e021308b0e15be0301da7ea",
+    "Capitulos/13_agente_ia.tex": "76bfb47cb374a723eeee442dabd9b1666e72d100471bb76e317a079927c0f25d",
     "Capitulos/14_testes.tex": "dfdb7dd90c85ee042eae88024009574573cb38a8305841960585e48be3a3cbc8",
     "Capitulos/14b_metodo_app.tex": "ede05516f53c7a0726a9f5967cf117aa1d3ad3484f6c32331d4cce8b227da8f4",
     "Capitulos/04_resultados_discussao.tex": "33e2ab74a0c283f8c79c2ff28ae8279cc3379c4c93f011bf0afb5deec83f8a82",
-    "Capitulos/15_resultados.tex": "2b840343bcadf73efbfb502ba2b7f48ef375a82b4b57c7d495ebae327f750128",
+    "Capitulos/15_resultados.tex": "f294eb21dd91aaa2961606469cc188ab3c9e71f66aca1f3d4e51373d703db2eb",
     "Capitulos/15b_reteste_rede_20261129.tex": "5bc1988f9d6b27ae72c3bd29fb7bbc92ec3407cfe9d0b6e38ec30abb4e1b5ce8",
     "Capitulos/15c_resultados_app.tex": "c98a22730ee4e0bcfa3acbe00a75ce4fe91303eed79012e3cb8b6e63d8c3183a",
     "Capitulos/18_atualizacoes_demo.tex": "27bd49dc1cbfeaeabcda5eacbe0d35a273fbf6227050f845e926365b4ffe56ef",
-    "Capitulos/16_discussao.tex": "ce75315384d6b033ccb3279e8c4999752a3eabc8a27f0e49e8d37f4992cd01b6",
-    "Capitulos/17_conclusao.tex": "a8c2fc4816f9262478f8468edcbec619a85299919d8b6e5a39a80291142ed2e2",
+    "Capitulos/15d_visao_v1.tex": "c1cda17a8f7b0460c816987904451aa88f34fcfb99fb24990ced70b5a9ce3125",
+    "Capitulos/16_discussao.tex": "4b5a08f636e107592ca9854e3bcba7186ffc1d2ecbf3e3aac5d563abdcd7383e",
+    "Capitulos/17_conclusao.tex": "0c02a4396c50b288e25142e609f625f3ccc1bc7f1759a969c6fbb912bedbffc8",
     "Capitulos/17a_validacao_armazenamento.tex": "fc1d5ca2146dcb36f7596f238349df38ef16471bcc0ab32e19fa6c381b733ec2",
     "referencias.tex": "4512ddc87f5972ac98935e3f1560c669ab397f918ac89150a73d1c1871d8090d",
-    "PosTextual/apendices.tex": "d292ca61cadd71c7950f10a30fad9746ce33f9b3e90f16e5fc84f805bfd4a467",
+    "PosTextual/apendices.tex": "65f3ca67cfae4e0c90266c19359dd63432ea4992eca1426301e289036ed2975f",
     "Capitulos/tabela_ensaios.tex": "d06561196c0e22351e4b65343aa76c32c6ce6ee9498d549f4246fe6e4ac3fd13",
     "Capitulos/tabela_ensaios_simulado.tex": "19b97c35b14f8ecb77de30c39cd05ccab2961e388dd35c6fb1ed9286f968abd1",
-    "PosTextual/roteiro_visual_usuario.tex": "f2ca46820b94a44dae01c5c22f1a1ebd5cb319c300d3295dabe4a97f7c8ff8fa",
+    "PosTextual/roteiro_visual_usuario.tex": "c1a4e012737d291898cd9caf5ff2c1583348934d284b36e2391f95bde15e71d5",
     "PosTextual/esquema_documental.tex": "06a837b1d48b9adc836f36cf8e5587e6c8185b6c2f4567c371b302cde7123cb6",
     "PosTextual/eletrica_detalhada.tex": "2ef5f543ea663b91bba0a91313b369aed93899879b9841c0ec64828ea496b4d2",
     "PosTextual/desenhos_v75.tex": "0f5b5893fde98fb6f39990acc0648be2fe1356522ec55a4ee4fec3ebca117fa5",
@@ -429,5 +505,68 @@
     "PosTextual/eletrica_detalhada.tex": "c193e6fb9617545023b710499229a392715f55df28c4fb024874112ab0dc45bb",
     "PosTextual/desenhos_v75.tex": "0f5b5893fde98fb6f39990acc0648be2fe1356522ec55a4ee4fec3ebca117fa5",
     "PosTextual/anexos.tex": "45ebec507a1d33dddbf2e581b4b0adbc41535336dbb5f25d3a8649f5539ecdfe"
+  },
+  "sha256_fontes_antes_v6": {
+    "main.tex": "746b10e1f6f9407c4cf27f206517e3b37ae511ea6f945f93406647bfc4cce00d",
+    "FEI-pre-textual.tex": "9eaf190304fc0c450cd85a1d7b66a2402e84880c1e2884a804b7da67de1a85fe",
+    "dosecerta_estrutura_capitulos.tex": "eb360bfa7079fd215e97dfccf7967eed871edce531c1b7557efb25b8a08f8c98",
+    "PreTextual/folhadeaprovacao.tex": "361cb685cbfd11e4212b5419c282fbdc1d1e1cf038f2621a88e5a165525e8921",
+    "PreTextual/dedicatoria.tex": "6b2a91fb14dbbb65945fbfe6266ef27276702f8c492290f041ae84460fd6965f",
+    "PreTextual/agradecimentos.tex": "1afed0594be745533ed658dc2a6c372557780cb7fe2fe35b5a41ff91df66ec42",
+    "PreTextual/epigrafe.tex": "0436a12f838626069c55c84b99efc758a699839edf028386b7d5634b33462c20",
+    "PreTextual/resumo.tex": "4e0db83c748f2a8e06c702780bc5531d89a4f419073729458ef6d8a2d0213ed8",
+    "PreTextual/abstract.tex": "e4eb870a62b2f2761df33da69c75b93037e6c71c21ca8385ecf771ee89c191a1",
+    "PreTextual/abreviaturas_siglas.tex": "cba2d31fc68d44d916c6f046bdfc2a2b3b3a4e7480751f9a396d95e8a2f35662",
+    "PreTextual/simbolos.tex": "c698b044b2a5add8aeb86f37b9c60633352869fa73cea33082db15e94c86efad",
+    "Capitulos/01_introducao.tex": "8771849852d34f4ff52a470cc6e5d8feee77aa751e77d7709009f33c98faa806",
+    "Capitulos/02_base_teorica.tex": "3a2f35b8765e3adb44027faa22412754ff82da5a7d5821da13ae7cb61a1a3332",
+    "Capitulos/02a_problematica.tex": "d692393868508d915f97f45b7351a6887d5ebdd4a90c038f20cec64848b4a9ab",
+    "Capitulos/03_estado_da_arte.tex": "4caf31d857df0d452656d3d8cc548ed662bcc2e4f2fa1e55ada0265e957278f0",
+    "Capitulos/02d_armazenamento.tex": "403fcd9ec0fa287a72b8427c97f45f95e1e0c9551d6e6329c754c17f9ff90144",
+    "Capitulos/02_fundamentacao.tex": "40ecd0900c66ee8605b0f27d2e3bf17daece89ba72274f4ca182e78cda421758",
+    "Capitulos/02c_diretrizes.tex": "c823c22bdd341657fc1a3184a879e6eb5856b90f79860903e35248e10dceb035",
+    "Capitulos/03_metodo_integrado.tex": "375adc43d1ded3cb486780aa50c66d88b4b48c2eeb34e5c90239693d138ee1fc",
+    "Capitulos/04_metodologia.tex": "54676226ef3fac2af00edddc2ed03b7f94e3d5edf9a72e4ada217f3195ee414f",
+    "Capitulos/05_requisitos.tex": "4d13192d2e136b3c621707f02339b03e2091cdec497791fbad11a2e91d1cd8d9",
+    "Capitulos/06_arquitetura.tex": "102cfbef02da60b2ef1f79ea5dcbb0aa0fc6befa2ee52a75b5f954bb5aa486d0",
+    "Capitulos/07_projeto_mecanico.tex": "f61c65c29f79f394dc6aca2a10364a1c38f91ae6b499a6c3a6231e0643a7c7e5",
+    "Capitulos/07a_proposta_armazenamento.tex": "945f46156954f0a9cc47dc57520643dbf78c774b0773039b490252841a8fd5ac",
+    "Capitulos/08_projeto_eletronico.tex": "1f6099969b3113bb2fc26a8d3e5a2b40bb2dbc47fe6281d8450c6759cc18725f",
+    "Capitulos/09_embarcados.tex": "7266b8d419dca7638b9e561b4bab5a470cac56097d292fde25a69fb9c68537c0",
+    "Capitulos/10_backend.tex": "d5ffe6ea3249c8a1d5a15cc6198a7f12c60f3df160b04f418cfd6be00695f63b",
+    "Capitulos/10b_dados_rastreabilidade.tex": "b16217fbe2294aad4b0bf91b8768bed2bca98a3f7dab3abb5ca08eb371bc74a2",
+    "Capitulos/11_aplicativo.tex": "b211121ca647167b4b421f1030c83e68eb346925d19d1c50e9ee1d9d6dfa5af7",
+    "Capitulos/11a_concepcao_visual.tex": "79715a843a69bb09e010c4a117074f6d96fd8bdd698a0511bfbc1fe161f2ada8",
+    "Capitulos/11b_rotina_usuario.tex": "dd53a3fcee654f7465973e4e67e24b195f27c9dbcf3a2c165b329d8b3491f300",
+    "Capitulos/12_visao_computacional.tex": "a032d1e2452f902b03e8bf9f304b9ef7e8ffb3ef04fec23f06b9e365dc632145",
+    "Capitulos/13_agente_ia.tex": "b5922ff30f16105e3a0ed5c245ba50550a67ccfa068366b9479095ca800bf799",
+    "Capitulos/14_testes.tex": "dfdb7dd90c85ee042eae88024009574573cb38a8305841960585e48be3a3cbc8",
+    "Capitulos/14b_metodo_app.tex": "ede05516f53c7a0726a9f5967cf117aa1d3ad3484f6c32331d4cce8b227da8f4",
+    "Capitulos/04_resultados_discussao.tex": "33e2ab74a0c283f8c79c2ff28ae8279cc3379c4c93f011bf0afb5deec83f8a82",
+    "Capitulos/15_resultados.tex": "2b840343bcadf73efbfb502ba2b7f48ef375a82b4b57c7d495ebae327f750128",
+    "Capitulos/15b_reteste_rede_20261129.tex": "5bc1988f9d6b27ae72c3bd29fb7bbc92ec3407cfe9d0b6e38ec30abb4e1b5ce8",
+    "Capitulos/15c_resultados_app.tex": "c98a22730ee4e0bcfa3acbe00a75ce4fe91303eed79012e3cb8b6e63d8c3183a",
+    "Capitulos/18_atualizacoes_demo.tex": "27bd49dc1cbfeaeabcda5eacbe0d35a273fbf6227050f845e926365b4ffe56ef",
+    "Capitulos/16_discussao.tex": "ce75315384d6b033ccb3279e8c4999752a3eabc8a27f0e49e8d37f4992cd01b6",
+    "Capitulos/17_conclusao.tex": "a8c2fc4816f9262478f8468edcbec619a85299919d8b6e5a39a80291142ed2e2",
+    "Capitulos/17a_validacao_armazenamento.tex": "fc1d5ca2146dcb36f7596f238349df38ef16471bcc0ab32e19fa6c381b733ec2",
+    "referencias.tex": "4512ddc87f5972ac98935e3f1560c669ab397f918ac89150a73d1c1871d8090d",
+    "PosTextual/apendices.tex": "d292ca61cadd71c7950f10a30fad9746ce33f9b3e90f16e5fc84f805bfd4a467",
+    "Capitulos/tabela_ensaios.tex": "d06561196c0e22351e4b65343aa76c32c6ce6ee9498d549f4246fe6e4ac3fd13",
+    "Capitulos/tabela_ensaios_simulado.tex": "19b97c35b14f8ecb77de30c39cd05ccab2961e388dd35c6fb1ed9286f968abd1",
+    "PosTextual/roteiro_visual_usuario.tex": "f2ca46820b94a44dae01c5c22f1a1ebd5cb319c300d3295dabe4a97f7c8ff8fa",
+    "PosTextual/esquema_documental.tex": "06a837b1d48b9adc836f36cf8e5587e6c8185b6c2f4567c371b302cde7123cb6",
+    "PosTextual/eletrica_detalhada.tex": "2ef5f543ea663b91bba0a91313b369aed93899879b9841c0ec64828ea496b4d2",
+    "PosTextual/desenhos_v75.tex": "0f5b5893fde98fb6f39990acc0648be2fe1356522ec55a4ee4fec3ebca117fa5",
+    "PosTextual/anexos.tex": "5fc88d28d40a1b971230c35be3d1dd636546ae78d3073724361df412ae6c92e3"
+  },
+  "alteracoes_v6": {
+    "qua:solucoes-existentes": "Reescrita qualitativa da síntese; valores mantidos nas subseções dos produtos.",
+    "qua:13-versoes": "Reclassificação; conteúdo preservado.",
+    "tab:ap-matriz": "Removida a matriz repetitiva; A.1 reescrito em prosa, preservando registros de auditoria.",
+    "novos": [
+      "tab:vis-v1-confusao",
+      "tab:vis-v1-execucao"
+    ]
   }
 }

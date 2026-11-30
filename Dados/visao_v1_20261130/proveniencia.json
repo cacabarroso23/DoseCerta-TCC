@@ -1,0 +1,46 @@
+{
+  "fontes": [
+    {
+      "arquivo": "Dados/visao_v1_20261130/Relatorio_DoseCerta_V1_Matriz_Atualizada.docx",
+      "sha256": "338a1fca96a45b3acd3bb836d19faaf7d0566ddc4136a7395396f55316438ad2",
+      "origem": "Anexo fornecido em 30/11/2026; bytes preservados."
+    },
+    {
+      "arquivo": "Figuras/VisaoV120261130/alerta.png",
+      "sha256": "a97dd75fb36635395c1709c0d96cbc55133f29dc758fd4aad4a4202212249cfd",
+      "origem": "Mídia original do relatório fornecido; bytes preservados."
+    },
+    {
+      "arquivo": "Figuras/VisaoV120261130/aquisicao.png",
+      "sha256": "d2dff05ec930ac7693fa36382ae540349053844455084e986a0bb09a983c3217",
+      "origem": "Mídia original do relatório fornecido; bytes preservados."
+    },
+    {
+      "arquivo": "Figuras/VisaoV120261130/landmarks.png",
+      "sha256": "89fea5c5f2a2d1878b706138fe3302397c2debfdb79062f4fba013d1d446c090",
+      "origem": "Mídia original do relatório fornecido; bytes preservados."
+    },
+    {
+      "arquivo": "Figuras/VisaoV120261130/mascara.png",
+      "sha256": "c531b01e564c09def3f6e8f2fa31a81aed78775425ecbb4b91a1166f02ff65de",
+      "origem": "Mídia original do relatório fornecido; bytes preservados."
+    },
+    {
+      "arquivo": "Figuras/VisaoV120261130/roi.png",
+      "sha256": "9f98786faa1f0bc90f80430036e5670fbcc0d2cb1026e6e6f65f645268d392fa",
+      "origem": "Mídia original do relatório fornecido; bytes preservados."
+    }
+  ],
+  "matriz": {
+    "VP": 9,
+    "FN": 1,
+    "FP": 7,
+    "VN": 3,
+    "n": 20
+  },
+  "avaliacao_independente": false,
+  "medicao_raspberry_pi": false,
+  "nova_execucao_videos": false,
+  "tempos": "Transcrição dos nove vídeos positivos com alerta. Não representa latência ponta a ponta.",
+  "equivalencia_v1_vision_v3_comprovada": false
+}

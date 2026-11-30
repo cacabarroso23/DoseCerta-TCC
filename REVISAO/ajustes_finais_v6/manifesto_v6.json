@@ -1,0 +1,278 @@
+{
+  "base": "Última entrega anterior à revisão V6",
+  "somente_novos_ou_modificados": true,
+  "remocoes": [],
+  "observacao": "O manifesto não contém seu próprio hash. Arquivos de auditoria históricos não são resultado de uma nova compilação.",
+  "arquivos": [
+    {
+      "arquivo": "Capitulos/01_introducao.tex",
+      "situacao": "alterado",
+      "sha256": "b93ea45a1650c1edea3e456d452eec481180e127093a29ca8182c457950a43c5",
+      "bytes": 7315
+    },
+    {
+      "arquivo": "Capitulos/03_estado_da_arte.tex",
+      "situacao": "alterado",
+      "sha256": "156918c5136ef48b403349fcb8929e6e837432ec4eeee201618f46c980c1f028",
+      "bytes": 15457
+    },
+    {
+      "arquivo": "Capitulos/11_aplicativo.tex",
+      "situacao": "alterado",
+      "sha256": "96cd2d560f9cc20a117e24a1094e33db8456af821e749fa805ca84dcbc50c380",
+      "bytes": 19573
+    },
+    {
+      "arquivo": "Capitulos/11a_concepcao_visual.tex",
+      "situacao": "alterado",
+      "sha256": "e58e111647e309e12b8fe6fedbdef31688fd48843ac2f29f9f1dea1b44014791",
+      "bytes": 11417
+    },
+    {
+      "arquivo": "Capitulos/11b_rotina_usuario.tex",
+      "situacao": "alterado",
+      "sha256": "e027716e31bfc7eb0343eeee594da3f2e789ebfee278f412617bd977257de9e6",
+      "bytes": 13581
+    },
+    {
+      "arquivo": "Capitulos/12_visao_computacional.tex",
+      "situacao": "alterado",
+      "sha256": "967b55381619d63faebeb3c7f3e5c4204bca64c23e021308b0e15be0301da7ea",
+      "bytes": 10347
+    },
+    {
+      "arquivo": "Capitulos/13_agente_ia.tex",
+      "situacao": "alterado",
+      "sha256": "76bfb47cb374a723eeee442dabd9b1666e72d100471bb76e317a079927c0f25d",
+      "bytes": 12825
+    },
+    {
+      "arquivo": "Capitulos/15_resultados.tex",
+      "situacao": "alterado",
+      "sha256": "f294eb21dd91aaa2961606469cc188ab3c9e71f66aca1f3d4e51373d703db2eb",
+      "bytes": 26460
+    },
+    {
+      "arquivo": "Capitulos/15d_visao_v1.tex",
+      "situacao": "novo",
+      "sha256": "c1cda17a8f7b0460c816987904451aa88f34fcfb99fb24990ced70b5a9ce3125",
+      "bytes": 9019
+    },
+    {
+      "arquivo": "Capitulos/16_discussao.tex",
+      "situacao": "alterado",
+      "sha256": "4b5a08f636e107592ca9854e3bcba7186ffc1d2ecbf3e3aac5d563abdcd7383e",
+      "bytes": 5927
+    },
+    {
+      "arquivo": "Capitulos/17_conclusao.tex",
+      "situacao": "alterado",
+      "sha256": "0c02a4396c50b288e25142e609f625f3ccc1bc7f1759a969c6fbb912bedbffc8",
+      "bytes": 2911
+    },
+    {
+      "arquivo": "Dados/complementos20261130/matriz_requisito_teste_evidencia.csv",
+      "situacao": "alterado",
+      "sha256": "c57f5f9e560afbd6723043d5d90d3ec0af43093c18e4b6a7619e173f1ceabe39",
+      "bytes": 9926
+    },
+    {
+      "arquivo": "Dados/complementos20261130/proveniencia_evidencias.json",
+      "situacao": "alterado",
+      "sha256": "290911c8a9d1a32d81d73f9c0953c037c3ba144640831271d7167bf0b7df44b3",
+      "bytes": 4145
+    },
+    {
+      "arquivo": "Dados/visao_v1_20261130/Relatorio_DoseCerta_V1_Matriz_Atualizada.docx",
+      "situacao": "novo",
+      "sha256": "338a1fca96a45b3acd3bb836d19faaf7d0566ddc4136a7395396f55316438ad2",
+      "bytes": 1969259
+    },
+    {
+      "arquivo": "Dados/visao_v1_20261130/proveniencia.json",
+      "situacao": "novo",
+      "sha256": "adec5a87cd81f8a05b899f75168a494e53437ad25061df0e7a785b0cfca21506",
+      "bytes": 1772
+    },
+    {
+      "arquivo": "Dados/visao_v1_20261130/tempos_sequencia_v1.csv",
+      "situacao": "novo",
+      "sha256": "bba9728a58b4f6479a8265426a52a454fdba869716fd41bbac2db1404789d347",
+      "bytes": 250
+    },
+    {
+      "arquivo": "FEI-bib/dosecerta_complemento_20261130.bib",
+      "situacao": "alterado",
+      "sha256": "f33b541fd8077496c16cccd09580a797bc7f883868f9f08a7aee96d7b14d9fcb",
+      "bytes": 2436
+    },
+    {
+      "arquivo": "Figuras/AppDesenvolvimento20261130/ai-painel.png",
+      "situacao": "alterado",
+      "sha256": "0e926049ea3cebee74fda20410034ba25fb78ce9adb77d7dbe4ef7ced2550d35",
+      "bytes": 427156
+    },
+    {
+      "arquivo": "Figuras/RotinaUsuario20261130/guia_app_01.png",
+      "situacao": "alterado",
+      "sha256": "b035cb50a66582a3e750b9f90657998b16ac38b6a09364db642529e6eae6a2ba",
+      "bytes": 201159
+    },
+    {
+      "arquivo": "Figuras/RotinaUsuario20261130/guia_app_02.png",
+      "situacao": "alterado",
+      "sha256": "607a8bae595833f4018a10aed474c588ec51bdf187c4d4895e2f96551a0e1ae2",
+      "bytes": 191334
+    },
+    {
+      "arquivo": "Figuras/RotinaUsuario20261130/guia_app_03.png",
+      "situacao": "alterado",
+      "sha256": "319b122111a7db83efb75ed27bfe1598400707c36cbf285ddb8cd66c10e4a59f",
+      "bytes": 193089
+    },
+    {
+      "arquivo": "Figuras/RotinaUsuario20261130/guia_app_04.png",
+      "situacao": "alterado",
+      "sha256": "672e79c91a1451bdfb976e7584618e57a661d2ba38b1b3884f2773cae91b9808",
+      "bytes": 202823
+    },
+    {
+      "arquivo": "Figuras/RotinaUsuario20261130/guia_app_05.png",
+      "situacao": "alterado",
+      "sha256": "b94ef605db7bd6308d89be8593356cd7fc9cad1ddcc8fb6a3d6137e0e847c326",
+      "bytes": 217375
+    },
+    {
+      "arquivo": "Figuras/VisaoV120261130/alerta.png",
+      "situacao": "novo",
+      "sha256": "a97dd75fb36635395c1709c0d96cbc55133f29dc758fd4aad4a4202212249cfd",
+      "bytes": 665536
+    },
+    {
+      "arquivo": "Figuras/VisaoV120261130/aquisicao.png",
+      "situacao": "novo",
+      "sha256": "d2dff05ec930ac7693fa36382ae540349053844455084e986a0bb09a983c3217",
+      "bytes": 602524
+    },
+    {
+      "arquivo": "Figuras/VisaoV120261130/landmarks.png",
+      "situacao": "novo",
+      "sha256": "89fea5c5f2a2d1878b706138fe3302397c2debfdb79062f4fba013d1d446c090",
+      "bytes": 613783
+    },
+    {
+      "arquivo": "Figuras/VisaoV120261130/mascara.png",
+      "situacao": "novo",
+      "sha256": "c531b01e564c09def3f6e8f2fa31a81aed78775425ecbb4b91a1166f02ff65de",
+      "bytes": 1434
+    },
+    {
+      "arquivo": "Figuras/VisaoV120261130/roi.png",
+      "situacao": "novo",
+      "sha256": "9f98786faa1f0bc90f80430036e5670fbcc0d2cb1026e6e6f65f645268d392fa",
+      "bytes": 5226
+    },
+    {
+      "arquivo": "PosTextual/apendices.tex",
+      "situacao": "alterado",
+      "sha256": "65f3ca67cfae4e0c90266c19359dd63432ea4992eca1426301e289036ed2975f",
+      "bytes": 2703
+    },
+    {
+      "arquivo": "PosTextual/roteiro_visual_usuario.tex",
+      "situacao": "alterado",
+      "sha256": "c1a4e012737d291898cd9caf5ff2c1583348934d284b36e2391f95bde15e71d5",
+      "bytes": 6845
+    },
+    {
+      "arquivo": "PreTextual/abstract.tex",
+      "situacao": "alterado",
+      "sha256": "786e88abf00245e84a5f76f97a4d8f8e5acb31f9fc553f252b4799a7c3c812b1",
+      "bytes": 2616
+    },
+    {
+      "arquivo": "PreTextual/resumo.tex",
+      "situacao": "alterado",
+      "sha256": "e15e5c749f55fb46bc582da5ce88905857ea0b1530916047b35685437d0f5f89",
+      "bytes": 2650
+    },
+    {
+      "arquivo": "REVISAO/ajustes_finais_v6/LEIA_V6.txt",
+      "situacao": "novo",
+      "sha256": "6d007144513b3b6585168cfb0fb0bda12b39929c82372af018b42c9474e4f50a",
+      "bytes": 2455
+    },
+    {
+      "arquivo": "REVISAO/ajustes_finais_v6/numeracao_estimada_fontes.json",
+      "situacao": "novo",
+      "sha256": "04f3e00f04dbd9a8cce9a1d574fdd7b98a4345866bf49c026beb901904206a9b",
+      "bytes": 20187
+    },
+    {
+      "arquivo": "REVISAO/ajustes_finais_v6/validacao.json",
+      "situacao": "novo",
+      "sha256": "026d084d77e887b303330175a9f862c954f5ac88ab1c8ff7e204bbc9a9a92a3e",
+      "bytes": 1482
+    },
+    {
+      "arquivo": "REVISAO/correcao_20261130/checagem_estatica.json",
+      "situacao": "alterado",
+      "sha256": "388591d51391ea62c8bdfdb8600ad495cd8722da24d4d5b729fc2e9523ef3e3e",
+      "bytes": 2558
+    },
+    {
+      "arquivo": "REVISAO/pdf_20261130/ai_painel_enquadramento_v6.json",
+      "situacao": "novo",
+      "sha256": "0ce85dbb28f6f3fabd281942e0d41be0ab889d60e56223b8fd40ec3388621c57",
+      "bytes": 347
+    },
+    {
+      "arquivo": "REVISAO/pdf_20261130/ai_painel_original.png",
+      "situacao": "novo",
+      "sha256": "9d502b12acb3e01a2f6e98d649bd7fe2a82c079ace4fdb14c23970629a96e52f",
+      "bytes": 433591
+    },
+    {
+      "arquivo": "REVISAO/pdf_20261130/montagem_guias.json",
+      "situacao": "alterado",
+      "sha256": "daaf6e29ed32bb0412db0efbc112852ab747c82fa041cf6ce9dc4a430f434733",
+      "bytes": 11579
+    },
+    {
+      "arquivo": "REVISAO/quadros_tabelas_20261130/inventario.json",
+      "situacao": "alterado",
+      "sha256": "2313ce63d5d08a1781d18368e097c59b66a3cd153e5bdc43bbb0d02b9ab1dc8c",
+      "bytes": 42495
+    },
+    {
+      "arquivo": "main.tex",
+      "situacao": "alterado",
+      "sha256": "8bbedb7bcd5e3df0effd5d95021b039e78219682d60e52c8a0de06bb8cbc8842",
+      "bytes": 6217
+    },
+    {
+      "arquivo": "verificar_ajustes_finais_v6.py",
+      "situacao": "novo",
+      "sha256": "35e893fea9267c85423ecfd6b5a8faa1434ca22817e7fe74707ff94f1f61b6a8",
+      "bytes": 5646
+    },
+    {
+      "arquivo": "verificar_complementos_20261130.py",
+      "situacao": "alterado",
+      "sha256": "a7964a648717adf3d35387174bf52c18f7df645b593f1a0347946f1b98e607a7",
+      "bytes": 5018
+    },
+    {
+      "arquivo": "verificar_editorial_20261130.py",
+      "situacao": "alterado",
+      "sha256": "8310ab5fae865fd131cbcb311b831fe34b53917af6575ce651542d60e41d94e3",
+      "bytes": 3543
+    },
+    {
+      "arquivo": "verificar_quadros_tabelas_20261130.py",
+      "situacao": "alterado",
+      "sha256": "27bb2a5a336b2910f07ccd108eddc66db785f95695fb2d8420ef94e9150f86c4",
+      "bytes": 7737
+    }
+  ]
+}

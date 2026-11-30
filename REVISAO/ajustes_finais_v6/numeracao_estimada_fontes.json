@@ -1,0 +1,701 @@
+{
+  "metodo": "Percurso dos inputs e legendas. Não substitui listas e referências produzidas pelo LaTeX.",
+  "elementos": [
+    {
+      "tipo": "figure",
+      "numero": 1,
+      "titulo": "Pivotell Advance: retirada da dose e bandeja compartimentada",
+      "rotulo": "fig:pivotell_fotos"
+    },
+    {
+      "tipo": "figure",
+      "numero": 2,
+      "titulo": "Hero: dispensador e aplicativo de acompanhamento",
+      "rotulo": "fig:hero_fotos"
+    },
+    {
+      "tipo": "figure",
+      "numero": 3,
+      "titulo": "MedaCube: equipamento, abastecimento e retirada da dose",
+      "rotulo": "fig:medacube_fotos"
+    },
+    {
+      "tipo": "figure",
+      "numero": 4,
+      "titulo": "AiCure: observação da administração por câmera de dispositivo móvel",
+      "rotulo": "fig:aicure_fotos"
+    },
+    {
+      "tipo": "quadro",
+      "numero": 1,
+      "titulo": "Soluções de dispensação e verificação medicamentosa",
+      "rotulo": "qua:solucoes-existentes"
+    },
+    {
+      "tipo": "quadro",
+      "numero": 2,
+      "titulo": "Exemplos de restrições à retirada da embalagem original",
+      "rotulo": "qua:restricoes-armazenamento"
+    },
+    {
+      "tipo": "figure",
+      "numero": 5,
+      "titulo": "Etapas de desenvolvimento, revisão e implantação do software",
+      "rotulo": "fig:fluxo_desenvolvimento"
+    },
+    {
+      "tipo": "table",
+      "numero": 1,
+      "titulo": "Requisitos funcionais da linha de base",
+      "rotulo": "tab:05-1"
+    },
+    {
+      "tipo": "table",
+      "numero": 2,
+      "titulo": "Requisitos não funcionais da linha de base",
+      "rotulo": "tab:05-2"
+    },
+    {
+      "tipo": "table",
+      "numero": 3,
+      "titulo": "Requisitos complementares das frentes digitais",
+      "rotulo": "tab:05-3"
+    },
+    {
+      "tipo": "figure",
+      "numero": 6,
+      "titulo": "Módulo central, intermediário e submódulo: componentes e interfaces",
+      "rotulo": "fig:blocos_fisicos"
+    },
+    {
+      "tipo": "figure",
+      "numero": 7,
+      "titulo": "Topologia compartilhada do I²C e endereçamento direto dos módulos",
+      "rotulo": "fig:barramento_compartilhado"
+    },
+    {
+      "tipo": "figure",
+      "numero": 8,
+      "titulo": "Divisão das responsabilidades entre aplicativo, API e execução local",
+      "rotulo": "fig:arquitetura_borda_nuvem"
+    },
+    {
+      "tipo": "figure",
+      "numero": 9,
+      "titulo": "Protótipo impresso montado: organização física da base e do submódulo",
+      "rotulo": "fig:prototipo_montado"
+    },
+    {
+      "tipo": "figure",
+      "numero": 10,
+      "titulo": "Componentes do conjunto V75 em vista externa e com transparência",
+      "rotulo": "fig:cad_v75"
+    },
+    {
+      "tipo": "figure",
+      "numero": 11,
+      "titulo": "Vista explodida do reservatório e do disco dosador do modelo V75",
+      "rotulo": "fig:dosador_explodido"
+    },
+    {
+      "tipo": "figure",
+      "numero": 12,
+      "titulo": "Protótipo montado em vista frontal oblíqua",
+      "rotulo": "fig:montagem_2026"
+    },
+    {
+      "tipo": "figure",
+      "numero": 13,
+      "titulo": "Central fabricada: região de coleta e contatos superiores",
+      "rotulo": "fig:central_fisica_2026"
+    },
+    {
+      "tipo": "figure",
+      "numero": 14,
+      "titulo": "Submódulo montado: corpo e abertura lateral",
+      "rotulo": "fig:sub_fisico_2026"
+    },
+    {
+      "tipo": "figure",
+      "numero": 15,
+      "titulo": "Vista superior do disco dosador e das cavidades",
+      "rotulo": "fig:mecanismo_fisico_2026"
+    },
+    {
+      "tipo": "table",
+      "numero": 4,
+      "titulo": "Dimensões e características nominais do modelo V75",
+      "rotulo": "tab:v75-dimensoes"
+    },
+    {
+      "tipo": "figure",
+      "numero": 16,
+      "titulo": "Proposta de proteção e validação do armazenamento no submódulo",
+      "rotulo": "fig:proposta-armazenamento"
+    },
+    {
+      "tipo": "table",
+      "numero": 5,
+      "titulo": "Horizontes propostos para investigação do armazenamento",
+      "rotulo": "tab:horizontes-armazenamento"
+    },
+    {
+      "tipo": "figure",
+      "numero": 17,
+      "titulo": "Reserva durável, envio e acompanhamento de um comando DC1",
+      "rotulo": "fig:transacao_dc1"
+    },
+    {
+      "tipo": "figure",
+      "numero": 18,
+      "titulo": "Organização do firmware: comunicação, processamento e atuação",
+      "rotulo": "fig:firmware_estrutura"
+    },
+    {
+      "tipo": "figure",
+      "numero": 19,
+      "titulo": "Estados do submódulo para execução e reconhecimento de movimentos",
+      "rotulo": "fig:estados_motor"
+    },
+    {
+      "tipo": "figure",
+      "numero": 20,
+      "titulo": "Sequência de consulta de amostra do ADC pelo controlador da central",
+      "rotulo": "fig:consulta_adc"
+    },
+    {
+      "tipo": "table",
+      "numero": 6,
+      "titulo": "Inventário documental de software e firmware em 30/11/2026",
+      "rotulo": "tab:inventario-firmware"
+    },
+    {
+      "tipo": "figure",
+      "numero": 21,
+      "titulo": "Estrutura de atualização das ESP32 pelo barramento I²C",
+      "rotulo": "fig:ota_blocos"
+    },
+    {
+      "tipo": "figure",
+      "numero": 22,
+      "titulo": "Transferência, ativação e confirmação de uma atualização de firmware",
+      "rotulo": "fig:ota_sequencia"
+    },
+    {
+      "tipo": "figure",
+      "numero": 23,
+      "titulo": "Serviços e fluxos de execução da unidade central",
+      "rotulo": "fig:runtime_processos"
+    },
+    {
+      "tipo": "figure",
+      "numero": 24,
+      "titulo": "Identificação de um encaixe pelo par de LEDs adjacentes",
+      "rotulo": "fig:sinalizacao_posicao"
+    },
+    {
+      "tipo": "figure",
+      "numero": 25,
+      "titulo": "Autenticação do canal Bluetooth para configuração de rede",
+      "rotulo": "fig:provisionamento_ble"
+    },
+    {
+      "tipo": "figure",
+      "numero": 26,
+      "titulo": "Organização dos serviços e redes de implantação do servidor",
+      "rotulo": "fig:implantacao_servidor"
+    },
+    {
+      "tipo": "figure",
+      "numero": 27,
+      "titulo": "Percurso de um comando entre aplicativo, API, persistência e dispositivo",
+      "rotulo": "fig:comando_ponta_a_ponta"
+    },
+    {
+      "tipo": "figure",
+      "numero": 28,
+      "titulo": "Estados de acompanhamento de um comando do dispositivo",
+      "rotulo": "fig:estados_comando"
+    },
+    {
+      "tipo": "quadro",
+      "numero": 3,
+      "titulo": "Tabelas do banco local da central (SQLite)",
+      "rotulo": "qua:dados-local"
+    },
+    {
+      "tipo": "quadro",
+      "numero": 4,
+      "titulo": "Tabelas do banco central agrupadas por função",
+      "rotulo": "qua:dados-central"
+    },
+    {
+      "tipo": "figure",
+      "numero": 29,
+      "titulo": "Referência inicial de interface criada no Google Stitch",
+      "rotulo": "fig:app_stitch"
+    },
+    {
+      "tipo": "figure",
+      "numero": 30,
+      "titulo": "Evolução do desenvolvimento: desenho, navegação e implementação",
+      "rotulo": "fig:app_etapas"
+    },
+    {
+      "tipo": "figure",
+      "numero": 31,
+      "titulo": "Alternativas preservadas do painel no Google Stitch",
+      "rotulo": "fig:app-stitch-alternativas"
+    },
+    {
+      "tipo": "figure",
+      "numero": 32,
+      "titulo": "Alternativas da conversa: com menu e concentrada no agente",
+      "rotulo": "fig:app-stitch-conversa"
+    },
+    {
+      "tipo": "figure",
+      "numero": 33,
+      "titulo": "Piloto inicial, retomada da identidade e organização cotidiana",
+      "rotulo": "fig:app-identidade-evolucao"
+    },
+    {
+      "tipo": "figure",
+      "numero": 34,
+      "titulo": "Painel integral do AI Studio em duas faixas consecutivas",
+      "rotulo": "fig:app-ai-painel-preservado"
+    },
+    {
+      "tipo": "figure",
+      "numero": 35,
+      "titulo": "Histórico e controles de simulação do protótipo no AI Studio",
+      "rotulo": "fig:app-ai-historico-simulacao"
+    },
+    {
+      "tipo": "figure",
+      "numero": 36,
+      "titulo": "Reorganização do painel nas revisões de abril e maio",
+      "rotulo": "fig:app-abril-maio"
+    },
+    {
+      "tipo": "figure",
+      "numero": 37,
+      "titulo": "Revisões de setembro e reorganização do Care em outubro",
+      "rotulo": "fig:app-setembro-outubro"
+    },
+    {
+      "tipo": "figure",
+      "numero": 38,
+      "titulo": "Responsabilidades da interface, da API e da persistência",
+      "rotulo": "fig:app_camadas"
+    },
+    {
+      "tipo": "figure",
+      "numero": 39,
+      "titulo": "Tela de entrada do perfil oficial e painel inicial do cuidador",
+      "rotulo": "fig:app_login_painel"
+    },
+    {
+      "tipo": "figure",
+      "numero": 40,
+      "titulo": "Visões do aplicativo: seleção da visão e painel na visão do paciente",
+      "rotulo": "fig:app_visoes"
+    },
+    {
+      "tipo": "figure",
+      "numero": 41,
+      "titulo": "Mensagem de validação do campo de e-mail na entrada do Care",
+      "rotulo": "fig:app-validacao-email"
+    },
+    {
+      "tipo": "figure",
+      "numero": 42,
+      "titulo": "Mensagem de falha de autenticação na tentativa de entrada do Care",
+      "rotulo": "fig:app-falha-login"
+    },
+    {
+      "tipo": "figure",
+      "numero": 43,
+      "titulo": "Organização conceitual dos dados de cuidado",
+      "rotulo": "fig:app_dados"
+    },
+    {
+      "tipo": "figure",
+      "numero": 44,
+      "titulo": "Rotinas: horários de medicamentos e atividades do dia a dia",
+      "rotulo": "fig:app_rotinas"
+    },
+    {
+      "tipo": "figure",
+      "numero": 45,
+      "titulo": "Observações do cuidado e central de notificações",
+      "rotulo": "fig:app_notas"
+    },
+    {
+      "tipo": "figure",
+      "numero": 46,
+      "titulo": "Janela do aparelho e controle de estoque por posição",
+      "rotulo": "fig:app_aparelho"
+    },
+    {
+      "tipo": "figure",
+      "numero": 47,
+      "titulo": "Manual tridimensional e guia de primeiro acesso",
+      "rotulo": "fig:app_manual"
+    },
+    {
+      "tipo": "figure",
+      "numero": 48,
+      "titulo": "Assistente: consulta à rotina, menu de anexo e leitura de uma receita fictícia",
+      "rotulo": "fig:app_assistente"
+    },
+    {
+      "tipo": "figure",
+      "numero": 49,
+      "titulo": "Acolhimento e orientação sobre navegação e relatos de cuidado",
+      "rotulo": "fig:rotina-guia-inicial"
+    },
+    {
+      "tipo": "figure",
+      "numero": 50,
+      "titulo": "Encaixe do submódulo e procura de referência antes de abastecer",
+      "rotulo": "fig:rotina-preparo-vazio"
+    },
+    {
+      "tipo": "figure",
+      "numero": 51,
+      "titulo": "Abastecimento e fechamento depois do posicionamento do disco",
+      "rotulo": "fig:rotina-repor-fechar"
+    },
+    {
+      "tipo": "figure",
+      "numero": 52,
+      "titulo": "Confirmação de presença e retirada no copo coletor",
+      "rotulo": "fig:rotina-dose-coletor"
+    },
+    {
+      "tipo": "figure",
+      "numero": 53,
+      "titulo": "Observação visual e acompanhamento do registro com origem identificada",
+      "rotulo": "fig:rotina-visao-origem"
+    },
+    {
+      "tipo": "quadro",
+      "numero": 5,
+      "titulo": "Jornada operacional e evidência a conferir em cada etapa",
+      "rotulo": "qua:app-jornada"
+    },
+    {
+      "tipo": "figure",
+      "numero": 54,
+      "titulo": "Painel em tela larga, com a navegação reorganizada em barra horizontal",
+      "rotulo": "fig:app_desktop"
+    },
+    {
+      "tipo": "table",
+      "numero": 7,
+      "titulo": "Parâmetros documentados de vision-v3",
+      "rotulo": "tab:vis-parametros"
+    },
+    {
+      "tipo": "figure",
+      "numero": 55,
+      "titulo": "Etapa intermediária: agente de conversa e agente de teste MCP separados",
+      "rotulo": "fig:agente_arquitetura"
+    },
+    {
+      "tipo": "quadro",
+      "numero": 6,
+      "titulo": "Marcos de desenvolvimento e identificação das configurações do agente",
+      "rotulo": "qua:13-versoes"
+    },
+    {
+      "tipo": "quadro",
+      "numero": 7,
+      "titulo": "Ferramentas do servidor MCP do agente",
+      "rotulo": "qua:13-1"
+    },
+    {
+      "tipo": "figure",
+      "numero": 56,
+      "titulo": "Caminho com aprovação no Foundry utilizado no agente de teste",
+      "rotulo": "fig:agente_aprovacao"
+    },
+    {
+      "tipo": "figure",
+      "numero": 57,
+      "titulo": "Faixas ADC de ocupado e vazio nos três perfis salvos",
+      "rotulo": "fig:result-faixas"
+    },
+    {
+      "tipo": "table",
+      "numero": 8,
+      "titulo": "Conclusão da localização e da calibração nas fases de desenvolvimento",
+      "rotulo": "tab:result-sessoes"
+    },
+    {
+      "tipo": "figure",
+      "numero": 58,
+      "titulo": "Categorias dos ciclos registrados, sem contagem física independente",
+      "rotulo": "fig:result-ciclos"
+    },
+    {
+      "tipo": "table",
+      "numero": 9,
+      "titulo": "Resultados da dispensação por versão do runtime",
+      "rotulo": "tab:eficacia-por-versao"
+    },
+    {
+      "tipo": "table",
+      "numero": 10,
+      "titulo": "Rodadas de software e seus desfechos",
+      "rotulo": "tab:result-software"
+    },
+    {
+      "tipo": "table",
+      "numero": 11,
+      "titulo": "Testes de unidade e de componentes do aplicativo",
+      "rotulo": "tab:app-suites"
+    },
+    {
+      "tipo": "table",
+      "numero": 12,
+      "titulo": "Avaliação automática de acessibilidade (WCAG 2.0, 2.1 e 2.2, níveis A e AA)",
+      "rotulo": "tab:app-axe"
+    },
+    {
+      "tipo": "table",
+      "numero": 13,
+      "titulo": "Avaliação das telas de entrada pelo Lighthouse",
+      "rotulo": "tab:app-lighthouse"
+    },
+    {
+      "tipo": "table",
+      "numero": 14,
+      "titulo": "Tempos de carregamento e peso das telas de entrada",
+      "rotulo": "tab:app-carregamento"
+    },
+    {
+      "tipo": "table",
+      "numero": 15,
+      "titulo": "Latência de leitura direta das ferramentas MCP, sem a resposta do modelo",
+      "rotulo": "tab:agente-mcp-latencia"
+    },
+    {
+      "tipo": "table",
+      "numero": 16,
+      "titulo": "Resultados comportamentais da v28 na rodada principal",
+      "rotulo": "tab:agente-comportamento"
+    },
+    {
+      "tipo": "table",
+      "numero": 17,
+      "titulo": "Contagens relatadas das suítes na atualização de perfis",
+      "rotulo": "tab:resultados-2811"
+    },
+    {
+      "tipo": "table",
+      "numero": 18,
+      "titulo": "Verificações de separação de contexto e autenticação",
+      "rotulo": "tab:contexto-2811"
+    },
+    {
+      "tipo": "table",
+      "numero": 19,
+      "titulo": "Evidências e regras do arquivamento com contexto de paciente",
+      "rotulo": "tab:arquivamento-2811"
+    },
+    {
+      "tipo": "quadro",
+      "numero": 8,
+      "titulo": "Estado documentado e limitações de implantação na atualização de perfis",
+      "rotulo": "qua:implantacao-2811"
+    },
+    {
+      "tipo": "table",
+      "numero": 20,
+      "titulo": "Matriz de confusão operacional da V1 nos vídeos de desenvolvimento",
+      "rotulo": "tab:vis-v1-confusao"
+    },
+    {
+      "tipo": "table",
+      "numero": 21,
+      "titulo": "Medidas de execução da V1 no Coder",
+      "rotulo": "tab:vis-v1-execucao"
+    },
+    {
+      "tipo": "figure",
+      "numero": 59,
+      "titulo": "Aquisição e pontos de referência na execução da V1",
+      "rotulo": "fig:vis-v1-aquisicao"
+    },
+    {
+      "tipo": "figure",
+      "numero": 60,
+      "titulo": "Região de interesse e máscara de segmentação da V1",
+      "rotulo": "fig:vis-v1-segmentacao"
+    },
+    {
+      "tipo": "figure",
+      "numero": 61,
+      "titulo": "Interface da V1 no instante do alerta de ingestão provável",
+      "rotulo": "fig:vis-v1-alerta"
+    },
+    {
+      "tipo": "table",
+      "numero": 22,
+      "titulo": "Volume de registros nos bancos do servidor",
+      "rotulo": "tab:dados-volume"
+    },
+    {
+      "tipo": "table",
+      "numero": 23,
+      "titulo": "Ensaios de dispensação integrada no submódulo SUB01 (aplicativo, API, central e ESP32)",
+      "rotulo": "tab:ensaios-dispensacao"
+    },
+    {
+      "tipo": "table",
+      "numero": 24,
+      "titulo": "Ensaios de dispensação no ambiente simulado (política de apresentação)",
+      "rotulo": "tab:ensaios-simulado"
+    },
+    {
+      "tipo": "figure",
+      "numero": 62,
+      "titulo": "Visões do cuidado, avisos e navegação entre dias",
+      "rotulo": "fig:roteiro-guia-2"
+    },
+    {
+      "tipo": "figure",
+      "numero": 63,
+      "titulo": "Resultados, revisão e gerenciamento de medicamentos",
+      "rotulo": "fig:roteiro-guia-3"
+    },
+    {
+      "tipo": "figure",
+      "numero": 64,
+      "titulo": "Atividades cotidianas e situação do aparelho",
+      "rotulo": "fig:roteiro-guia-4"
+    },
+    {
+      "tipo": "figure",
+      "numero": 65,
+      "titulo": "Manual, assistente e opções para retomar o guia",
+      "rotulo": "fig:roteiro-guia-5"
+    },
+    {
+      "tipo": "figure",
+      "numero": 66,
+      "titulo": "Carcaça e abertura da tampa",
+      "rotulo": "fig:roteiro-manual-1"
+    },
+    {
+      "tipo": "figure",
+      "numero": 67,
+      "titulo": "Localização e identificação do porta-remédio",
+      "rotulo": "fig:roteiro-manual-2"
+    },
+    {
+      "tipo": "figure",
+      "numero": 68,
+      "titulo": "Disco personalizável e acoplamento magnético",
+      "rotulo": "fig:roteiro-manual-3"
+    },
+    {
+      "tipo": "figure",
+      "numero": 69,
+      "titulo": "Anel de retirada e sinalização do encaixe",
+      "rotulo": "fig:roteiro-manual-4"
+    },
+    {
+      "tipo": "figure",
+      "numero": 70,
+      "titulo": "Situação do aparelho e opções do cuidado",
+      "rotulo": "fig:roteiro-conexao-opcoes"
+    },
+    {
+      "tipo": "figure",
+      "numero": 71,
+      "titulo": "Interligação documental entre central, interface e submódulo",
+      "rotulo": "fig:esquema_documental"
+    },
+    {
+      "tipo": "figure",
+      "numero": 72,
+      "titulo": "Distribuição funcional da alimentação de 5 V e da referência comum",
+      "rotulo": "fig:distribuicao_alimentacao"
+    },
+    {
+      "tipo": "figure",
+      "numero": 73,
+      "titulo": "Ligações funcionais da unidade central",
+      "rotulo": "fig:circuito_central"
+    },
+    {
+      "tipo": "figure",
+      "numero": 74,
+      "titulo": "Estágio de acionamento do buzzer com transistor 2N7000",
+      "rotulo": "fig:buzzer"
+    },
+    {
+      "tipo": "figure",
+      "numero": 75,
+      "titulo": "Ligações funcionais do submódulo dosador",
+      "rotulo": "fig:circuito_submodulo"
+    },
+    {
+      "tipo": "figure",
+      "numero": 76,
+      "titulo": "Ligações funcionais dos LEDs e dos drivers do intermediário",
+      "rotulo": "fig:circuito_intermediario"
+    },
+    {
+      "tipo": "table",
+      "numero": 25,
+      "titulo": "GPIO dos canais luminosos do intermediário",
+      "rotulo": "tab:eletrica-gpio"
+    },
+    {
+      "tipo": "figure",
+      "numero": 77,
+      "titulo": "Disposição funcional dos encaixes e canais luminosos do intermediário",
+      "rotulo": "fig:encaixes_intermediario"
+    },
+    {
+      "tipo": "table",
+      "numero": 26,
+      "titulo": "Lista técnica dos elementos da montagem de referência",
+      "rotulo": "tab:materiais-instalados"
+    },
+    {
+      "tipo": "figure",
+      "numero": 78,
+      "titulo": "Interior da central: placas, cabos e conexões da montagem",
+      "rotulo": "fig:central_interna_2026"
+    },
+    {
+      "tipo": "figure",
+      "numero": 79,
+      "titulo": "Intermediário aberto: posições de encaixe e contatos superiores",
+      "rotulo": "fig:int_fisico_2026"
+    },
+    {
+      "tipo": "figure",
+      "numero": 80,
+      "titulo": "Face interna do intermediário: chicote e ligações",
+      "rotulo": "fig:int_chicote_2026"
+    },
+    {
+      "tipo": "figure",
+      "numero": 81,
+      "titulo": "Placa e chicote de acionamento do submódulo",
+      "rotulo": "fig:sub_eletronica_2026"
+    },
+    {
+      "tipo": "table",
+      "numero": 27,
+      "titulo": "Especificações externas relevantes e limites de aplicação",
+      "rotulo": "tab:especificacoes-externas"
+    }
+  ]
+}

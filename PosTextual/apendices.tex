@@ -1,42 +1,13 @@
-\chapter{Síntese das verificações e registros de dispensação}\label{ap:ensaios}
-\section{Atendimento dos requisitos}
-A Tabela~\ref{tab:ap-matriz} resume as verificações dos 25 requisitos. A classificação parcial indica que houve implementação ou teste, mas permanecem condições sem avaliação suficiente. Os casos T01--T25 identificam a correspondência com os requisitos, não novos ensaios.
-{\small\SingleSpacing\renewcommand{\arraystretch}{1.12}\setlength{\tabcolsep}{4pt}
-\begin{longtable}{>{\raggedright\arraybackslash}p{\dimexpr0.150000\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr0.260000\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr0.590000\linewidth-2\tabcolsep\relax}}
-\caption{Síntese da verificação dos requisitos}\label{tab:ap-matriz}\\
-\toprule\textbf{Requisito} & \textbf{Verificação} & \textbf{Resultado e limitação}\\\midrule\endfirsthead
-\multicolumn{3}{p{\dimexpr\linewidth-2\tabcolsep\relax}}{\footnotesize Tabela~\thetable{} -- Síntese da verificação dos requisitos (continuação)}\\
-\toprule\textbf{Requisito} & \textbf{Verificação} & \textbf{Resultado e limitação}\\\midrule\endhead
-\bottomrule
-\multicolumn{3}{r}{\footnotesize Continua na próxima página}\\\endfoot
-\bottomrule
-\multicolumn{3}{p{\dimexpr\linewidth-2\tabcolsep\relax}}{\fontsize{10}{12}\selectfont\raggedright\arraybackslash Fonte: elaboração própria (2026).}\\\endlastfoot
-RF01 & T01: armazenamento e dose & Parcial: nove doses classificadas como corretas na versão 0.9.8, com 15 unidades conferidas no copo. Falta campanha prolongada.\\
-RF02 & T02: posição e associação & Parcial: indicação de posição e associação registradas; falta conferência de todos os encaixes da montagem final.\\
-RF03 & T03: aviso, presença e agenda & Parcial: 16 inícios locais sem rede. Luz, som, presença e saída física não foram verificados em conjunto em todos os casos.\\
-RF04 & T04: releitura da cavidade & Parcial: releitura e calibração registradas. Faltam sensibilidade e especificidade com referência independente.\\
-RF05 & T05: referência do disco & Parcial: calibração e localização executadas. Após falta de energia, foi necessária nova calibração com disco vazio.\\
-RF06 & T06: registro e sincronização & Parcial: 16 registros enviados após a reconexão, incluindo dois casos de silo vazio; não representam 16 doses entregues.\\
-RF07 & T07: configuração Bluetooth & Parcial: pareamento previsto e verificações de abertura e fechamento; falta roteiro autenticado completo com celular.\\
-RF08 & T08: recuperação de rede & Parcial: reconexão observada. Troca, recadastro e rede desconhecida não têm campanha completa.\\
-RF09 & T09: reinício e recadastro & Parcial: reinício observado; falta concluir os cenários de recadastro e recuperação de rede.\\
-RF10 & T10: atualização ESP32 & Parcial: atualização das ESP32 registrada. Faltam ensaios controlados de corrupção, interrupção e reversão.\\
-RF11 & T11: atualização da central & Parcial: instalações e recusa de atualização registradas. Faltam interrupção física e assinatura inválida.\\
-RF12 & T12: convenções de sinais & Parcial: sinalização observada em bancada; falta avaliar toda a matriz de sinais com usuários.\\
-RNF01 & T13: agenda sem rede & Parcial: agenda iniciada sem rede em 16 casos. Partida após desligamento sem internet depende de RTC ainda não validado.\\
-RNF02 & T14: não repetição & Parcial: idempotência e reconciliação verificadas em software; falta avaliar repetição física sob falhas de energia.\\
-RNF03 & T15: limites locais & Parcial: parada e silo vazio verificados; falta medir a latência de parada e ampliar a injeção de falhas.\\
-RNF04 & T16: preservação do estado & Parcial: registros preservados no reinício relatado; a referência mecânica exigiu recalibração.\\
-RNF05 & T17: proteção de credenciais & Parcial: autenticação e recusas registradas. Falta avaliação integral das permissões e da segregação de acesso.\\
-RNF06 & T18: rastreio de versões & Parcial: versões identificadas; falta manifesto conjunto das camadas com resumos criptográficos e configuração.\\
-RNF07 & T19: remoção energizada & Parcial: encaixes montados; faltam ciclos de remoção energizada com verificação elétrica e de comunicação.\\
-RNF08 & T20: compreensão e acesso & Não avaliado com o público-alvo. A verificação automática encontrou problemas de contraste e nomes acessíveis.\\
-RF13-\allowbreak{}APP & T21: login e configuração Care & Parcial: interface exercitada e login recusado. Faltam sessão expirada e regressão completa com o servidor publicado.\\
-RF14-\allowbreak{}VIS & T22: sequência visual & Sem avaliação quantitativa independente da versão final. O reconhecimento visual não comprova deglutição.\\
-RF15-\allowbreak{}AG & T23: agente e confirmação & Parcial: 210 conversas na v28 e testes das ferramentas. Voz e versões posteriores exigem avaliação própria.\\
-RNF09-\allowbreak{}IA & T24: escopo e incerteza & Parcial: recusas adequadas nos cenários textuais avaliados; falta ampliar os casos adversariais e multimodais.\\
-RNF10-\allowbreak{}DADOS & T25: origem e acesso & Parcial: origem e sincronização registradas; faltam avaliação integral de acesso, retenção e auditoria.\\
-\end{longtable}}
+\chapter{Verificações e registros de dispensação}\label{ap:ensaios}
+\section{O que foi verificado no protótipo}\label{sec:verificacao-requisitos}
+A verificação acompanhou a construção do DoseCerta, com testes de software, observação de bancada e conferência do que chegou ao copo. Esses registros ajudaram a corrigir o funcionamento do conjunto, mas não permitem considerar todos os requisitos encerrados. A leitura dos resultados exige distinguir o que foi implementado, o que foi observado no protótipo e o que ainda precisa de uma avaliação mais ampla.
+
+Na dispensação, a rodada final da versão 0.9.8 teve nove doses classificadas como corretas, com 15 unidades conferidas no coletor. No ensaio sem rede, foram registrados 16 inícios locais e o envio posterior dos registros. Esse segundo número não corresponde a 16 doses entregues: inclui situações de silo vazio e descreve a continuidade da agenda e da sincronização. Após falta de energia, a retomada ainda exigiu referência de horário e nova calibração com o disco vazio.
+
+O aplicativo e o agente foram exercitados nas configurações descritas nos resultados. As verificações não encerram os testes de permissões, recuperação de sessão, voz ou uso por idosos e cuidadores. Na visão, a V1 foi analisada nos 20 vídeos já usados no desenvolvimento, sem um conjunto independente; os falsos alertas impedem tratar o reconhecimento como confirmação de tomada. Os resultados e suas condições estão reunidos na Seção~\ref{sec:result-visao-v1}.
+
+Continuam em aberto os ensaios prolongados de dispensação, a recuperação sob falhas de energia, as medições elétricas durante o movimento e a avaliação com o público-alvo. Os registros a seguir documentam as rodadas exploratórias, mantendo separados os ambientes oficial e simulado.
+
 \section{Registros exploratórios no ambiente oficial}
 A Tabela~\ref{tab:ensaios-dispensacao} relaciona os oito pedidos, a leitura do sensor e a observação humana. Em seis registros, o estoque informado é contabilmente compatível com a quantidade relatada. O primeiro caso tem observação tardia, e o quinto não tem contagem nem estoque posterior; por isso, o conjunto não permite estimar a taxa de acerto físico.
 \input{Capitulos/tabela_ensaios}

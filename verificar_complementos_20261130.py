@@ -16,11 +16,13 @@ class Complementos(unittest.TestCase):
   actual=rows('Dados/complementos20261130/matriz_requisito_teste_evidencia.csv')
   req=set(re.findall(r'(?:RF|RNF)\d+(?:-[A-Z]+)?(?=\s*&)',text('Capitulos/05_requisitos.tex').replace(r'\allowbreak{}','')))
   self.assertEqual(len(actual),25);self.assertEqual({r['requisito'] for r in actual},req)
- def test_casos_unicos_no_apendice(self):
+ def test_casos_unicos_no_registro_de_auditoria(self):
   rs=rows('Dados/complementos20261130/matriz_requisito_teste_evidencia.csv')
   cases=[r['caso'].split(':')[0] for r in rs]
   self.assertEqual(cases,[f'T{i:02}' for i in range(1,26)])
-  for r in rs:self.assertIn(r['requisito']+' & '+r['caso'],text('PosTextual/apendices.tex').replace(r'\allowbreak{}',''))
+  for r in rs:self.assertTrue(r['evidencia'] and r['alcance_e_limite'])
+  self.assertIn(r'\label{sec:verificacao-requisitos}',text('PosTextual/apendices.tex'))
+  self.assertNotIn('tab:ap-matriz',text('PosTextual/apendices.tex'))
  def test_evidencias_existem(self):
   for r in rows('Dados/complementos20261130/matriz_requisito_teste_evidencia.csv'):
    for name in r['arquivos_evidencia'].split(' | '):

@@ -20,37 +20,37 @@ A Figura~\ref{fig:agente_arquitetura} representa essa etapa e explica por que ac
 Na evolução seguinte, o agente de conversa também passou a dispor de MCP; o diagrama não descreve a configuração v28 avaliada.\par}
 \end{figure}
 Posteriormente, o aplicativo incorporou o servidor MCP ao caminho do agente e utilizou Azure Voice Live para interação em tempo real.
-A Tabela~\ref{tab:13-versoes} relaciona os marcos históricos e a configuração documentada na atualização de perfis. A v28 permanece sendo a configuração da avaliação sistemática principal; a v31, a v32 relatada na nota de 29/11 e o agente dedicado à demonstração não receberam a mesma bateria comportamental.
+O Quadro~\ref{qua:13-versoes} relaciona os marcos históricos e a configuração documentada na atualização de perfis. A v28 permanece sendo a configuração da avaliação sistemática principal; a v31, a v32 relatada na nota de 29/11 e o agente dedicado à demonstração não receberam a mesma bateria comportamental.
 O identificador da versão do agente não equivale ao nome público do modelo de linguagem: instruções, ferramentas e modelo precisam ser identificados separadamente.
 {\small\SingleSpacing\setlength{\tabcolsep}{3pt}
-\begin{longtable}{>{\raggedright\arraybackslash}p{\dimexpr0.222222\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr0.222222\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr0.555556\linewidth-2\tabcolsep\relax}}
+\begin{quadrolongo}{|>{\raggedright\arraybackslash}p{\dimexpr0.222222\linewidth-2\tabcolsep-2\arrayrulewidth\relax}|>{\raggedright\arraybackslash}p{\dimexpr0.222222\linewidth-2\tabcolsep-2\arrayrulewidth\relax}|>{\raggedright\arraybackslash}p{\dimexpr0.555556\linewidth-2\tabcolsep-2\arrayrulewidth\relax}|}
 
-\caption{Marcos de desenvolvimento e identificação das configurações do agente}\label{tab:13-versoes}\\
-\toprule\textbf{Etapa/configuração} & \textbf{Marco} & \textbf{Caracterização}\\\midrule\endfirsthead
-\multicolumn{3}{p{\dimexpr\linewidth-2\tabcolsep\relax}}{\footnotesize Tabela~\thetable{} -- Marcos de desenvolvimento e identificação das configurações do agente (continuação)}\\
+\caption{Marcos de desenvolvimento e identificação das configurações do agente}\label{qua:13-versoes}\\
+\hline\textbf{Etapa/configuração} & \textbf{Marco} & \textbf{Caracterização}\\\hline\endfirsthead
+\multicolumn{3}{p{\dimexpr\linewidth-2\tabcolsep\relax}}{\footnotesize Quadro~\thequadro{} -- Marcos de desenvolvimento e identificação das configurações do agente (continuação)}\\
 
-\toprule\textbf{Etapa/configuração} & \textbf{Marco} & \textbf{Caracterização}\\\midrule\endhead
-\bottomrule
+\hline\textbf{Etapa/configuração} & \textbf{Marco} & \textbf{Caracterização}\\\hline\endhead
+\hline
 \multicolumn{3}{r}{\footnotesize Continua na próxima página}\\
 \endfoot
-\bottomrule
+\hline
 \multicolumn{3}{p{\dimexpr\linewidth-2\tabcolsep\relax}}{\fontsize{10}{12}\selectfont\raggedright\arraybackslash Fonte: elaboração própria.}\\
 \endlastfoot
 
-Concepção e exploração & Ao longo do projeto & Proposta no Copilot Studio e migração para o Foundry; revisão das interfaces conforme a evolução das tecnologias disponíveis\\
-Agente de teste v1--v8 & Desenvolvimento inicial & Desenvolvimento incremental de ferramentas, edição, leituras e aprovação de escritas\\
-\texttt{tcc-agent} v18 e seguintes & Integração MCP & Inclusão do MCP no agente associado à conversa; a separação inicial deixa de representar todas as configurações\\
-Versão indicada pelo Care & v21 & Identificação histórica; o caminho não foi relido na avaliação principal\\
-\texttt{tcc-agent} v24/v25 & etapa intermediária & Instruções da etapa comparativa; v25 usada na comparação, com raciocínio \texttt{none}\\
-\texttt{tcc-agent} v28 & Configuração principal & Configuração avaliada com raciocínio \texttt{low}; não se presume que o Care já a utilizasse\\
-Agente de teste v18/v19 & Avaliação principal & Espelhos da v28 e da v25, respectivamente; política de aprovação diferente para impedir escritas\\
-Agente de teste v20 & Reteste de horário & Variante da v28 com instrução temporal corrigida; o reteste não comprova instalação na produção\\
-\texttt{tcc-agent} v31 & Atualização de perfis & Perfil principal, raciocínio \texttt{low}, aprovação \texttt{never}; sem nova bateria de 210 conversas\\
-\texttt{tcc-agent-demo} v1 & Perfil de demonstração & Cópia da v31 com conexão MCP própria para a paciente fictícia\\
-Relay de voz oficial & Inspeção histórica & Versão fixada em 28 naquela inspeção; não acompanha automaticamente a v31\\
-\texttt{tcc-agent} v32 & Nota de 29/11 & Relatada como equivalente à v31, com voz Yara; sem nova bateria comportamental ou comprovação de voz no pacote\\
-Agente de teste & Encerramento da avaliação & Agente de teste removido; resultados anteriores preservados como históricos\\
-\end{longtable}
+Concepção e exploração & Ao longo do projeto & Proposta no Copilot Studio e migração para o Foundry; revisão das interfaces conforme a evolução das tecnologias disponíveis\\\hline
+Agente de teste v1--v8 & Desenvolvimento inicial & Desenvolvimento incremental de ferramentas, edição, leituras e aprovação de escritas\\\hline
+\texttt{tcc-agent} v18 e seguintes & Integração MCP & Inclusão do MCP no agente associado à conversa; a separação inicial deixa de representar todas as configurações\\\hline
+Versão indicada pelo Care & v21 & Identificação histórica; o caminho não foi relido na avaliação principal\\\hline
+\texttt{tcc-agent} v24/v25 & etapa intermediária & Instruções da etapa comparativa; v25 usada na comparação, com raciocínio \texttt{none}\\\hline
+\texttt{tcc-agent} v28 & Configuração principal & Configuração avaliada com raciocínio \texttt{low}; não se presume que o Care já a utilizasse\\\hline
+Agente de teste v18/v19 & Avaliação principal & Espelhos da v28 e da v25, respectivamente; política de aprovação diferente para impedir escritas\\\hline
+Agente de teste v20 & Reteste de horário & Variante da v28 com instrução temporal corrigida; o reteste não comprova instalação na produção\\\hline
+\texttt{tcc-agent} v31 & Atualização de perfis & Perfil principal, raciocínio \texttt{low}, aprovação \texttt{never}; sem nova bateria de 210 conversas\\\hline
+\texttt{tcc-agent-demo} v1 & Perfil de demonstração & Cópia da v31 com conexão MCP própria para a paciente fictícia\\\hline
+Relay de voz oficial & Inspeção histórica & Versão fixada em 28 naquela inspeção; não acompanha automaticamente a v31\\\hline
+\texttt{tcc-agent} v32 & Nota de 29/11 & Relatada como equivalente à v31, com voz Yara; sem nova bateria comportamental ou comprovação de voz no pacote\\\hline
+Agente de teste & Encerramento da avaliação & Agente de teste removido; resultados anteriores preservados como históricos\\\hline
+\end{quadrolongo}
 }
 
 As versões dos agentes de conversa e de teste possuem numerações próprias: a v18 do agente de teste espelha a v28 do agente de conversa, enquanto a v18 do agente de conversa marca uma etapa anterior da integração.

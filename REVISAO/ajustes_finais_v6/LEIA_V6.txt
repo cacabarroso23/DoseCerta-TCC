@@ -1,0 +1,41 @@
+DoseCerta — revisão final V6, 30/11/2026
+
+APLICAÇÃO
+Extraia o conteúdo deste ZIP na raiz da última versão recebida do projeto,
+preservando as pastas e substituindo os arquivos de mesmo caminho.
+O pacote contém somente arquivos novos ou alterados nesta rodada.
+Não contém o projeto completo nem um PDF recompilado. Não é necessário apagar arquivos.
+
+ALTERAÇÕES
+- A antiga Tabela 1, comparação funcional, passou a Quadro 1.
+- A antiga Tabela 9, histórico de versões do agente, passou a quadro.
+  A numeração muda automaticamente: não confundir com a nova Tabela 9,
+  que apresenta resultados quantitativos de dispensação e continua tabela.
+- Requisitos funcionais e demais registros quantitativos continuam tabelas.
+- Figura 34: conteúdo integral em duas faixas, com molduras alinhadas.
+- Figuras 39 e 40 menores; figuras 41 e 42 também reduzidas.
+- Figura 48: três telas na mesma linha, somando 95% da largura disponível.
+- Figura 49 e montagens complementares: molduras iguais, sem esticar capturas.
+- Removidas barreiras de flutuação entre subseções menores e ajustados os
+  limites de imagens para reduzir espaços vazios na recomposição.
+- Antiga Tabela 23 redundante removida; A.1 reescrito em prosa mais direta.
+  Os registros de dispensação e os textos dos demais apêndices foram preservados;
+  no apêndice visual houve apenas redução do limite de altura das imagens.
+- Relatório novo de visão V1 incorporado aos métodos, resultados, discussão,
+  conclusão e resumos, com cinco imagens originais e referência bibliográfica.
+  O relatório e os dados de proveniência acompanham o projeto.
+
+VALIDAÇÃO E LIMITE IMPORTANTE
+74 testes passaram. A checagem de fontes não encontrou erros estáticos.
+Foram conferidas proporções, integridade das capturas, referências e dados.
+Não há compilador LaTeX/BibTeX disponível neste ambiente. Assim, a quebra
+nas páginas 95/96 NÃO foi validada no PDF final. Os ajustes foram aplicados
+nos fontes; ainda é necessário recompilar e conferir a paginação.
+A numeração estimada está em numeracao_estimada_fontes.json e não substitui
+as listas produzidas pela compilação.
+
+VISÃO
+Os resultados V1 são de desenvolvimento, com reutilização dos 20 vídeos;
+não representam avaliação independente, medição na Raspberry Pi nem
+comprovação de equivalência com vision-v3. Os ensaios físicos anteriores
+não foram alterados nem somados aos vídeos.
