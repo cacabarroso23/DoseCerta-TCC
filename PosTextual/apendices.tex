@@ -1,16 +1,27 @@
 \chapter{Verificações e registros de dispensação}\label{ap:ensaios}
 \section{O que foi verificado no protótipo}\label{sec:verificacao-requisitos}
-A verificação acompanhou a construção do DoseCerta, com testes de software, observação de bancada e conferência do que chegou ao copo. Esses registros ajudaram a corrigir o funcionamento do conjunto, mas não permitem considerar todos os requisitos encerrados. A leitura dos resultados exige distinguir o que foi implementado, o que foi observado no protótipo e o que ainda precisa de uma avaliação mais ampla.
-
-Na dispensação, a rodada final da versão 0.9.8 teve nove doses classificadas como corretas, com 15 unidades conferidas no coletor. No ensaio sem rede, foram registrados 16 inícios locais e o envio posterior dos registros. Esse segundo número não corresponde a 16 doses entregues: inclui situações de silo vazio e descreve a continuidade da agenda e da sincronização. Após falta de energia, a retomada ainda exigiu referência de horário e nova calibração com o disco vazio.
-
-O aplicativo e o agente foram exercitados nas configurações descritas nos resultados. As verificações não encerram os testes de permissões, recuperação de sessão, voz ou uso por idosos e cuidadores. Na visão, a V1 foi analisada nos 20 vídeos já usados no desenvolvimento, sem um conjunto independente; os falsos alertas impedem tratar o reconhecimento como confirmação de tomada. Os resultados e suas condições estão reunidos na Seção~\ref{sec:result-visao-v1}.
-
-Continuam em aberto os ensaios prolongados de dispensação, a recuperação sob falhas de energia, as medições elétricas durante o movimento e a avaliação com o público-alvo. Os registros a seguir documentam as rodadas exploratórias, mantendo separados os ambientes oficial e simulado.
-
+A verificação acompanhou a construção do DoseCerta, com testes de software, observação de bancada e conferência do que chegou ao copo.
+Esses registros ajudaram a corrigir o funcionamento do conjunto, mas não permitem considerar todos os requisitos encerrados.
+A leitura dos resultados exige distinguir o que foi implementado, o que foi observado no protótipo e o que ainda precisa de uma avaliação mais ampla.
+Na dispensação, a rodada final da versão 0.9.8 teve nove doses classificadas como corretas, com 15 unidades conferidas no coletor.
+No ensaio sem rede, foram registrados 16 inícios locais e o envio posterior dos registros.
+Esse segundo número não corresponde a 16 doses entregues: inclui situações de silo vazio e descreve a continuidade da agenda e da sincronização.
+Após falta de energia, a retomada ainda exigiu referência de horário e nova calibração com o disco vazio.
+Os resultados de dispensação, rede e religamento estão na Seção~\ref{sec:reteste-rede-2911}.
+O aplicativo e o agente foram exercitados nas configurações descritas nos resultados.
+As verificações não encerram os testes de permissões, recuperação de sessão ou uso por idosos e cuidadores.
+Os ensaios complementares por texto e áudio sintético são apresentados na Seção~\ref{sec:result-agente-3011}, sem equivaler a avaliação de voz com o público-alvo.
+Na visão, a V1 foi analisada nos 20 vídeos já usados no desenvolvimento, sem um conjunto independente; os falsos alertas impedem tratar o reconhecimento como confirmação de tomada.
+Os resultados e suas condições estão reunidos na Seção~\ref{sec:result-visao-v1}.
+Continuam em aberto os ensaios prolongados de dispensação, a recuperação sob falhas de energia, as medições elétricas durante o movimento e a avaliação com o público-alvo.
+Os registros a seguir documentam as rodadas exploratórias, mantendo separados o ambiente oficial e o ambiente simulado.
 \section{Registros exploratórios no ambiente oficial}
-A Tabela~\ref{tab:ensaios-dispensacao} relaciona os oito pedidos, a leitura do sensor e a observação humana. Em seis registros, o estoque informado é contabilmente compatível com a quantidade relatada. O primeiro caso tem observação tardia, e o quinto não tem contagem nem estoque posterior; por isso, o conjunto não permite estimar a taxa de acerto físico.
+A Tabela~\ref{tab:ensaios-dispensacao} relaciona os oito pedidos, a leitura do sensor e a observação humana.
+Em seis registros, o estoque informado é contabilmente compatível com a quantidade relatada.
+O primeiro caso tem observação tardia, e o quinto não tem contagem nem estoque posterior; por isso, o conjunto não permite estimar a taxa de acerto físico.
 \input{Capitulos/tabela_ensaios}
 \section{Registros no ambiente simulado}
-A Tabela~\ref{tab:ensaios-simulado} reúne os sete pedidos executados com a política de apresentação. Houve quatro encerramentos automáticos sem contagem humana, dois relatos de demonstração e um caso sem fechamento. Esses registros não são somados aos do ambiente oficial nem aos ciclos internos do mesmo histórico.
+A Tabela~\ref{tab:ensaios-simulado} reúne os sete pedidos executados com a política de apresentação.
+Houve quatro encerramentos automáticos sem contagem humana, dois relatos de demonstração e um caso sem fechamento.
+Esses registros não são somados aos do ambiente oficial nem aos ciclos internos do mesmo histórico.
 \input{Capitulos/tabela_ensaios_simulado}

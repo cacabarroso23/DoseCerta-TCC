@@ -1,30 +1,34 @@
 \chapter{Esquema de interligação e registro elétrico}\label{ap:eletrico}
 \FloatBarrier
 \section{Visão geral das interligações}
-O esquema apresenta a distribuição funcional de alimentação e comunicação entre central, intermediário e submódulo. As ligações detalhadas e os componentes são apresentados nas seções seguintes. A continuidade e a ordem física dos contatos ainda precisam ser conferidas na montagem final.
-\begin{figure}[!htbp]\centering
+O esquema apresenta a distribuição funcional de alimentação e comunicação entre central, intermediário e submódulo.
+As ligações detalhadas e os componentes são apresentados nas seções seguintes.
+A continuidade e a ordem física dos contatos ainda precisam ser conferidas na montagem final.
+A ligação a +5 V refere-se à alimentação documentada das placas, não a uma autorização para aplicar essa tensão em um GPIO ou diretamente no circuito integrado ESP32.
+O ponto de entrada e o regulador da variante efetivamente instalada precisam ser identificados.
+\begin{figure}[H]\centering
 \caption{Interligação documental entre central, interface e submódulo}\label{fig:esquema_documental}
-\resizebox{\linewidth}{!}{
-\begin{tikzpicture}[font=\small,box/.style={draw,rounded corners,align=center,text width=3.5cm,minimum height=1.2cm},line/.style={-Latex,thick}]
-\node[box] (pi) at (0,0) {Raspberry Pi Zero 2 W\\central e persistência};
-\node[box] (int) at (5.0,0) {ESP32 intermediário\\sinalização};
-\node[box] (sub) at (10.0,0) {ESP32 submódulo\\motor e sensor};
-\draw[thick] (-1.8,1.8)--(11.8,1.8) node[right]{+5 V documentado};
-\draw[thick] (-1.8,1.2)--(11.8,1.2) node[right]{GND comum};
-\draw (pi.north) -- (0,1.8);\fill (0,1.8) circle (1.3pt);
-\draw (int.north) -- (5,1.8);\fill (5,1.8) circle (1.3pt);
-\draw (sub.north) -- (10,1.8);\fill (10,1.8) circle (1.3pt);
-\draw (-0.5,0.6)--(-0.5,1.2);\fill (-0.5,1.2) circle (1.3pt);
-\draw (4.5,0.6)--(4.5,1.2);\fill (4.5,1.2) circle (1.3pt);
-\draw (9.5,0.6)--(9.5,1.2);\fill (9.5,1.2) circle (1.3pt);
-\draw[Latex-Latex,thick] (pi.east)--node[above,align=center]{SDA/SCL\\lógica 3,3 V}(int.west);
-\draw[Latex-Latex,thick] (int.east)--node[above,align=center]{mesmo nó\\SDA/SCL}(sub.west);
-\node[box] (rtc) at (0,-2.5) {RTC e buzzer\\ligações detalhadas abaixo};
-\node[box] (led) at (5,-2.5) {ULN2003A\\canais luminosos};
-\node[box] (motor) at (10,-2.5) {ULN2003 e motor\\TCRT5000 e ADC};
+\resizebox{\linewidth}{!}{%
+\begin{tikzpicture}[font=\small,box/.style={draw,rounded corners,align=center,text width=3.8cm,minimum height=1.3cm},line/.style={-Latex,thick}]
+\node[box] (pi) at (0,0) {Raspberry Pi Zero 2 W\\controlador I²C e banco local};
+\node[box] (int) at (5.4,0) {ESP32 INT01 (0x20)\\sinalização dos encaixes};
+\node[box] (sub) at (10.8,0) {ESP32 SUB01 (0x30)\\controle do motor e sensor};
+\draw[thick] (-2.4,3.8)--(13,3.8) node[right]{+5 V -- alimentação das placas};
+\draw[thick] (-2.4,3.1)--(13,3.1) node[right]{GND -- referência comum};
+\draw[thick] (-2.4,2.4)--(13,2.4) node[right]{SDA -- dados I²C, 3,3 V};
+\draw[thick] (-2.4,1.7)--(13,1.7) node[right]{SCL -- relógio I²C, 3,3 V};
+\foreach \x in {0,5.4,10.8}{%
+\draw (\x-0.9,0.65)--(\x-0.9,3.8);\fill (\x-0.9,3.8) circle (1.5pt);
+\draw (\x-0.3,0.65)--(\x-0.3,3.1);\fill (\x-0.3,3.1) circle (1.5pt);
+\draw (\x+0.3,0.65)--(\x+0.3,2.4);\fill (\x+0.3,2.4) circle (1.5pt);
+\draw (\x+0.9,0.65)--(\x+0.9,1.7);\fill (\x+0.9,1.7) circle (1.5pt);}
+\node[box] (rtc) at (0,-2.5) {HW-084 / DS3231M (I²C)\\buzzer: circuito proposto (GPIO17)};
+\node[box] (led) at (5.4,-2.5) {2 ULN2003A e 4 LEDs RGB\\resistores por canal};
+\node[box] (motor) at (10.8,-2.5) {ULN2003 e motor 28BYJ-48\\TCRT5000 e entrada ADC};
 \draw[line] (pi)--(rtc);\draw[line] (int)--(led);\draw[line] (sub)--(motor);
+\node[align=center,text width=17cm] at (5.4,-4.2) {SDA e SCL pertencem ao mesmo barramento compartilhado: o INT01 não roteia comandos ao SUB01.\\Pontos preenchidos indicam junções; cruzamentos sem ponto não representam conexão.};
 \end{tikzpicture}}
 \fonte{Elaboração a partir da documentação técnica do DoseCerta (2026).}
 \end{figure}
-A ligação a +5 V refere-se à alimentação documentada das placas, não a uma autorização para aplicar essa tensão em um GPIO ou diretamente no circuito integrado ESP32. O ponto de entrada e o regulador da variante efetivamente instalada precisam ser identificados. A ordem física das quatro vias não é inferida da ordem em que os sinais aparecem no texto.
+A ordem física das quatro vias não é inferida da ordem em que os sinais aparecem no texto.
 \input{PosTextual/eletrica_detalhada}

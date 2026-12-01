@@ -1,0 +1,257 @@
+[
+  {
+    "arquivo": "COMPILAR_REVISAO_V10.ps1",
+    "estado": "adicionado",
+    "base_no_anexo": null
+  },
+  {
+    "arquivo": "Capitulos/02d_armazenamento.tex",
+    "estado": "alterado",
+    "base_no_anexo": "Arquivo zip/Capitulos/02d_armazenamento.tex"
+  },
+  {
+    "arquivo": "Capitulos/03_estado_da_arte.tex",
+    "estado": "alterado",
+    "base_no_anexo": "Arquivo zip/Capitulos/03_estado_da_arte.tex"
+  },
+  {
+    "arquivo": "Capitulos/04_metodologia.tex",
+    "estado": "alterado",
+    "base_no_anexo": "Arquivo zip/Capitulos/04_metodologia.tex"
+  },
+  {
+    "arquivo": "Capitulos/06_arquitetura.tex",
+    "estado": "alterado",
+    "base_no_anexo": "Arquivo zip/Capitulos/06_arquitetura.tex"
+  },
+  {
+    "arquivo": "Capitulos/07_projeto_mecanico.tex",
+    "estado": "alterado",
+    "base_no_anexo": "Arquivo zip/Capitulos/07_projeto_mecanico.tex"
+  },
+  {
+    "arquivo": "Capitulos/07a_proposta_armazenamento.tex",
+    "estado": "alterado",
+    "base_no_anexo": "Arquivo zip/Capitulos/07a_proposta_armazenamento.tex"
+  },
+  {
+    "arquivo": "Capitulos/08_projeto_eletronico.tex",
+    "estado": "alterado",
+    "base_no_anexo": "Arquivo zip/Capitulos/08_projeto_eletronico.tex"
+  },
+  {
+    "arquivo": "Capitulos/09_embarcados.tex",
+    "estado": "alterado",
+    "base_no_anexo": "Arquivo zip/Capitulos/09_embarcados.tex"
+  },
+  {
+    "arquivo": "Capitulos/10_backend.tex",
+    "estado": "alterado",
+    "base_no_anexo": "Arquivo zip/Capitulos/10_backend.tex"
+  },
+  {
+    "arquivo": "Capitulos/10b_dados_rastreabilidade.tex",
+    "estado": "alterado",
+    "base_no_anexo": "Arquivo zip/Capitulos/10b_dados_rastreabilidade.tex"
+  },
+  {
+    "arquivo": "Capitulos/11_aplicativo.tex",
+    "estado": "alterado",
+    "base_no_anexo": "Arquivo zip/Capitulos/11_aplicativo.tex"
+  },
+  {
+    "arquivo": "Capitulos/11a_concepcao_visual.tex",
+    "estado": "alterado",
+    "base_no_anexo": "Arquivo zip/Capitulos/11a_concepcao_visual.tex"
+  },
+  {
+    "arquivo": "Capitulos/11b_rotina_usuario.tex",
+    "estado": "alterado",
+    "base_no_anexo": "Arquivo zip/Capitulos/11b_rotina_usuario.tex"
+  },
+  {
+    "arquivo": "Capitulos/13_agente_ia.tex",
+    "estado": "alterado",
+    "base_no_anexo": "Arquivo zip/Capitulos/13_agente_ia.tex"
+  },
+  {
+    "arquivo": "Capitulos/14_testes.tex",
+    "estado": "alterado",
+    "base_no_anexo": "Arquivo zip/Capitulos/14_testes.tex"
+  },
+  {
+    "arquivo": "Capitulos/14b_metodo_app.tex",
+    "estado": "alterado",
+    "base_no_anexo": "Arquivo zip/Capitulos/14b_metodo_app.tex"
+  },
+  {
+    "arquivo": "Capitulos/14c_metodo_agente_20261130.tex",
+    "estado": "adicionado",
+    "base_no_anexo": null
+  },
+  {
+    "arquivo": "Capitulos/15_resultados.tex",
+    "estado": "alterado",
+    "base_no_anexo": "Arquivo zip/Capitulos/15_resultados.tex"
+  },
+  {
+    "arquivo": "Capitulos/15b_reteste_rede_20261129.tex",
+    "estado": "alterado",
+    "base_no_anexo": "Arquivo zip/Capitulos/15b_reteste_rede_20261129.tex"
+  },
+  {
+    "arquivo": "Capitulos/15c_resultados_app.tex",
+    "estado": "alterado",
+    "base_no_anexo": "Arquivo zip/Capitulos/15c_resultados_app.tex"
+  },
+  {
+    "arquivo": "Capitulos/15d_visao_v1.tex",
+    "estado": "alterado",
+    "base_no_anexo": "Arquivo zip/Capitulos/15d_visao_v1.tex"
+  },
+  {
+    "arquivo": "Capitulos/15e_agente_voz_20261130.tex",
+    "estado": "adicionado",
+    "base_no_anexo": null
+  },
+  {
+    "arquivo": "Capitulos/16_discussao.tex",
+    "estado": "alterado",
+    "base_no_anexo": "Arquivo zip/Capitulos/16_discussao.tex"
+  },
+  {
+    "arquivo": "Capitulos/17_conclusao.tex",
+    "estado": "alterado",
+    "base_no_anexo": "Arquivo zip/Capitulos/17_conclusao.tex"
+  },
+  {
+    "arquivo": "Capitulos/17a_validacao_armazenamento.tex",
+    "estado": "alterado",
+    "base_no_anexo": "Arquivo zip/Capitulos/17a_validacao_armazenamento.tex"
+  },
+  {
+    "arquivo": "Capitulos/18_atualizacoes_demo.tex",
+    "estado": "alterado",
+    "base_no_anexo": "Arquivo zip/Capitulos/18_atualizacoes_demo.tex"
+  },
+  {
+    "arquivo": "Capitulos/tabela_ensaios_simulado.tex",
+    "estado": "alterado",
+    "base_no_anexo": "Arquivo zip/Capitulos/tabela_ensaios_simulado.tex"
+  },
+  {
+    "arquivo": "Documentacao/Ensaios20261130/REGISTRO_COMPLETO_DOS_TESTES_2026-11-30.md",
+    "estado": "adicionado",
+    "base_no_anexo": null
+  },
+  {
+    "arquivo": "Documentacao/Ensaios20261130/RELATORIO_TESTE_DE_VOZ_2026-11-30.md",
+    "estado": "adicionado",
+    "base_no_anexo": null
+  },
+  {
+    "arquivo": "FEI-bib/dosecerta_ensaios_voz_20261130.bib",
+    "estado": "adicionado",
+    "base_no_anexo": null
+  },
+  {
+    "arquivo": "Figuras/RevisaoFinal20261130/desfechos_ciclos.png",
+    "estado": "adicionado",
+    "base_no_anexo": null
+  },
+  {
+    "arquivo": "Figuras/RevisaoFinal20261130/dosador_explodido_rotulos.png",
+    "estado": "adicionado",
+    "base_no_anexo": null
+  },
+  {
+    "arquivo": "Figuras/RotinaUsuario20261130/guia_app_01.png",
+    "estado": "alterado",
+    "base_no_anexo": "Arquivo zip/Figuras/RotinaUsuario20261130/guia_app_01.png"
+  },
+  {
+    "arquivo": "Figuras/RotinaUsuario20261130/guia_app_02.png",
+    "estado": "alterado",
+    "base_no_anexo": "Arquivo zip/Figuras/RotinaUsuario20261130/guia_app_02.png"
+  },
+  {
+    "arquivo": "Figuras/RotinaUsuario20261130/guia_app_03.png",
+    "estado": "alterado",
+    "base_no_anexo": "Arquivo zip/Figuras/RotinaUsuario20261130/guia_app_03.png"
+  },
+  {
+    "arquivo": "Figuras/RotinaUsuario20261130/guia_app_04.png",
+    "estado": "alterado",
+    "base_no_anexo": "Arquivo zip/Figuras/RotinaUsuario20261130/guia_app_04.png"
+  },
+  {
+    "arquivo": "Figuras/RotinaUsuario20261130/guia_app_05.png",
+    "estado": "alterado",
+    "base_no_anexo": "Arquivo zip/Figuras/RotinaUsuario20261130/guia_app_05.png"
+  },
+  {
+    "arquivo": "LEIA-ME_REVISAO_V10.txt",
+    "estado": "adicionado",
+    "base_no_anexo": null
+  },
+  {
+    "arquivo": "PosTextual/apendices.tex",
+    "estado": "alterado",
+    "base_no_anexo": "Arquivo zip/PosTextual/apendices.tex"
+  },
+  {
+    "arquivo": "PosTextual/desenhos_v75.tex",
+    "estado": "alterado",
+    "base_no_anexo": "Arquivo zip/PosTextual/desenhos_v75.tex"
+  },
+  {
+    "arquivo": "PosTextual/eletrica_detalhada.tex",
+    "estado": "alterado",
+    "base_no_anexo": "Arquivo zip/PosTextual/eletrica_detalhada.tex"
+  },
+  {
+    "arquivo": "PosTextual/esquema_documental.tex",
+    "estado": "alterado",
+    "base_no_anexo": "Arquivo zip/PosTextual/esquema_documental.tex"
+  },
+  {
+    "arquivo": "PosTextual/roteiro_visual_usuario.tex",
+    "estado": "alterado",
+    "base_no_anexo": "Arquivo zip/PosTextual/roteiro_visual_usuario.tex"
+  },
+  {
+    "arquivo": "PreTextual/abstract.tex",
+    "estado": "alterado",
+    "base_no_anexo": "Arquivo zip/PreTextual/abstract.tex"
+  },
+  {
+    "arquivo": "PreTextual/agradecimentos.tex",
+    "estado": "alterado",
+    "base_no_anexo": "Arquivo zip/PreTextual/agradecimentos.tex"
+  },
+  {
+    "arquivo": "PreTextual/epigrafe.tex",
+    "estado": "alterado",
+    "base_no_anexo": "Arquivo zip/PreTextual/epigrafe.tex"
+  },
+  {
+    "arquivo": "PreTextual/resumo.tex",
+    "estado": "alterado",
+    "base_no_anexo": "Arquivo zip/PreTextual/resumo.tex"
+  },
+  {
+    "arquivo": "VERIFICAR_FONTES_V10.py",
+    "estado": "adicionado",
+    "base_no_anexo": null
+  },
+  {
+    "arquivo": "main.tex",
+    "estado": "alterado",
+    "base_no_anexo": "Arquivo zip/main.tex"
+  },
+  {
+    "arquivo": "referencias.tex",
+    "estado": "alterado",
+    "base_no_anexo": "Arquivo zip/referencias.tex"
+  }
+]

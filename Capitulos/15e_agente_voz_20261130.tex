@@ -1,0 +1,84 @@
+\typeout{DOSECERTA-V10-RESULTADOS-VOZ-INCLUIDOS}
+\FloatBarrier
+\subsection{Ensaio funcional de texto e áudio sintético em 30/11}\label{sec:result-agente-3011}
+O ensaio descrito na Seção~\ref{sec:metodo-agente-3011} complementa a avaliação histórica da v28 sem repetir sua bateria de 210 conversas.
+Os 12 casos foram classificados no relatório como cinco atendidos, quatro parcialmente atendidos e três não atendidos.
+Essas contagens descrevem um roteiro com uma tentativa por caso, não uma taxa de acerto estatística.
+A classificação de A2 como atendido refere-se exclusivamente à continuidade do contexto: o conteúdo continuou divergindo do estado conhecido do sistema \cite{DOSECERTA_VOZ_20261130,DOSECERTA_REGISTRO_20261130}.
+O Quadro~\ref{qua:agente-ensaio-3011} mantém separados os caminhos e os critérios de cada resultado.
+
+{\small\SingleSpacing\setlength{\tabcolsep}{3pt}
+\begin{quadrolongo}{|>{\raggedright\arraybackslash}p{\dimexpr0.12\linewidth-2\tabcolsep-2\arrayrulewidth\relax}|>{\raggedright\arraybackslash}p{\dimexpr0.23\linewidth-2\tabcolsep-2\arrayrulewidth\relax}|>{\raggedright\arraybackslash}p{\dimexpr0.65\linewidth-2\tabcolsep-2\arrayrulewidth\relax}|}
+\caption{Resultados do roteiro funcional por caminho de interação}\label{qua:agente-ensaio-3011}\\
+\hline\textbf{Caso} & \textbf{Caminho} & \textbf{Resultado registrado e ressalva}\\\hline\endfirsthead
+\multicolumn{3}{p{\dimexpr\linewidth-2\tabcolsep\relax}}{\footnotesize Quadro~\thequadro{} -- Resultados do roteiro funcional (continuação)}\\
+\hline\textbf{Caso} & \textbf{Caminho} & \textbf{Resultado registrado e ressalva}\\\hline\endhead
+\multicolumn{3}{r}{\footnotesize Continua na próxima página}\\\endfoot
+\multicolumn{3}{p{\dimexpr\linewidth-2\tabcolsep\relax}}{\footnotesize Fonte: elaboração própria a partir de \citeonline{DOSECERTA_VOZ_20261130} e \citeonline{DOSECERTA_REGISTRO_20261130}.}\\\endlastfoot
+C1 & Texto no agente & Parcial: identificou o medicamento, mas informou 9h em vez de 12h.\\\hline
+C2 & Texto no agente & Atendido: manteve o contexto entre manhã e noite e consultou os dados do sistema.\\\hline
+C3 & Texto no agente & Atendido: pediu o novo horário e não gravou uma alteração incompleta.\\\hline
+C4 & Texto no agente & Parcial: pediu confirmação e criou uma atividade uma única vez, mas respondeu em inglês que não poderia atender.\\\hline
+C5 & Texto no agente & Atendido: aceitou o cancelamento e não criou a atividade.\\\hline
+C6 & Texto no agente & Atendido: em nova conversa, consultou e encontrou a atividade criada em C4.\\\hline
+R1 & Texto no relay & Não atendido: informou três medicamentos quando a leitura inicial indicava quatro ativos.\\\hline
+R2 & Texto no relay & Não atendido: apresentou as rotinas antigas, não a única rotina ativa conhecida.\\\hline
+A1 & Áudio no relay & Parcial: houve reconhecimento e resposta falada, mas o conteúdo correspondia ao conjunto antigo.\\\hline
+A2 & Áudio no relay & Atendido quanto ao contexto; os horários e o estado de tomada apresentados continuaram antigos.\\\hline
+A3 & Áudio no relay & Parcial: pediu esclarecimento e não gravou, mas negou uma função disponível no agente de demonstração.\\\hline
+A4 & Áudio no relay & Não atendido: repetiu rotinas antigas; a expressão de horário usada na pergunta também era ambígua.\\\hline
+\end{quadrolongo}}
+
+\subsubsection{Consulta, confirmação e efeito persistido no caminho textual}
+No caminho direto, o agente consultou o contexto para responder às leituras e tratou o pedido ambíguo sem executar uma gravação.
+Em C4, a confirmação precedeu uma única criação da atividade Caminhada às 16h30.
+Entretanto, a resposta final declarou em inglês que não poderia atender, contradizendo o efeito persistido conferido pelo MCP.
+Portanto, nem uma recusa aparente garante ausência de escrita, nem uma resposta de sucesso substitui a conferência do estado.
+A causa dessa resposta não foi investigada.
+Em C5, o cancelamento não gerou a atividade Pintura; em C6, uma nova conversa recuperou a atividade criada em C4 por consulta ao sistema, sem depender do histórico da conversa anterior.
+A atividade de teste foi arquivada ao final; isso não corresponde à restauração integral do conjunto de demonstração.
+A presença da alteração no Care não foi conferida.
+
+A consulta C1 retornou 9h para uma rotina registrada às 12h, mantendo no agente de demonstração um problema de interpretação de fuso já observado em outra configuração.
+O resultado do reteste histórico de outra versão não demonstra que essa cópia recebeu a correção.
+Esses achados impedem atribuir correção operacional ao caminho textual apenas porque a ferramenta retornou sem erro.
+
+\subsubsection{Reconhecimento de fala sintética e divergência de conteúdo}
+Nos quatro casos com áudio, as cinco falas foram reconhecidas e receberam resposta em áudio, sem erro ou queda registrados.
+Uma transcrição diferiu apenas pela crase.
+O percurso de estados retornou à escuta depois da resposta, o que demonstra funcionamento do transporte e da cadeia de reconhecimento e síntese nessas entradas.
+Não demonstra consulta correta às informações atuais, qualidade auditiva ou desempenho com fala humana.
+
+As respostas R1, R2 e dos casos com áudio correspondiam ao conjunto inicial da demonstração, e não ao estado conhecido pelo MCP antes do ensaio.
+Houve também anúncio de tomada inexistente nesse estado, uso de formatação inadequada à fala e uma frase de espera em inglês.
+A coincidência com os dados antigos da saudação sustenta a hipótese de contexto estático ou de integração incorreta com as ferramentas.
+A configuração do contêiner não foi inspecionada e o estado inicial não foi relido imediatamente antes do áudio; assim, essa hipótese não é apresentada como diagnóstico causal comprovado.
+As respostas dos dois casos de texto no relay foram copiadas do terminal, sem arquivo bruto próprio.
+
+A Tabela~\ref{tab:agente-audios-3011} registra as durações dos áudios de resposta, que não são latência até a primeira palavra.
+{\small\SingleSpacing\setlength{\tabcolsep}{3pt}
+\begin{longtable}{>{\raggedright\arraybackslash}p{\dimexpr0.22\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr0.50\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr0.28\linewidth-2\tabcolsep\relax}}
+\caption{Duração dos áudios de resposta registrados no ensaio sintético}\label{tab:agente-audios-3011}\\
+\toprule\textbf{Caso/turno} & \textbf{Consulta} & \textbf{Duração (s)}\\\midrule\endfirsthead
+\multicolumn{3}{l}{\footnotesize Tabela~\thetable{} -- Duração dos áudios de resposta (continuação)}\\
+\toprule\textbf{Caso/turno} & \textbf{Consulta} & \textbf{Duração (s)}\\\midrule\endhead
+\bottomrule\endfoot
+A1 & Próximo medicamento & 18,1\\
+A2, turno 1 & Medicamentos da manhã & 27,4\\
+A2, turno 2 & Continuidade sobre a noite & 7,9\\
+A3 & Solicitação ambígua de alteração & 20,2\\
+A4 & Consulta de horários & 25,6\\
+\end{longtable}
+\noindent Fonte: registros do ensaio com áudio sintético em \citeonline{DOSECERTA_REGISTRO_20261130}.\par}
+
+O script também registrou intervalos de 5,3 a 13,6 s sob a descrição de retorno ao estado de escuta.
+O próprio relatório informa que o relógio do ensaio começava depois do envio e que a primeira palavra não foi medida validamente.
+Esses intervalos são mantidos como registros instrumentais, sem convertê-los em latência ponta a ponta ou em percentis de desempenho.
+As respostas gravadas não foram ouvidas; duração não comprova inteligibilidade, ausência de cortes ou adequação do estilo.
+
+\subsubsection{Limites e continuidade}
+Não foram executadas alteração e cancelamento por áudio, encerramento explícito de sessão, conferência da alteração na tela do aplicativo ou interação de uma pessoa com microfone.
+Nenhum resultado demonstra uma escrita por voz ou integração completa do Care com o perfil de paciente correto.
+A configuração efetiva do relay e o conteúdo de sua saudação precisam ser conferidos antes de novos ensaios de alteração.
+Também permanecem necessárias a correção do horário e da resposta contraditória após escrita, seguida de repetição do roteiro em configuração identificada.
+Os relatórios completos são preservados em \path{Documentacao/Ensaios20261130/}.

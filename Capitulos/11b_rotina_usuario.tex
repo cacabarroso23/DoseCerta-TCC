@@ -1,102 +1,123 @@
-
 \FloatBarrier
 \subsection{Rotina de uso: do primeiro acesso ao acompanhamento da dose}\label{sec:app-rotina-usuario}
-A rotina de uso reúne o que o responsável faz no aplicativo, a preparação do aparelho e o acompanhamento do cuidado. O percurso acompanha o guia de navegação do Care e as 16 etapas do manual tridimensional \cite{DOSECERTA_FLUXO_USUARIO_20261130}. As telas ilustram o uso previsto do protótipo; não foram obtidas em estudo com participantes. A preparação é atribuída ao responsável; a participação da pessoa em tratamento depende das condições de uso.
-
+A rotina de uso reúne o que o responsável faz no aplicativo, a preparação do aparelho e o acompanhamento do cuidado.
+O percurso acompanha o guia de navegação do Care e as 16 etapas do manual tridimensional \cite{DOSECERTA_FLUXO_USUARIO_20261130}.
+As telas ilustram o uso previsto do protótipo; não foram obtidas em estudo com participantes.
+A preparação é atribuída ao responsável; a participação da pessoa em tratamento depende das condições de uso.
 \subsubsection{Primeiro acesso, contexto e orientação inicial}
-O responsável entra com e-mail e senha, confere o contexto selecionado e consulta a apresentação inicial do aplicativo. O guia distingue Painel, Rotinas, Observações e Manual, permitindo avançar, voltar ou escolher um tópico. Durante essa apresentação, os botões destacados apenas indicam onde fica cada recurso: para executar uma ação, é necessário encerrar o tutorial. A opção \emph{Como usar o app}, na engrenagem, permite consultar o guia novamente.
-
-Cuidador, familiar e paciente são apresentados como visões de uma mesma conta. A mudança de visão não deve ser interpretada como uma autenticação independente ou como comprovação de isolamento de permissões. Antes de registrar uma informação ou solicitar uma ação, o responsável confere a pessoa e o aparelho em foco. O cadastro de medicamentos reproduz uma orientação profissional já existente; aplicativo e agente não escolhem a terapia, e miligramas não são convertidos automaticamente em número de comprimidos.
-
-
-
-\chamadafigura{A Figura~\ref{fig:rotina-guia-inicial} apresenta o acolhimento, o caminho pelo menu e a distinção entre criar uma observação e consultar relatos. Os demais tópicos preservados estão no Apêndice~\ref{ap:roteiro-visual-usuario}.}
-\begin{figure}[!htbp]
+O responsável entra com e-mail e senha, confere o contexto selecionado e consulta a apresentação inicial do aplicativo.
+O guia distingue Painel, Rotinas, Observações e Manual, permitindo avançar, voltar ou escolher um tópico.
+Durante essa apresentação, os botões destacados apenas indicam onde fica cada recurso: para executar uma ação, é necessário encerrar o tutorial.
+A opção \emph{Como usar o app}, na engrenagem, permite consultar o guia novamente.
+Cuidador, familiar e paciente são apresentados como visões de uma mesma conta.
+A mudança de visão não deve ser interpretada como uma autenticação independente ou como comprovação de isolamento de permissões.
+Antes de registrar uma informação ou solicitar uma ação, o responsável confere a pessoa e o aparelho em foco.
+O cadastro de medicamentos reproduz uma orientação profissional já existente; aplicativo e agente não escolhem a terapia, e miligramas não são convertidos automaticamente em número de comprimidos.
+A Figura~\ref{fig:rotina-guia-inicial} apresenta o acolhimento, o caminho pelo menu e a distinção entre criar uma observação e consultar relatos.
+Os demais tópicos preservados estão no Apêndice~\ref{ap:roteiro-visual-usuario}.
+\begin{figure}[H]
 \centering
 \caption{Acolhimento e orientação sobre navegação e relatos de cuidado}\label{fig:rotina-guia-inicial}
 \includegraphics[width=0.98\textwidth,height=0.58\textheight,keepaspectratio]{Figuras/RotinaUsuario20261130/guia_app_01.png}
-\fonte{Acervo do projeto DoseCerta, capturas fornecidas em 30/11/2026.}
+\fonte{Acervo do projeto DoseCerta, capturas de 30/11/2026; montagem com padronização editorial dos espaços vazios, sem redimensionar textos ou controles.}
 \end{figure}
-
 \subsubsection{Preparação do aparelho: identificar, encaixar e somente depois abastecer}
-Antes do uso, o responsável abre \emph{Manual} e reconhece a carcaça, a tampa, o porta-remédio, o disco dosador e o copo coletor. O percurso tridimensional permite girar o modelo e percorrer as etapas por \emph{Próximo}, \emph{Anterior} ou pela lista de etapas. A montagem visual torna explícito que o medicamento cadastrado, o disco escolhido e a posição física precisam corresponder entre si; a possibilidade de trocar o disco não comprova compatibilidade com toda forma farmacêutica.
-
-O manual orienta retirar a tampa, identificar o cilindro e seu disco, conferir o acoplamento magnético e posicionar o anel. Em seguida, as luzes associam o cadastro a um encaixe: o par de LEDs identifica a posição indicada, e a confirmação é feita no aplicativo. A inserção e a procura de referência são realizadas com disco vazio quando o fluxo solicita. No primeiro uso, a orientação é calibrar; ao recolocar um conjunto calibrado, o guia descreve a localização do próximo furo vazio. Essa representação não substitui a verificação de estado e das condições mecânicas na versão efetivamente instalada.
-
-Somente depois da indicação de prontidão o responsável abastece o cilindro e informa a quantidade conferida fisicamente em \emph{Repor}. Por fim, fecha o cilindro e recoloca a tampa da carcaça. A reposição no aplicativo é um registro de estoque: não equivale a uma contagem automática nem comprova que o cadastro foi aplicado à unidade. As restrições de retirada da embalagem e armazenamento discutidas nas Seções~\ref{sec:armazenamento-teoria} e~\ref{sec:proposta-armazenamento} permanecem válidas; o manual do protótipo não autoriza abastecimento clínico indiscriminado.
-
-\chamadafigura{A Figura~\ref{fig:rotina-preparo-vazio} mostra o ponto de segurança do roteiro: confirmar o encaixe e aguardar a referência com disco vazio antes de colocar comprimidos.}
-\begin{figure}[!htbp]
+Antes do uso, o responsável abre \emph{Manual} e reconhece a carcaça, a tampa, o porta-remédio, o disco dosador e o copo coletor.
+O percurso tridimensional permite girar o modelo e percorrer as etapas por \emph{Próximo}, \emph{Anterior} ou pela lista de etapas.
+A montagem visual torna explícito que o medicamento cadastrado, o disco escolhido e a posição física precisam corresponder entre si; a possibilidade de trocar o disco não comprova compatibilidade com toda forma farmacêutica.
+O manual orienta retirar a tampa, identificar o cilindro e seu disco, conferir o acoplamento magnético e posicionar o anel.
+Em seguida, as luzes associam o cadastro a um encaixe: o par de LEDs identifica a posição indicada, e a confirmação é feita no aplicativo.
+A inserção e a procura de referência são realizadas com disco vazio quando o fluxo solicita.
+No primeiro uso, a orientação é calibrar; ao recolocar um conjunto calibrado, o guia descreve a localização do próximo furo vazio.
+Essa representação não substitui a verificação de estado e das condições mecânicas na versão efetivamente instalada.
+Somente depois da indicação de prontidão o responsável abastece o cilindro e informa a quantidade conferida fisicamente em \emph{Repor}.
+Por fim, fecha o cilindro e recoloca a tampa da carcaça.
+A reposição no aplicativo é um registro de estoque: não equivale a uma contagem automática nem comprova que o cadastro foi aplicado à unidade.
+As restrições de retirada da embalagem e armazenamento discutidas nas Seções~\ref{sec:armazenamento-teoria} e~\ref{sec:proposta-armazenamento} permanecem válidas; o manual do protótipo não autoriza abastecimento clínico indiscriminado.
+A Figura~\ref{fig:rotina-preparo-vazio} mostra o ponto de segurança do roteiro: confirmar o encaixe e aguardar a referência com disco vazio antes de colocar comprimidos.
+\begin{figure}[H]
 \centering
 \caption{Encaixe do submódulo e procura de referência antes de abastecer}\label{fig:rotina-preparo-vazio}
 \includegraphics[width=0.98\textwidth,height=0.31\textheight,keepaspectratio]{Figuras/RotinaUsuario20261130/tela_44.png}
 \par\vspace{0.25cm}
 \includegraphics[width=0.98\textwidth,height=0.31\textheight,keepaspectratio]{Figuras/RotinaUsuario20261130/tela_45.png}
-\fonte{Acervo do projeto DoseCerta, capturas fornecidas em 30/11/2026.}
-\par{\footnotesize Nota: Etapas 9 e 10 do manual. Cores e bipes são instruções representadas na interface, não medições de uma execução física.\par}
+\fonte{Acervo do projeto DoseCerta, capturas de 30/11/2026.}
+\par{\footnotesize Nota: Etapas 9 e 10 do manual.
+Cores e bipes são instruções representadas na interface, não medições de uma execução física.\par}
 \end{figure}
-
-\chamadafigura{A Figura~\ref{fig:rotina-repor-fechar} liga a operação física de abastecer ao registro em \emph{Repor}, seguida pelo fechamento do conjunto.}
-\begin{figure}[!htbp]
+A Figura~\ref{fig:rotina-repor-fechar} liga a operação física de abastecer ao registro em \emph{Repor}, seguida pelo fechamento do conjunto.
+\begin{figure}[H]
 \centering
 \caption{Abastecimento e fechamento depois do posicionamento do disco}\label{fig:rotina-repor-fechar}
 \includegraphics[width=0.98\textwidth,height=0.31\textheight,keepaspectratio]{Figuras/RotinaUsuario20261130/tela_46.png}
 \par\vspace{0.25cm}
 \includegraphics[width=0.98\textwidth,height=0.31\textheight,keepaspectratio]{Figuras/RotinaUsuario20261130/tela_47.png}
-\fonte{Acervo do projeto DoseCerta, capturas fornecidas em 30/11/2026.}
+\fonte{Acervo do projeto DoseCerta, capturas de 30/11/2026.}
 \par{\footnotesize Nota: Etapas 11 e 12 do manual; a quantidade reposta deve ser conferida pelo responsável.\par}
 \end{figure}
-
 \subsubsection{Consulta do dia e momento da dose}
-No começo do acompanhamento, o responsável consulta o Painel e abre \emph{Rotinas}. Medicamentos e atividades do dia a dia ficam em abas distintas, e o seletor de data permite consultar outros dias. Cada horário de medicamento deve ser lido com sua quantidade, situação, instruções e origem do resultado. O guia distingue \emph{Tomada registrada}, \emph{Não tomada} e \emph{Inconclusivo}; ausência de retorno não é automaticamente uma dose esquecida.
-
-Antes da dispensação, devem estar preenchidas a quantidade de unidades e a data de início da rotina. O cadastro de uma atividade representa planejamento, não confirmação de execução.
-
-
-
-Na hora prevista, o roteiro do manual descreve o par do encaixe em azul e a luz externa com lembretes. O responsável confirma no aplicativo que está com a pessoa antes de a dispensação prosseguir. Os prazos e bipes exibidos são parâmetros da versão representada no manual, não resultados medidos nesta jornada. A execução efetiva continua dependendo de configuração aplicada, relógio confiável, referência mecânica e ausência de operação incerta.
-
-Durante a liberação, o responsável acompanha o aparelho e confere o conteúdo do copo coletor. O próprio manual explica que a indicação verde decorre de o sensor ter observado o furo do disco vazio; ela não constitui contagem independente das unidades no copo. Âmbar ou dúvida sobre a saída exigem conferência, não repetição automática da dose. Comando aceito, movimento concluído, comprimidos no coletor e tomada são evidências diferentes.
-
-\chamadafigura{A Figura~\ref{fig:rotina-dose-coletor} representa a passagem da agenda à interação supervisionada: confirmar presença, acompanhar a saída e conferir o coletor.}
-\begin{figure}[!htbp]
+No começo do acompanhamento, o responsável consulta o Painel e abre \emph{Rotinas}.
+Medicamentos e atividades do dia a dia ficam em abas distintas, e o seletor de data permite consultar outros dias.
+Cada horário de medicamento deve ser lido com sua quantidade, situação, instruções e origem do resultado.
+O guia distingue \emph{Tomada registrada}, \emph{Não tomada} e \emph{Inconclusivo}; ausência de retorno não é automaticamente uma dose esquecida.
+Antes da dispensação, devem estar preenchidas a quantidade de unidades e a data de início da rotina.
+O cadastro de uma atividade representa planejamento, não confirmação de execução.
+Na hora prevista, o roteiro do manual descreve o par do encaixe em azul e a luz externa com lembretes.
+O responsável confirma no aplicativo que está com a pessoa antes de a dispensação prosseguir.
+Os prazos e bipes exibidos são parâmetros da versão representada no manual, não resultados medidos nesta jornada.
+A execução efetiva continua dependendo de configuração aplicada, relógio confiável, referência mecânica e ausência de operação incerta.
+Durante a liberação, o responsável acompanha o aparelho e confere o conteúdo do copo coletor.
+O próprio manual explica que a indicação verde decorre de o sensor ter observado o furo do disco vazio; ela não constitui contagem independente das unidades no copo.
+Âmbar ou dúvida sobre a saída exigem conferência, não repetição automática da dose.
+Comando aceito, movimento concluído, comprimidos no coletor e tomada são evidências diferentes.
+A Figura~\ref{fig:rotina-dose-coletor} representa a passagem da agenda à interação supervisionada: confirmar presença, acompanhar a saída e conferir o coletor.
+\begin{figure}[H]
 \centering
 \caption{Confirmação de presença e retirada no copo coletor}\label{fig:rotina-dose-coletor}
 \includegraphics[width=0.98\textwidth,height=0.31\textheight,keepaspectratio]{Figuras/RotinaUsuario20261130/tela_48.png}
 \par\vspace{0.25cm}
 \includegraphics[width=0.98\textwidth,height=0.31\textheight,keepaspectratio]{Figuras/RotinaUsuario20261130/tela_49.png}
-\fonte{Acervo do projeto DoseCerta, capturas fornecidas em 30/11/2026.}
-\par{\footnotesize Nota: Etapas 13 e 14 do manual. A indicação de furo vazio pelo sensor não comprova, isoladamente, a quantidade liberada no copo.\par}
+\fonte{Acervo do projeto DoseCerta, capturas de 30/11/2026.}
+\par{\footnotesize Nota: Etapas 13 e 14 do manual.
+A indicação de furo vazio pelo sensor não comprova, isoladamente, a quantidade liberada no copo.\par}
 \end{figure}
-
 \subsubsection{Após a interação: resultado, revisão e acompanhamento}
-Quando habilitada, a verificação por câmera procura reconhecer uma sequência visual compatível com a tomada. A indicação \emph{identificou}, \emph{não identificou} ou \emph{inconclusivo} é tratada segundo sua origem e suas limitações. A própria tela do manual ressalva que a imagem é um indício, não uma prova de ingestão. Falha de captura e ausência de reconhecimento não autorizam concluir que o medicamento não foi tomado.
-
-O responsável consulta o registro correspondente e, quando necessário, acrescenta uma revisão ou observação. O guia apresenta \emph{Registrar resultado} para um horário passado ainda sem registro e \emph{Acrescentar revisão} para contextualizar um resultado anterior, preservando o original. Em \emph{Observações}, os relatos incluem assunto, data e visão de quem escreve; uma nota compartilhada e uma nota reservada ao cuidador têm destinos distintos. Fechar a edição não equivale a salvar.
-
-\chamadafigura{A Figura~\ref{fig:rotina-visao-origem} encerra a sequência do manual distinguindo reconhecimento visual e registro de cuidado. Resultado do aparelho e registro manual não são fundidos em uma confirmação clínica.}
-\begin{figure}[!htbp]
+Quando habilitada, a verificação por câmera procura reconhecer uma sequência visual compatível com a tomada.
+A indicação \emph{identificou}, \emph{não identificou} ou \emph{inconclusivo} é tratada segundo sua origem e suas limitações.
+A própria tela do manual ressalva que a imagem é um indício, não uma prova de ingestão.
+Falha de captura e ausência de reconhecimento não autorizam concluir que o medicamento não foi tomado.
+O responsável consulta o registro correspondente e, quando necessário, acrescenta uma revisão ou observação.
+O guia apresenta \emph{Registrar resultado} para um horário passado ainda sem registro e \emph{Acrescentar revisão} para contextualizar um resultado anterior, preservando o original.
+Em \emph{Observações}, os relatos incluem assunto, data e visão de quem escreve; uma nota compartilhada e uma nota reservada ao cuidador têm destinos distintos.
+Fechar a edição não equivale a salvar.
+A Figura~\ref{fig:rotina-visao-origem} encerra a sequência do manual distinguindo reconhecimento visual e registro de cuidado.
+Resultado do aparelho e registro manual não são fundidos em uma confirmação clínica.
+\begin{figure}[H]
 \centering
 \caption{Observação visual e acompanhamento do registro com origem identificada}\label{fig:rotina-visao-origem}
 \includegraphics[width=0.98\textwidth,height=0.31\textheight,keepaspectratio]{Figuras/RotinaUsuario20261130/tela_50.png}
 \par\vspace{0.25cm}
 \includegraphics[width=0.98\textwidth,height=0.31\textheight,keepaspectratio]{Figuras/RotinaUsuario20261130/tela_51.png}
-\fonte{Acervo do projeto DoseCerta, capturas fornecidas em 30/11/2026.}
-\par{\footnotesize Nota: Etapas 15 e 16 do manual. A tela do registro é explicitamente um exemplo do aplicativo, não o desfecho de uma tomada acompanhada.\par}
+\fonte{Acervo do projeto DoseCerta, capturas de 30/11/2026.}
+\par{\footnotesize Nota: Etapas 15 e 16 do manual.
+A tela do registro é explicitamente um exemplo do aplicativo, não o desfecho de uma tomada acompanhada.\par}
 \end{figure}
-
-Ao encerrar o acompanhamento, o responsável consulta avisos e histórico, verifica necessidade de reposição e registra intercorrências. Marcar um aviso como lido ou limpar a central de notificações não apaga o registro de cuidado. A função \emph{Histórico de medicamentos} permite consultar resultados e revisões por medicamento e período, mantendo a diferença entre rotina prevista e evento observado.
-
+Ao encerrar o acompanhamento, o responsável consulta avisos e histórico, verifica necessidade de reposição e registra intercorrências.
+Marcar um aviso como lido ou limpar a central de notificações não apaga o registro de cuidado.
+A função \emph{Histórico de medicamentos} permite consultar resultados e revisões por medicamento e período, mantendo a diferença entre rotina prevista e evento observado.
 \subsubsection{Ajuda, conexão e continuidade do cuidado}
-O atalho do assistente oferece ajuda por texto ou voz. O responsável confere no cadastro e no histórico o efeito das ações solicitadas ao assistente.
-
-
-
-O indicador de conexão abre a situação do aparelho. No exemplo, há ausência de retorno e uma data antiga de última comunicação; o responsável deve verificar a conexão antes de interpretar o painel como estado atual do equipamento. A janela oferece configuração de Wi-Fi por Bluetooth e gerenciamento de redes, enquanto a engrenagem reúne opções do cuidado e o retorno ao tutorial. A abertura dessas janelas não demonstra pareamento nem recuperação de conexão.
-
-Na ausência de internet, a agenda já aplicada pode continuar sob as condições locais de segurança e sincronizar registros posteriormente. Isso é diferente de partir após desligamento sem internet: sem RTC ativo com bateria, é necessário recuperar uma referência temporal confiável. A falta de energia testada também exigiu nova calibração com disco vazio. Não se repete uma dose apenas porque a interface demorou a atualizar; uma execução incerta exige conferência e reconciliação do ocorrido.
-
-O Quadro~\ref{qua:app-jornada} sintetiza o percurso e a evidência que o responsável precisa conferir em cada momento. O Apêndice~\ref{ap:roteiro-visual-usuario} preserva os demais tópicos do tutorial e as etapas de reconhecimento físico do manual, sem repetir no texto principal todas as telas de navegação.
+O atalho do assistente oferece ajuda por texto ou voz.
+O responsável confere no cadastro e no histórico o efeito das ações solicitadas ao assistente.
+O indicador de conexão abre a situação do aparelho.
+No exemplo, há ausência de retorno e uma data antiga de última comunicação; o responsável deve verificar a conexão antes de interpretar o painel como estado atual do equipamento.
+A janela oferece configuração de Wi-Fi por Bluetooth e gerenciamento de redes, enquanto a engrenagem reúne opções do cuidado e o retorno ao tutorial.
+A abertura dessas janelas não demonstra pareamento nem recuperação de conexão.
+Na ausência de internet, a agenda já aplicada pode continuar sob as condições locais de segurança e sincronizar registros posteriormente.
+Isso é diferente de partir após desligamento sem internet: sem RTC ativo com bateria, é necessário recuperar uma referência temporal confiável.
+A falta de energia testada também exigiu nova calibração com disco vazio.
+Não se repete uma dose apenas porque a interface demorou a atualizar; uma execução incerta exige conferência e reconciliação do ocorrido.
+O Quadro~\ref{qua:app-jornada} sintetiza o percurso e a evidência que o responsável precisa conferir em cada momento.
+O Apêndice~\ref{ap:roteiro-visual-usuario} preserva os demais tópicos do tutorial e as etapas de reconhecimento físico do manual, sem repetir no texto principal todas as telas de navegação.
 \begin{quadro}[H]
 \caption{Jornada operacional e evidência a conferir em cada etapa}\label{qua:app-jornada}
 \centering\small

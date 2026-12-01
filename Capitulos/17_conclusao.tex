@@ -1,17 +1,41 @@
+\typeout{DOSECERTA-V10-CONCLUSAO-REVISADA}
 \chapter{Conclusão}\label{cap:conclusao}
 \section{Síntese e resposta aos objetivos}
-O DoseCerta foi desenvolvido como protótipo modular que integra mecanismo dosador, eletrônica, controle embarcado e acompanhamento digital pelo Care. A câmera no dispositivo e o agente de inteligência artificial complementam a proposta de acompanhar a rotina de cuidado. O objetivo de construir e integrar os subsistemas foi atendido no nível do protótipo; a validação operacional integral permanece parcial.
-
-Os testes demonstraram comunicação entre camadas, funcionamento da agenda sem rede nas condições avaliadas e sincronização posterior dos registros. A versão final de bancada apresentou nove doses classificadas como corretas, com 15 unidades conferidas no copo. O resultado indica evolução do dosador, mas a amostra e a contagem agregada não permitem estimar sua confiabilidade em uso prolongado.
-
+O DoseCerta foi desenvolvido como protótipo modular que integra mecanismo dosador, eletrônica, controle embarcado e acompanhamento digital pelo Care.
+A câmera no dispositivo e o agente de inteligência artificial complementam a proposta de acompanhar a rotina de cuidado.
+O objetivo de construir e integrar os subsistemas foi atendido no nível do protótipo; a validação operacional integral permanece parcial.
+Os testes demonstraram comunicação entre camadas, funcionamento da agenda sem rede nas condições avaliadas e sincronização posterior dos registros.
+A versão final de bancada apresentou nove doses classificadas como corretas, com 15 unidades conferidas no copo.
+O resultado indica evolução do dosador, mas a amostra e a contagem agregada não permitem estimar sua confiabilidade em uso prolongado.
 \section{Contribuições e limitações}
-As principais contribuições são a arquitetura modular, o protocolo local, a persistência das operações e a integração com aplicativo, visão e agente. A distinção entre comando, movimento, quantidade coletada e resultado de tomada permite acompanhar falhas sem transformar estados intermediários em confirmação de sucesso.
+As principais contribuições são a arquitetura modular, o protocolo local, a persistência das operações e a integração com aplicativo, visão e agente.
+A distinção entre comando, movimento, quantidade coletada e resultado de tomada permite acompanhar falhas sem transformar estados intermediários em confirmação de sucesso.
+Permanecem limitações na recuperação após falta de energia, na caracterização elétrica sob carga e na detecção independente de rotação e saída.
+Na visão computacional, foi possível executar a cadeia de aquisição, pontos de referência, região de interesse, segmentação e emissão do alerta, além de registrar seus resultados pelo código de avaliação da V1.
+A matriz de confusão e as tabelas produzidas a partir dessas saídas constituem resultados próprios do trabalho: nos 20 vídeos, houve nove verdadeiros positivos, um falso negativo, sete falsos positivos e três verdadeiros negativos.
+A acurácia foi de 60,00\%, a precisão de 56,25\% e o F1-score de 69,23\%.
+Embora a sensibilidade de 90,00\% mostre reconhecimento de nove das dez ingestões simuladas, a especificidade de 30,00\% e os sete falsos alertas nos dez negativos mostram que o objetivo de obter uma confirmação confiável de tomada ainda não foi atingido \cite{DOSECERTA_VISAO_V1_20261130}.
 
-Permanecem limitações na recuperação após falta de energia, na caracterização elétrica sob carga e na detecção independente de rotação e saída. A avaliação de desenvolvimento da V1 reuniu 20 vídeos e resultou em 60\% de acurácia, com nove verdadeiros positivos e sete falsos positivos. A amostra foi reutilizada nos ajustes e não houve avaliação independente nem medição na Raspberry Pi. Os testes textuais do agente não validam a cadeia de voz nem suas versões posteriores, e o aplicativo ainda exige correções de acessibilidade e revisão de testes. Não foram realizados estudos clínicos ou avaliações de usabilidade com o público-alvo; portanto, não se conclui melhora de adesão ou segurança para uso assistencial.
+O processamento dos 20 arquivos foi concluído com motivo de encerramento \texttt{source\_exhausted}.
+A média de 8,62 quadros/s foi medida no Coder, e o intervalo médio de 0,833 s, observado em nove positivos, corresponde somente à passagem interna de \texttt{MAO\_NA\_BOCA} ao primeiro alerta.
+Esses valores não demonstram operação em tempo real no equipamento físico nem medem a latência de ponta a ponta.
+A V1 foi arquivada como versão final experimental, mas os vídeos foram reutilizados nos ajustes, a revisão individual dos rótulos permanece pendente e não houve avaliação independente ou medição na Raspberry Pi.
+O reconhecimento visual permanece, portanto, um indício sujeito a revisão, não uma comprovação de deglutição \cite{DOSECERTA_VISAO_V1_20261130}.
 
+No agente, o ensaio funcional de 30/11 complementou a avaliação histórica com 12 casos em três caminhos, sem repetir sua bateria sistemática.
+O caminho textual de demonstração consultou o sistema, pediu confirmação, realizou uma única gravação e respeitou um cancelamento, mas também apresentou horário incorreto e resposta contraditória após a escrita.
+No ensaio com áudio sintético, o canal reconheceu cinco falas e retornou respostas, porém exibiu dados antigos; alteração e cancelamento por áudio não foram executados, nem houve teste com microfone.
+Assim, houve demonstração do transporte de áudio, mas não validação da integração completa de voz, aplicativo e ferramentas com dados atuais \cite{DOSECERTA_VOZ_20261130,DOSECERTA_REGISTRO_20261130}.
+O aplicativo ainda exige correções de acessibilidade e revisão de testes.
+Não foram realizados estudos clínicos ou avaliações de usabilidade com o público-alvo; portanto, não se conclui melhora de adesão ou segurança para uso assistencial.
 \section{Trabalhos futuros}
-As prioridades são ativar e validar o RTC, ampliar a campanha de dispensação com contagem independente e verificar recuperação de energia, rede e atualização sob configuração fixa. Também são necessárias medições elétricas da montagem final e avaliação da visão com novas sequências rotuladas, após a revisão dos falsos alertas.
-
-Nas camadas digitais, devem ser corrigidos contraste, nomes acessíveis e peso das imagens, além de incorporar as alterações de integração a versões reproduzíveis. A correspondência entre interface, perfil do agente e aparelho precisa ser verificada antes de ampliar a demonstração. Uma etapa posterior pode avaliar usabilidade, isolamento multipaciente e desfechos de cuidado, com o enquadramento institucional e ético pertinente.
-
+As prioridades são ativar e validar o RTC, ampliar a campanha de dispensação com contagem independente e verificar recuperação de energia, rede e atualização sob configuração fixa.
+Também são necessárias medições elétricas da montagem final.
+Para a visão, a prioridade é revisar a rejeição de gestos semelhantes e a segmentação, conferir os rótulos e coletar sequências novas, com iluminação, distância, enquadramento e equipamento documentados.
+Uma nova avaliação deve manter a versão fixa, separar os dados de ajuste dos dados de avaliação, instrumentar perdas de câmera e rastreamento e medir o desempenho e a latência de ponta a ponta na Raspberry Pi.
+O intervalo interno já obtido não substitui essas medições.
+Nas camadas digitais, devem ser corrigidos contraste, nomes acessíveis e peso das imagens, além de incorporar as alterações de integração a versões reproduzíveis.
+A correspondência entre interface, perfil do agente e aparelho precisa ser verificada antes de ampliar a demonstração.
+No assistente, devem ser corrigidos o contexto desatualizado do relay, a interpretação de horário e a resposta posterior à escrita; um novo roteiro deve conferir a persistência no Care e usar fala humana, configuração identificada e medição temporal válida.
+Uma etapa posterior pode avaliar usabilidade, isolamento multipaciente e desfechos de cuidado, com o enquadramento institucional e ético pertinente.
 \input{Capitulos/17a_validacao_armazenamento}

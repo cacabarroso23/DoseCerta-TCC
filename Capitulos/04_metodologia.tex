@@ -27,7 +27,7 @@ A comunicação entre central e módulos foi definida por protocolo próprio sob
 Nas camadas superiores, a persistência local e central, a identificação das operações e a sincronização foram tratadas em conjunto com os cenários de interrupção.
 A Figura~\ref{fig:fluxo_desenvolvimento} apresenta a separação entre desenvolvimento, conferência e implantação.
 Essa organização distingue a aprovação de uma alteração em ambiente de teste de sua instalação no servidor ou no aparelho.
-\begin{figure}[!htbp]
+\begin{figure}[H]
 \centering
 \caption{Etapas de desenvolvimento, revisão e implantação do software}\label{fig:fluxo_desenvolvimento}
 \includegraphics[width=0.94\textwidth,height=0.58\textheight,keepaspectratio]{Figuras/SharePoint/fluxo_desenvolvimento.png}
@@ -43,7 +43,7 @@ No agente, a proposta inicial com Microsoft Copilot Studio evoluiu para a organi
 Essas tecnologias correspondem a etapas e papéis específicos, não a produtos intercambiáveis.
 \FloatBarrier
 \subsection{Instrumentos e procedimentos efetivamente utilizados}\label{sec:instrumentos-bancada}
-A bancada utilizou um notebook e um multímetro. Pelo notebook, a equipe acessou a Raspberry Pi e executou scripts em Python para registrar quedas de conexão e medir o tempo de reconexão. Modelo, resolução e calibração dos instrumentos não foram registrados no complemento disponível.
+A bancada utilizou um notebook e um multímetro. Pelo notebook, acessou-se a Raspberry Pi e executaram-se scripts em Python para registrar quedas de conexão e medir o tempo de reconexão. Modelo, resolução e calibração dos instrumentos não foram registrados no registro de bancada.
 O multímetro foi utilizado na escala de tensão contínua; foram medidos 5 V na alimentação do driver do motor, com o motor parado. Não houve registro de corrente em ampères. Essa leitura estática não mede queda transitória de tensão durante o giro nem substitui caracterização de consumo.
 Na verificação funcional do sensor óptico foi usado papel branco como alvo, com acompanhamento das leituras da ESP32. Esse procedimento é distinto da avaliação com cavidade vazia e ocupada no mecanismo montado.
 Nos ensaios físicos de dispensação, as unidades que chegaram ao copo foram contadas manualmente e comparadas ao registro do aparelho. A contagem independente é conservada apenas nos casos em que consta do registro, sem preencher retrospectivamente observações ausentes das rodadas históricas.

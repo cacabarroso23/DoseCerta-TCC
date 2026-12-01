@@ -1,0 +1,28 @@
+{
+  "base": "Arquivo zip.zip",
+  "arquivos_integrados": [
+    "Capitulos/15d_visao_v1.tex",
+    "Capitulos/07a_proposta_armazenamento.tex",
+    "Capitulos/11b_rotina_usuario.tex",
+    "Capitulos/02d_armazenamento.tex",
+    "Capitulos/07_projeto_mecanico.tex",
+    "Capitulos/08_projeto_eletronico.tex",
+    "Capitulos/09_embarcados.tex",
+    "Capitulos/14_testes.tex",
+    "Capitulos/15_resultados.tex",
+    "Capitulos/18_atualizacoes_demo.tex",
+    "Capitulos/14c_metodo_agente_20261130.tex",
+    "Capitulos/15e_agente_voz_20261130.tex",
+    "Capitulos/13_agente_ia.tex",
+    "Capitulos/16_discussao.tex",
+    "Capitulos/17_conclusao.tex",
+    "Capitulos/06_arquitetura.tex",
+    "Capitulos/15b_reteste_rede_20261129.tex",
+    "PosTextual/roteiro_visual_usuario.tex",
+    "PosTextual/esquema_documental.tex",
+    "PosTextual/apendices.tex",
+    "PosTextual/eletrica_detalhada.tex",
+    "PosTextual/desenhos_v75.tex"
+  ],
+  "revisao": "V10"
+}

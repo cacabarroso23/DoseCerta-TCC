@@ -1,0 +1,75 @@
+DOSECERTA — REVISÃO INTEGRADA V10
+================================
+Base: projeto do anexo Arquivo zip.zip, usando seu main.tex da raiz.
+Não se usou o main.tex antigo da subpasta Arquivos como ponto de entrada.
+
+COMO APLICAR SEM PERDER ARQUIVOS LOCAIS
+1. Faça uma cópia integral do seu projeto local. Trabalhe somente nessa cópia.
+2. Extraia o ZIP V10 em uma pasta temporária. Abra DoseCerta_V10.
+3. Copie TODO o conteúdo de DoseCerta_V10 para a raiz da cópia do projeto,
+   onde fica o main.tex. Autorize a substituição dos arquivos correspondentes.
+   Não apague as pastas existentes: preserve imagens e documentos locais que
+   não estavam no envio reduzido. Não crie DoseCerta_V10 dentro de outra
+   pasta de projeto para depois compilar o main.tex antigo da pasta de cima.
+4. Selecione explicitamente o main.tex dessa raiz como documento principal.
+   Não compile os arquivos de capítulos nem um main.tex de Arquivos/.
+5. Recompile do zero (sem reutilizar .aux/.bbl/.toc de outra versão).
+
+COMPILAÇÃO
+Windows PowerShell, na raiz do projeto:
+  .\COMPILAR_REVISAO_V10.ps1
+O script preserva o PDF e auxiliares antigos em REVISAO_V10/ antes de
+executar pdfLaTeX, BibTeX e duas passagens adicionais de pdfLaTeX.
+Requer MiKTeX ou TeX Live e os pacotes usados pelo projeto.
+O script é fornecido como auxiliar; não foi executado neste ambiente.
+
+Alternativa manual, após isolar os auxiliares antigos:
+  pdflatex -interaction=nonstopmode -halt-on-error -file-line-error main.tex
+  bibtex main
+  pdflatex -interaction=nonstopmode -halt-on-error -file-line-error main.tex
+  pdflatex -interaction=nonstopmode -halt-on-error -file-line-error main.tex
+No Overleaf, escolha main.tex como principal e use Recompile from scratch.
+
+COMO CONFIRMAR QUE A REVISÃO CERTA FOI COMPILADA
+Procure no main.log as quatro marcas:
+  DOSECERTA-REVISAO-V10-ATIVA
+  DOSECERTA-V10-METODO-VOZ-INCLUIDO
+  DOSECERTA-V10-RESULTADOS-VOZ-INCLUIDOS
+  DOSECERTA-V10-CONCLUSAO-REVISADA
+Se alguma marca não aparecer, confira o documento principal, o caminho da
+pasta aberta no editor e se todos os arquivos do pacote foram copiados.
+
+ESCOPO
+- Integração do método e resultados do ensaio de voz aos capítulos ativos.
+- Revisão da discussão, conclusão, resumos e referências relacionadas.
+- Revisão editorial, padronização de prazos e ambientes oficial/simulado.
+- Tratamento das figuras e quadro de inventário de software.
+- Inclusão das figuras complementares e dos dois registros de ensaio de voz.
+A distribuição reúne os fontes selecionados da raiz do anexo e os
+complementos da revisão. Não reproduz as cópias antigas de Arquivos/.
+
+VERIFICAÇÃO REALIZADA E LIMITES
+143/143 verificações estáticas aprovadas: 55 fontes alcançáveis, 198 rótulos,
+202 chamadas de referências internas, 75 chaves citadas e 104 inclusões de
+imagens/PDFs. Também foram verificadas 180 imagens PNG/JPEG decodificáveis.
+São contagens estáticas, não páginas, testes clínicos ou prova de compilação.
+A checagem percorre comandos literais conhecidos, não interpreta todo o TeX.
+
+NÃO houve compilação LaTeX nem inspeção do PDF final: o ambiente não possui
+compilador LaTeX. Não se garante paginação ou ausência de overfull/underfull.
+Após compilar localmente, revise quebras de página, figuras, legendas,
+quadros, listas, referências e anexos. Se o LaTeX solicitar um material local
+não contemplado pelo pacote reduzido, restaure-o no caminho indicado sem
+substituir os fontes V10 por versões anteriores.
+
+VERIFICADOR E RASTREABILIDADE
+  python VERIFICAR_FONTES_V10.py
+O verificador foi executado neste ambiente. Pillow é opcional para a
+verificação de decodificação de imagens. O resultado estruturado está em:
+  REVISAO_V10/verificacao_fontes.json
+O log da execução está em:
+  REVISAO_V10/verificacao_fontes.log
+O inventário SHA-256 e a lista de mudanças estão em REVISAO_V10/.
+O diff .patch contém somente alterações em fontes LaTeX e bibliografia.
+Não contém imagens nem relatórios; prefira a instalação pelo ZIP completo.
+Não aplique o patch depois de já copiar os fontes revisados.

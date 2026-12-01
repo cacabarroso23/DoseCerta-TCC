@@ -1,36 +1,55 @@
 \FloatBarrier
 \subsection{Proposta de proteção e tempo de permanência no submódulo}\label{sec:proposta-armazenamento}
-O submódulo foi organizado para manter um medicamento por reservatório e permitir sua remoção para abastecimento. O arranjo mecânico inclui carcaça opaca, reservatório, tampa e disco de cinco cavidades. A alimentação e a descarga também criam caminhos de troca de ar; portanto, o conjunto não é tratado como hermético. A opacidade da peça impressa não foi acompanhada de medição de transmissão luminosa, e a existência de tampa não demonstra estanqueidade.
-
-Como evolução de projeto, propõem-se vedação das junções por anéis ou juntas compatíveis, proteção da abertura de reabastecimento, redução da troca de ar no trajeto de saída e cartucho dessecante fisicamente separado do medicamento. O cartucho deve evitar contato direto, liberação de partículas e acesso acidental. A seleção de material e de quantidade de dessecante depende do volume interno e da entrada efetiva de umidade, a serem medidos. Também são propostos monitoramento de temperatura e umidade, registro de abertura e indicação de reabastecimento ou substituição do dessecante.
-
-As superfícies em contato com as unidades requerem acabamento, limpeza e avaliação de compatibilidade. A referência a PLA na lista de materiais não comprova adequação farmacêutica da peça impressa: porosidade, resíduos, aditivos, desgaste e condições de fabricação devem integrar a avaliação. O primeiro uso de ensaio deve privilegiar unidades de teste e materiais compatíveis com o objetivo mecânico.
-
-A Figura~\ref{fig:proposta-armazenamento} apresenta o conceito de barreiras e de avaliação. A ilustração é uma proposta funcional, não uma evidência de que os recursos de vedação, sensoriamento ou dessecante já estejam instalados e validados.
-\begin{figure}[!htbp]
+O submódulo foi organizado para manter um medicamento por reservatório e permitir sua remoção para abastecimento.
+O arranjo mecânico inclui carcaça opaca, reservatório, tampa e disco de cinco cavidades.
+A alimentação e a descarga também criam caminhos de troca de ar; portanto, o conjunto não é tratado como hermético.
+A opacidade da peça impressa não foi acompanhada de medição de transmissão luminosa, e a existência de tampa não demonstra estanqueidade.
+Como evolução de projeto, propõem-se vedação das junções por anéis ou juntas compatíveis, proteção da abertura de reabastecimento, redução da troca de ar no trajeto de saída e cartucho dessecante fisicamente separado do medicamento.
+O cartucho deve evitar contato direto, liberação de partículas e acesso acidental.
+A seleção de material e de quantidade de dessecante depende do volume interno e da entrada efetiva de umidade, a serem medidos.
+Também são propostos monitoramento de temperatura e umidade, registro de abertura e indicação de reabastecimento ou substituição do dessecante.
+As superfícies em contato com as unidades requerem acabamento, limpeza e avaliação de compatibilidade.
+A referência a PLA na lista de materiais não comprova adequação farmacêutica da peça impressa: porosidade, resíduos, aditivos, desgaste e condições de fabricação devem integrar a avaliação.
+O primeiro uso de ensaio deve privilegiar unidades de teste e materiais compatíveis com o objetivo mecânico.
+A Figura~\ref{fig:proposta-armazenamento} apresenta o conceito de barreiras e de avaliação.
+A ilustração é uma proposta funcional, não uma evidência de que os recursos de vedação, sensoriamento ou dessecante já estejam instalados e validados.
+\begin{figure}[H]
 \centering
 \caption{Proposta de proteção e validação do armazenamento no submódulo}\label{fig:proposta-armazenamento}
 \begin{tikzpicture}[node distance=8mm,every node/.style={draw,rectangle,align=left,text width=0.80\textwidth,inner sep=3mm,font=\small}]
-\node (atual) {\textbf{Arranjo mecânico existente}\\Reservatório removível, um medicamento por módulo, tampa, carcaça e disco dosador. Sem comprovação de hermeticidade ou de estabilidade no silo.};
+\node (atual) {\textbf{Arranjo mecânico existente}\\Reservatório removível, um medicamento por módulo, tampa, carcaça e disco dosador.
+Sem comprovação de hermeticidade ou de estabilidade no silo.};
 \node[below=of atual] (proposta) {\textbf{Proteções propostas}\\Vedação das junções, barreira de luz, controle da troca de ar, dessecante isolado e registro de abertura e reabastecimento.};
-\node[below=of proposta] (ensaio) {\textbf{Validação necessária}\\Triagem farmacêutica, temperatura e umidade, comportamento da embalagem e ensaios físicos e químicos. Horizontes de investigação: 7 dias, 28 dias e 8 semanas.};
+\node[below=of proposta] (ensaio) {\textbf{Validação necessária}\\Triagem farmacêutica, temperatura e umidade, comportamento da embalagem e ensaios físicos e químicos.
+Horizontes de investigação: 7 dias, 28 dias e 8 semanas.};
 \draw[-{Latex}] (atual) -- (proposta);
 \draw[-{Latex}] (proposta) -- (ensaio);
 \end{tikzpicture}
 \fonte{Elaboração própria.}
 \end{figure}
-A Tabela~\ref{tab:horizontes-armazenamento} organiza os horizontes propostos. Nenhum deles representa validade estabelecida para o DoseCerta: não foram realizados ensaios de umidade no reservatório, estudos de estabilidade no protótipo ou validação com farmacêutico.
-{\small\SingleSpacing\setlength{\tabcolsep}{3pt}
-\begin{longtable}{>{\raggedright\arraybackslash}p{\dimexpr0.160000\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr0.430000\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr0.410000\linewidth-2\tabcolsep\relax}}
-\caption{Horizontes propostos para investigação do armazenamento}\label{tab:horizontes-armazenamento}\\
-\toprule\textbf{Horizonte} & \textbf{Papel na proposta} & \textbf{Condições antes de recomendar uso}\\\midrule\endfirsthead
-\multicolumn{3}{p{\dimexpr\linewidth-2\tabcolsep\relax}}{\footnotesize Tabela~\thetable{} -- Horizontes propostos para investigação do armazenamento (continuação)}\\
-\toprule\textbf{Horizonte} & \textbf{Papel na proposta} & \textbf{Condições antes de recomendar uso}\\\midrule\endhead
-7 dias & Horizonte inicial inspirado na referência histórica de até sete dias para organizadores não selados; analogia conservadora, não equivalência de embalagem \cite{CHURCH2006}. & Triagem da bula, acompanhamento farmacêutico e caracterização das condições reais do silo. Não é autorização de uso no estado atual.\\
-28 dias & Horizonte intermediário associado à rotina de quatro semanas dos organizadores. É proposto para versão com barreira melhorada, não transferido como estabilidade demonstrada \cite{RPS2013,SPS_MCA}. & Demonstrar desempenho das juntas, da saída e do dessecante e estabilidade das apresentações selecionadas.\\
-8 semanas & Horizonte exploratório associado a referências para organizadores selados, inclusive a possibilidade considerada pelo SPS. Não equivale à autonomia já autorizada do silo \cite{CHURCH2006,SPS_MCA}. & Ensaios físicos e químicos no reservatório final; não extrapolar a classificação de organizadores selados para o disco rotativo.\\
-\bottomrule
-\end{longtable}\noindent Fonte: elaboração própria; bases conceituais na Seção~\ref{sec:armazenamento-teoria}.\par}
-A orientação do Specialist Pharmacy Service do National Health Service \cite{SPS_MCA} distingue o intervalo geral de até cinco semanas da possibilidade de considerar até oito semanas para organizadores herméticos e selados. Nenhum desses intervalos se transfere automaticamente ao silo rotativo do DoseCerta. A duração pretendida e o prazo de validade farmacêutica são grandezas distintas; a escolha de 7, 28 e 56 dias organiza a progressão dos ensaios, sem dispensar verificação de cada apresentação e da embalagem efetiva.
-
-A evolução proposta parte da caracterização do reservatório e só amplia a permanência se os resultados sustentarem a mudança. Os recursos ainda não implementados e o programa de verificação são tratados como trabalhos futuros na Seção~\ref{sec:validacao-armazenamento}.
+O Quadro~\ref{tab:horizontes-armazenamento} organiza os horizontes propostos.
+Nenhum deles representa validade estabelecida para o DoseCerta: não foram realizados ensaios de umidade no reservatório, estudos de estabilidade no protótipo ou validação com farmacêutico.
+\begin{quadro}[!htbp]
+\caption{Horizontes propostos para investigação do armazenamento}\label{tab:horizontes-armazenamento}
+\centering\small\SingleSpacing\setlength{\tabcolsep}{3pt}
+\begin{tabular}{|>{\raggedright\arraybackslash}p{\dimexpr0.16\linewidth-2\tabcolsep-2\arrayrulewidth\relax}|>{\raggedright\arraybackslash}p{\dimexpr0.43\linewidth-2\tabcolsep-2\arrayrulewidth\relax}|>{\raggedright\arraybackslash}p{\dimexpr0.41\linewidth-2\tabcolsep-2\arrayrulewidth\relax}|}
+\hline
+\textbf{Horizonte} & \textbf{Papel na proposta} & \textbf{Condições antes de recomendar uso}\\\hline
+7 dias & Horizonte inicial inspirado na referência histórica de até 7 dias para organizadores não selados; analogia conservadora, não equivalência de embalagem \cite{CHURCH2006}.
+& Triagem da bula, acompanhamento farmacêutico e caracterização das condições reais do silo.
+Não é autorização de uso no estado atual.\\\hline
+28 dias & Horizonte intermediário associado à rotina de 4 semanas dos organizadores.
+É proposto para versão com barreira melhorada, não transferido como estabilidade demonstrada \cite{RPS2013,SPS_MCA}.
+& Demonstrar desempenho das juntas, da saída e do dessecante e estabilidade das apresentações selecionadas.\\\hline
+8 semanas & Horizonte exploratório associado a referências para organizadores selados, inclusive a possibilidade considerada pelo SPS.
+Não equivale à autonomia já autorizada do silo \cite{CHURCH2006,SPS_MCA}.
+& Ensaios físicos e químicos no reservatório final; não extrapolar a classificação de organizadores selados para o disco rotativo.\\
+\hline
+\end{tabular}
+\fonte{Elaboração própria; bases conceituais na Seção~\ref{sec:armazenamento-teoria}.}
+\end{quadro}
+A orientação do Specialist Pharmacy Service do National Health Service \cite{SPS_MCA} distingue o intervalo geral de até 5 semanas da possibilidade de considerar até 8 semanas para organizadores herméticos e selados.
+Nenhum desses intervalos se transfere automaticamente ao silo rotativo do DoseCerta.
+A duração pretendida e o prazo de validade farmacêutica são grandezas distintas; a escolha de 7, 28 e 56 dias organiza a progressão dos ensaios, sem dispensar verificação de cada apresentação e da embalagem efetiva.
+A evolução proposta parte da caracterização do reservatório e só amplia a permanência se os resultados sustentarem a mudança.
+Os recursos ainda não implementados e o programa de verificação são tratados como trabalhos futuros na Seção~\ref{sec:validacao-armazenamento}.

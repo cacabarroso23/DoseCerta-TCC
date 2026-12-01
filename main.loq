@@ -1,8 +1,15 @@
 \contentsline {quadro}{\numberline {1}{\ignorespaces Soluções de dispensação e verificação medicamentosa}}{33}{quadro.2.1}%
 \contentsline {quadro}{\numberline {2}{\ignorespaces Exemplos de restrições à retirada da embalagem original}}{38}{quadro.2.2}%
-\contentsline {quadro}{\numberline {3}{\ignorespaces Tabelas do banco local da central (SQLite)}}{82}{quadro.caption.46}%
-\contentsline {quadro}{\numberline {4}{\ignorespaces Tabelas do banco central agrupadas por função}}{83}{quadro.caption.47}%
-\contentsline {quadro}{\numberline {5}{\ignorespaces Jornada operacional e evidência a conferir em cada etapa}}{109}{quadro.caption.73}%
-\contentsline {quadro}{\numberline {6}{\ignorespaces Marcos de desenvolvimento e identificação das configurações do agente}}{115}{quadro.3.6}%
-\contentsline {quadro}{\numberline {7}{\ignorespaces Ferramentas do servidor MCP do agente}}{117}{quadro.caption.77}%
-\contentsline {quadro}{\numberline {8}{\ignorespaces Estado documentado e limitações de implantação na atualização de perfis}}{137}{quadro.4.8}%
+\contentsline {quadro}{\numberline {3}{\ignorespaces Horizontes propostos para investigação do armazenamento}}{63}{quadro.caption.32}%
+\contentsline {quadro}{\numberline {4}{\ignorespaces Inventário de software e firmware em 30/11/2026}}{68}{quadro.3.4}%
+\contentsline {quadro}{\numberline {5}{\ignorespaces Tabelas do banco local da central (SQLite)}}{80}{quadro.caption.45}%
+\contentsline {quadro}{\numberline {6}{\ignorespaces Tabelas do banco central agrupadas por função}}{81}{quadro.caption.46}%
+\contentsline {quadro}{\numberline {7}{\ignorespaces Jornada operacional e evidência a conferir em cada etapa}}{105}{quadro.caption.72}%
+\contentsline {quadro}{\numberline {8}{\ignorespaces Marcos de desenvolvimento e identificação das configurações do agente}}{111}{quadro.3.8}%
+\contentsline {quadro}{\numberline {9}{\ignorespaces Ferramentas do servidor MCP do agente}}{113}{quadro.caption.76}%
+\contentsline {quadro}{\numberline {10}{\ignorespaces Verificações de separação de contexto e autenticação}}{133}{quadro.4.10}%
+\contentsline {quadro}{\numberline {11}{\ignorespaces Evidências e regras do arquivamento com contexto de paciente}}{134}{quadro.4.11}%
+\contentsline {quadro}{\numberline {12}{\ignorespaces Estado documentado e limitações de implantação na atualização de perfis}}{134}{quadro.4.12}%
+\contentsline {quadro}{\numberline {13}{\ignorespaces Resultados do roteiro funcional por caminho de interação}}{135}{quadro.4.13}%
+\contentsline {quadro}{\numberline {14}{\ignorespaces Protocolo da avaliação de desenvolvimento da V1}}{139}{quadro.caption.89}%
+\contentsline {quadro}{\numberline {15}{\ignorespaces Alcance e pendências da avaliação de desenvolvimento da V1}}{144}{quadro.caption.98}%
