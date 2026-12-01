@@ -1,0 +1,82 @@
+[
+  {
+    "arquivo": "COMPILAR_REVISAO_V11.ps1",
+    "estado": "adicionado"
+  },
+  {
+    "arquivo": "Capitulos/11_aplicativo.tex",
+    "estado": "alterado"
+  },
+  {
+    "arquivo": "Capitulos/11a_concepcao_visual.tex",
+    "estado": "alterado"
+  },
+  {
+    "arquivo": "Capitulos/11b_rotina_usuario.tex",
+    "estado": "alterado"
+  },
+  {
+    "arquivo": "Capitulos/12_visao_computacional.tex",
+    "estado": "alterado"
+  },
+  {
+    "arquivo": "Capitulos/14b_metodo_app.tex",
+    "estado": "alterado"
+  },
+  {
+    "arquivo": "Capitulos/14c_metodo_agente_20261130.tex",
+    "estado": "alterado"
+  },
+  {
+    "arquivo": "Capitulos/15c_resultados_app.tex",
+    "estado": "alterado"
+  },
+  {
+    "arquivo": "Capitulos/15d_visao_v1.tex",
+    "estado": "alterado"
+  },
+  {
+    "arquivo": "Capitulos/15e_agente_voz_20261130.tex",
+    "estado": "alterado"
+  },
+  {
+    "arquivo": "Capitulos/16_discussao.tex",
+    "estado": "alterado"
+  },
+  {
+    "arquivo": "Capitulos/17_conclusao.tex",
+    "estado": "alterado"
+  },
+  {
+    "arquivo": "FEI-bib/dosecerta-referencias.bib",
+    "estado": "alterado"
+  },
+  {
+    "arquivo": "FEI-bib/dosecerta_complemento_20261130.bib",
+    "estado": "alterado"
+  },
+  {
+    "arquivo": "FEI-bib/dosecerta_ensaios_voz_20261130.bib",
+    "estado": "alterado"
+  },
+  {
+    "arquivo": "LEIA-ME_REVISAO_V11.txt",
+    "estado": "adicionado"
+  },
+  {
+    "arquivo": "PosTextual/roteiro_visual_usuario.tex",
+    "estado": "alterado"
+  },
+  {
+    "arquivo": "VERIFICAR_FONTES_V11.py",
+    "estado": "adicionado"
+  },
+  {
+    "arquivo": "main.tex",
+    "estado": "alterado"
+  },
+  {
+    "arquivo": "referencias.tex",
+    "estado": "alterado"
+  }
+]

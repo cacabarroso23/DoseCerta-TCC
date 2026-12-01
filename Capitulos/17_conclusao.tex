@@ -1,4 +1,4 @@
-\typeout{DOSECERTA-V10-CONCLUSAO-REVISADA}
+\typeout{DOSECERTA-V11-CONCLUSAO-REVISADA}
 \chapter{Conclusão}\label{cap:conclusao}
 \section{Síntese e resposta aos objetivos}
 O DoseCerta foi desenvolvido como protótipo modular que integra mecanismo dosador, eletrônica, controle embarcado e acompanhamento digital pelo Care.
@@ -14,18 +14,18 @@ Permanecem limitações na recuperação após falta de energia, na caracteriza�
 Na visão computacional, foi possível executar a cadeia de aquisição, pontos de referência, região de interesse, segmentação e emissão do alerta, além de registrar seus resultados pelo código de avaliação da V1.
 A matriz de confusão e as tabelas produzidas a partir dessas saídas constituem resultados próprios do trabalho: nos 20 vídeos, houve nove verdadeiros positivos, um falso negativo, sete falsos positivos e três verdadeiros negativos.
 A acurácia foi de 60,00\%, a precisão de 56,25\% e o F1-score de 69,23\%.
-Embora a sensibilidade de 90,00\% mostre reconhecimento de nove das dez ingestões simuladas, a especificidade de 30,00\% e os sete falsos alertas nos dez negativos mostram que o objetivo de obter uma confirmação confiável de tomada ainda não foi atingido \cite{DOSECERTA_VISAO_V1_20261130}.
+Embora a sensibilidade de 90,00\% mostre reconhecimento de nove das dez ingestões simuladas, a especificidade de 30,00\% e os sete falsos alertas nos dez negativos mostram que o objetivo de obter uma confirmação confiável de tomada ainda não foi atingido.
 
 O processamento dos 20 arquivos foi concluído com motivo de encerramento \texttt{source\_exhausted}.
 A média de 8,62 quadros/s foi medida no Coder, e o intervalo médio de 0,833 s, observado em nove positivos, corresponde somente à passagem interna de \texttt{MAO\_NA\_BOCA} ao primeiro alerta.
 Esses valores não demonstram operação em tempo real no equipamento físico nem medem a latência de ponta a ponta.
 A V1 foi arquivada como versão final experimental, mas os vídeos foram reutilizados nos ajustes, a revisão individual dos rótulos permanece pendente e não houve avaliação independente ou medição na Raspberry Pi.
-O reconhecimento visual permanece, portanto, um indício sujeito a revisão, não uma comprovação de deglutição \cite{DOSECERTA_VISAO_V1_20261130}.
+O reconhecimento visual permanece, portanto, um indício sujeito a revisão, não uma comprovação de deglutição.
 
 No agente, o ensaio funcional de 30/11 complementou a avaliação histórica com 12 casos em três caminhos, sem repetir sua bateria sistemática.
 O caminho textual de demonstração consultou o sistema, pediu confirmação, realizou uma única gravação e respeitou um cancelamento, mas também apresentou horário incorreto e resposta contraditória após a escrita.
 No ensaio com áudio sintético, o canal reconheceu cinco falas e retornou respostas, porém exibiu dados antigos; alteração e cancelamento por áudio não foram executados, nem houve teste com microfone.
-Assim, houve demonstração do transporte de áudio, mas não validação da integração completa de voz, aplicativo e ferramentas com dados atuais \cite{DOSECERTA_VOZ_20261130,DOSECERTA_REGISTRO_20261130}.
+Assim, houve demonstração do transporte de áudio, mas não validação da integração completa de voz, aplicativo e ferramentas com dados atuais.
 O aplicativo ainda exige correções de acessibilidade e revisão de testes.
 Não foram realizados estudos clínicos ou avaliações de usabilidade com o público-alvo; portanto, não se conclui melhora de adesão ou segurança para uso assistencial.
 \section{Trabalhos futuros}

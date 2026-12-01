@@ -82,7 +82,7 @@ A comprovação desses caminhos na configuração instalada depende dos registro
 \subsection{Dados e método da avaliação de desenvolvimento}
 O método utiliza modelos pré-treinados do MediaPipe para pontos faciais e das mãos; não houve treinamento de uma rede própria de ingestão. Os limiares e a pontuação geométrica são regras da implementação, não probabilidades de tomada.
 
-O relatório complementar identifica como V1 a candidata selecionada e arquivada ao final dos ajustes. Foram analisados 20 vídeos já utilizados no desenvolvimento, dez positivos e dez negativos. A verificação de identidade dos arquivos mostrou que o conjunto reservado para avaliação independente era uma cópia dessas mesmas gravações. Portanto, a avaliação disponível é de desenvolvimento, sem amostra independente \cite{DOSECERTA_VISAO_V1_20261130}.
+O relatório complementar identifica como V1 a candidata selecionada e arquivada ao final dos ajustes. Foram analisados 20 vídeos já utilizados no desenvolvimento, dez positivos e dez negativos. A verificação de identidade dos arquivos mostrou que o conjunto reservado para avaliação independente era uma cópia dessas mesmas gravações. Portanto, a avaliação disponível é de desenvolvimento, sem amostra independente.
 
 Os rótulos positivos e negativos foram atribuídos pelas categorias das gravações, com revisão humana individual ainda pendente. Um verdadeiro positivo (VP) corresponde ao disparo do alerta em vídeo positivo; falso positivo (FP), ao disparo em vídeo negativo. Falso negativo (FN) e verdadeiro negativo (VN) correspondem à ausência de alerta nas respectivas categorias. Nesse cálculo, \texttt{inconclusive} é uma decisão não positiva, não uma confirmação de ausência de ingestão.
 \begin{equation}\label{eq:vis-metricas-modulo}

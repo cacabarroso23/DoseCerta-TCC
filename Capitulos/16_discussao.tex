@@ -23,7 +23,7 @@ O roteiro automatizado do Care mostrou repetição estável dos cenários nos pe
 Esse resultado não substitui a correção das falhas unitárias nem a avaliação de uso com idosos e cuidadores.
 Os problemas de contraste e de nomes acessíveis indicam ajustes concretos de interface; a organização visual adotada permanece uma decisão de projeto, não uma melhora de usabilidade demonstrada.
 Na visão computacional, os resultados produzidos pelo código de avaliação da V1 permitem distinguir a capacidade de reconhecer o gesto da capacidade de rejeitar situações semelhantes.
-A matriz de confusão e as tabelas da Seção~\ref{sec:result-visao-v1} são resultados do próprio desenvolvimento, consolidados no relatório da versão, e não valores de um sistema externo usado como comparação \cite{DOSECERTA_VISAO_V1_20261130}.
+A matriz de confusão e as tabelas da Seção~\ref{sec:result-visao-v1} são resultados do próprio desenvolvimento, consolidados no relatório da versão, e não valores de um sistema externo usado como comparação.
 Foram obtidos nove verdadeiros positivos, um falso negativo, sete falsos positivos e três verdadeiros negativos em 20 vídeos.
 A acurácia de 60,00\%, a precisão de 56,25\% e o F1-score de 69,23\% complementam a leitura da sensibilidade de 90,00\% e da especificidade de 30,00\%.
 
@@ -31,7 +31,7 @@ O contraste entre sensibilidade e especificidade é o resultado central: o detec
 Portanto, o reconhecimento frequente do gesto não se traduziu em discriminação suficiente entre as duas situações.
 A taxa de falsos alarmes de 70,00\% nos vídeos negativos limita o uso do alerta como informação de tomada e impede tratá-lo como confirmação automática.
 A inferência de desaparecimento do objeto pode ser afetada por oclusão, alteração da região de interesse, sombras e enquadramento.
-A máscara apresentada no exemplo contém múltiplos componentes e não isola inequivocamente o objeto; ela ajuda a compreender a fragilidade da regra visual, mas não permite atribuir a causa de cada um dos sete falsos positivos sem inspecionar suas sequências \cite{DOSECERTA_VISAO_V1_20261130}.
+A máscara apresentada no exemplo contém múltiplos componentes e não isola inequivocamente o objeto; ela ajuda a compreender a fragilidade da regra visual, mas não permite atribuir a causa de cada um dos sete falsos positivos sem inspecionar suas sequências.
 
 As quatro saídas \texttt{inconclusive} também exigem interpretação própria.
 Três ocorreram em vídeos negativos e uma em um vídeo positivo; na matriz binária do disparo, correspondem a três verdadeiros negativos e um falso negativo.
@@ -42,13 +42,13 @@ Os registros de execução mostram que todos os arquivos chegaram ao fim com \te
 A conclusão dos arquivos demonstra que o lote foi processado até o fim, mas esse campo não monitora, por si só, exceções internas ou perdas de rastreamento.
 Nos nove positivos com alerta, o intervalo médio entre \texttt{MAO\_NA\_BOCA} e \texttt{INGESTAO\_PROVAVEL} foi de 0,833 s, com variação de 0,500 a 1,100 s.
 A medida depende de o próprio detector ter reconhecido os dois estados e não inclui \texttt{pos\_9}, que não gerou alerta.
-Logo, ela descreve a progressão interna das sequências detectadas, não a latência por quadro, a resposta de ponta a ponta ou o desempenho da Raspberry Pi, que não foram medidos \cite{DOSECERTA_VISAO_V1_20261130}.
+Logo, ela descreve a progressão interna das sequências detectadas, não a latência por quadro, a resposta de ponta a ponta ou o desempenho da Raspberry Pi, que não foram medidos.
 
 O congelamento da V1 e o registro de seu artefato permitem identificar a versão avaliada, mas não tornam a amostra independente.
 A conferência por SHA-256 mostrou que a pasta destinada à avaliação independente continha cópias dos mesmos 20 vídeos utilizados nos ajustes.
 Além disso, os rótulos foram atribuídos pelas pastas e aguardam conferência humana individual; os seis vídeos com variações de gravação não possuem descrição suficiente para uma comparação controlada.
 Assim, os resultados sustentam uma avaliação de desenvolvimento com gestos simulados, sem comprovação de deglutição ou de validade clínica.
-A continuidade deve priorizar a revisão dos falsos alertas e dos rótulos, seguida de avaliação com gravações realmente novas, condições documentadas e telemetria de câmera e rastreamento \cite{DOSECERTA_VISAO_V1_20261130}.
+A continuidade deve priorizar a revisão dos falsos alertas e dos rótulos, seguida de avaliação com gravações realmente novas, condições documentadas e telemetria de câmera e rastreamento.
 
 A avaliação textual do agente mostrou redução de solicitações de escrita antes da confirmação e identificou erro de horário que o primeiro verificador automático não detectou.
 O resultado reforça a necessidade de avaliar tanto o controle das ações quanto a exatidão das respostas.
@@ -59,7 +59,7 @@ O efeito persistido e a resposta conversacional precisam, portanto, ser avaliado
 No relay, cinco falas sintéticas receberam resposta em áudio sem erro técnico, mas os conteúdos reproduziram rotinas antigas.
 A continuidade de contexto em A2 não eliminou essa divergência.
 Os dados sugerem uma inconsistência de contexto ou de integração, sem comprovar sua causa, pois a configuração do relay não foi inspecionada e o estado não foi relido imediatamente antes do áudio.
-Não houve alteração ou cancelamento por áudio, conferência na tela do Care ou teste com microfone; assim, o funcionamento da cadeia de áudio não comprova integração correta das ferramentas nem segurança em uso assistencial \cite{DOSECERTA_VOZ_20261130,DOSECERTA_REGISTRO_20261130}.
+Não houve alteração ou cancelamento por áudio, conferência na tela do Care ou teste com microfone; assim, o funcionamento da cadeia de áudio não comprova integração correta das ferramentas nem segurança em uso assistencial.
 A política de aprovação usada na avaliação bloqueava as escritas, enquanto o caminho de produção possuía condições diferentes.
 Por isso, a ausência de escrita precoce observada não constitui garantia geral.
 Os testes das ferramentas MCP verificam outra camada e não podem ser convertidos em número de conversas, doses ou usuários.

@@ -1,0 +1,180 @@
+{
+  "base": "DoseCerta_V10_projeto_revisado.zip",
+  "revisao": "V11",
+  "entradas_proprias_removidas": [
+    {
+      "arquivo": "FEI-bib/dosecerta-referencias.bib",
+      "chave": "DOSECERTA_ATUALIZACAO_20261128"
+    },
+    {
+      "arquivo": "FEI-bib/dosecerta-referencias.bib",
+      "chave": "DOSECERTA_RELAY_20261128"
+    },
+    {
+      "arquivo": "FEI-bib/dosecerta-referencias.bib",
+      "chave": "DOSECERTA_TESTES_20261126"
+    },
+    {
+      "arquivo": "FEI-bib/dosecerta_complemento_20261130.bib",
+      "chave": "DOSECERTA_APP_VISUAL_20261022"
+    },
+    {
+      "arquivo": "FEI-bib/dosecerta_complemento_20261130.bib",
+      "chave": "DOSECERTA_APP_TESTES_20261129"
+    },
+    {
+      "arquivo": "FEI-bib/dosecerta_complemento_20261130.bib",
+      "chave": "DOSECERTA_RETESTE_20261129_FINAL"
+    },
+    {
+      "arquivo": "FEI-bib/dosecerta_complemento_20261130.bib",
+      "chave": "DOSECERTA_FLUXO_USUARIO_20261130"
+    },
+    {
+      "arquivo": "FEI-bib/dosecerta_complemento_20261130.bib",
+      "chave": "DOSECERTA_VISAO_V1_20261130"
+    },
+    {
+      "arquivo": "FEI-bib/dosecerta_ensaios_voz_20261130.bib",
+      "chave": "DOSECERTA_VOZ_20261130"
+    },
+    {
+      "arquivo": "FEI-bib/dosecerta_ensaios_voz_20261130.bib",
+      "chave": "DOSECERTA_REGISTRO_20261130"
+    }
+  ],
+  "chamadas_proprias_removidas": [
+    {
+      "arquivo": "Capitulos/11a_concepcao_visual.tex",
+      "chaves": [
+        "DOSECERTA_APP_VISUAL_20261022"
+      ]
+    },
+    {
+      "arquivo": "Capitulos/11b_rotina_usuario.tex",
+      "chaves": [
+        "DOSECERTA_FLUXO_USUARIO_20261130"
+      ]
+    },
+    {
+      "arquivo": "Capitulos/12_visao_computacional.tex",
+      "chaves": [
+        "DOSECERTA_VISAO_V1_20261130"
+      ]
+    },
+    {
+      "arquivo": "Capitulos/14b_metodo_app.tex",
+      "chaves": [
+        "DOSECERTA_APP_TESTES_20261129"
+      ]
+    },
+    {
+      "arquivo": "Capitulos/15c_resultados_app.tex",
+      "chaves": [
+        "DOSECERTA_APP_TESTES_20261129"
+      ]
+    },
+    {
+      "arquivo": "Capitulos/15d_visao_v1.tex",
+      "chaves": [
+        "DOSECERTA_VISAO_V1_20261130"
+      ]
+    },
+    {
+      "arquivo": "Capitulos/15d_visao_v1.tex",
+      "chaves": [
+        "DOSECERTA_VISAO_V1_20261130"
+      ]
+    },
+    {
+      "arquivo": "Capitulos/15d_visao_v1.tex",
+      "chaves": [
+        "DOSECERTA_VISAO_V1_20261130"
+      ]
+    },
+    {
+      "arquivo": "Capitulos/15d_visao_v1.tex",
+      "chaves": [
+        "DOSECERTA_VISAO_V1_20261130"
+      ]
+    },
+    {
+      "arquivo": "Capitulos/16_discussao.tex",
+      "chaves": [
+        "DOSECERTA_VISAO_V1_20261130"
+      ]
+    },
+    {
+      "arquivo": "Capitulos/16_discussao.tex",
+      "chaves": [
+        "DOSECERTA_VISAO_V1_20261130"
+      ]
+    },
+    {
+      "arquivo": "Capitulos/16_discussao.tex",
+      "chaves": [
+        "DOSECERTA_VISAO_V1_20261130"
+      ]
+    },
+    {
+      "arquivo": "Capitulos/16_discussao.tex",
+      "chaves": [
+        "DOSECERTA_VISAO_V1_20261130"
+      ]
+    },
+    {
+      "arquivo": "Capitulos/16_discussao.tex",
+      "chaves": [
+        "DOSECERTA_VOZ_20261130",
+        "DOSECERTA_REGISTRO_20261130"
+      ]
+    },
+    {
+      "arquivo": "Capitulos/17_conclusao.tex",
+      "chaves": [
+        "DOSECERTA_VISAO_V1_20261130"
+      ]
+    },
+    {
+      "arquivo": "Capitulos/17_conclusao.tex",
+      "chaves": [
+        "DOSECERTA_VISAO_V1_20261130"
+      ]
+    },
+    {
+      "arquivo": "Capitulos/17_conclusao.tex",
+      "chaves": [
+        "DOSECERTA_VOZ_20261130",
+        "DOSECERTA_REGISTRO_20261130"
+      ]
+    },
+    {
+      "arquivo": "Capitulos/14c_metodo_agente_20261130.tex",
+      "chaves": [
+        "DOSECERTA_VOZ_20261130",
+        "DOSECERTA_REGISTRO_20261130"
+      ]
+    },
+    {
+      "arquivo": "Capitulos/14c_metodo_agente_20261130.tex",
+      "chaves": [
+        "DOSECERTA_VOZ_20261130",
+        "DOSECERTA_REGISTRO_20261130"
+      ]
+    },
+    {
+      "arquivo": "Capitulos/15e_agente_voz_20261130.tex",
+      "chaves": [
+        "DOSECERTA_VOZ_20261130",
+        "DOSECERTA_REGISTRO_20261130"
+      ]
+    },
+    {
+      "arquivo": "PosTextual/roteiro_visual_usuario.tex",
+      "chaves": [
+        "DOSECERTA_FLUXO_USUARIO_20261130"
+      ]
+    }
+  ],
+  "documentacao_original_dos_ensaios": "preservada fora da bibliografia"
+}

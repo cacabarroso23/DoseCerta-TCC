@@ -1,0 +1,64 @@
+DOSECERTA — REVISÃO INTEGRADA V11
+================================
+Base: revisão V10, preservando as alterações já aprovadas pela autora.
+Esta revisão resolve exclusivamente autoria do Care e autocitações.
+
+AJUSTES
+- Care identificado explicitamente como aplicativo desenvolvido pelos autores
+  como parte do DoseCerta.
+- Removidas menções a acervo na apresentação e nas legendas do aplicativo;
+  as fontes das figuras próprias passam a indicar Elaboração própria.
+- Removidas 10 entradas bibliográficas de documentos do próprio DoseCerta,
+  inclusive as não citadas, e todas as chamadas correspondentes nos fontes.
+- Referências externas preservadas sem alteração de seus metadados.
+- Resultados, limitações, figuras e documentação original dos ensaios mantidos.
+  Os relatórios próprios continuam como documentação, não como bibliografia.
+
+COMO INSTALAR
+1. Faça uma cópia integral de segurança do seu projeto local.
+2. Extraia o ZIP V11 em uma pasta temporária e abra DoseCerta_V11.
+3. Copie TODO o conteúdo dessa pasta para a raiz da cópia do seu projeto,
+   onde fica o main.tex, substituindo os arquivos correspondentes.
+   Não apague as pastas existentes: preserve os materiais locais que ficaram
+   fora do envio reduzido. Não copie para dentro de uma subpasta e depois
+   compile o main.tex antigo da pasta de cima.
+4. Selecione o main.tex substituído como documento principal.
+5. Recompile do zero, incluindo BibTeX. Um .bbl antigo pode manter as
+   autorreferências na lista mesmo após a atualização dos fontes.
+
+COMPILAÇÃO
+No Windows PowerShell, na raiz do projeto:
+  .\COMPILAR_REVISAO_V11.ps1
+Requer MiKTeX ou TeX Live, com pdflatex, bibtex e os pacotes do projeto.
+O script preserva o PDF e auxiliares antigos em REVISAO_V11/ e executa
+pdfLaTeX, BibTeX e duas passagens adicionais de pdfLaTeX.
+O script auxiliar não foi executado neste ambiente, que não possui LaTeX.
+
+Alternativa manual, após isolar os auxiliares antigos:
+  pdflatex -interaction=nonstopmode -halt-on-error -file-line-error main.tex
+  bibtex main
+  pdflatex -interaction=nonstopmode -halt-on-error -file-line-error main.tex
+  pdflatex -interaction=nonstopmode -halt-on-error -file-line-error main.tex
+No Overleaf, escolha main.tex como principal e use Recompile from scratch.
+
+MARCAS PARA IDENTIFICAR A VERSÃO ATIVA EM main.log
+  DOSECERTA-REVISAO-V11-ATIVA
+  DOSECERTA-V11-METODO-VOZ-INCLUIDO
+  DOSECERTA-V11-RESULTADOS-VOZ-INCLUIDOS
+  DOSECERTA-V11-CONCLUSAO-REVISADA
+Se não aparecerem, confira a pasta aberta e o main.tex selecionado.
+
+VERIFICAÇÃO REALIZADA
+143/143 verificações estáticas aprovadas: 55 fontes alcançáveis, 198 rótulos,
+202 chamadas de referências internas, 69 chaves citadas e 104 inclusões de
+imagens/PDFs. Também foram verificadas 180 imagens PNG/JPEG decodificáveis.
+São verificações estáticas: o script não interpreta todo o TeX.
+NÃO houve compilação LaTeX nem inspeção do PDF final. Paginação, quebras,
+legendas, quadros, listas e referências devem ser conferidos após compilar.
+
+Para repetir a verificação de fontes:
+  python VERIFICAR_FONTES_V11.py
+Pillow é opcional para a verificação de decodificação das imagens.
+Resultados e rastreabilidade ficam em REVISAO_V11/.
+O patch de fontes incluído é relativo à V10 e não deve ser aplicado depois
+que os arquivos V11 já tiverem sido copiados. Prefira a instalação pelo ZIP.

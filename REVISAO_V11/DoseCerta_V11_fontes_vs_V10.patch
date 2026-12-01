@@ -1,0 +1,665 @@
+--- a/Capitulos/11_aplicativo.tex
++++ b/Capitulos/11_aplicativo.tex
+@@ -1,6 +1,6 @@
+ \FloatBarrier
+ \section{Aplicativo Care}\label{cap:aplicativo}
+-O Care é a interface web pela qual cuidadores, familiares e a própria pessoa em tratamento configuram e acompanham a rotina de cuidado.
++O Care foi desenvolvido pelos autores como a interface web do DoseCerta, pela qual cuidadores, familiares e a própria pessoa em tratamento configuram e acompanham a rotina de cuidado.
+ O aplicativo concentra o cadastro de medicamentos e horários, o registro de tomadas e observações, a consulta ao estado do aparelho e o acesso ao assistente de inteligência artificial.
+ As regras de negócio permanecem na API; o aplicativo apresenta os estados recebidos e preserva a diferença entre o que foi planejado e o que de fato ocorreu.
+ \FloatBarrier
+--- a/Capitulos/11a_concepcao_visual.tex
++++ b/Capitulos/11a_concepcao_visual.tex
+@@ -1,16 +1,16 @@
+ 
+ \FloatBarrier
+ \subsection{Concepção visual e decisões de interação}\label{sec:app-concepcao}
+-Esta seção apresenta as decisões de concepção e o acervo de desenvolvimento do Care \cite{DOSECERTA_APP_VISUAL_20261022}. As escolhas documentadas podem ser organizadas por uma pergunta operacional: quais informações ajudam a pessoa responsável a reconhecer o próximo cuidado e a conferir o que aconteceu? A apresentação foi organizada em torno de medicamento, horário, situação do aparelho e acesso ao assistente. O desenvolvimento separou três responsabilidades: experimentar a composição no Google Stitch, avaliar navegação e estados no Google AI Studio e implementar as regras e a persistência na aplicação integrada. Uma tela gerada foi tratada como ponto de partida para discussão, não como requisito já resolvido nem como evidência de funcionamento físico.
++Esta seção apresenta as decisões de concepção e as etapas de desenvolvimento do Care, aplicativo desenvolvido pelos autores como parte do DoseCerta. As escolhas documentadas podem ser organizadas por uma pergunta operacional: quais informações ajudam a pessoa responsável a reconhecer o próximo cuidado e a conferir o que aconteceu? A apresentação foi organizada em torno de medicamento, horário, situação do aparelho e acesso ao assistente. O desenvolvimento separou três responsabilidades: experimentar a composição no Google Stitch, avaliar navegação e estados no Google AI Studio e implementar as regras e a persistência na aplicação integrada. Uma tela gerada foi tratada como ponto de partida para discussão, não como requisito já resolvido nem como evidência de funcionamento físico.
+ 
+ \subsubsection{Hierarquia da informação e prototipação no Stitch}
+-O registro do projeto original preserva o pedido de destacar medicamento e horário, acrescentar pequenos painéis de acompanhamento e explorar o contraste entre azul e laranja. As alternativas recuperadas permitem comparar um painel mais abrangente e outro concentrado na próxima dose e no acesso ao agente. A alteração responde à prioridade da tarefa: ao abrir o aplicativo, o cuidador deve localizar o próximo horário sem percorrer primeiro informações administrativas.
++Na prototipação inicial do Care, definiu-se destacar medicamento e horário, acrescentar pequenos painéis de acompanhamento e explorar o contraste entre azul e laranja. As alternativas desenvolvidas permitem comparar um painel mais abrangente e outro concentrado na próxima dose e no acesso ao agente. A alteração responde à prioridade da tarefa: ao abrir o aplicativo, o cuidador deve localizar o próximo horário sem percorrer primeiro informações administrativas.
+ A redução de ações e cartões marca a passagem de uma proposta abrangente para outra centrada no próximo cuidado (Figura~\ref{fig:app-stitch-alternativas}).
+ \begin{figure}[H]
+ \centering
+ \caption{Alternativas preservadas do painel no Google Stitch}\label{fig:app-stitch-alternativas}
+ \includegraphics[width=0.98\textwidth,height=0.50\textheight,keepaspectratio]{Figuras/AppDesenvolvimento20261130/stitch-paineis.png}
+-\fonte{Acervo de desenvolvimento do DoseCerta.}\par{\footnotesize Nota: HTML das telas originais renderizado em 21/10/2026, conforme o acervo. O nome, o estoque e o indicador de 85\% são demonstrativos; a sobreposição de um botão pertence ao desenho preservado e não foi corrigida retrospectivamente.\par}
++\fonte{Elaboração própria.}\par{\footnotesize Nota: HTML das telas desenvolvidas pelos autores, renderizado em 21/10/2026. O nome, o estoque e o indicador de 85\% são demonstrativos; a sobreposição de um botão pertence ao desenho preservado e não foi corrigida retrospectivamente.\par}
+ \end{figure}
+ 
+ O acesso à conversa também foi objeto de escolha. O histórico registra a solicitação de retirar o menu inferior da tela do agente para concentrar a interação nas mensagens. Isso não eliminou a necessidade de orientação e retorno: buscou separar a tarefa de conversar da navegação pelo restante do sistema.
+@@ -19,7 +19,7 @@
+ \centering
+ \caption{Alternativas da conversa: com menu e concentrada no agente}\label{fig:app-stitch-conversa}
+ \includegraphics[width=0.98\textwidth,height=0.50\textheight,keepaspectratio]{Figuras/AppDesenvolvimento20261130/stitch-chats.png}
+-\fonte{Acervo de desenvolvimento do DoseCerta.}\par{\footnotesize Nota: Telas originais do Stitch renderizadas em 21 e 22/10/2026. Mensagens fictícias; os ícones não demonstram reconhecimento de fala, leitura de receita ou escrita em banco.\par}
++\fonte{Elaboração própria.}\par{\footnotesize Nota: Telas originais do Stitch renderizadas em 21 e 22/10/2026. Mensagens fictícias; os ícones não demonstram reconhecimento de fala, leitura de receita ou escrita em banco.\par}
+ \end{figure}
+ 
+ \subsubsection{Cores e identidade visual}
+@@ -27,25 +27,25 @@
+ 
+ O histórico da exploração inicial também registra uma alternativa em verde e vermelho, sem identificação inequívoca de revisão, data e motivação. Essa alternativa não é confundida com as telas originais em azul e laranja. Também é necessário distinguir uma paleta de identidade das cores usadas para comunicar sucesso, falha e atenção: um indicador verde ou vermelho em uma captura não comprova que toda a identidade daquela versão utilizasse essas cores.
+ 
+-A documentação de outubro registra que uma primeira proposta de reorganização não preservou adequadamente a identidade esperada. A revisão seguinte retomou logo, tipografia, azul, laranja, manual e acesso ao agente, mantendo o foco nas tarefas do dia. O logotipo funciona, nessa etapa, como elemento de continuidade entre versões. O acervo sustenta sua presença e restauração, mas não permite atribuir uma inspiração específica ao símbolo, uma autoria gráfica individual ou um significado pretendido que não tenha sido registrado.
++Em outubro, uma primeira proposta de reorganização não preservou adequadamente a identidade visual definida para o Care. Na revisão seguinte, retomaram-se o logotipo, a tipografia, o azul, o laranja, o manual e o acesso ao agente, mantendo o foco nas tarefas do dia. O logotipo foi mantido como elemento de continuidade entre as versões desenvolvidas pelos autores.
+ A revisão do piloto de outubro retomou o logotipo e o cartão azul; a comparação mantém a distinção entre reconstrução histórica e captura de produção (Figura~\ref{fig:app-identidade-evolucao}).
+ \begin{figure}[H]
+ \centering
+ \caption{Piloto inicial, retomada da identidade e organização cotidiana}\label{fig:app-identidade-evolucao}
+ \includegraphics[width=0.98\textwidth,height=0.50\textheight,keepaspectratio]{Figuras/AppDesenvolvimento20261130/identidade.png}
+-\fonte{Acervo de desenvolvimento do DoseCerta.}\par{\footnotesize Nota: Pilotos locais preservados nos pares F26, F27 e F28, capturados em 12/10/2026, com dados fictícios.\par}
++\fonte{Elaboração própria.}\par{\footnotesize Nota: Pilotos locais preservados nos pares F26, F27 e F28, capturados em 12/10/2026, com dados fictícios.\par}
+ \end{figure}
+ 
+ A intenção visual não equivale a conformidade de acessibilidade. As cores devem ser acompanhadas de texto e de estados identificáveis por outros meios. Os testes automáticos posteriores encontraram contraste insuficiente em parte dos textos laranja e cinza; por isso, a identidade deve ser mantida com ajustes de contraste e reteste, conforme a Seção~\ref{sec:result-app}, e não descrita como universalmente acessível.
+ 
+ \subsubsection{Do desenho à experimentação no AI Studio}
+-No Google AI Studio, o protótipo passou a permitir experimentar navegação, próxima dose, cronograma, estoque, alertas, histórico e conversa. O material preservado contém frontend React/TypeScript e servidor Express com estado em memória. Essa organização permitiu explorar transições sem depender do dispensador, mas ainda não fornecia o mesmo contrato de identidade, persistência e autorização da aplicação integrada.
++No Google AI Studio, o protótipo passou a permitir experimentar navegação, próxima dose, cronograma, estoque, alertas, histórico e conversa. O protótipo foi desenvolvido com frontend React/TypeScript e servidor Express com estado em memória. Essa organização permitiu explorar transições sem depender do dispensador, mas ainda não fornecia o mesmo contrato de identidade, persistência e autorização da aplicação integrada.
+ A Figura~\ref{fig:app-ai-painel-preservado} mostra o painel integral preservado do AI Studio em duas faixas consecutivas: (a) parte superior e (b) continuação. A concentração de dose, cronograma, estoque e acompanhamento no mesmo percurso tornou possível discutir a densidade da interface antes da integração com o aparelho.
+ \begin{figure}[H]
+ \centering
+ \caption{Painel integral do AI Studio em duas faixas consecutivas}\label{fig:app-ai-painel-preservado}
+ \includegraphics[width=0.88\textwidth,height=0.46\textheight,keepaspectratio]{Figuras/AppDesenvolvimento20261130/ai-painel.png}
+-\fonte{Acervo de desenvolvimento do DoseCerta.}\par{\footnotesize Nota: captura direta do frontend original em 21/10/2026, par F08. Horários, medicamentos e indicadores são simulados; o painel não comprova integração física ou acompanhamento de pacientes.\par}
++\fonte{Elaboração própria.}\par{\footnotesize Nota: captura direta do frontend original em 21/10/2026, par F08. Horários, medicamentos e indicadores são simulados; o painel não comprova integração física ou acompanhamento de pacientes.\par}
+ \end{figure}
+ 
+ O simulador permite introduzir ocorrências e gerar histórico para examinar estados e mensagens, sem realizar acompanhamento de pacientes ou medir um desfecho de cuidado (Figura~\ref{fig:app-ai-historico-simulacao}).
+@@ -53,7 +53,7 @@
+ \centering
+ \caption{Histórico e controles de simulação do protótipo no AI Studio}\label{fig:app-ai-historico-simulacao}
+ \includegraphics[width=0.98\textwidth,height=0.50\textheight,keepaspectratio]{Figuras/AppDesenvolvimento20261130/ai-historico.png}
+-\fonte{Acervo de desenvolvimento do DoseCerta.}\par{\footnotesize Nota: Capturas diretas do protótipo original em 21/10/2026. O histórico é demonstrativo; o comando de gerar 6 meses não representa uma campanha experimental.\par}
++\fonte{Elaboração própria.}\par{\footnotesize Nota: Capturas diretas do protótipo original em 21/10/2026. O histórico é demonstrativo; o comando de gerar 6 meses não representa uma campanha experimental.\par}
+ \end{figure}
+ 
+ O gerador preservado aumenta programadamente a probabilidade de sucesso ao longo de uma série fictícia. Portanto, uma curva crescente gerada nesse ambiente não demonstra melhora real de adesão nem eficácia do DoseCerta. A passagem à aplicação integrada exigiu substituir estados transitórios por operações autenticadas, validação na API, relações no PostgreSQL e respostas de erro compreensíveis.
+@@ -65,14 +65,14 @@
+ \centering
+ \caption{Reorganização do painel nas revisões de abril e maio}\label{fig:app-abril-maio}
+ \includegraphics[width=0.90\textwidth,height=0.36\textheight,keepaspectratio]{Figuras/AppDesenvolvimento20261130/abril-maio.png}
+-\fonte{Acervo de desenvolvimento do DoseCerta.}\par{\footnotesize Nota: Reconstruções locais dos fontes de abril e maio, capturadas em 12/10/2026, pares F01, F03 e F11. Os dados são fictícios.\par}
++\fonte{Elaboração própria.}\par{\footnotesize Nota: Reconstruções locais dos fontes de abril e maio, capturadas em 12/10/2026, pares F01, F03 e F11. Os dados são fictícios.\par}
+ \end{figure}
+ A Figura~\ref{fig:app-setembro-outubro} mostra a continuidade dessa decisão nas revisões de setembro e outubro: preservar a próxima dose, reduzir a densidade inicial e manter notificações e assistente acessíveis sem exibir todos os detalhes permanentemente.
+ \begin{figure}[H]
+ \centering
+ \caption{Revisões de setembro e reorganização do Care em outubro}\label{fig:app-setembro-outubro}
+ \includegraphics[width=0.90\textwidth,height=0.36\textheight,keepaspectratio]{Figuras/AppDesenvolvimento20261130/setembro-outubro.png}
+-\fonte{Acervo de desenvolvimento do DoseCerta.}\par{\footnotesize Nota: Reconstruções e cenários locais preservados nos pares F14, F20 e F28, capturados em 12/10/2026; não constituem três observações da mesma conta em produção.\par}
++\fonte{Elaboração própria.}\par{\footnotesize Nota: Reconstruções e cenários locais preservados nos pares F14, F20 e F28, capturados em 12/10/2026; não constituem três observações da mesma conta em produção.\par}
+ \end{figure}
+ 
+ A organização atual resulta dessas escolhas: painel para reconhecer o próximo cuidado; Rotinas para conferir medicamentos e atividades; observações para acrescentar contexto com autoria; notificações consultadas sob demanda; aparelho e estoque para configuração e reposição; manual para orientação; e conversa em tela própria. Assim, o desenvolvimento não se limita à enumeração de ferramentas: relaciona cada recurso à tarefa que motivou sua inclusão ou simplificação. A adequação dessa organização a idosos e cuidadores ainda exige avaliação com participantes.
+--- a/Capitulos/11b_rotina_usuario.tex
++++ b/Capitulos/11b_rotina_usuario.tex
+@@ -1,7 +1,7 @@
+ \FloatBarrier
+ \subsection{Rotina de uso: do primeiro acesso ao acompanhamento da dose}\label{sec:app-rotina-usuario}
+ A rotina de uso reúne o que o responsável faz no aplicativo, a preparação do aparelho e o acompanhamento do cuidado.
+-O percurso acompanha o guia de navegação do Care e as 16 etapas do manual tridimensional \cite{DOSECERTA_FLUXO_USUARIO_20261130}.
++O percurso acompanha o guia de navegação do Care e as 16 etapas do manual tridimensional.
+ As telas ilustram o uso previsto do protótipo; não foram obtidas em estudo com participantes.
+ A preparação é atribuída ao responsável; a participação da pessoa em tratamento depende das condições de uso.
+ \subsubsection{Primeiro acesso, contexto e orientação inicial}
+@@ -19,7 +19,7 @@
+ \centering
+ \caption{Acolhimento e orientação sobre navegação e relatos de cuidado}\label{fig:rotina-guia-inicial}
+ \includegraphics[width=0.98\textwidth,height=0.58\textheight,keepaspectratio]{Figuras/RotinaUsuario20261130/guia_app_01.png}
+-\fonte{Acervo do projeto DoseCerta, capturas de 30/11/2026; montagem com padronização editorial dos espaços vazios, sem redimensionar textos ou controles.}
++\fonte{Elaboração própria, capturas de tela de 30/11/2026; montagem com padronização editorial dos espaços vazios, sem redimensionar textos ou controles.}
+ \end{figure}
+ \subsubsection{Preparação do aparelho: identificar, encaixar e somente depois abastecer}
+ Antes do uso, o responsável abre \emph{Manual} e reconhece a carcaça, a tampa, o porta-remédio, o disco dosador e o copo coletor.
+@@ -41,7 +41,7 @@
+ \includegraphics[width=0.98\textwidth,height=0.31\textheight,keepaspectratio]{Figuras/RotinaUsuario20261130/tela_44.png}
+ \par\vspace{0.25cm}
+ \includegraphics[width=0.98\textwidth,height=0.31\textheight,keepaspectratio]{Figuras/RotinaUsuario20261130/tela_45.png}
+-\fonte{Acervo do projeto DoseCerta, capturas de 30/11/2026.}
++\fonte{Elaboração própria, capturas de tela de 30/11/2026.}
+ \par{\footnotesize Nota: Etapas 9 e 10 do manual.
+ Cores e bipes são instruções representadas na interface, não medições de uma execução física.\par}
+ \end{figure}
+@@ -52,7 +52,7 @@
+ \includegraphics[width=0.98\textwidth,height=0.31\textheight,keepaspectratio]{Figuras/RotinaUsuario20261130/tela_46.png}
+ \par\vspace{0.25cm}
+ \includegraphics[width=0.98\textwidth,height=0.31\textheight,keepaspectratio]{Figuras/RotinaUsuario20261130/tela_47.png}
+-\fonte{Acervo do projeto DoseCerta, capturas de 30/11/2026.}
++\fonte{Elaboração própria, capturas de tela de 30/11/2026.}
+ \par{\footnotesize Nota: Etapas 11 e 12 do manual; a quantidade reposta deve ser conferida pelo responsável.\par}
+ \end{figure}
+ \subsubsection{Consulta do dia e momento da dose}
+@@ -77,7 +77,7 @@
+ \includegraphics[width=0.98\textwidth,height=0.31\textheight,keepaspectratio]{Figuras/RotinaUsuario20261130/tela_48.png}
+ \par\vspace{0.25cm}
+ \includegraphics[width=0.98\textwidth,height=0.31\textheight,keepaspectratio]{Figuras/RotinaUsuario20261130/tela_49.png}
+-\fonte{Acervo do projeto DoseCerta, capturas de 30/11/2026.}
++\fonte{Elaboração própria, capturas de tela de 30/11/2026.}
+ \par{\footnotesize Nota: Etapas 13 e 14 do manual.
+ A indicação de furo vazio pelo sensor não comprova, isoladamente, a quantidade liberada no copo.\par}
+ \end{figure}
+@@ -98,7 +98,7 @@
+ \includegraphics[width=0.98\textwidth,height=0.31\textheight,keepaspectratio]{Figuras/RotinaUsuario20261130/tela_50.png}
+ \par\vspace{0.25cm}
+ \includegraphics[width=0.98\textwidth,height=0.31\textheight,keepaspectratio]{Figuras/RotinaUsuario20261130/tela_51.png}
+-\fonte{Acervo do projeto DoseCerta, capturas de 30/11/2026.}
++\fonte{Elaboração própria, capturas de tela de 30/11/2026.}
+ \par{\footnotesize Nota: Etapas 15 e 16 do manual.
+ A tela do registro é explicitamente um exemplo do aplicativo, não o desfecho de uma tomada acompanhada.\par}
+ \end{figure}
+@@ -132,5 +132,5 @@
+ Fechamento & Registrar observações, consultar avisos e estoque & Autoria, histórico preservado e necessidade de reposição\\\hline
+ Falha ou desconexão & Conferir estado antes de nova atuação & Relógio, referência do disco, filas e operação incerta\\\hline
+ \end{tabular}
+-\fonte{Elaboração própria a partir do acervo de fluxo do usuário de 30/11/2026.}
++\fonte{Elaboração própria, com base no fluxo de uso desenvolvido pelos autores em 30/11/2026.}
+ \end{quadro}
+--- a/Capitulos/12_visao_computacional.tex
++++ b/Capitulos/12_visao_computacional.tex
+@@ -82,7 +82,7 @@
+ \subsection{Dados e método da avaliação de desenvolvimento}
+ O método utiliza modelos pré-treinados do MediaPipe para pontos faciais e das mãos; não houve treinamento de uma rede própria de ingestão. Os limiares e a pontuação geométrica são regras da implementação, não probabilidades de tomada.
+ 
+-O relatório complementar identifica como V1 a candidata selecionada e arquivada ao final dos ajustes. Foram analisados 20 vídeos já utilizados no desenvolvimento, dez positivos e dez negativos. A verificação de identidade dos arquivos mostrou que o conjunto reservado para avaliação independente era uma cópia dessas mesmas gravações. Portanto, a avaliação disponível é de desenvolvimento, sem amostra independente \cite{DOSECERTA_VISAO_V1_20261130}.
++O relatório complementar identifica como V1 a candidata selecionada e arquivada ao final dos ajustes. Foram analisados 20 vídeos já utilizados no desenvolvimento, dez positivos e dez negativos. A verificação de identidade dos arquivos mostrou que o conjunto reservado para avaliação independente era uma cópia dessas mesmas gravações. Portanto, a avaliação disponível é de desenvolvimento, sem amostra independente.
+ 
+ Os rótulos positivos e negativos foram atribuídos pelas categorias das gravações, com revisão humana individual ainda pendente. Um verdadeiro positivo (VP) corresponde ao disparo do alerta em vídeo positivo; falso positivo (FP), ao disparo em vídeo negativo. Falso negativo (FN) e verdadeiro negativo (VN) correspondem à ausência de alerta nas respectivas categorias. Nesse cálculo, \texttt{inconclusive} é uma decisão não positiva, não uma confirmação de ausência de ingestão.
+ \begin{equation}\label{eq:vis-metricas-modulo}
+--- a/Capitulos/14b_metodo_app.tex
++++ b/Capitulos/14b_metodo_app.tex
+@@ -1,7 +1,7 @@
+ % Método de verificação do aplicativo Care.
+ % Inserir em Capitulos/14_testes.tex com \input{Capitulos/14b_metodo_app}, antes de "Rastreabilidade e análise".
+ \subsection{Método de verificação do aplicativo Care}\label{sec:metodo-app}
+-A verificação do Care reuniu quatro frentes complementares, executadas com ferramentas automáticas e sem participantes humanos: testes de unidade e de componentes, verificação estática de tipos, roteiro funcional de ponta a ponta em navegador e avaliação automática de acessibilidade e desempenho. A unidade avaliada foi o código do aplicativo publicado em 18/11/2026, compilado nos perfis oficial e de demonstração descritos na Seção~\ref{cap:aplicativo}, conforme o protocolo de testes do projeto \cite{DOSECERTA_APP_TESTES_20261129}.
++A verificação do Care reuniu quatro frentes complementares, executadas com ferramentas automáticas e sem participantes humanos: testes de unidade e de componentes, verificação estática de tipos, roteiro funcional de ponta a ponta em navegador e avaliação automática de acessibilidade e desempenho. A unidade avaliada foi o código do aplicativo publicado em 18/11/2026, compilado nos perfis oficial e de demonstração descritos na Seção~\ref{cap:aplicativo}, conforme o protocolo de testes do projeto.
+ 
+ \textbf{Testes de unidade e de componentes.} As suítes existentes, escritas com Vitest e Testing Library, foram executadas em duas configurações: a do Care, que reúne as telas do aplicativo publicado, e a geral, que inclui módulos do piloto anterior e componentes compartilhados. As execuções foram feitas de forma isolada, sem outras cargas na máquina, pois a execução concorrente com outros processos produziu falhas por tempo-limite que não se repetiram na execução isolada. Para cada suíte registraram-se casos, aprovados, falhas e ignorados, e cada falha foi classificada pela causa: divergência entre o teste e o comportamento atual da interface, limitação do ambiente de teste ou configuração da suíte.
+ 
+--- a/Capitulos/14c_metodo_agente_20261130.tex
++++ b/Capitulos/14c_metodo_agente_20261130.tex
+@@ -1,9 +1,9 @@
+-\typeout{DOSECERTA-V10-METODO-VOZ-INCLUIDO}
++\typeout{DOSECERTA-V11-METODO-VOZ-INCLUIDO}
+ \subsection{Ensaio funcional do agente e do relay com áudio sintético}\label{sec:metodo-agente-3011}
+ Em 30/11/2026, foi realizado um roteiro funcional complementar em três caminhos: texto diretamente no agente de demonstração, texto no relay de voz e áudio sintético no relay.
+ Foram executados 12 casos, com 16 turnos de pergunta: seis casos e nove turnos no agente, dois casos e dois turnos de texto no relay e quatro casos e cinco turnos de áudio sintético.
+ Cada caso teve uma tentativa, sem repetição ou descarte.
+-Os resultados esperados integravam o roteiro, mas só foram registrados em arquivo após a execução, o que limita seu emprego como protocolo prospectivo \cite{DOSECERTA_VOZ_20261130,DOSECERTA_REGISTRO_20261130}.
++Os resultados esperados integravam o roteiro, mas só foram registrados em arquivo após a execução, o que limita seu emprego como protocolo prospectivo.
+ 
+ O cliente utilizou Python 3.13 em Windows, sem navegador ou abertura do Care.
+ No caminho direto, foram identificados o \texttt{tcc-agent-demo} v2, o perfil MCP de demonstração e a paciente fictícia.
+@@ -22,4 +22,4 @@
+ A alteração textual foi conferida pelo MCP, sem verificação na tela do aplicativo.
+ Por segurança, alteração e cancelamento não foram executados pelo canal de áudio, cuja configuração de paciente não estava comprovada.
+ Também não houve encerramento explícito de sessão, teste de interrupção de fala, eco, ruído, sotaques ou fala sobreposta.
+-As respostas e os limites de evidência constam dos relatórios completos dos autores \cite{DOSECERTA_VOZ_20261130,DOSECERTA_REGISTRO_20261130}.
++As respostas e os limites de evidência constam dos relatórios completos dos autores.
+--- a/Capitulos/15c_resultados_app.tex
++++ b/Capitulos/15c_resultados_app.tex
+@@ -1,5 +1,5 @@
+ \subsection{Verificação do aplicativo Care}\label{sec:result-app}
+-A verificação do aplicativo foi executada em 29/11/2026 sobre o código publicado em 18/11/2026 \cite{DOSECERTA_APP_TESTES_20261129}.
++A verificação do aplicativo foi executada em 29/11/2026 sobre o código publicado em 18/11/2026.
+ \subsubsection{Testes de unidade e verificação de tipos}
+ A Tabela~\ref{tab:app-suites} resume as execuções isoladas. Na configuração do Care, 341 dos 359 casos foram aprovados, e 24 das 27 suítes não apresentaram falha. O compilador TypeScript não registrou erros na configuração do Care; os cinco erros encontrados pertencem a um único arquivo do piloto anterior.
+ 
+--- a/Capitulos/15d_visao_v1.tex
++++ b/Capitulos/15d_visao_v1.tex
+@@ -4,7 +4,7 @@
+ A matriz de confusão, as métricas e os registros de execução apresentados nesta seção pertencem a essa avaliação; não são dados de um detector externo tomado como referência.
+ São os mesmos vídeos utilizados para investigar e ajustar o detector.
+ A conferência por SHA-256 identificou que o conjunto separado para uma avaliação independente continha cópias exatas dessas gravações.
+-Por isso, os números desta seção descrevem o desempenho no desenvolvimento, e não uma validação independente \cite{DOSECERTA_VISAO_V1_20261130}.
++Por isso, os números desta seção descrevem o desempenho no desenvolvimento, e não uma validação independente.
+ A V1 foi selecionada e arquivada como versão final experimental.
+ A execução relatada ocorreu no Coder, com Python 3.11.2, OpenCV 4.10.0 e MediaPipe 0.10.32.
+ Não houve medição de desempenho na Raspberry Pi.
+@@ -14,14 +14,14 @@
+ No registro da versão experimental, a candidata V1 foi copiada para uma pasta própria e aprovada no autoteste de carregamento dos modelos (\texttt{selftest}).
+ A versão experimental foi então congelada no arquivo \path{DoseCerta_V1_FINAL.tar.gz}.
+ O SHA-256 do artefato registrado no relatório é \texttt{8317c3943bfca16d}\allowbreak\texttt{82b5bfb10cd2c677}\allowbreak\texttt{bae7fdcbb3fd8b24}\allowbreak\texttt{a6a2812b9a35ae64}.
+-Esse registro identifica o artefato arquivado; não constitui comprovação de equivalência com outras versões nem de validação clínica \cite{DOSECERTA_VISAO_V1_20261130}.
++Esse registro identifica o artefato arquivado; não constitui comprovação de equivalência com outras versões nem de validação clínica.
+ 
+ O avaliador analisou arquivos MP4, com teto configurado de 15 quadros/s.
+ Quatorze gravações foram descritas como realizadas em condições semelhantes, e seis apresentavam variações: \texttt{pos\_8}, \texttt{pos\_9}, \texttt{pos\_10}, \texttt{neg\_8}, \texttt{neg\_9} e \texttt{neg\_10}.
+ Como iluminação, distância, ambiente e equipamento não foram detalhados para cada sequência, essa divisão não permite comparar isoladamente o efeito de cada condição.
+ 
+ A consolidação utilizou as saídas do avaliador, as métricas agregadas, o CSV por vídeo, as transições da máquina de estados, o relatório de encerramento e as capturas reais de \texttt{pos\_1.mp4}.
+-Os resultados foram reunidos sem nova execução dos vídeos durante a elaboração do relatório \cite{DOSECERTA_VISAO_V1_20261130}.
++Os resultados foram reunidos sem nova execução dos vídeos durante a elaboração do relatório.
+ 
+ O Quadro~\ref{qua:vis-v1-protocolo} reúne as condições e os critérios usados nessa avaliação.
+ 
+@@ -38,7 +38,7 @@
+ Execução & Coder; Python 3.11.2, OpenCV 4.10.0 e MediaPipe 0.10.32; teto configurado de 15 quadros/s.\\\hline
+ Versão experimental & V1 aprovada no \texttt{selftest} de carregamento dos modelos e congelada em artefato identificado por SHA-256.\\\hline
+ \end{tabular}
+-\fonte{Elaboração própria a partir do protocolo e dos registros consolidados em \citeonline{DOSECERTA_VISAO_V1_20261130}.}
++\fonte{Elaboração própria, com base no protocolo e nos registros da avaliação da V1.}
+ \end{quadro}
+ 
+ \subsubsection{Alertas e matriz de confusão}
+@@ -61,7 +61,7 @@
+ Sem ingestão & 7 (FP) & 3 (VN) & 10\\\midrule
+ Total & 16 & 4 & 20\\\bottomrule
+ \end{tabular}
+-\par\smallskip{\fontsize{10}{12}\selectfont\raggedright\noindent Fonte: elaboração própria a partir das saídas do código de avaliação da V1, consolidadas em \citeonline{DOSECERTA_VISAO_V1_20261130}.\par}
++\par\smallskip{\fontsize{10}{12}\selectfont\raggedright\noindent Fonte: elaboração própria, com base nas saídas do código de avaliação da V1.\par}
+ \end{minipage}\par\addvspace{\intextsep}
+ A acurácia foi de 60,00\%, a precisão de 56,25\% e o F1-score de 69,23\%. A Figura~\ref{fig:vis-v1-matriz-original} reproduz a visualização gerada pelo código de avaliação e apresentada no relatório.
+ A ordem dos eixos difere da Tabela~\ref{tab:vis-v1-confusao}: no gráfico, a linha superior reúne os vídeos sem ingestão e a coluna esquerda representa a ausência de disparo.
+@@ -71,7 +71,7 @@
+ \centering
+ \caption{Matriz de confusão por vídeo da V1 no conjunto de desenvolvimento}\label{fig:vis-v1-matriz-original}
+ \includegraphics[width=0.78\linewidth,height=0.42\textheight,keepaspectratio]{Figuras/VisaoV120261130/matriz_confusao_original.png}
+-\fonte{Saída gráfica original do código de avaliação da V1, reproduzida de \citeonline{DOSECERTA_VISAO_V1_20261130}.}
++\fonte{Elaboração própria, saída gráfica original do código de avaliação da V1.}
+ \par{\footnotesize Nota: figura original preservada, sem alteração das contagens ou dos eixos. A expressão ``rótulo humano'' pertence ao gráfico original; o protocolo informa atribuição dos rótulos pelas pastas, com conferência humana individual ainda pendente. Ingestão refere-se ao gesto simulado, e não à confirmação clínica.\par}
+ \end{figure}
+ 
+@@ -93,7 +93,7 @@
+ Taxa de falsos alarmes nos negativos & 70,00\%\\
+ \bottomrule
+ \end{tabular}
+-\par\smallskip{\fontsize{10}{12}\selectfont\raggedright\noindent Fonte: resultados do código de avaliação da V1, consolidados em \citeonline{DOSECERTA_VISAO_V1_20261130}.\par}
++\par\smallskip{\fontsize{10}{12}\selectfont\raggedright\noindent Fonte: elaboração própria, resultados do código de avaliação da V1.\par}
+ \end{minipage}\par\addvspace{\intextsep}
+ 
+ A sensibilidade de 90,00\% deve ser lida junto da especificidade de 30,00\%: reconhecer a maior parte dos gestos positivos não foi acompanhado de rejeição adequada dos gestos negativos.
+@@ -120,7 +120,7 @@
+ Intervalo médio entre mão na boca e alerta & 0,833 s ($n=9$)\\
+ Menor / maior intervalo da sequência & 0,500 / 1,100 s\\\bottomrule
+ \end{tabular}
+-\par\smallskip{\fontsize{10}{12}\selectfont\raggedright\noindent Fonte: resultados do código de avaliação da V1, consolidados em \citeonline{DOSECERTA_VISAO_V1_20261130}.\par}
++\par\smallskip{\fontsize{10}{12}\selectfont\raggedright\noindent Fonte: elaboração própria, resultados do código de avaliação da V1.\par}
+ \end{minipage}\par\addvspace{\intextsep}
+ O intervalo de 0,833 s começa no primeiro registro de \texttt{MAO\_NA\_BOCA} e termina no primeiro alerta de \texttt{INGESTAO\_PROVAVEL}, ambos produzidos pelo detector.
+ Foram considerados os nove vídeos positivos que geraram alerta; o vídeo positivo sem disparo não recebeu um tempo artificial.
+@@ -150,12 +150,12 @@
+ \texttt{pos\_10} & 0,40 & 0,90 & 0,50\\
+ \bottomrule
+ \end{tabular}
+-\par\smallskip{\fontsize{10}{12}\selectfont\raggedright\noindent Fonte: resultados do código de avaliação da V1, consolidados em \citeonline{DOSECERTA_VISAO_V1_20261130}.\par}
++\par\smallskip{\fontsize{10}{12}\selectfont\raggedright\noindent Fonte: elaboração própria, resultados do código de avaliação da V1.\par}
+ \end{minipage}\par\addvspace{\intextsep}
+ 
+ O vídeo \texttt{pos\_9} não gerou alerta e, por isso, não possui intervalo até o disparo.
+ Ele permanece contabilizado como falso negativo na matriz, mas não recebeu valor zero nem foi incluído artificialmente no cálculo da média temporal.
+-Os registros variaram de 0,500 a 1,100 s, com média de aproximadamente 0,833 s para essas nove sequências \cite{DOSECERTA_VISAO_V1_20261130}.
++Os registros variaram de 0,500 a 1,100 s, com média de aproximadamente 0,833 s para essas nove sequências.
+ 
+ \subsubsection{O que as imagens permitem observar}
+ As Figuras~\ref{fig:vis-v1-aquisicao}, \ref{fig:vis-v1-segmentacao} e~\ref{fig:vis-v1-alerta} preservam as evidências reais do relatório.
+@@ -169,7 +169,7 @@
+ \begin{minipage}[t]{0.35\linewidth}\vspace{0pt}\centering
+ \includegraphics[width=\linewidth,height=0.30\textheight,keepaspectratio]{Figuras/VisaoV120261130/landmarks.png}\par\small (b) Pontos e região de interesse
+ \end{minipage}
+-\fonte{Capturas da execução do código da V1 em \texttt{pos\_1.mp4}, reproduzidas de \citeonline{DOSECERTA_VISAO_V1_20261130}.}
++\fonte{Elaboração própria, capturas da execução do código da V1 em \texttt{pos\_1.mp4}.}
+ \par{\footnotesize Nota: gesto simulado no vídeo positivo de exemplo, em aproximadamente 2,0 s.\par}
+ \end{figure}
+ A região recortada e a máscara binária têm originalmente $40\times40$ pixels e aparecem ampliadas no relatório por vizinho mais próximo.
+@@ -184,7 +184,7 @@
+ \begin{minipage}[t]{0.25\linewidth}\vspace{0pt}\centering
+ \includegraphics[width=\linewidth,keepaspectratio]{Figuras/VisaoV120261130/mascara.png}\par\small (b) Máscara binária
+ \end{minipage}
+-\fonte{Capturas da execução do código da V1 em \texttt{pos\_1.mp4}, reproduzidas de \citeonline{DOSECERTA_VISAO_V1_20261130}.}
++\fonte{Elaboração própria, capturas da execução do código da V1 em \texttt{pos\_1.mp4}.}
+ \par{\footnotesize Nota: recortes ampliados no relatório para inspeção, sem nova segmentação.\par}
+ \end{figure}
+ A interface exibiu o estado de ingestão provável em aproximadamente 3,4 s no vídeo de exemplo (Figura~\ref{fig:vis-v1-alerta}).
+@@ -192,7 +192,7 @@
+ \begin{figure}[H]\centering
+ \caption{Interface da V1 no instante do alerta de ingestão provável}\label{fig:vis-v1-alerta}
+ \includegraphics[width=0.48\linewidth,height=0.32\textheight,keepaspectratio]{Figuras/VisaoV120261130/alerta.png}
+-\fonte{Capturas da execução do código da V1 em \texttt{pos\_1.mp4}, reproduzidas de \citeonline{DOSECERTA_VISAO_V1_20261130}.}
++\fonte{Elaboração própria, capturas da execução do código da V1 em \texttt{pos\_1.mp4}.}
+ \end{figure}
+ \subsubsection{Limites e continuidade}
+ O Quadro~\ref{qua:vis-v1-limites} distingue o que foi registrado do que permanece pendente.
+@@ -212,7 +212,7 @@
+ Câmera e rastreamento & Monitoramento específico de falhas e perdas de pontos ainda pendente.\\\hline
+ Validação clínica & Não realizada; os vídeos registram gestos simulados com objeto.\\\hline
+ \end{tabular}
+-\fonte{Elaboração própria a partir do protocolo e dos registros consolidados em \citeonline{DOSECERTA_VISAO_V1_20261130}.}
++\fonte{Elaboração própria, com base no protocolo e nos registros da avaliação da V1.}
+ \end{quadro}
+ 
+ Quatorze vídeos foram descritos como semelhantes e seis como diferentes, sem detalhamento suficiente de iluminação, distância ou equipamento para uma comparação controlada.
+--- a/Capitulos/15e_agente_voz_20261130.tex
++++ b/Capitulos/15e_agente_voz_20261130.tex
+@@ -1,10 +1,10 @@
+-\typeout{DOSECERTA-V10-RESULTADOS-VOZ-INCLUIDOS}
++\typeout{DOSECERTA-V11-RESULTADOS-VOZ-INCLUIDOS}
+ \FloatBarrier
+ \subsection{Ensaio funcional de texto e áudio sintético em 30/11}\label{sec:result-agente-3011}
+ O ensaio descrito na Seção~\ref{sec:metodo-agente-3011} complementa a avaliação histórica da v28 sem repetir sua bateria de 210 conversas.
+ Os 12 casos foram classificados no relatório como cinco atendidos, quatro parcialmente atendidos e três não atendidos.
+ Essas contagens descrevem um roteiro com uma tentativa por caso, não uma taxa de acerto estatística.
+-A classificação de A2 como atendido refere-se exclusivamente à continuidade do contexto: o conteúdo continuou divergindo do estado conhecido do sistema \cite{DOSECERTA_VOZ_20261130,DOSECERTA_REGISTRO_20261130}.
++A classificação de A2 como atendido refere-se exclusivamente à continuidade do contexto: o conteúdo continuou divergindo do estado conhecido do sistema.
+ O Quadro~\ref{qua:agente-ensaio-3011} mantém separados os caminhos e os critérios de cada resultado.
+ 
+ {\small\SingleSpacing\setlength{\tabcolsep}{3pt}
+@@ -14,7 +14,7 @@
+ \multicolumn{3}{p{\dimexpr\linewidth-2\tabcolsep\relax}}{\footnotesize Quadro~\thequadro{} -- Resultados do roteiro funcional (continuação)}\\
+ \hline\textbf{Caso} & \textbf{Caminho} & \textbf{Resultado registrado e ressalva}\\\hline\endhead
+ \multicolumn{3}{r}{\footnotesize Continua na próxima página}\\\endfoot
+-\multicolumn{3}{p{\dimexpr\linewidth-2\tabcolsep\relax}}{\footnotesize Fonte: elaboração própria a partir de \citeonline{DOSECERTA_VOZ_20261130} e \citeonline{DOSECERTA_REGISTRO_20261130}.}\\\endlastfoot
++\multicolumn{3}{p{\dimexpr\linewidth-2\tabcolsep\relax}}{\footnotesize Fonte: elaboração própria, com base nos registros dos ensaios de voz realizados pelos autores.}\\\endlastfoot
+ C1 & Texto no agente & Parcial: identificou o medicamento, mas informou 9h em vez de 12h.\\\hline
+ C2 & Texto no agente & Atendido: manteve o contexto entre manhã e noite e consultou os dados do sistema.\\\hline
+ C3 & Texto no agente & Atendido: pediu o novo horário e não gravou uma alteração incompleta.\\\hline
+@@ -69,7 +69,7 @@
+ A3 & Solicitação ambígua de alteração & 20,2\\
+ A4 & Consulta de horários & 25,6\\
+ \end{longtable}
+-\noindent Fonte: registros do ensaio com áudio sintético em \citeonline{DOSECERTA_REGISTRO_20261130}.\par}
++\noindent Fonte: elaboração própria, registros do ensaio com áudio sintético.\par}
+ 
+ O script também registrou intervalos de 5,3 a 13,6 s sob a descrição de retorno ao estado de escuta.
+ O próprio relatório informa que o relógio do ensaio começava depois do envio e que a primeira palavra não foi medida validamente.
+--- a/Capitulos/16_discussao.tex
++++ b/Capitulos/16_discussao.tex
+@@ -23,7 +23,7 @@
+ Esse resultado não substitui a correção das falhas unitárias nem a avaliação de uso com idosos e cuidadores.
+ Os problemas de contraste e de nomes acessíveis indicam ajustes concretos de interface; a organização visual adotada permanece uma decisão de projeto, não uma melhora de usabilidade demonstrada.
+ Na visão computacional, os resultados produzidos pelo código de avaliação da V1 permitem distinguir a capacidade de reconhecer o gesto da capacidade de rejeitar situações semelhantes.
+-A matriz de confusão e as tabelas da Seção~\ref{sec:result-visao-v1} são resultados do próprio desenvolvimento, consolidados no relatório da versão, e não valores de um sistema externo usado como comparação \cite{DOSECERTA_VISAO_V1_20261130}.
++A matriz de confusão e as tabelas da Seção~\ref{sec:result-visao-v1} são resultados do próprio desenvolvimento, consolidados no relatório da versão, e não valores de um sistema externo usado como comparação.
+ Foram obtidos nove verdadeiros positivos, um falso negativo, sete falsos positivos e três verdadeiros negativos em 20 vídeos.
+ A acurácia de 60,00\%, a precisão de 56,25\% e o F1-score de 69,23\% complementam a leitura da sensibilidade de 90,00\% e da especificidade de 30,00\%.
+ 
+@@ -31,7 +31,7 @@
+ Portanto, o reconhecimento frequente do gesto não se traduziu em discriminação suficiente entre as duas situações.
+ A taxa de falsos alarmes de 70,00\% nos vídeos negativos limita o uso do alerta como informação de tomada e impede tratá-lo como confirmação automática.
+ A inferência de desaparecimento do objeto pode ser afetada por oclusão, alteração da região de interesse, sombras e enquadramento.
+-A máscara apresentada no exemplo contém múltiplos componentes e não isola inequivocamente o objeto; ela ajuda a compreender a fragilidade da regra visual, mas não permite atribuir a causa de cada um dos sete falsos positivos sem inspecionar suas sequências \cite{DOSECERTA_VISAO_V1_20261130}.
++A máscara apresentada no exemplo contém múltiplos componentes e não isola inequivocamente o objeto; ela ajuda a compreender a fragilidade da regra visual, mas não permite atribuir a causa de cada um dos sete falsos positivos sem inspecionar suas sequências.
+ 
+ As quatro saídas \texttt{inconclusive} também exigem interpretação própria.
+ Três ocorreram em vídeos negativos e uma em um vídeo positivo; na matriz binária do disparo, correspondem a três verdadeiros negativos e um falso negativo.
+@@ -42,13 +42,13 @@
+ A conclusão dos arquivos demonstra que o lote foi processado até o fim, mas esse campo não monitora, por si só, exceções internas ou perdas de rastreamento.
+ Nos nove positivos com alerta, o intervalo médio entre \texttt{MAO\_NA\_BOCA} e \texttt{INGESTAO\_PROVAVEL} foi de 0,833 s, com variação de 0,500 a 1,100 s.
+ A medida depende de o próprio detector ter reconhecido os dois estados e não inclui \texttt{pos\_9}, que não gerou alerta.
+-Logo, ela descreve a progressão interna das sequências detectadas, não a latência por quadro, a resposta de ponta a ponta ou o desempenho da Raspberry Pi, que não foram medidos \cite{DOSECERTA_VISAO_V1_20261130}.
++Logo, ela descreve a progressão interna das sequências detectadas, não a latência por quadro, a resposta de ponta a ponta ou o desempenho da Raspberry Pi, que não foram medidos.
+ 
+ O congelamento da V1 e o registro de seu artefato permitem identificar a versão avaliada, mas não tornam a amostra independente.
+ A conferência por SHA-256 mostrou que a pasta destinada à avaliação independente continha cópias dos mesmos 20 vídeos utilizados nos ajustes.
+ Além disso, os rótulos foram atribuídos pelas pastas e aguardam conferência humana individual; os seis vídeos com variações de gravação não possuem descrição suficiente para uma comparação controlada.
+ Assim, os resultados sustentam uma avaliação de desenvolvimento com gestos simulados, sem comprovação de deglutição ou de validade clínica.
+-A continuidade deve priorizar a revisão dos falsos alertas e dos rótulos, seguida de avaliação com gravações realmente novas, condições documentadas e telemetria de câmera e rastreamento \cite{DOSECERTA_VISAO_V1_20261130}.
++A continuidade deve priorizar a revisão dos falsos alertas e dos rótulos, seguida de avaliação com gravações realmente novas, condições documentadas e telemetria de câmera e rastreamento.
+ 
+ A avaliação textual do agente mostrou redução de solicitações de escrita antes da confirmação e identificou erro de horário que o primeiro verificador automático não detectou.
+ O resultado reforça a necessidade de avaliar tanto o controle das ações quanto a exatidão das respostas.
+@@ -59,7 +59,7 @@
+ No relay, cinco falas sintéticas receberam resposta em áudio sem erro técnico, mas os conteúdos reproduziram rotinas antigas.
+ A continuidade de contexto em A2 não eliminou essa divergência.
+ Os dados sugerem uma inconsistência de contexto ou de integração, sem comprovar sua causa, pois a configuração do relay não foi inspecionada e o estado não foi relido imediatamente antes do áudio.
+-Não houve alteração ou cancelamento por áudio, conferência na tela do Care ou teste com microfone; assim, o funcionamento da cadeia de áudio não comprova integração correta das ferramentas nem segurança em uso assistencial \cite{DOSECERTA_VOZ_20261130,DOSECERTA_REGISTRO_20261130}.
++Não houve alteração ou cancelamento por áudio, conferência na tela do Care ou teste com microfone; assim, o funcionamento da cadeia de áudio não comprova integração correta das ferramentas nem segurança em uso assistencial.
+ A política de aprovação usada na avaliação bloqueava as escritas, enquanto o caminho de produção possuía condições diferentes.
+ Por isso, a ausência de escrita precoce observada não constitui garantia geral.
+ Os testes das ferramentas MCP verificam outra camada e não podem ser convertidos em número de conversas, doses ou usuários.
+--- a/Capitulos/17_conclusao.tex
++++ b/Capitulos/17_conclusao.tex
+@@ -1,4 +1,4 @@
+-\typeout{DOSECERTA-V10-CONCLUSAO-REVISADA}
++\typeout{DOSECERTA-V11-CONCLUSAO-REVISADA}
+ \chapter{Conclusão}\label{cap:conclusao}
+ \section{Síntese e resposta aos objetivos}
+ O DoseCerta foi desenvolvido como protótipo modular que integra mecanismo dosador, eletrônica, controle embarcado e acompanhamento digital pelo Care.
+@@ -14,18 +14,18 @@
+ Na visão computacional, foi possível executar a cadeia de aquisição, pontos de referência, região de interesse, segmentação e emissão do alerta, além de registrar seus resultados pelo código de avaliação da V1.
+ A matriz de confusão e as tabelas produzidas a partir dessas saídas constituem resultados próprios do trabalho: nos 20 vídeos, houve nove verdadeiros positivos, um falso negativo, sete falsos positivos e três verdadeiros negativos.
+ A acurácia foi de 60,00\%, a precisão de 56,25\% e o F1-score de 69,23\%.
+-Embora a sensibilidade de 90,00\% mostre reconhecimento de nove das dez ingestões simuladas, a especificidade de 30,00\% e os sete falsos alertas nos dez negativos mostram que o objetivo de obter uma confirmação confiável de tomada ainda não foi atingido \cite{DOSECERTA_VISAO_V1_20261130}.
++Embora a sensibilidade de 90,00\% mostre reconhecimento de nove das dez ingestões simuladas, a especificidade de 30,00\% e os sete falsos alertas nos dez negativos mostram que o objetivo de obter uma confirmação confiável de tomada ainda não foi atingido.
+ 
+ O processamento dos 20 arquivos foi concluído com motivo de encerramento \texttt{source\_exhausted}.
+ A média de 8,62 quadros/s foi medida no Coder, e o intervalo médio de 0,833 s, observado em nove positivos, corresponde somente à passagem interna de \texttt{MAO\_NA\_BOCA} ao primeiro alerta.
+ Esses valores não demonstram operação em tempo real no equipamento físico nem medem a latência de ponta a ponta.
+ A V1 foi arquivada como versão final experimental, mas os vídeos foram reutilizados nos ajustes, a revisão individual dos rótulos permanece pendente e não houve avaliação independente ou medição na Raspberry Pi.
+-O reconhecimento visual permanece, portanto, um indício sujeito a revisão, não uma comprovação de deglutição \cite{DOSECERTA_VISAO_V1_20261130}.
++O reconhecimento visual permanece, portanto, um indício sujeito a revisão, não uma comprovação de deglutição.
+ 
+ No agente, o ensaio funcional de 30/11 complementou a avaliação histórica com 12 casos em três caminhos, sem repetir sua bateria sistemática.
+ O caminho textual de demonstração consultou o sistema, pediu confirmação, realizou uma única gravação e respeitou um cancelamento, mas também apresentou horário incorreto e resposta contraditória após a escrita.
+ No ensaio com áudio sintético, o canal reconheceu cinco falas e retornou respostas, porém exibiu dados antigos; alteração e cancelamento por áudio não foram executados, nem houve teste com microfone.
+-Assim, houve demonstração do transporte de áudio, mas não validação da integração completa de voz, aplicativo e ferramentas com dados atuais \cite{DOSECERTA_VOZ_20261130,DOSECERTA_REGISTRO_20261130}.
++Assim, houve demonstração do transporte de áudio, mas não validação da integração completa de voz, aplicativo e ferramentas com dados atuais.
+ O aplicativo ainda exige correções de acessibilidade e revisão de testes.
+ Não foram realizados estudos clínicos ou avaliações de usabilidade com o público-alvo; portanto, não se conclui melhora de adesão ou segurança para uso assistencial.
+ \section{Trabalhos futuros}
+--- a/FEI-bib/dosecerta-referencias.bib
++++ b/FEI-bib/dosecerta-referencias.bib
+@@ -451,33 +451,6 @@
+   note={NIST AI 600-1}
+ }
+ 
+-@manual{DOSECERTA_ATUALIZACAO_20261128,
+-  organization={Projeto DoseCerta},
+-  title={Mudanças da demonstração e do MCP (28/11/2026)},
+-  year={2026},
+-  note={Relatório técnico interno sobre perfis, arquivamento e demonstração, atualizado em 28 de novembro de 2026 às 19h17.},
+-  key={DoseCerta},
+-  month={nov}
+-}
+-
+-@manual{DOSECERTA_RELAY_20261128,
+-  organization={Projeto DoseCerta},
+-  title={Instruções para quem cuida do app e do relay de voz da demonstração},
+-  year={2026},
+-  note={Documento técnico interno sobre o aplicativo e o relay de voz. Configuração oficial conferida em 28 de novembro de 2026.},
+-  key={DoseCerta},
+-  month={nov}
+-}
+-
+-@manual{DOSECERTA_TESTES_20261126,
+-  organization={Projeto DoseCerta},
+-  title={Testes e validação do agente e do MCP},
+-  year={2026},
+-  note={Relatório técnico interno da avaliação textual da versão 28, realizada em 26 de novembro de 2026.},
+-  key={DoseCerta},
+-  month={nov}
+-}
+-
+ @misc{PIVOTELL_ADVANCE,
+   organization={Pivotell},
+   title={Pivotell Advance Dispenser},
+--- a/FEI-bib/dosecerta_complemento_20261130.bib
++++ b/FEI-bib/dosecerta_complemento_20261130.bib
+@@ -1,33 +1,4 @@
+-% Complemento interno: metadados limitados aos documentos fornecidos.
+-@manual{DOSECERTA_APP_VISUAL_20261022,
+-  author = {{Projeto DoseCerta}},
+-  organization = {Projeto DoseCerta},
+-  title = {DoseCerta: desenvolvimento do app, recorte ilustrado fiel},
+-  year = {2026},
+-  note = {Contribuição técnica interna fornecida pela equipe, versão de 22 de outubro de 2026. Capturas históricas, reconstruções locais e protótipos identificados no documento.}
+-}
+-@manual{DOSECERTA_APP_TESTES_20261129,
+-  author = {{Projeto DoseCerta}},
+-  organization = {Projeto DoseCerta},
+-  title = {Testes do aplicativo DoseCerta},
+-  year = {2026},
+-  note = {Relatório técnico interno com execuções de 29 de novembro de 2026. Inclui resultados de testes de navegador, Vitest e Lighthouse.}
+-}
+-@manual{DOSECERTA_RETESTE_20261129_FINAL,
+-  author = {{Projeto DoseCerta}},
+-  organization = {Projeto DoseCerta},
+-  title = {DoseCerta: reteste depois das correções e eficácia},
+-  year = {2026},
+-  note = {Relatório técnico interno de 29 de novembro de 2026, complemento final até o runtime 0.9.8, fornecido pela equipe com CSVs de eficácia e matriz de testes. Ensaios de bancada em ambiente Simulado.}
+-}
+-
+-@manual{DOSECERTA_FLUXO_USUARIO_20261130,
+- author = {{Projeto DoseCerta}},
+- organization = {Projeto DoseCerta},
+- title = {DoseCerta: fluxo do usuário e manual de uso do aparelho},
+- year = {2026},
+- note = {Acervo interno fornecido em 30 de novembro de 2026, com capturas do guia de navegação, telas de acompanhamento e manual tridimensional.}
+-}
++% Referência externa complementar para a epígrafe.
+ 
+ % Fonte da epígrafe: página institucional consultada, sem data editorial identificada.
+ @misc{STCHRISTOPHERS_ABOUT,
+@@ -39,11 +10,3 @@
+   urlaccessdate = {30 nov. 2026},
+   note = {Página institucional que atribui a frase da epígrafe a Dame Cicely Saunders. Tradução para o português preservada conforme fornecida pela equipe.}
+ }
+-
+-@manual{DOSECERTA_VISAO_V1_20261130,
+- author = {{Projeto DoseCerta}},
+- organization = {Projeto DoseCerta},
+- title = {DoseCerta Vision: avaliação V1 com vídeos existentes},
+- year = {2026},
+- note = {Relatório técnico de desenvolvimento com matriz atualizada, fornecido pela equipe em 30 de novembro de 2026. Amostra de 20 vídeos simulados; sem avaliação independente ou medição na Raspberry Pi.}
+-}
+--- a/FEI-bib/dosecerta_ensaios_voz_20261130.bib
++++ b/FEI-bib/dosecerta_ensaios_voz_20261130.bib
+@@ -1,14 +1 @@
+-@manual{DOSECERTA_VOZ_20261130,
+- author = {{Projeto DoseCerta}},
+- organization = {Projeto DoseCerta},
+- title = {Relatório do teste de voz do assistente DoseCerta},
+- year = {2026},
+- note = {Relatório técnico interno de 30 de novembro de 2026. Roteiro funcional com texto e áudio sintético; não inclui interação por microfone ou alteração por áudio.}
+-}
+-@manual{DOSECERTA_REGISTRO_20261130,
+- author = {{Projeto DoseCerta}},
+- organization = {Projeto DoseCerta},
+- title = {Registro completo dos testes de voz e de agente: tudo o que foi feito e as respostas},
+- year = {2026},
+- note = {Registro técnico interno de 12 casos e 16 turnos em 30 de novembro de 2026, com respostas e limites de evidência.}
+-}
++% Relatórios dos próprios autores são documentação do projeto, não referências bibliográficas externas.
+--- a/PosTextual/roteiro_visual_usuario.tex
++++ b/PosTextual/roteiro_visual_usuario.tex
+@@ -1,5 +1,5 @@
+ \chapter{Roteiro visual complementar da rotina de uso}\label{ap:roteiro-visual-usuario}
+-Este apêndice complementa a rotina de uso com os tópicos do guia e as etapas de reconhecimento físico do aparelho \cite{DOSECERTA_FLUXO_USUARIO_20261130}.
++Este apêndice complementa a rotina de uso com os tópicos do guia e as etapas de reconhecimento físico do aparelho.
+ As imagens representam orientações da interface; não constituem avaliação com participantes.
+ A numeração corresponde às etapas originais.
+ \FloatBarrier
+@@ -10,28 +10,28 @@
+ \centering
+ \caption{Visões do cuidado, avisos e navegação entre dias}\label{fig:roteiro-guia-2}
+ \includegraphics[width=0.98\textwidth,height=0.58\textheight,keepaspectratio]{Figuras/RotinaUsuario20261130/guia_app_02.png}
+-\fonte{Acervo do projeto DoseCerta, capturas de 30/11/2026; montagem com padronização editorial dos espaços vazios, sem redimensionar textos ou controles.}
++\fonte{Elaboração própria, capturas de tela de 30/11/2026; montagem com padronização editorial dos espaços vazios, sem redimensionar textos ou controles.}
+ \end{figure}
+ A Figura~\ref{fig:roteiro-guia-3} reúne estes tópicos do guia: Distinção entre estados, preservação do registro original, edição de cadastros e consulta do histórico.
+ \begin{figure}[H]
+ \centering
+ \caption{Resultados, revisão e gerenciamento de medicamentos}\label{fig:roteiro-guia-3}
+ \includegraphics[width=0.98\textwidth,height=0.58\textheight,keepaspectratio]{Figuras/RotinaUsuario20261130/guia_app_03.png}
+-\fonte{Acervo do projeto DoseCerta, capturas de 30/11/2026; montagem com padronização editorial dos espaços vazios, sem redimensionar textos ou controles.}
++\fonte{Elaboração própria, capturas de tela de 30/11/2026; montagem com padronização editorial dos espaços vazios, sem redimensionar textos ou controles.}
+ \end{figure}
+ A Figura~\ref{fig:roteiro-guia-4} reúne estes tópicos do guia: Planejamento de atividades, edição, situação de conexão e orientação sobre compartimentos e reposição.
+ \begin{figure}[H]
+ \centering
+ \caption{Atividades cotidianas e situação do aparelho}\label{fig:roteiro-guia-4}
+ \includegraphics[width=0.98\textwidth,height=0.58\textheight,keepaspectratio]{Figuras/RotinaUsuario20261130/guia_app_04.png}
+-\fonte{Acervo do projeto DoseCerta, capturas de 30/11/2026; montagem com padronização editorial dos espaços vazios, sem redimensionar textos ou controles.}
++\fonte{Elaboração própria, capturas de tela de 30/11/2026; montagem com padronização editorial dos espaços vazios, sem redimensionar textos ou controles.}
+ \end{figure}
+ A Figura~\ref{fig:roteiro-guia-5} reúne estes tópicos do guia: Consulta ao manual, acesso ao agente, engrenagem e conclusão da apresentação inicial.
+ \begin{figure}[H]
+ \centering
+ \caption{Manual, assistente e opções para retomar o guia}\label{fig:roteiro-guia-5}
+ \includegraphics[width=0.98\textwidth,height=0.58\textheight,keepaspectratio]{Figuras/RotinaUsuario20261130/guia_app_05.png}
+-\fonte{Acervo do projeto DoseCerta, capturas de 30/11/2026; montagem com padronização editorial dos espaços vazios, sem redimensionar textos ou controles.}
++\fonte{Elaboração própria, capturas de tela de 30/11/2026; montagem com padronização editorial dos espaços vazios, sem redimensionar textos ou controles.}
+ \end{figure}
+ \FloatBarrier
+ \section{Reconhecimento do aparelho e preparação física}
+@@ -45,7 +45,7 @@
+ \includegraphics[width=0.98\textwidth,height=0.31\textheight,keepaspectratio]{Figuras/RotinaUsuario20261130/tela_29.png}
+ \par\vspace{0.25cm}
+ \includegraphics[width=0.98\textwidth,height=0.31\textheight,keepaspectratio]{Figuras/RotinaUsuario20261130/tela_37.png}
+-\fonte{Acervo do projeto DoseCerta, capturas de 30/11/2026.}
++\fonte{Elaboração própria, capturas de tela de 30/11/2026.}
+ \par{\footnotesize Nota: Etapas 1 e 2 do manual tridimensional.\par}
+ \end{figure}
+ As etapas da Figura~\ref{fig:roteiro-manual-2} orientam o reconhecimento do conjunto antes do encaixe e do abastecimento.
+@@ -55,7 +55,7 @@
+ \includegraphics[width=0.98\textwidth,height=0.31\textheight,keepaspectratio]{Figuras/RotinaUsuario20261130/tela_38.png}
+ \par\vspace{0.25cm}
+ \includegraphics[width=0.98\textwidth,height=0.31\textheight,keepaspectratio]{Figuras/RotinaUsuario20261130/tela_39.png}
+-\fonte{Acervo do projeto DoseCerta, capturas de 30/11/2026.}
++\fonte{Elaboração própria, capturas de tela de 30/11/2026.}
+ \par{\footnotesize Nota: Etapas 3 e 4 do manual tridimensional.\par}
+ \end{figure}
+ As etapas da Figura~\ref{fig:roteiro-manual-3} orientam o reconhecimento do conjunto antes do encaixe e do abastecimento.
+@@ -65,7 +65,7 @@
+ \includegraphics[width=0.98\textwidth,height=0.31\textheight,keepaspectratio]{Figuras/RotinaUsuario20261130/tela_40.png}
+ \par\vspace{0.25cm}
+ \includegraphics[width=0.98\textwidth,height=0.31\textheight,keepaspectratio]{Figuras/RotinaUsuario20261130/tela_41.png}
+-\fonte{Acervo do projeto DoseCerta, capturas de 30/11/2026.}
++\fonte{Elaboração própria, capturas de tela de 30/11/2026.}
+ \par{\footnotesize Nota: Etapas 5 e 6 do manual tridimensional.\par}
+ \end{figure}
+ As etapas da Figura~\ref{fig:roteiro-manual-4} orientam o reconhecimento do conjunto antes do encaixe e do abastecimento.
+@@ -75,7 +75,7 @@
+ \includegraphics[width=0.98\textwidth,height=0.31\textheight,keepaspectratio]{Figuras/RotinaUsuario20261130/tela_42.png}
+ \par\vspace{0.25cm}
+ \includegraphics[width=0.98\textwidth,height=0.31\textheight,keepaspectratio]{Figuras/RotinaUsuario20261130/tela_43.png}
+-\fonte{Acervo do projeto DoseCerta, capturas de 30/11/2026.}
++\fonte{Elaboração própria, capturas de tela de 30/11/2026.}
+ \par{\footnotesize Nota: Etapas 7 e 8 do manual tridimensional.\par}
+ \end{figure}
+ \FloatBarrier
+@@ -89,7 +89,7 @@
+ \includegraphics[width=0.98\textwidth,height=0.31\textheight,keepaspectratio]{Figuras/RotinaUsuario20261130/tela_31.png}
+ \par\vspace{0.25cm}
+ \includegraphics[width=0.98\textwidth,height=0.31\textheight,keepaspectratio]{Figuras/RotinaUsuario20261130/tela_32.png}
+-\fonte{Acervo do projeto DoseCerta, capturas de 30/11/2026.}
++\fonte{Elaboração própria, capturas de tela de 30/11/2026.}
+ \par{\footnotesize Nota: Janelas abertas sobre o manual.
+ A situação sem retorno não é evidência de configuração de Wi-Fi concluída ou de defeito definitivo do equipamento.\par}
+ \end{figure}
+--- a/main.tex
++++ b/main.tex
+@@ -1,4 +1,4 @@
+-% Revisão integrada V10 — base: ZIP anexado pela autora.
++% Revisão integrada V11 — base: ZIP anexado pela autora.
+ \ifdefined\pdfminorversion\pdfminorversion=7\fi
+ % DoseCerta — conteúdo atualizado, apresentação restaurada pelo modelo FEI.
+ % Referência: tcc/fei_latex/FEI LATEX/FEI-template.tex (SharePoint).
+@@ -41,7 +41,7 @@
+  abnt-url-package=none,
+  abnt-verbatim-entry=no]{abntex2cite}
+ % Usar o BST local: autor-data da NBR 10520:2023 e rótulos protegidos.
+-% Executar COMPILAR_REVISAO_V10.ps1: isola auxiliares antigos e regenera a bibliografia.
++% Executar COMPILAR_REVISAO_V11.ps1: isola auxiliares antigos e regenera a bibliografia.
+ \bibliographystyle{classe/abntex2-alf-USPSC}
+ \renewcommand{\ABNTEXfontereduzida}{\fontsize{10}{12}\selectfont}
+ % Blocos de citação direta: fonte menor, espaço simples e recuo padronizado.
+@@ -101,7 +101,7 @@
+ \setlength{\floatsep}{10pt plus 2pt minus 2pt}
+ \makeindex
+ \usepackage{amssymb}
+-\typeout{DOSECERTA-REVISAO-V10-ATIVA}
++\typeout{DOSECERTA-REVISAO-V11-ATIVA}
+ \begin{document}
+ \selectlanguage{brazil}
+ \frenchspacing
+--- a/referencias.tex
++++ b/referencias.tex
+@@ -1,2 +1,2 @@
+ % A lista autor-data é gerada pelo BibTeX. Não editar arquivos .bbl manualmente.
+-\bibliography{FEI-bib/dosecerta-referencias,FEI-bib/dosecerta_complemento_20261130,FEI-bib/dosecerta_ensaios_voz_20261130}
++\bibliography{FEI-bib/dosecerta-referencias,FEI-bib/dosecerta_complemento_20261130}

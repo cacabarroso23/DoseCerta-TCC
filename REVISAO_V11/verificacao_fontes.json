@@ -1,0 +1,786 @@
+{
+  "revisao": "V11",
+  "tipo": "estática, sem compilação LaTeX",
+  "fontes_ativos": [
+    "main.tex",
+    "FEI-pre-textual.tex",
+    "dosecerta_estrutura_capitulos.tex",
+    "PreTextual/folhadeaprovacao.tex",
+    "PreTextual/dedicatoria.tex",
+    "PreTextual/agradecimentos.tex",
+    "PreTextual/epigrafe.tex",
+    "PreTextual/resumo.tex",
+    "PreTextual/abstract.tex",
+    "PreTextual/abreviaturas_siglas.tex",
+    "PreTextual/simbolos.tex",
+    "Capitulos/01_introducao.tex",
+    "Capitulos/02_base_teorica.tex",
+    "Capitulos/02a_problematica.tex",
+    "Capitulos/03_estado_da_arte.tex",
+    "Capitulos/02d_armazenamento.tex",
+    "Capitulos/02_fundamentacao.tex",
+    "Capitulos/02c_diretrizes.tex",
+    "Capitulos/03_metodo_integrado.tex",
+    "Capitulos/04_metodologia.tex",
+    "Capitulos/05_requisitos.tex",
+    "Capitulos/06_arquitetura.tex",
+    "Capitulos/07_projeto_mecanico.tex",
+    "Capitulos/07a_proposta_armazenamento.tex",
+    "Capitulos/08_projeto_eletronico.tex",
+    "Capitulos/09_embarcados.tex",
+    "Capitulos/10_backend.tex",
+    "Capitulos/10b_dados_rastreabilidade.tex",
+    "Capitulos/11_aplicativo.tex",
+    "Capitulos/11a_concepcao_visual.tex",
+    "Capitulos/11b_rotina_usuario.tex",
+    "Capitulos/12_visao_computacional.tex",
+    "Capitulos/13_agente_ia.tex",
+    "Capitulos/14_testes.tex",
+    "Capitulos/14b_metodo_app.tex",
+    "Capitulos/14c_metodo_agente_20261130.tex",
+    "Capitulos/04_resultados_discussao.tex",
+    "Capitulos/15_resultados.tex",
+    "Capitulos/15b_reteste_rede_20261129.tex",
+    "Capitulos/15c_resultados_app.tex",
+    "Capitulos/18_atualizacoes_demo.tex",
+    "Capitulos/15e_agente_voz_20261130.tex",
+    "Capitulos/15d_visao_v1.tex",
+    "Capitulos/16_discussao.tex",
+    "Capitulos/17_conclusao.tex",
+    "Capitulos/17a_validacao_armazenamento.tex",
+    "referencias.tex",
+    "PosTextual/apendices.tex",
+    "Capitulos/tabela_ensaios.tex",
+    "Capitulos/tabela_ensaios_simulado.tex",
+    "PosTextual/roteiro_visual_usuario.tex",
+    "PosTextual/esquema_documental.tex",
+    "PosTextual/eletrica_detalhada.tex",
+    "PosTextual/desenhos_v75.tex",
+    "PosTextual/anexos.tex"
+  ],
+  "total_fontes_ativos": 55,
+  "total_rotulos": 198,
+  "total_referencias": 202,
+  "total_assets_incluidos": 104,
+  "total_imagens_decodificadas": 180,
+  "total_citacoes": 69,
+  "total_verificacoes": 143,
+  "falhas": [],
+  "verificacoes": [
+    {
+      "verificacao": "Ponto de entrada marcado como V11",
+      "aprovado": true,
+      "detalhe": ""
+    },
+    {
+      "verificacao": "Fonte ativa: Capitulos/14c_metodo_agente_20261130.tex",
+      "aprovado": true,
+      "detalhe": ""
+    },
+    {
+      "verificacao": "Fonte ativa: Capitulos/15e_agente_voz_20261130.tex",
+      "aprovado": true,
+      "detalhe": ""
+    },
+    {
+      "verificacao": "Fonte ativa: Capitulos/16_discussao.tex",
+      "aprovado": true,
+      "detalhe": ""
+    },
+    {
+      "verificacao": "Fonte ativa: Capitulos/17_conclusao.tex",
+      "aprovado": true,
+      "detalhe": ""
+    },
+    {
+      "verificacao": "Fonte ativa: PreTextual/resumo.tex",
+      "aprovado": true,
+      "detalhe": ""
+    },
+    {
+      "verificacao": "Fonte ativa: PreTextual/abstract.tex",
+      "aprovado": true,
+      "detalhe": ""
+    },
+    {
+      "verificacao": "Método de voz incluído uma única vez",
+      "aprovado": true,
+      "detalhe": ""
+    },
+    {
+      "verificacao": "Resultados de voz incluídos uma única vez",
+      "aprovado": true,
+      "detalhe": ""
+    },
+    {
+      "verificacao": "Chaves balanceadas: main.tex",
+      "aprovado": true,
+      "detalhe": ""
+    },
+    {
+      "verificacao": "Ambientes balanceados: main.tex",
+      "aprovado": true,
+      "detalhe": ""
+    },
+    {
+      "verificacao": "Chaves balanceadas: FEI-pre-textual.tex",
+      "aprovado": true,
+      "detalhe": ""
+    },
+    {
+      "verificacao": "Ambientes balanceados: FEI-pre-textual.tex",
+      "aprovado": true,
+      "detalhe": ""
+    },
+    {
+      "verificacao": "Chaves balanceadas: dosecerta_estrutura_capitulos.tex",
+      "aprovado": true,
+      "detalhe": ""
+    },
+    {
+      "verificacao": "Ambientes balanceados: dosecerta_estrutura_capitulos.tex",
+      "aprovado": true,
+      "detalhe": ""
+    },
+    {
+      "verificacao": "Chaves balanceadas: PreTextual/folhadeaprovacao.tex",
+      "aprovado": true,
+      "detalhe": ""
+    },
+    {
+      "verificacao": "Ambientes balanceados: PreTextual/folhadeaprovacao.tex",
+      "aprovado": true,
+      "detalhe": ""
+    },
+    {
+      "verificacao": "Chaves balanceadas: PreTextual/dedicatoria.tex",
+      "aprovado": true,
+      "detalhe": ""
+    },
+    {
+      "verificacao": "Ambientes balanceados: PreTextual/dedicatoria.tex",
+      "aprovado": true,
+      "detalhe": ""
+    },
+    {
+      "verificacao": "Chaves balanceadas: PreTextual/agradecimentos.tex",
+      "aprovado": true,
+      "detalhe": ""
+    },
+    {
+      "verificacao": "Ambientes balanceados: PreTextual/agradecimentos.tex",
+      "aprovado": true,
+      "detalhe": ""
+    },
+    {
+      "verificacao": "Chaves balanceadas: PreTextual/epigrafe.tex",
+      "aprovado": true,
+      "detalhe": ""
+    },
+    {
+      "verificacao": "Ambientes balanceados: PreTextual/epigrafe.tex",
+      "aprovado": true,
+      "detalhe": ""
+    },
+    {
+      "verificacao": "Chaves balanceadas: PreTextual/resumo.tex",
+      "aprovado": true,
+      "detalhe": ""
+    },
+    {
+      "verificacao": "Ambientes balanceados: PreTextual/resumo.tex",
+      "aprovado": true,
+      "detalhe": ""
+    },
+    {
+      "verificacao": "Chaves balanceadas: PreTextual/abstract.tex",
+      "aprovado": true,
+      "detalhe": ""
+    },
+    {
+      "verificacao": "Ambientes balanceados: PreTextual/abstract.tex",
+      "aprovado": true,
+      "detalhe": ""
+    },
+    {
+      "verificacao": "Chaves balanceadas: PreTextual/abreviaturas_siglas.tex",
+      "aprovado": true,
+      "detalhe": ""
+    },
+    {
+      "verificacao": "Ambientes balanceados: PreTextual/abreviaturas_siglas.tex",
+      "aprovado": true,
+      "detalhe": ""
+    },
+    {
+      "verificacao": "Chaves balanceadas: PreTextual/simbolos.tex",
+      "aprovado": true,
+      "detalhe": ""
+    },
+    {
+      "verificacao": "Ambientes balanceados: PreTextual/simbolos.tex",
+      "aprovado": true,
+      "detalhe": ""
+    },
+    {
+      "verificacao": "Chaves balanceadas: Capitulos/01_introducao.tex",
+      "aprovado": true,
+      "detalhe": ""
+    },
+    {
+      "verificacao": "Ambientes balanceados: Capitulos/01_introducao.tex",
+      "aprovado": true,
+      "detalhe": ""
+    },
+    {
+      "verificacao": "Chaves balanceadas: Capitulos/02_base_teorica.tex",
+      "aprovado": true,
+      "detalhe": ""
+    },
+    {
+      "verificacao": "Ambientes balanceados: Capitulos/02_base_teorica.tex",
+      "aprovado": true,
+      "detalhe": ""
+    },
+    {
+      "verificacao": "Chaves balanceadas: Capitulos/02a_problematica.tex",
+      "aprovado": true,
+      "detalhe": ""
+    },
+    {
+      "verificacao": "Ambientes balanceados: Capitulos/02a_problematica.tex",
+      "aprovado": true,
+      "detalhe": ""
+    },
+    {
+      "verificacao": "Chaves balanceadas: Capitulos/03_estado_da_arte.tex",
+      "aprovado": true,
+      "detalhe": ""
+    },
+    {
+      "verificacao": "Ambientes balanceados: Capitulos/03_estado_da_arte.tex",
+      "aprovado": true,
+      "detalhe": ""
+    },
+    {
+      "verificacao": "Chaves balanceadas: Capitulos/02d_armazenamento.tex",
+      "aprovado": true,
+      "detalhe": ""
+    },
+    {
+      "verificacao": "Ambientes balanceados: Capitulos/02d_armazenamento.tex",
+      "aprovado": true,
+      "detalhe": ""
+    },
+    {
+      "verificacao": "Chaves balanceadas: Capitulos/02_fundamentacao.tex",
+      "aprovado": true,
+      "detalhe": ""
+    },
+    {
+      "verificacao": "Ambientes balanceados: Capitulos/02_fundamentacao.tex",
+      "aprovado": true,
+      "detalhe": ""
+    },
+    {
+      "verificacao": "Chaves balanceadas: Capitulos/02c_diretrizes.tex",
+      "aprovado": true,
+      "detalhe": ""
+    },
+    {
+      "verificacao": "Ambientes balanceados: Capitulos/02c_diretrizes.tex",
+      "aprovado": true,
+      "detalhe": ""
+    },
+    {
+      "verificacao": "Chaves balanceadas: Capitulos/03_metodo_integrado.tex",
+      "aprovado": true,
+      "detalhe": ""
+    },
+    {
+      "verificacao": "Ambientes balanceados: Capitulos/03_metodo_integrado.tex",
+      "aprovado": true,
+      "detalhe": ""
+    },
+    {
+      "verificacao": "Chaves balanceadas: Capitulos/04_metodologia.tex",
+      "aprovado": true,
+      "detalhe": ""
+    },
+    {
+      "verificacao": "Ambientes balanceados: Capitulos/04_metodologia.tex",
+      "aprovado": true,
+      "detalhe": ""
+    },
+    {
+      "verificacao": "Chaves balanceadas: Capitulos/05_requisitos.tex",
+      "aprovado": true,
+      "detalhe": ""
+    },
+    {
+      "verificacao": "Ambientes balanceados: Capitulos/05_requisitos.tex",
+      "aprovado": true,
+      "detalhe": ""
+    },
+    {
+      "verificacao": "Chaves balanceadas: Capitulos/06_arquitetura.tex",
+      "aprovado": true,
+      "detalhe": ""
+    },
+    {
+      "verificacao": "Ambientes balanceados: Capitulos/06_arquitetura.tex",
+      "aprovado": true,
+      "detalhe": ""
+    },
+    {
+      "verificacao": "Chaves balanceadas: Capitulos/07_projeto_mecanico.tex",
+      "aprovado": true,
+      "detalhe": ""
+    },
+    {
+      "verificacao": "Ambientes balanceados: Capitulos/07_projeto_mecanico.tex",
+      "aprovado": true,
+      "detalhe": ""
+    },
+    {
+      "verificacao": "Chaves balanceadas: Capitulos/07a_proposta_armazenamento.tex",
+      "aprovado": true,
+      "detalhe": ""
+    },
+    {
+      "verificacao": "Ambientes balanceados: Capitulos/07a_proposta_armazenamento.tex",
+      "aprovado": true,
+      "detalhe": ""
+    },
+    {
+      "verificacao": "Chaves balanceadas: Capitulos/08_projeto_eletronico.tex",
+      "aprovado": true,
+      "detalhe": ""
+    },
+    {
+      "verificacao": "Ambientes balanceados: Capitulos/08_projeto_eletronico.tex",
+      "aprovado": true,
+      "detalhe": ""
+    },
+    {
+      "verificacao": "Chaves balanceadas: Capitulos/09_embarcados.tex",
+      "aprovado": true,
+      "detalhe": ""
+    },
+    {
+      "verificacao": "Ambientes balanceados: Capitulos/09_embarcados.tex",
+      "aprovado": true,
+      "detalhe": ""
+    },
+    {
+      "verificacao": "Chaves balanceadas: Capitulos/10_backend.tex",
+      "aprovado": true,
+      "detalhe": ""
+    },
+    {
+      "verificacao": "Ambientes balanceados: Capitulos/10_backend.tex",
+      "aprovado": true,
+      "detalhe": ""
+    },
+    {
+      "verificacao": "Chaves balanceadas: Capitulos/10b_dados_rastreabilidade.tex",
+      "aprovado": true,
+      "detalhe": ""
+    },
+    {
+      "verificacao": "Ambientes balanceados: Capitulos/10b_dados_rastreabilidade.tex",
+      "aprovado": true,
+      "detalhe": ""
+    },
+    {
+      "verificacao": "Chaves balanceadas: Capitulos/11_aplicativo.tex",
+      "aprovado": true,
+      "detalhe": ""
+    },
+    {
+      "verificacao": "Ambientes balanceados: Capitulos/11_aplicativo.tex",
+      "aprovado": true,
+      "detalhe": ""
+    },
+    {
+      "verificacao": "Chaves balanceadas: Capitulos/11a_concepcao_visual.tex",
+      "aprovado": true,
+      "detalhe": ""
+    },
+    {
+      "verificacao": "Ambientes balanceados: Capitulos/11a_concepcao_visual.tex",
+      "aprovado": true,
+      "detalhe": ""
+    },
+    {
+      "verificacao": "Chaves balanceadas: Capitulos/11b_rotina_usuario.tex",
+      "aprovado": true,
+      "detalhe": ""
+    },
+    {
+      "verificacao": "Ambientes balanceados: Capitulos/11b_rotina_usuario.tex",
+      "aprovado": true,
+      "detalhe": ""
+    },
+    {
+      "verificacao": "Chaves balanceadas: Capitulos/12_visao_computacional.tex",
+      "aprovado": true,
+      "detalhe": ""
+    },
+    {
+      "verificacao": "Ambientes balanceados: Capitulos/12_visao_computacional.tex",
+      "aprovado": true,
+      "detalhe": ""
+    },
+    {
+      "verificacao": "Chaves balanceadas: Capitulos/13_agente_ia.tex",
+      "aprovado": true,
+      "detalhe": ""
+    },
+    {
+      "verificacao": "Ambientes balanceados: Capitulos/13_agente_ia.tex",
+      "aprovado": true,
+      "detalhe": ""
+    },
+    {
+      "verificacao": "Chaves balanceadas: Capitulos/14_testes.tex",
+      "aprovado": true,
+      "detalhe": ""
+    },
+    {
+      "verificacao": "Ambientes balanceados: Capitulos/14_testes.tex",
+      "aprovado": true,
+      "detalhe": ""
+    },
+    {
+      "verificacao": "Chaves balanceadas: Capitulos/14b_metodo_app.tex",
+      "aprovado": true,
+      "detalhe": ""
+    },
+    {
+      "verificacao": "Ambientes balanceados: Capitulos/14b_metodo_app.tex",
+      "aprovado": true,
+      "detalhe": ""
+    },
+    {
+      "verificacao": "Chaves balanceadas: Capitulos/14c_metodo_agente_20261130.tex",
+      "aprovado": true,
+      "detalhe": ""
+    },
+    {
+      "verificacao": "Ambientes balanceados: Capitulos/14c_metodo_agente_20261130.tex",
+      "aprovado": true,
+      "detalhe": ""
+    },
+    {
+      "verificacao": "Chaves balanceadas: Capitulos/04_resultados_discussao.tex",
+      "aprovado": true,
+      "detalhe": ""
+    },
+    {
+      "verificacao": "Ambientes balanceados: Capitulos/04_resultados_discussao.tex",
+      "aprovado": true,
+      "detalhe": ""
+    },
+    {
+      "verificacao": "Chaves balanceadas: Capitulos/15_resultados.tex",
+      "aprovado": true,
+      "detalhe": ""
+    },
+    {
+      "verificacao": "Ambientes balanceados: Capitulos/15_resultados.tex",
+      "aprovado": true,
+      "detalhe": ""
+    },
+    {
+      "verificacao": "Chaves balanceadas: Capitulos/15b_reteste_rede_20261129.tex",
+      "aprovado": true,
+      "detalhe": ""
+    },
+    {
+      "verificacao": "Ambientes balanceados: Capitulos/15b_reteste_rede_20261129.tex",
+      "aprovado": true,
+      "detalhe": ""
+    },
+    {
+      "verificacao": "Chaves balanceadas: Capitulos/15c_resultados_app.tex",
+      "aprovado": true,
+      "detalhe": ""
+    },
+    {
+      "verificacao": "Ambientes balanceados: Capitulos/15c_resultados_app.tex",
+      "aprovado": true,
+      "detalhe": ""
+    },
+    {
+      "verificacao": "Chaves balanceadas: Capitulos/18_atualizacoes_demo.tex",
+      "aprovado": true,
+      "detalhe": ""
+    },
+    {
+      "verificacao": "Ambientes balanceados: Capitulos/18_atualizacoes_demo.tex",
+      "aprovado": true,
+      "detalhe": ""
+    },
+    {
+      "verificacao": "Chaves balanceadas: Capitulos/15e_agente_voz_20261130.tex",
+      "aprovado": true,
+      "detalhe": ""
+    },
+    {
+      "verificacao": "Ambientes balanceados: Capitulos/15e_agente_voz_20261130.tex",
+      "aprovado": true,
+      "detalhe": ""
+    },
+    {
+      "verificacao": "Chaves balanceadas: Capitulos/15d_visao_v1.tex",
+      "aprovado": true,
+      "detalhe": ""
+    },
+    {
+      "verificacao": "Ambientes balanceados: Capitulos/15d_visao_v1.tex",
+      "aprovado": true,
+      "detalhe": ""
+    },
+    {
+      "verificacao": "Chaves balanceadas: Capitulos/16_discussao.tex",
+      "aprovado": true,
+      "detalhe": ""
+    },
+    {
+      "verificacao": "Ambientes balanceados: Capitulos/16_discussao.tex",
+      "aprovado": true,
+      "detalhe": ""
+    },
+    {
+      "verificacao": "Chaves balanceadas: Capitulos/17_conclusao.tex",
+      "aprovado": true,
+      "detalhe": ""
+    },
+    {
+      "verificacao": "Ambientes balanceados: Capitulos/17_conclusao.tex",
+      "aprovado": true,
+      "detalhe": ""
+    },
+    {
+      "verificacao": "Chaves balanceadas: Capitulos/17a_validacao_armazenamento.tex",
+      "aprovado": true,
+      "detalhe": ""
+    },
+    {
+      "verificacao": "Ambientes balanceados: Capitulos/17a_validacao_armazenamento.tex",
+      "aprovado": true,
+      "detalhe": ""
+    },
+    {
+      "verificacao": "Chaves balanceadas: referencias.tex",
+      "aprovado": true,
+      "detalhe": ""
+    },
+    {
+      "verificacao": "Ambientes balanceados: referencias.tex",
+      "aprovado": true,
+      "detalhe": ""
+    },
+    {
+      "verificacao": "Chaves balanceadas: PosTextual/apendices.tex",
+      "aprovado": true,
+      "detalhe": ""
+    },
+    {
+      "verificacao": "Ambientes balanceados: PosTextual/apendices.tex",
+      "aprovado": true,
+      "detalhe": ""
+    },
+    {
+      "verificacao": "Chaves balanceadas: Capitulos/tabela_ensaios.tex",
+      "aprovado": true,
+      "detalhe": ""
+    },
+    {
+      "verificacao": "Ambientes balanceados: Capitulos/tabela_ensaios.tex",
+      "aprovado": true,
+      "detalhe": ""
+    },
+    {
+      "verificacao": "Chaves balanceadas: Capitulos/tabela_ensaios_simulado.tex",
+      "aprovado": true,
+      "detalhe": ""
+    },
+    {
+      "verificacao": "Ambientes balanceados: Capitulos/tabela_ensaios_simulado.tex",
+      "aprovado": true,
+      "detalhe": ""
+    },
+    {
+      "verificacao": "Chaves balanceadas: PosTextual/roteiro_visual_usuario.tex",
+      "aprovado": true,
+      "detalhe": ""
+    },
+    {
+      "verificacao": "Ambientes balanceados: PosTextual/roteiro_visual_usuario.tex",
+      "aprovado": true,
+      "detalhe": ""
+    },
+    {
+      "verificacao": "Chaves balanceadas: PosTextual/esquema_documental.tex",
+      "aprovado": true,
+      "detalhe": ""
+    },
+    {
+      "verificacao": "Ambientes balanceados: PosTextual/esquema_documental.tex",
+      "aprovado": true,
+      "detalhe": ""
+    },
+    {
+      "verificacao": "Chaves balanceadas: PosTextual/eletrica_detalhada.tex",
+      "aprovado": true,
+      "detalhe": ""
+    },
+    {
+      "verificacao": "Ambientes balanceados: PosTextual/eletrica_detalhada.tex",
+      "aprovado": true,
+      "detalhe": ""
+    },
+    {
+      "verificacao": "Chaves balanceadas: PosTextual/desenhos_v75.tex",
+      "aprovado": true,
+      "detalhe": ""
+    },
+    {
+      "verificacao": "Ambientes balanceados: PosTextual/desenhos_v75.tex",
+      "aprovado": true,
+      "detalhe": ""
+    },
+    {
+      "verificacao": "Chaves balanceadas: PosTextual/anexos.tex",
+      "aprovado": true,
+      "detalhe": ""
+    },
+    {
+      "verificacao": "Ambientes balanceados: PosTextual/anexos.tex",
+      "aprovado": true,
+      "detalhe": ""
+    },
+    {
+      "verificacao": "Rótulos únicos",
+      "aprovado": true,
+      "detalhe": ""
+    },
+    {
+      "verificacao": "Referências internas resolvidas",
+      "aprovado": true,
+      "detalhe": ""
+    },
+    {
+      "verificacao": "Imagens e PDFs incluídos presentes",
+      "aprovado": true,
+      "detalhe": ""
+    },
+    {
+      "verificacao": "Bibliografia presente: FEI-bib/dosecerta-referencias.bib",
+      "aprovado": true,
+      "detalhe": ""
+    },
+    {
+      "verificacao": "Bibliografia presente: FEI-bib/dosecerta_complemento_20261130.bib",
+      "aprovado": true,
+      "detalhe": ""
+    },
+    {
+      "verificacao": "Citações com entradas bibliográficas",
+      "aprovado": true,
+      "detalhe": ""
+    },
+    {
+      "verificacao": "Chaves bibliográficas sem duplicação",
+      "aprovado": true,
+      "detalhe": ""
+    },
+    {
+      "verificacao": "Sem autocitações bibliográficas do DoseCerta",
+      "aprovado": true,
+      "detalhe": ""
+    },
+    {
+      "verificacao": "Sem entradas bibliográficas do próprio DoseCerta",
+      "aprovado": true,
+      "detalhe": ""
+    },
+    {
+      "verificacao": "Care identificado como desenvolvimento dos autores",
+      "aprovado": true,
+      "detalhe": ""
+    },
+    {
+      "verificacao": "Sem menções a acervo na apresentação do Care",
+      "aprovado": true,
+      "detalhe": ""
+    },
+    {
+      "verificacao": "Sem atribuição externa indevida aos autores",
+      "aprovado": true,
+      "detalhe": "[]"
+    },
+    {
+      "verificacao": "Sem prazos por extenso selecionados",
+      "aprovado": true,
+      "detalhe": ""
+    },
+    {
+      "verificacao": "Sem listas em romanos minúsculos",
+      "aprovado": true,
+      "detalhe": ""
+    },
+    {
+      "verificacao": "Sem figuras flutuando sobre outros parágrafos",
+      "aprovado": true,
+      "detalhe": ""
+    },
+    {
+      "verificacao": "Inventário de software convertido em quadro",
+      "aprovado": true,
+      "detalhe": ""
+    },
+    {
+      "verificacao": "Roteiro de voz: 12 casos / 16 turnos",
+      "aprovado": true,
+      "detalhe": ""
+    },
+    {
+      "verificacao": "Roteiro de voz: todos os 12 casos presentes",
+      "aprovado": true,
+      "detalhe": ""
+    },
+    {
+      "verificacao": "Limites de microfone e escrita por áudio preservados",
+      "aprovado": true,
+      "detalhe": ""
+    },
+    {
+      "verificacao": "Sem campanhas ou versões de voz não documentadas",
+      "aprovado": true,
+      "detalhe": ""
+    },
+    {
+      "verificacao": "Matriz original preservada",
+      "aprovado": true,
+      "detalhe": ""
+    },
+    {
+      "verificacao": "Relatório de ensaio preservado: RELATORIO_TESTE_DE_VOZ_2026-11-30.md",
+      "aprovado": true,
+      "detalhe": ""
+    },
+    {
+      "verificacao": "Relatório de ensaio preservado: REGISTRO_COMPLETO_DOS_TESTES_2026-11-30.md",
+      "aprovado": true,
+      "detalhe": ""
+    },
+    {
+      "verificacao": "Imagens decodificáveis",
+      "aprovado": true,
+      "detalhe": ""
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "referencias_externas_preservadas_integralmente": true,
+  "entradas_proprias_removidas": 10,
+  "sem_acervo_nos_fontes_tex": true,
+  "sem_autocitacoes_dosecerta": true,
+  "figuras_dados_e_documentacao_inalterados": true,
+  "patch_testado_contra_V10": true,
+  "compilacao_latex_realizada": false
+}
