@@ -45,6 +45,11 @@ O aplicativo é responsivo. No celular, a navegação fica em abas no topo e o a
 \FloatBarrier
 \subsection{Autenticação, visões e pacientes}
 O acesso exige login com e-mail e senha (Figura~\ref{fig:app_login_painel}).
+
+O endereço de acesso ao aplicativo Care é \url{https://app.tcc.stacklab.dev/}.
+As credenciais para avaliação serão disponibilizadas à banca examinadora por comunicação reservada.
+
+
 O serviço de identidade emite um token de sessão, enviado em cada solicitação à API; a API valida o token e verifica o contexto de cuidado. Quando o aparelho possui mais de um paciente ativo, o identificador explícito é necessário nas operações que exigem seleção.
 A sessão identifica a conta autenticada, não necessariamente a pessoa física em uma conta compartilhada.
 A avaliação de autenticação considera sessão válida, expiração e recusa de credenciais inválidas dentro desse escopo.
