@@ -1,46 +1,13 @@
-% Atualizado pelo complemento recebido em 30/11/2026; histórico anterior preservado em Dados.
-\subsection{Ensaios de rede e de dispensação}\label{sec:reteste-rede-2911}
-Entre 27 e 29 de novembro de 2026, ensaiou-se o protótipo físico conectado ao ambiente de software denominado Simulado.
-Em bancada, interrompeu o acesso ao servidor, desligou o Wi-Fi, executou pedidos com e sem rede e verificou a recuperação após desligar a alimentação do aparelho.
-Os registros distinguem o início local de cada pedido, o desfecho do dosador e o envio do resultado após a reconexão.
-As rodadas usaram versões sucessivas do runtime e são analisadas separadamente.
-\subsubsection{Dispensação por versão}
-A Tabela~\ref{tab:eficacia-por-versao} resume as três rodadas finais.
-Na versão 0.9.6, dois pedidos falharam depois que o aparelho foi manuseado e o disco deixou de girar.
-Na 0.9.7, dois pedidos foram recusados porque a leitura de uma cavidade vazia ficou próxima do limite de classificação.
-Na 0.9.8, ajustou-se o critério usado após a acomodação do comprimido.
-Se a nova leitura ficasse suficientemente próxima da faixa correspondente à cavidade vazia, o controlador passava à posição seguinte.
-No reteste dessa versão, os nove pedidos com carga foram classificados como corretos, três deles sem rede.
-As configurações não são reunidas como uma amostra de uma versão única.
-\par\addvspace{\intextsep}
-\noindent\begin{minipage}{\linewidth}
-\captionsetup{type=table,position=top}
-\caption{Resultados da dispensação por versão do runtime}\label{tab:eficacia-por-versao}
-\centering\small\SingleSpacing\setlength{\tabcolsep}{3pt}
-\begin{tabular}{>{\raggedright\arraybackslash}p{\dimexpr0.22\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr0.25\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr0.23\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr0.30\linewidth-2\tabcolsep\relax}}
-\hline\textbf{Runtime} & \textbf{Pedidos classificados como corretos / pedidos com carga} & \textbf{Unidades solicitadas} & \textbf{Unidades conferidas no copo (total por versão)}\\\hline
-0.9.6 & 5/7 & 7 & 5\\\hline
-0.9.7 & 4/6 & 7 & 4\\\hline
-0.9.8 & 9/9 & 15 & 15\\\hline
-\end{tabular}
-\par\smallskip{\fontsize{10}{12}\selectfont\raggedright\noindent Fonte: ensaios de bancada realizados em 28 e 29/11/2026.\par}
-\end{minipage}\par\addvspace{\intextsep}
-Os nove pedidos da versão 0.9.8 incluíram cinco de uma unidade, dois de duas e dois de três, totalizando 15 comprimidos solicitados.
-A conferência humana do copo foi registrada por etapas e inclui uma contagem acumulada de 19 unidades, correspondente às quatro da etapa anterior e às 15 da amostra final.
-A conferência agregada não corresponde a nove contagens humanas independentes e individualizadas.
-Os 16 comprimidos do teste de giro contínuo de 3 minutos não são doses e ficaram fora dessa contagem.
-Nas três configurações, 18 de 22 doses foram classificadas como corretas, sem relato de saída acima do pedido.
-As quatro falhas permanecem no denominador; a amostra de nove doses da versão final é insuficiente para estimar a confiabilidade em uso prolongado.
-Foram registrados 16/16 inícios locais sem rede e envio posterior dos resultados, incluindo dois casos com silo vazio.
-Na versão 0.9.8, as três doses sem rede foram classificadas como corretas.
-O início da agenda, a entrega física e a sincronização foram avaliados como eventos distintos; a partida sem internet permanece condicionada à referência temporal.
-\subsubsection{Parada e falta física de energia}
-No ensaio S2 da versão 0.9.8, enviou-se um comando de parada diretamente ao aparelho durante uma dose da agenda.
-O comando chegou cerca de 4 segundos após o início da dose.
-O motor parou sem liberar comprimidos, e o aparelho encerrou a operação sem exigir revisão.
-O intervalo entre a chegada do comando e a parada do motor não foi medido.
-Após cerca de 1,5 min fora da tomada, o aparelho foi religado.
-A central retomou a comunicação com o servidor em 33 s, o tempo de inicialização registrado foi de 37 s e a hora foi sincronizada pela rede em cerca de 40 s.
-As duas placas voltaram ao estado de prontidão, e não se identificou perda de registros.
-A posição exigiu nova calibração com o disco vazio.
-Esse reinício comum não é ensaio de interrupção durante a gravação de firmware nem prova de restauração automática da posição.
+\subsection{Dispensação, continuidade local e recuperação}\label{sec:reteste-rede-2911}
+Na campanha final de bancada, os nove pedidos com carga foram classificados como corretos. Foram cinco pedidos de uma unidade, dois de duas e dois de três, totalizando 15 unidades solicitadas e conferidas no copo. A conferência foi acumulada por etapa, e não independente por pedido; portanto, o resultado descreve a amostra ensaiada e não estima a confiabilidade do equipamento em uso prolongado.
+
+Três desses pedidos ocorreram sem rede, com envio posterior dos registros. O resultado demonstra a continuidade da agenda local durante a desconexão, nas condições de horário confiável e prontidão do mecanismo. Execução local, quantidade coletada e sincronização são eventos relacionados, mas distintos.
+
+No ensaio de parada durante uma dispensação, o motor foi interrompido sem liberação de unidades. O tempo entre a chegada do comando e a parada não foi medido. Após cerca de 1,5 min sem alimentação, a central restabeleceu a comunicação em 33 s, registrou inicialização em 37 s e sincronizou a hora pela rede em aproximadamente 40 s. As placas retornaram à prontidão e não se identificou perda de registros; a posição do disco exigiu nova calibração. A recuperação observada não equivale à partida autônoma sem internet.
+
+As rodadas de desenvolvimento orientaram ajustes na leitura da cavidade e na continuidade do controle. A Figura~\ref{fig:evolucao-dispensacao} sintetiza esse percurso sem retomar individualmente cada ocorrência. Os pontos representam campanhas de tamanhos distintos, com contagem física agregada por etapa; não constituem um experimento controlado nem uma estimativa de confiabilidade em uso prolongado.
+\begin{figure}[H]\centering
+\caption{Evolução dos pedidos classificados como corretos nas rodadas de dispensação}\label{fig:evolucao-dispensacao}
+\includegraphics[width=0.95\linewidth,keepaspectratio]{Figuras/RevisaoMonografia/evolucao_dispensacao.pdf}
+\fonte{Elaboração própria, com base nos ensaios de bancada de 28 e 29 de novembro de 2026.}
+\end{figure}

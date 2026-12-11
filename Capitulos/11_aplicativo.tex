@@ -5,16 +5,16 @@ O aplicativo concentra o cadastro de medicamentos e horários, o registro de tom
 As regras de negócio permanecem na API; o aplicativo apresenta os estados recebidos e preserva a diferença entre o que foi planejado e o que de fato ocorreu.
 \FloatBarrier
 \subsection{Um aplicativo, três perfis}
-O mesmo código-fonte é compilado em três perfis, definidos no momento do empacotamento. O perfil do ambiente \emph{oficial} é destinado à integração autenticada com o protótipo e aplica a política de operação rigorosa; essa designação não representa certificação para uso assistencial. O perfil do ambiente \emph{simulado} conversa com uma instância separada do servidor e do banco de dados, destinada a apresentações e ensaios com o protótipo, e acrescenta uma área de testes do aparelho. O perfil \emph{demonstração} mantém telas e cadastros simulados no navegador, com uma paciente fictícia.
-
-O caminho do assistente, porém, não é inteiramente local: na atualização de perfis foi criado um agente dedicado ligado ao banco oficial por MCP. A troca do relay publicado continua sem comprovação; a simulação da tela e o estado persistido consultado pelo agente podem divergir. A separação por perfis busca manter as funções de teste fora do uso real e permite apresentar a interface com dados fictícios. As diferenças entre os perfis estão reunidas em um único módulo de configuração; as telas são as mesmas.
-
-As capturas utilizam dados fictícios: o login foi obtido no perfil Oficial; as demais telas usam a Demonstração ou uma cópia local de apresentação. Os três prints do assistente têm respostas roteirizadas, como explicitado na legenda, e não comprovam execução do agente.
+O mesmo código-fonte é compilado em três perfis, definidos no momento do empacotamento.
+O perfil do ambiente \emph{oficial} é destinado à integração autenticada com o protótipo e aplica a política de operação rigorosa; essa designação não representa certificação para uso assistencial.
+O perfil do ambiente \emph{simulado} conversa com uma instância separada do servidor e do banco de dados, destinada a apresentações e ensaios com o protótipo, e acrescenta uma área de testes do aparelho.
+O perfil \emph{demonstração} mantém telas e cadastros simulados no navegador, com uma paciente fictícia.
+O assistente utiliza um agente ligado ao banco oficial por MCP. A tela demonstrativa e o contexto consultado pelo agente são componentes distintos.
+A separação por perfis busca manter as funções de teste fora do uso real e permite apresentar a interface com dados fictícios.
+As telas de demonstração usam dados fictícios. Capturas do assistente com respostas roteirizadas ilustram a interface, não comprovam execução do agente.
 \FloatBarrier
 \subsection{Da referência visual ao protótipo navegável}
-A primeira etapa utilizou o Google Stitch para elaborar a composição visual, apresentada na Figura~\ref{fig:app_stitch}, com destaque para a próxima dose e os indicadores do painel.
-Em seguida, o Google AI Studio foi utilizado para experimentar navegação, animações e alertas com relógio acelerado e ocorrências simuladas.
-A sequência da Figura~\ref{fig:app_etapas} resume a passagem do desenho à aplicação integrada, na qual os estados em memória foram substituídos por operações autenticadas na API.
+A concepção visual e os protótipos antecederam a implementação integrada; as telas atuais consomem operações autenticadas da API. As figuras registram essa transição, não resultados de uso ou integração física.
 \begin{figure}[H]
 \centering
 \caption{Referência inicial de interface criada no Google Stitch}\label{fig:app_stitch}
@@ -39,18 +39,19 @@ As interfaces com o aparelho e com o assistente permanecem separadas da apresent
 \includegraphics[width=0.94\textwidth,height=0.6\textheight,keepaspectratio]{Figuras/SharePoint/app_camadas.png}
 \fonte{Elaboração própria.}
 \end{figure}
-A implementação descrita associa às operações de escrita uma chave de idempotência gerada no navegador. Se a resposta se perde e a solicitação é reenviada, o servidor reconhece a chave e devolve o resultado original, em vez de criar 1 segundo registro. O mesmo princípio, descrito na Seção~\ref{cap:backend}, busca impedir duplicação quando o reenvio mantém a mesma identidade; não prova por si que duas solicitações independentes não produzam dois comandos. A conversa com o assistente utiliza um canal WebSocket com a API, que atua como intermediária entre o aplicativo e o serviço de voz; o aplicativo nunca recebe as credenciais do serviço de IA.
-
-O aplicativo é responsivo. No celular, a navegação fica em abas no topo e o assistente em um botão flutuante; em telas largas, as mesmas funções se reorganizam em uma barra horizontal, como na Figura~\ref{fig:app_desktop}.
+A implementação descrita associa às operações de escrita uma chave de idempotência gerada no navegador.
+Se a resposta se perde e a solicitação é reenviada, o servidor reconhece a chave e devolve o resultado original, em vez de criar 1 segundo registro.
+O mesmo princípio, descrito na Seção~\ref{cap:backend}, busca impedir duplicação quando o reenvio mantém a mesma identidade; não prova por si que duas solicitações independentes não produzam dois comandos.
+A conversa com o assistente utiliza um canal WebSocket com a API, que atua como intermediária entre o aplicativo e o serviço de voz; o aplicativo nunca recebe as credenciais do serviço de IA.
+O aplicativo é responsivo.
+No celular, a navegação fica em abas no topo e o assistente em um botão flutuante; em telas largas, as mesmas funções se reorganizam em uma barra horizontal, como na Figura~\ref{fig:app_desktop}.
 \FloatBarrier
 \subsection{Autenticação, visões e pacientes}
 O acesso exige login com e-mail e senha (Figura~\ref{fig:app_login_painel}).
-
 O endereço de acesso ao aplicativo Care é \url{https://app.tcc.stacklab.dev/}.
 As credenciais para avaliação serão disponibilizadas à banca examinadora por comunicação reservada.
-
-
-O serviço de identidade emite um token de sessão, enviado em cada solicitação à API; a API valida o token e verifica o contexto de cuidado. Quando o aparelho possui mais de um paciente ativo, o identificador explícito é necessário nas operações que exigem seleção.
+O serviço de identidade emite um token de sessão, enviado em cada solicitação à API; a API valida o token e verifica o contexto de cuidado.
+Quando o aparelho possui mais de um paciente ativo, o identificador explícito é necessário nas operações que exigem seleção.
 A sessão identifica a conta autenticada, não necessariamente a pessoa física em uma conta compartilhada.
 A avaliação de autenticação considera sessão válida, expiração e recusa de credenciais inválidas dentro desse escopo.
 \begin{figure}[H]
@@ -67,7 +68,8 @@ A avaliação de autenticação considera sessão válida, expiração e recusa 
 A interface oferece três visões: cuidador, familiar e paciente (Figura~\ref{fig:app_visoes}).
 São formas de apresentação do mesmo contexto, não três contas independentes.
 Na visão do paciente, o painel utiliza a expressão ``Seu dia''.
-A avaliação principal foi realizada com um único contexto. Na atualização de perfis, a documentação registra três pacientes ativos no aparelho, seletor no aplicativo e dois perfis MCP com paciente fixado por chave. São mecanismos distintos: selecionar um paciente na tela não modifica automaticamente o perfil usado pelo agente. A presença do seletor não comprova isolamento de permissões ou propagação ponta a ponta da identidade. 
+O contexto de paciente selecionado na tela é distinto daquele associado à chave MCP; selecionar um paciente não modifica automaticamente o perfil usado pelo agente.
+A presença do seletor não comprova isolamento de permissões ou propagação ponta a ponta da identidade.
 \begin{figure}[H]
 \centering
 \caption{Visões do aplicativo: seleção da visão e painel na visão do paciente}\label{fig:app_visoes}
@@ -80,7 +82,8 @@ A avaliação principal foi realizada com um único contexto. Na atualização d
 \fonte{Elaboração própria.}
 \end{figure}
 \subsubsection{Registros de validação e falha de autenticação}
-As Figuras~\ref{fig:app-validacao-email} e~\ref{fig:app-falha-login} mostram a validação do campo de e-mail e a recusa de entrada. As telas não apresentam o código HTTP nem avaliam acesso cruzado entre pacientes; a verificação de autorização exige testes específicos.
+As Figuras~\ref{fig:app-validacao-email} e~\ref{fig:app-falha-login} mostram a validação do campo de e-mail e a recusa de entrada.
+As telas não apresentam o código HTTP nem avaliam acesso cruzado entre pacientes; a verificação de autorização exige testes específicos.
 \begin{figure}[H]\centering
 \caption{Mensagem de validação do campo de e-mail na entrada do Care}\label{fig:app-validacao-email}
 \includegraphics[width=0.74\textwidth,height=0.29\textheight,keepaspectratio]{Figuras/complementos20261130/acesso_negado_email.png}
@@ -168,11 +171,18 @@ O carregamento do modelo 3D é feito apenas quando o manual é aberto, para não
 \end{figure}
 \FloatBarrier
 \subsection{Assistente no aplicativo}
-O assistente abre em tela própria. No caminho de voz oficial, o relay valida o \texttt{patient\_id} informado na abertura da sessão, mas não o repassa ao agente: o contexto consultado pelo MCP continua determinado pela chave da conexão no Foundry. Na inspeção da atualização de perfis, o relay oficial estava fixado na versão 28, embora a versão 31 já existisse no serviço. A nota de entrega dos testes do app informa mudança para a v32, equivalente à v31, com voz Yara em 29/11 às 14h45.
+O assistente abre em tela própria.
+No caminho de voz oficial, o relay valida o \texttt{patient\_id} informado na abertura da sessão, mas não o repassa ao agente: o contexto consultado pelo MCP continua determinado pela chave da conexão no Foundry.
 
-Essa informação posterior atualiza o relato de versão, mas não substitui a conferência da configuração efetivamente publicada nem a avaliação de voz. Paciente selecionado, paciente do perfil e versão efetiva precisam ser conferidos separadamente. A pessoa pode escrever, ditar a mensagem pelo microfone ou iniciar uma conversa por voz em tempo real, na qual a transcrição aparece enquanto se fala. Cada resposta pode ser copiada ou ouvida novamente. A Figura~\ref{fig:app_assistente} mostra uma consulta à rotina e o envio de uma receita. O anexo aceita foto da câmera, imagem da galeria ou arquivo PDF.
 
-Antes de sair do aparelho, toda imagem é reduzida para no máximo 1600 pixels no lado maior; um PDF tem suas primeiras páginas (até quatro) desenhadas como imagens no próprio navegador. Dessa forma, receitas digitais e fotografadas são lidas da mesma maneira, e o tamanho transmitido fica limitado. A API repassa as imagens ao agente, que as interpreta junto com o contexto do paciente. A leitura da receita produz uma resposta em texto; qualquer alteração no cadastro continua sujeita às regras descritas na Seção~\ref{cap:agente}.
+A pessoa pode escrever, ditar a mensagem pelo microfone ou iniciar uma conversa por voz em tempo real, na qual a transcrição aparece enquanto se fala.
+Cada resposta pode ser copiada ou ouvida novamente.
+A Figura~\ref{fig:app_assistente} mostra uma consulta à rotina e o envio de uma receita.
+O anexo aceita foto da câmera, imagem da galeria ou arquivo PDF.
+Antes de sair do aparelho, toda imagem é reduzida para no máximo 1600 pixels no lado maior; um PDF tem suas primeiras páginas (até quatro) desenhadas como imagens no próprio navegador.
+Dessa forma, receitas digitais e fotografadas são lidas da mesma maneira, e o tamanho transmitido fica limitado.
+A API repassa as imagens ao agente, que as interpreta junto com o contexto do paciente.
+A leitura da receita produz uma resposta em texto; qualquer alteração no cadastro continua sujeita às regras descritas na Seção~\ref{cap:agente}.
 \begin{figure}[H]
 \centering
 \caption{Assistente: consulta à rotina, menu de anexo e leitura de uma receita fictícia}\label{fig:app_assistente}
@@ -203,9 +213,11 @@ Quando o resultado do motor é incerto, o aplicativo bloqueia um novo pedido at�
 No perfil do ambiente simulado, uma área de testes reúne ainda o teste das ligações (LEDs, buzzer, motor e sensor), a calibração e a localização do disco, a câmera e o modo de apresentação.
 \FloatBarrier
 \subsection{Tratamento de falhas e acessibilidade}
-A interface distingue carregamento, conclusão, recusa e resultado desconhecido. Uma consulta vazia não é tratada como estoque zero, e uma resposta do assistente não é tratada como alteração gravada. Mensagens de erro da API e do aparelho são traduzidas para frases curtas, com orientação sobre o que fazer; por exemplo, a perda de comunicação com o submódulo durante um giro gera a orientação de verificar energia e contatos. A interface adota as WCAG 2.2 do World Wide Web Consortium \cite{WCAG22} como referência: controles identificados por texto e por rótulo acessível, estados comunicados por texto além da cor, busca de legibilidade e áreas de toque amplas.
-
-A avaliação automática de 29/11 identificou contrastes insuficientes e divergências entre texto visível e nome acessível em parte das telas (Seção~\ref{sec:result-app}). São necessárias correção, avaliação manual e verificação com participantes.
+A interface distingue carregamento, conclusão, recusa e resultado desconhecido.
+Uma consulta vazia não é tratada como estoque zero, e uma resposta do assistente não é tratada como alteração gravada.
+Mensagens de erro da API e do aparelho são traduzidas para frases curtas, com orientação sobre o que fazer; por exemplo, a perda de comunicação com o submódulo durante um giro gera a orientação de verificar energia e contatos.
+A interface adota as WCAG 2.2 do World Wide Web Consortium \cite{WCAG22} como referência: controles identificados por texto e por rótulo acessível, estados comunicados por texto além da cor, busca de legibilidade e áreas de toque amplas.
+A interface adota as WCAG 2.2 como referência; a adequação de acessibilidade e usabilidade requer avaliação específica.
 \begin{figure}[H]
 \centering
 \caption{Painel em tela larga, com a navegação reorganizada em barra horizontal}\label{fig:app_desktop}

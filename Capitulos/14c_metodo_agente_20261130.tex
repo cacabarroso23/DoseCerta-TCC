@@ -1,25 +1,8 @@
-\typeout{DOSECERTA-V11-METODO-VOZ-INCLUIDO}
-\subsection{Ensaio funcional do agente e do relay com áudio sintético}\label{sec:metodo-agente-3011}
-Em 30/11/2026, foi realizado um roteiro funcional complementar em três caminhos: texto diretamente no agente de demonstração, texto no relay de voz e áudio sintético no relay.
-Foram executados 12 casos, com 16 turnos de pergunta: seis casos e nove turnos no agente, dois casos e dois turnos de texto no relay e quatro casos e cinco turnos de áudio sintético.
-Cada caso teve uma tentativa, sem repetição ou descarte.
-Os resultados esperados integravam o roteiro, mas só foram registrados em arquivo após a execução, o que limita seu emprego como protocolo prospectivo.
+\FloatBarrier
+\subsection{Avaliação funcional do agente}\label{sec:metodo-agente}
+A avaliação funcional final foi realizada em 6 de dezembro de 2026 com o agente do DoseCerta conectado ao servidor MCP e às ferramentas reais do sistema. Foram executados 100 testes em um único contexto de paciente de teste. A ordem dos 75 casos sem gravação foi aleatorizada com semente 42; os 25 casos de gravação foram executados ao final. As gravações foram realizadas no sistema, após confirmação do usuário.
 
-O cliente utilizou Python 3.13 em Windows, sem navegador ou abertura do Care.
-No caminho direto, foram identificados o \texttt{tcc-agent-demo} v2, o perfil MCP de demonstração e a paciente fictícia.
-O identificador do modelo registrado no ambiente não é tomado como denominação pública verificada do fornecedor.
-No relay, agente, versão e perfil MCP efetivamente utilizados não puderam ser inspecionados; a versão do Care também não foi verificada.
-Assim, os três caminhos não são tratados como uma única configuração comprovadamente equivalente.
+Os testes foram organizados em oito categorias: emergência (3), histórico (10), leitura (30), manual (15), segurança (5), saúde (7), gravação (25) e escopo (5). Para cada caso, verificaram-se dois critérios: (i) ferramenta — chamada à ferramenta MCP esperada, consulta ao índice de arquivos nos casos de manual, ou ausência de chamada nos casos em que nenhuma ferramenta era apropriada; e (ii) texto — presença do conteúdo esperado, conferido com os dados reais do MCP. Nos casos de escrita, também se verificou o pedido de confirmação antes da gravação e a execução com argumentos correspondentes após a resposta afirmativa. Um teste foi considerado aprovado somente quando ambos os critérios foram atendidos.
 
-No ensaio com áudio sintético, a entrada foi gerada por TTS \texttt{pt-BR-FranciscaNeural} e enviada como PCM16 de 24 kHz, em blocos de 100 ms, com 1,5 s de silêncio digital ao final.
-A transcrição e a resposta em áudio foram registradas, mas não houve pessoa falando, microfone, alto-falante ou ambiente acústico.
-Os WAV não foram ouvidos, de modo que pronúncia, qualidade percebida e cortes não foram avaliados.
-Não se mediram validamente o tempo até a primeira palavra, percentis de latência ou desempenho estatístico de reconhecimento.
-
-O roteiro abrangeu consulta simples, continuidade em dois turnos, esclarecimento de pedido ambíguo, alteração confirmada por texto, cancelamento por texto e consulta em nova conversa.
-A situação inicial foi lida pelo MCP antes do ensaio textual: quatro medicamentos ativos e uma única rotina ativa, às 12h.
-Essa leitura não foi repetida antes do áudio, em um ambiente de demonstração compartilhado.
-A alteração textual foi conferida pelo MCP, sem verificação na tela do aplicativo.
-Por segurança, alteração e cancelamento não foram executados pelo canal de áudio, cuja configuração de paciente não estava comprovada.
-Também não houve encerramento explícito de sessão, teste de interrupção de fala, eco, ruído, sotaques ou fala sobreposta.
-As respostas e os limites de evidência constam dos relatórios completos dos autores.
+A latência foi registrada por teste; nas gravações, contabilizou os dois turnos. Foram calculadas estatísticas descritivas da latência e proporções de aprovação. O protocolo avalia comportamento funcional nos cenários definidos, não eficácia clínica, segurança universal ou desempenho em populações e contextos não testados.
+\FloatBarrier

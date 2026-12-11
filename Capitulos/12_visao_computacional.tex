@@ -1,104 +1,53 @@
 \section{Visão computacional}\label{cap:visao}
-A visão computacional realiza a verificação do processo de tomada no DoseCerta. A câmera integrada ao dispositivo observa o usuário após a disponibilização do medicamento, e o algoritmo reconhece a sequência de manipulação do objeto e aproximação da boca. Quando as condições temporais e visuais são atendidas, o módulo produz o registro de tomada observada, identificado no software como \texttt{ingestao\_\allowbreak{}provavel}. Esse registro é a origem automática da informação de tomada e deve permanecer vinculado à rotina e à solicitação de observação correspondentes.
+O módulo de visão computacional do DoseCerta analisa imagens para reconhecer uma sequência visual compatível com a administração de um medicamento. A decisão combina pontos de referência faciais e das mãos, medidas geométricas, análise de contornos e regras temporais. O resultado \texttt{ingestao\_provavel} representa uma observação visual, não a confirmação de deglutição, da identidade do medicamento ou de seu efeito terapêutico.
 
-O reconhecimento considera o objeto entre os dedos, a mão próxima à boca, a abertura e o fechamento da boca e o desaparecimento aparente do objeto. A combinação das etapas permite ir além do registro de retirada do copo. Se a sequência não puder ser reconhecida, o módulo retorna uma observação inconclusiva; uma falha de câmera ou processamento é registrada separadamente. A integração compartilha a câmera com outros serviços e delimita aquisição, processamento e publicação do resultado. A observação verifica o processo visível de ingestão, mas não confirma diretamente deglutição, identidade química ou efeito terapêutico.
+\subsection{Aquisição e processamento}
+O módulo utiliza Python, OpenCV, MediaPipe e NumPy. Os modelos pré-treinados Face Landmarker e Hand Landmarker do MediaPipe estimam landmarks faciais e das mãos; não foi treinado um classificador próprio para reconhecer ingestão. A classificação final é produzida por regras determinísticas desenvolvidas para o DoseCerta, e não pela saída de um classificador de ingestão. As ferramentas de detecção de landmarks são descritas na documentação do Google \cite{MEDIAPIPE_FACE,MEDIAPIPE_HAND}.
 
-As próximas subseções descrevem a implementação e seus parâmetros. A avaliação complementar da candidata V1 é apresentada separadamente, para não confundir a configuração documentada de integração com a versão e o ambiente efetivamente avaliados.
+A configuração embarcada prevista utiliza Raspberry Pi Zero 2 W e Camera Module 3, com captura configurada em $320\times240$ pixels a 5 quadros/s e limite de processamento de 4 quadros/s. As imagens são redimensionadas para largura de 640 pixels, preservando a proporção. Esses valores descrevem a configuração, não medições de desempenho no equipamento. O processamento ocorre localmente; os resultados são integrados ao sistema por arquivos JSON durante uma janela padrão de observação de 30 s.
 
-\subsection{Aquisição e arquitetura}
-O método utiliza Python, OpenCV, MediaPipe e NumPy. As interfaces de detecção de pontos de referência são descritas na documentação do Google \cite{MEDIAPIPE_FACE,MEDIAPIPE_HAND}. O desenvolvimento inicial foi realizado com webcam em computador e posteriormente adaptado à Raspberry Pi Zero 2 W.
-A configuração prevê Camera Module 3, captura de $320\times240$ pixels a 5 quadros/s, limite de processamento de 4 quadros/s e redimensionamento para largura de 640 pixels, preservando a proporção.
-São parâmetros configurados, não desempenho medido na central.
-O processamento ocorre localmente; o resultado é trocado em JSON com o restante do sistema durante uma janela padrão de 30 s.
-A sequência compreende aquisição, preparação, pontos de referência, análise de uma região de interesse entre os dedos, rastreamento do objeto e decisão temporal.
-\subsection{Pontos de referência e critérios geométricos}
-O Face Landmarker fornece os pontos 61 e 291 nas extremidades da boca e 13 e 14 na região interna dos lábios.
-O Hand Landmarker fornece os pontos 4 e 8, extremidades de polegar e indicador.
-Coordenadas normalizadas são convertidas para pixels, com largura $W$ e altura $H$:
+\subsection{Landmarks e critérios geométricos}
+As coordenadas normalizadas dos landmarks são convertidas para pixels, para imagem de largura $W$ e altura $H$:
 \begin{equation}\label{eq:vis-coordenadas}
 x_p=x_nW,\qquad y_p=y_nH.
 \end{equation}
-O centro da boca é o ponto médio entre suas extremidades.
-A abertura é estimada pela distância entre os lábios; a pinça, pela distância entre os dedos; a aproximação, pela distância do indicador ao centro da boca.
-Esses critérios dependem da escala e do enquadramento, não correspondem a distâncias físicas universais.
-Dados os pontos $\mathbf{p}_{61}$ e $\mathbf{p}_{291}$, o centro é $\mathbf{c}_b=(\mathbf{p}_{61}+\mathbf{p}_{291})/2$.
-As medidas são
+No rosto, os pontos 61 e 291 indicam as extremidades da boca, e os pontos 13 e 14 permitem estimar a abertura dos lábios. Na mão, os pontos 4 e 8 correspondem às extremidades do polegar e do indicador. Com centro da boca $\mathbf{c}_b=(\mathbf{p}_{61}+\mathbf{p}_{291})/2$, calculam-se abertura, pinça e proximidade mão--boca:
 \begin{equation}\label{eq:vis-distancias}
 a_b=\|\mathbf{p}_{13}-\mathbf{p}_{14}\|_2,\quad
-d_p=\|\mathbf{p}_{4}-\mathbf{p}_{8}\|_2,\quad
-d_b=\|\mathbf{p}_{8}-\mathbf{c}_b\|_2.
+ d_p=\|\mathbf{p}_{4}-\mathbf{p}_{8}\|_2,\quad
+ d_b=\|\mathbf{p}_{8}-\mathbf{c}_b\|_2.
 \end{equation}
-Essas distâncias sustentam os limiares da Tabela~\ref{tab:vis-parametros}.
-\subsection{Identificação e acompanhamento do objeto}
-A ROI acompanha o ponto médio entre os dedos.
-O processamento converte a região para cinza, aplica filtro gaussiano $5\times5$, limiarização adaptativa gaussiana com vizinhança $11\times11$ e abertura e fechamento com elemento $3\times3$.
-Contornos elegíveis são comparados por área $A$, circularidade $C$ e distância $d$ ao centro da ROI.
-A pontuação heurística utilizada é
+Os limiares são parâmetros de calibração da implementação, não resultados de treinamento de um modelo. Como são expressos em pixels, dependem do enquadramento, da resolução e da escala aparente; não são limites físicos universais.
+
+\subsection{Região de interesse e contornos}
+A região de interesse (ROI) acompanha o ponto médio entre polegar e indicador, restringindo a análise à área em que pode estar o objeto manipulado. A ROI é convertida para escala de cinza, filtrada com gaussiana $5\times5$, submetida à limiarização adaptativa gaussiana com vizinhança $11\times11$ e a operações morfológicas de abertura e fechamento com elemento $3\times3$. Contornos elegíveis são comparados por área $A$, circularidade $C=4\pi A/L^2$ (perímetro $L>0$) e distância $d$ ao centro da ROI, pela heurística
 \begin{equation}\label{eq:vis-score}
 S=A+40C-0{,}8d.
 \end{equation}
-Com perímetro $L$, a circularidade utilizada é $C=4\pi A/L^2$, para $L>0$.
-Trata-se de uma heurística de seleção geométrica, sem interpretação probabilística.
-Identificar um contorno não identifica o medicamento.
-Após a seleção, a área de referência pode ser atualizada pela mediana de quadros recentes.
-Uma ROI de referência em cinza, filtrada e redimensionada para $80\times80$ pixels, é comparada às seguintes.
-Ausência de contorno válido, área inferior a 12 pixels quadrados, redução para menos de 45\% da referência ou diferença média de intensidade superior a 12 são indícios de desaparecimento aparente.
-Oclusão, iluminação e saída da mão da ROI também podem satisfazer essas condições.
-\subsection{Decisão sequencial e parâmetros}
-A decisão utiliza seis estados: aguardando objeto, objeto confirmado, mão na boca, boca aberta, boca fechada e ``ingestão provável'', rótulo interno da implementação.
-Nesta monografia, o último é entendido como sequência visual compatível com a tomada, sem confirmação clínica.
-A evidência de desaparecimento é acompanhada em paralelo e exigida para a decisão final; não é uma etapa que obrigatoriamente ocorra depois do fechamento da boca.
-O tempo máximo intermediário é de 2,5 s; quando excedido, a máquina retorna ao início.
+A pontuação seleciona geometricamente um contorno; não é uma probabilidade nem identifica o medicamento. Uma referência dinâmica de área, calculada pela mediana de quadros recentes, e uma imagem de referência da ROI apoiam o acompanhamento. A ausência de contorno válido, área inferior a 12 pixels$^2$, redução para menos de 45\% da referência ou diferença média de intensidade superior a 12 são indícios de desaparecimento aparente, sujeitos também a oclusão, iluminação e movimento.
+
+\subsection{Máquina de estados e parâmetros}
+A sequência é interpretada por seis estados: aguardando objeto, objeto confirmado, mão na boca, boca aberta, boca fechada e ingestão provável. O desaparecimento aparente é monitorado em paralelo e participa da decisão final. O prazo máximo intermediário é de 2,5 s; excedido esse intervalo, a máquina retorna ao início. A Tabela~\ref{tab:vis-parametros} resume os limiares e janelas usados na implementação. São parâmetros calibrados por ajuste da regra, distintos do treinamento dos modelos pré-treinados usados apenas para estimar landmarks.
 \par\addvspace{\intextsep}
 \noindent\begin{minipage}{\linewidth}
 \captionsetup{type=table,position=top}
-\caption{Parâmetros documentados de vision-v3}\label{tab:vis-parametros}
+\caption{Parâmetros do algoritmo de visão computacional}\label{tab:vis-parametros}
 \centering\small\SingleSpacing\setlength{\tabcolsep}{3pt}
 \begin{tabular}{>{\raggedright\arraybackslash}p{\dimexpr0.722222\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr0.277778\linewidth-2\tabcolsep\relax}}
-\toprule
-\textbf{Parâmetro} & \textbf{Valor}\\\midrule
+\toprule\textbf{Parâmetro} & \textbf{Valor}\\\midrule
 Abertura da boca & $>7$ pixels\\
 Proximidade mão--boca & $<50$ pixels\\
-Pinça & $5<d<60$ pixels\\
+Pinça & $5<d_p<60$ pixels\\
 Área elegível de contorno & 20 a 3.000 pixels$^2$\\
-Área absoluta de desaparecimento & 12 pixels$^2$\\
-Redução da área & Menos de 45\%\\
+Desaparecimento: área absoluta / redução & 12 pixels$^2$ / menos de 45\%\\
 Diferença média da ROI & 12 níveis de intensidade\\
-Confirmação de objeto / desaparecimento & 1 quadro / 1 quadro\\
-Janela de monitoramento do objeto & 25 quadros\\
-Prazo intermediário / observação padrão & 2,5 s / 30 s\\
+Confirmação do objeto / desaparecimento & 1 quadro / 1 quadro\\
+Monitoramento / prazo intermediário & 25 quadros / 2,5 s\\
+Janela padrão de observação & 30 s\\
 \bottomrule
 \end{tabular}
-\par\smallskip{\fontsize{10}{12}\selectfont\raggedright\noindent Fonte: Elaboração própria.\par}
+\par\smallskip{\fontsize{10}{12}\selectfont\raggedright\noindent Fonte: elaboração própria.\par}
 \end{minipage}\par\addvspace{\intextsep}
 
-\subsection{Integração, cancelamento e falhas técnicas}
-A configuração prevê MediaPipe 0.10.18 na plataforma embarcada e 0.10.32 no computador.
-O módulo recebe solicitação e devolve classificação, quadros processados, estado final e informações de tempo.
-O acesso exclusivo à câmera, o indicador luminoso, a verificação de memória e o cancelamento buscam evitar concorrência e publicação indevida de observações canceladas.
-Indisponibilidade da câmera, interrupção de captura ou falha dos modelos são erros técnicos, não evidência de ausência de tomada.
-A comprovação desses caminhos na configuração instalada depende dos registros correspondentes.
-
-\subsection{Dados e método da avaliação de desenvolvimento}
-O método utiliza modelos pré-treinados do MediaPipe para pontos faciais e das mãos; não houve treinamento de uma rede própria de ingestão. Os limiares e a pontuação geométrica são regras da implementação, não probabilidades de tomada.
-
-O relatório complementar identifica como V1 a candidata selecionada e arquivada ao final dos ajustes. Foram analisados 20 vídeos já utilizados no desenvolvimento, dez positivos e dez negativos. A verificação de identidade dos arquivos mostrou que o conjunto reservado para avaliação independente era uma cópia dessas mesmas gravações. Portanto, a avaliação disponível é de desenvolvimento, sem amostra independente.
-
-Os rótulos positivos e negativos foram atribuídos pelas categorias das gravações, com revisão humana individual ainda pendente. Um verdadeiro positivo (VP) corresponde ao disparo do alerta em vídeo positivo; falso positivo (FP), ao disparo em vídeo negativo. Falso negativo (FN) e verdadeiro negativo (VN) correspondem à ausência de alerta nas respectivas categorias. Nesse cálculo, \texttt{inconclusive} é uma decisão não positiva, não uma confirmação de ausência de ingestão.
-\begin{equation}\label{eq:vis-metricas-modulo}
-\begin{aligned}
-\text{Acurácia}&=\frac{VP+VN}{VP+VN+FP+FN},\\
-\text{Precisão}&=\frac{VP}{VP+FP},\\
-\text{Sensibilidade}&=\frac{VP}{VP+FN},\\
-\text{Especificidade}&=\frac{VN}{VN+FP}.
-\end{aligned}
-\end{equation}
-
-O avaliador foi executado no Coder com teto configurado de 15 quadros/s. A frequência efetiva foi medida por vídeo nesse ambiente, não na Raspberry Pi. O tempo da sequência começa no primeiro estado de mão na boca e termina no primeiro alerta, nos vídeos positivos em que ele ocorreu. Não equivale à latência ponta a ponta no equipamento. A matriz, as medidas e as capturas reais estão na Seção~\ref{sec:result-visao-v1}.
-
-\subsection{Limites da implementação e da interpretação}
-A configuração documentada acima utiliza a identificação vision-v3; o relatório experimental utiliza V1. Sem uma comprovação de equivalência entre os artefatos, as métricas são atribuídas somente à V1 avaliada. A adaptação de integração e os testes de protocolo, cancelamento e câmera não constituem, por si, avaliação de reconhecimento no dispositivo.
-
-A confirmação de objeto e a evidência de desaparecimento podem ocorrer com um único quadro processado, tornando as regras sensíveis a variações momentâneas. Oclusões pelos dedos, contornos de outros objetos e perda de pontos também podem comprometer a sequência. Como continuidade, são necessários critérios proporcionais ao enquadramento, confirmação em múltiplos quadros e tratamento explícito da perda de rastreamento, seguidos de avaliação com gravações realmente novas. Essas melhorias não são apresentadas como já implantadas.
-
-O reconhecimento visual não identifica composição, dose química, deglutição ou resposta terapêutica.
+\subsection{Integração e limites}
+A configuração prevê MediaPipe 0.10.18 no dispositivo embarcado e 0.10.32 no computador de desenvolvimento. O módulo recebe uma solicitação de observação e retorna classificação, quadros processados, estado final e informações de execução. Indisponibilidade de câmera, interrupção da captura ou falha dos modelos são condições técnicas, não evidência de ausência de ingestão. Embora a integração esteja prevista para plataforma embarcada, as métricas apresentadas na Seção~\ref{sec:result-visao-v1} foram obtidas em computador; não há medição de desempenho na Raspberry Pi.

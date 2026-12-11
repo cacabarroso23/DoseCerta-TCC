@@ -18,7 +18,7 @@ O protótipo montado mantém acesso superior ao reservatório e abertura frontal
 \includegraphics[width=0.64\textwidth,height=0.52\textheight,keepaspectratio]{Figuras/SharePoint/prototipo_montado.png}
 \fonte{Elaboração própria.}
 \end{figure}
-A separação entre carcaça, reservatório, disco e peças de apoio permite substituir os componentes e acompanhar seus encaixes no modelo V75 (Figura~\ref{fig:cad_v75}).
+O modelo V75 separa carcaça, reservatório, disco e peças de apoio (Figura~\ref{fig:cad_v75}).
 Os números identificam 01 carcaça, 02 copo coletor, 03 cilindro porta-remédio, 04 anel/tampa, 05 disco, 06 base magnética, 07 suporte do contato de mola e 08 peça C, sobreposta ao suporte no modelo 3D.
 A função da peça C na montagem física permanece sem confirmação.
 \begin{figure}[H]
@@ -32,7 +32,7 @@ A função da peça C na montagem física permanece sem confirmação.
 O reservatório mantém várias unidades de um mesmo medicamento sobre o disco.
 As cinco cavidades distribuem as posições de captura ao longo da rotação.
 A estrutura de apoio retém as unidades durante o transporte e deixa uma abertura para a liberação.
-A vista explodida da Figura~\ref{fig:dosador_explodido} mostra a relação entre cilindro, base, disco e tampa.
+A Figura~\ref{fig:dosador_explodido} mostra a relação entre cilindro, base, disco e tampa.
 O anel/tampa (04), o disco dosador (05), a base magnética (06) e o cilindro porta-remédio (03) são separados na vista explodida para mostrar o acesso ao mecanismo (Figura~\ref{fig:dosador_explodido}).
 O afastamento das peças torna visíveis o alinhamento, o suporte e o acoplamento do motor ao disco; não representa folgas de montagem.
 A imagem explica como o conjunto pode ser desmontado para acesso ao mecanismo.
@@ -73,7 +73,7 @@ A verificação mecânica relaciona dimensões, folgas, inclinação, desgaste e
 A verificação é realizada em conjunto com a alimentação e o controle.
 \FloatBarrier
 Os registros complementares de montagem estão na Seção~\ref{sec:registro-fotografico-mecanico}, no Apêndice~\ref{ap:desenhos}.
-\subsection{Dimensões da revisão final V75}
+\subsection{Dimensões de projeto}
 A Tabela~\ref{tab:v75-dimensoes} reúne as cotas funcionais do modelo final.
 As dimensões vêm da geometria digital exportada do Fusion 360 e definem o projeto, não uma inspeção dimensional das peças impressas.
 As dimensões externas incluem o painel frontal.
@@ -113,19 +113,8 @@ As peças de fabricação compreendem sete corpos da carcaça (corpo superior do
 O corpo identificado como peça C permanece distinto desse inventário até confirmar se é peça impressa ou auxiliar de modelagem.
 Massa calculada para sólido maciço não foi apresentada como massa real nem consumo de filamento.
 \FloatBarrier
-\subsection{Retorno dos ensaios ao desenvolvimento mecânico}\label{sec:mecanica-retorno-2911}
-Os ensaios de 28 e 29/11 relacionaram a geometria e a montagem ao comportamento do dosador.
-Quando um comprimido se alojou apenas em parte na cavidade, o sensor produziu uma leitura intermediária.
-O controlador comandou um pequeno movimento para acomodá-lo e fez nova leitura.
-Em outro ensaio, após o manuseio do aparelho, o controlador registrou os comandos enviados ao motor, mas o disco permaneceu parado.
-O giro foi retomado depois que se reiniciou o submódulo.
-O protótipo não possui sensor de rotação para medir diretamente quanto o disco girou.
-Esses achados distinguem três verificações: ocupação óptica da cavidade, transmissão efetiva do movimento e quantidade que chegou ao copo.
-Uma delas não substitui as demais.
-A guia na boca do silo, a detecção de rotação e a contagem na saída foram indicadas como melhorias, sem evidência de que tenham sido fabricadas nesta revisão.
-O reteste final 0.9.8 acrescentou doses de uma, duas e três unidades com contagem humana, mas não substitui ensaios de desgaste, medição dimensional das peças ou qualificação do contato com medicamentos.
-O reinício após falta física de energia exigiu nova calibração com disco vazio.
-Resultados, versões e limitações estão na Seção~\ref{sec:reteste-rede-2911}.
+\subsection{Observações de integração mecânica}\label{sec:mecanica-retorno-2911}
+Os registros disponíveis distinguem leitura óptica da cavidade, transmissão efetiva do movimento e quantidade observada no coletor; nenhuma evidência substitui as demais. O protótipo não possui sensor de rotação, e a falta de energia exigiu nova calibração com disco vazio. As melhorias propostas não são tratadas como componentes já fabricados.
 \input{Capitulos/07a_proposta_armazenamento}
 \FloatBarrier
 \subsection{Limites da evidência disponível}

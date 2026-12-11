@@ -61,7 +61,7 @@ A recuperação combina leitura da placa e registros duráveis; quando não há 
 A leitura do TCRT5000 é relacionada à posição do disco.
 O procedimento de calibração utiliza a variação do sinal entre material e cavidade para definir referências de busca.
 A validade do perfil depende do conjunto utilizado, incluindo sensor, disco, reservatório e alinhamento.
-Desde a versão 0.7.11, a faixa de vazio considera também a leitura parada na cavidade de referência, inferior à leitura durante o movimento.
+A faixa de vazio considera também a leitura parada na cavidade de referência, inferior à leitura durante o movimento.
 A contagem de fases descreve o movimento comandado e não elimina a necessidade de observar o efeito físico.
 A consulta do ADC utiliza uma sequência própria de seleção, leitura e restauração do estado, apresentada na Figura~\ref{fig:consulta_adc}.
 O controle conserva a exclusão do barramento durante essa troca, de modo que a leitura não seja confundida com a resposta de outra operação.
@@ -74,7 +74,6 @@ O controle conserva a exclusão do barramento durante essa troca, de modo que a 
 \FloatBarrier
 \subsection{Inventário de software e firmware}
 O Quadro~\ref{tab:inventario-firmware} apresenta a configuração de software e firmware do DoseCerta em 30/11/2026.
-As versões anteriores são mantidas na análise dos respectivos ensaios.
 {\small\SingleSpacing\setlength{\tabcolsep}{3pt}
 \begin{quadrolongo}{|>{\raggedright\arraybackslash}p{\dimexpr0.26\linewidth-2\tabcolsep-2\arrayrulewidth\relax}|>{\raggedright\arraybackslash}p{\dimexpr0.39\linewidth-2\tabcolsep-2\arrayrulewidth\relax}|>{\raggedright\arraybackslash}p{\dimexpr0.35\linewidth-2\tabcolsep-2\arrayrulewidth\relax}|}
 \caption{Inventário de software e firmware em 30/11/2026}\label{tab:inventario-firmware}\\
@@ -152,15 +151,4 @@ Operacionalmente, ele valida horário, calibração e identidade do módulo ante
 Em caso de resultado desconhecido, mantém a revisão pendente em vez de reenviar automaticamente uma atuação física.
 A inspeção considera a cor aparente na montagem, a identificação textual e a coerência entre aplicativo, central e intermediário; a instalação de uma versão não comprova a percepção correta dos sinais.
 \FloatBarrier
-\subsection{Evolução do runtime nos retestes finais}
-As correções de 27 a 29/11 foram identificadas por versões do runtime da Raspberry, até a 0.9.8, sem atribuir uma nova versão ao firmware das placas quando ele não foi alterado.
-O controlador passou a acomodar leituras ambíguas ou de ocupação fraca antes de recusar uma dose e a repetir a leitura e o reconhecimento quando não obtinha a trava do I²C.
-A espera pelo SQLite ocupado foi ampliada na 0.9.7; a leitura próxima à faixa de vazio recebeu tratamento específico na 0.9.8.
-Essas medidas não acrescentam um encoder: fases contadas continuam diferentes de rotação observada.
-A liberação de operação incerta foi exercitada sem giro e com contagem humana; no fluxo agendado, ainda depende de comando de ensaio, sem botão próprio no aplicativo.
-A parada e o retorno após falta física de energia foram observados em casos identificados, sem comprovar partida sem NTP nem recuperação universal.
-A sequência dos ensaios está na Seção~\ref{sec:reteste-rede-2911}.
 \FloatBarrier
-\subsection{Limites da evidência disponível}
-A aprovação de comandos e os testes de software não demonstram, isoladamente, a saída física da quantidade solicitada.
-A validação da configuração final requer vincular firmware, estado inicial e observação independente do coletor, inclusive em falhas de energia e comunicação.

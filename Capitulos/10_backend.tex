@@ -13,7 +13,7 @@ A separação permite controlar o acesso aos recursos compartilhados, especialme
 \centering
 \caption{Serviços e fluxos de execução da unidade central}\label{fig:runtime_processos}
 \includegraphics[width=0.94\textwidth,height=0.58\textheight,keepaspectratio]{Figuras/SharePoint/runtime_processos.png}
-\fonte{Elaboração própria.}\par{\footnotesize Nota: organização de processos na etapa histórica de desenvolvimento do runtime 0.7.7.\par}
+\fonte{Elaboração própria.}
 \end{figure}
 As tarefas de tempo mais restrito permanecem nas ESP32.
 A central decide quando solicitar uma operação e acompanha seu resultado, enquanto cada placa aplica os limites locais.
@@ -103,20 +103,19 @@ Essa organização fornece ao Care uma interface de acompanhamento consistente c
 O item seguinte apresenta como planejamento, histórico, manual e assistente são organizados para o usuário.
 \FloatBarrier
 \subsection{Separação de ambientes e confirmação física}
-O ambiente oficial e o ambiente simulado executam a mesma família de código em instâncias próprias de API, autenticação e banco. O segundo pode comandar o aparelho real sob política de apresentação. A interface pública de demonstração mantém estados locais, mas o agente dedicado criado na atualização de perfis utiliza um perfil MCP associado a uma paciente fictícia no banco oficial. Como suas rotinas integram a configuração publicada ao aparelho real, a ausência de comunicação ou a simulação visual não comprova isolamento físico. A substituição do relay público da demonstração permanecia pendente na atualização de perfis.
-
-A nota posterior que relata v32/Yara não comprova por si essa troca; as configurações precisam ser distinguidas. A separação reduz a mistura de cadastros, mas não constitui, isoladamente, uma avaliação de isolamento ou de segurança. O servidor distingue o reconhecimento do comando, o estado de uma sessão de motor, a confirmação humana da quantidade e a observação de câmera. Na regra atual, a resposta à pergunta sobre a quantidade coletada é que fundamenta a baixa de estoque.
+O ambiente oficial e o ambiente simulado executam a mesma família de código em instâncias próprias de API, autenticação e banco.
+O segundo pode comandar o aparelho real sob política de apresentação.
+A demonstração no navegador utiliza estados locais. O agente opera por perfil MCP, com contexto determinado pela chave da conexão no serviço de IA; essa configuração é distinta da interface demonstrativa. A ausência de comunicação ou a simulação visual não comprova isolamento físico.
+A separação reduz a mistura de cadastros, mas não constitui, isoladamente, uma avaliação de isolamento ou de segurança.
+O servidor distingue o reconhecimento do comando, o estado de uma sessão de motor, a confirmação humana da quantidade e a observação de câmera.
+Na regra atual, a resposta à pergunta sobre a quantidade coletada é que fundamenta a baixa de estoque.
 ``Não vi'' encerra o teste manual sem presumir quantidade; uma correção posterior deve ser registrada como recontagem, evitando descontar duas vezes.
-
-A documentação de segurança registra ainda o uso, pela API, de papel que pode ignorar as políticas RLS e a autenticação do MCP por chaves estáticas, uma por perfil na atualização de perfis. Assim, a proteção efetiva depende de validação no servidor e de controle dos segredos; a existência de RLS no banco não autoriza afirmar segregação de ponta a ponta. Os testes de recusa de token inválido e os testes locais não equivalem a auditoria de todas as permissões em produção. Retenção, restauração, privacidade e acesso a observações reservadas continuam sujeitos à verificação específica.
+A API utiliza papel que pode ignorar as políticas RLS, e o MCP autentica por chaves estáticas, uma por perfil.
+Assim, a proteção efetiva depende de validação no servidor e de controle dos segredos; a existência de RLS no banco não autoriza afirmar segregação de ponta a ponta.
+Os testes de recusa de token inválido e os testes locais não equivalem a auditoria de todas as permissões em produção.
+Retenção, restauração, privacidade e acesso a observações reservadas continuam sujeitos à verificação específica.
 \input{Capitulos/10b_dados_rastreabilidade}
-
 \FloatBarrier
-\subsection{Contexto explícito no arquivamento}\label{sec:backend-arquivamento}
-Na atualização documentada dos perfis, as operações \path{/v1/ops/archive_medication_schedule} e \path{/v1/ops/archive_medication} passaram a aceitar \texttt{patient\_id} no corpo. O contexto é validado pelo vínculo ativo do paciente com o aparelho e pela propriedade da rotina ou do medicamento. Um identificador de paciente inválido gera resposta 422; ausência do vínculo ativo gera 403. Sem o campo, conserva-se o paciente padrão da API. A implementação relatada utiliza \texttt{requested\_\allowbreak{}patient\_\allowbreak{}scope}, com troca temporária do contexto da transação durante a conferência de propriedade. O cliente MCP envia o identificador do perfil nas duas operações, sem permitir ao modelo escolher outro paciente como argumento da ferramenta.
-
-O alcance é restrito ao arquivamento: horário adicional, edição do medicamento, pausa e outros campos atendidos pelas demais rotas \path{/v1/ops} continuam limitados ao paciente padrão. A modificação foi aplicada diretamente no contêiner em execução, por \emph{hot patch}, e reverificada em produção. Não foi incorporada a uma imagem reconstruída nem a um commit identificado. Recriar o serviço da imagem anterior pode removê-la. A configuração deve ser incorporada a uma imagem versionada para que sua implantação seja reproduzível.
-
 \FloatBarrier
 \subsection{Limites da evidência disponível}
-A evidência de operação sem rede foi complementada pelos ensaios de 27 a 29/11/2026. A restrição histórica de agenda desabilitada não descreve a configuração do reteste final: a execução local e a sincronização posterior foram exercitadas. A continuidade permanece condicionada a agenda válida, referência temporal confiável e prontidão do hardware. Reinício por falta de energia sem internet não é equiparado à perda de rede com o aparelho já sincronizado; o protótipo ainda não dispõe de comprovação de autonomia temporal por RTC com bateria.
+A agenda local pode operar sem rede quando há configuração válida, referência temporal confiável e hardware pronto. Essa condição não comprova partida após falta de energia sem rede; a retenção temporal do RTC com bateria não foi verificada.
