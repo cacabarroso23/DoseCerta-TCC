@@ -1,5 +1,5 @@
 \section{Integração e procedimentos de avaliação}\label{cap:testes}
-A verificação acompanhou o desenvolvimento por etapas: testes das partes, integração entre camadas e ensaios do conjunto. Os cenários e critérios foram refinados à medida que o protótipo evoluiu. A apresentação dos resultados concentra-se na última avaliação documentada de cada frente, sem somar execuções de configurações diferentes.
+A verificação combinou testes de componentes, integração entre camadas e ensaios do conjunto. Na dispensação, as rodadas de bancada foram identificadas pelas versões 0.9.6, 0.9.7 e 0.9.8 do programa da central. Os pedidos de cada versão foram registrados separadamente.
 
 \subsection{Preparação e dispensação}
 A preparação compreendeu identificação do conjunto, calibração do disco e do sensor, referência temporal e conferência da prontidão das placas. Cada pedido de dispensação foi tratado como uma operação, distinguindo quantidade solicitada, atuação do mecanismo e unidades recolhidas no copo. Na campanha final, registraram-se nove pedidos e 15 unidades solicitadas. A conferência física foi realizada por etapas, com contagem acumulada no coletor, e não por nove contagens individualizadas. Essa forma de coleta delimita a interpretação do resultado.
@@ -7,7 +7,11 @@ A preparação compreendeu identificação do conjunto, calibração do disco e 
 Os ensaios de continuidade incluíram interrupção do acesso ao servidor e desligamento do Wi-Fi, verificando execução local e envio dos registros após reconexão. A resposta à parada e a recuperação após desligamento físico foram observadas separadamente. Dimensões extraídas do modelo digital são valores de projeto; não constituem medições das peças fabricadas.
 
 \subsection{Software e aplicativo}
-Os testes automatizados verificaram regras, estados, persistência e contratos de comunicação. Execuções com dependências simuladas foram diferenciadas dos ensaios com atuação física. No Care, a avaliação final compreendeu testes de unidade e componentes, um roteiro funcional de 27 cenários e verificações automáticas de acessibilidade e carregamento. A aprovação de uma tela com resposta simulada do assistente não foi utilizada para avaliar o agente real.
+Os testes automatizados verificaram regras, estados, persistência e contratos de comunicação. Execuções com dependências simuladas foram diferenciadas dos ensaios com atuação física.
+
+No Care, os testes de unidade e de componentes foram executados com Vitest e Testing Library; o compilador TypeScript verificou os tipos sem emitir arquivos. O roteiro funcional reuniu 27 cenários em navegador. Os cenários de acesso usaram o perfil oficial; os demais usaram o perfil de demonstração e eventos simulados. A interface de conversa foi testada com respostas fixas, separadamente do agente real.
+
+A análise automatizada de acessibilidade e carregamento utilizou axe-core e Lighthouse. Os indicadores de carregamento caracterizam o ambiente local de teste.
 
 \subsection{Algoritmo de visão computacional}
 A avaliação utilizou 20 vídeos regravados, dez de ingestão simulada e dez sem ingestão, com variações de iluminação e ângulo de captura. Não houve treinamento de classificador de ingestão: as alterações durante o desenvolvimento corresponderam ao ajuste de regras e limiares. A separação entre vídeos de ajuste e de avaliação não foi documentada; por isso, o conjunto não é apresentado como validação independente.

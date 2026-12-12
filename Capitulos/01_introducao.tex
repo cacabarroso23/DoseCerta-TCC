@@ -11,9 +11,11 @@ Organizadores, lembretes e dispensadores automáticos oferecem diferentes nívei
 O registro de abertura ou de retirada informa o acesso ao medicamento, mas não descreve a ação realizada em seguida.
 Soluções baseadas em visão computacional acrescentam a observação do processo de tomada, como exemplifica o estudo de \citeonline{LITWIN2020}.
 A integração com aplicativos permite disponibilizar os registros a quem acompanha o tratamento.
+
 O DoseCerta integra dispensação unitária modular, controle embarcado, servidor, aplicativo Care e agente de inteligência artificial.
 Seu diferencial é associar a liberação do medicamento à verificação visual do processo de ingestão por uma câmera integrada ao dispositivo.
 O módulo de visão combina landmarks fornecidos pelos modelos pré-treinados do MediaPipe com análise geométrica e regras temporais determinísticas para classificar uma sequência visual compatível com provável ingestão. Não foi treinado classificador próprio para essa finalidade. A saída é complementar: não comprova deglutição nem efeito terapêutico.
+
 O problema de engenharia consiste em coordenar a dispensação e essa verificação, relacionando a dose solicitada, o movimento do mecanismo e a observação visual à mesma rotina.
 A verificação corresponde ao reconhecimento do processo visível de tomada: não examina a deglutição no interior do organismo nem o efeito terapêutico.
 O desempenho técnico dessa abordagem é avaliado separadamente dos desfechos clínicos do tratamento.
@@ -36,12 +38,13 @@ A proposta reúne a organização do tratamento, a liberação das unidades e a 
 A modularidade permite associar um reservatório a cada medicamento e adequar o conjunto à rotina.
 O controle local reduz a dependência da conexão externa, o aplicativo apresenta as informações do cuidado e a visão computacional acrescenta o acompanhamento de uma etapa posterior à dispensação.
 O protótipo destina-se a medicamentos sólidos compatíveis com o mecanismo de cavidades e com as condições de armazenamento do reservatório.
-A seleção de medicamentos considera a sensibilidade à umidade e à luz e as restrições de retirada da embalagem original, discutidas na Seção~\ref{sec:armazenamento-teoria}.
+A seleção de medicamentos considera a sensibilidade à umidade e à luz e as restrições de retirada da embalagem original.
 A arquitetura abrange mecânica, elétrica, firmware, execução local, comunicação, servidor, aplicativo, visão computacional e agente de IA.
 \section{Delimitação da avaliação}\label{sec:delimitacao}
 A avaliação está delimitada a testes computacionais e ensaios de bancada em condições controladas, com unidades físicas de teste e cenários simulados apresentados separadamente.
-A avaliação da visão considera 20 vídeos regravados, dez com ingestão simulada e dez sem ingestão, processados em computador. A caracterização da amostra e a separação entre vídeos de ajuste e de avaliação são limitadas, de modo que os resultados não constituem validação independente nem permitem inferir desempenho embarcado. Não são apresentados resultados clínicos ou de efeito terapêutico.
-Quantidades de comandos, ciclos, testes automatizados e cenários constituem amostras técnicas, não clínicas.
+
+A avaliação da visão utilizou 20 vídeos processados em computador: dez com ingestão simulada e dez sem ingestão. Os resultados caracterizam a classificação nessa amostra; uma avaliação independente e a medição do desempenho embarcado requerem protocolos próprios.
+
 A validação com idosos ou cuidadores, a estabilidade dos medicamentos no silo e a investigação de adesão ou eficácia terapêutica são desdobramentos futuros, sujeitos às autorizações institucionais e éticas pertinentes.
 \section{Organização do trabalho}
 O Capítulo~\ref{cap:base_teorica} apresenta a problemática, as soluções existentes, o armazenamento e os fundamentos das frentes técnicas.

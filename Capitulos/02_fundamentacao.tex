@@ -1,5 +1,4 @@
 \section{Fundamentos das frentes técnicas}\label{sec:conceitos}
-As frentes abaixo são apresentadas como partes de uma solução global.
 A mecânica separa e transporta; a eletrônica fornece energia, leitura e atuação; o firmware coordena estados; a central e o servidor conservam registros; o aplicativo apresenta e configura; a visão produz observações; e o agente oferece interação mediada por ferramentas.
 Nenhuma dessas funções substitui a avaliação das interfaces entre elas.
 \subsection{Mecânica: separação, indexação e modularidade}\label{sec:teoria_mecanica}
@@ -20,7 +19,7 @@ Um sensor reflexivo associa emissor infravermelho e fototransistor, convertendo 
 Segundo a \citeonline{VISHAY_TCRT}, resposta e distância no TCRT5000 dependem das condições de ensaio e da superfície refletora; por isso, uma leitura precisa ser calibrada na geometria e no material efetivos.
 A indicação de presença numa cavidade não equivale à passagem pelo coletor.
 A alimentação e os níveis lógicos devem ser tratados separadamente.
-Compartilhar referência de terra e assegurar compatibilidade das interfaces são condições de integração; valores de fonte, resistores, pinos e limites de fabricante são reunidos no Apêndice~\ref{ap:eletrico} e no Anexo~\ref{an:fabricantes}.
+Compartilhar referência de terra e assegurar compatibilidade das interfaces são condições de integração. A escolha de fonte, resistores e pinos depende das condições de operação de cada componente.
 Essas especificações não são apresentadas como medições realizadas.
 \subsection{Sistemas embarcados, firmware e estados}\label{sec:teoria_firmware}
 O controle distribuído atribui tarefas locais aos microcontroladores e coordenação à unidade central.
@@ -139,7 +138,6 @@ Essas categorias preservam a diferença entre ausência de evidência e evidênc
 A avaliação compara sequências anotadas por referência independente e contabiliza verdadeiros e falsos positivos e negativos.
 Precisão, sensibilidade e acurácia descrevem aspectos diferentes do reconhecimento; proporção de inconclusivos, falhas operacionais, latência e frequência efetiva de quadros também são necessárias.
 A avaliação proposta usa a sequência visual simulada como referência, não um desfecho clínico.
-A implementação, seus parâmetros e os critérios de análise são apresentados na Seção~\ref{cap:visao}.
 \subsection{Agente de IA, voz e uso de ferramentas}\label{sec:teoria_ia}
 Modelos de linguagem produzem respostas a partir do contexto e não são uma fonte autônoma de verdade sobre o tratamento.
 O perfil de IA generativa do National Institute of Standards and Technology \cite{NIST_GENAI} discute riscos de confabulação, privacidade e integridade da informação.

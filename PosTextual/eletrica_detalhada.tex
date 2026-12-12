@@ -23,7 +23,6 @@ O retorno comum também precisa manter referência adequada entre os sinais, evi
 \chamadafigura{A Raspberry Pi Zero 2 W utiliza GPIO2 para SDA e GPIO3 para SCL, com lógica de 3,3 V.
 A central também reúne o módulo de relógio HW-084 com DS3231M, o buzzer e os sinais luminosos.
 A utilização do RTC exige habilitação no Linux e bateria compatível.
-Seu estado no ensaio é apresentado na Seção~\ref{cap:resultados}.
 A Figura~\ref{fig:circuito_central} apresenta as ligações por função.
 A interface de quatro vias deve ser identificada por continuidade, pois uma relação textual de sinais não determina sua ordem física no conector.}
 \begin{figure}[!htbp]
@@ -150,7 +149,7 @@ O custo realizado deve ser apurado por item efetivamente adquirido e utilizado, 
 \subsection{Correspondência com a montagem fotografada}
 \chamadafigura{A Figura~\ref{fig:central_interna_2026} mostra o interior da central, com placas e cabeamento visíveis.
 O enquadramento geral não permite conferir todos os terminais nem identificar de forma independente cada componente do módulo de relógio.
-A habilitação, o ajuste e a retenção de tempo após retirada da alimentação são verificados por ensaio, descrito na Seção~\ref{cap:testes}; seus resultados não são deduzidos da presença do componente.}
+O registro fotográfico documenta a montagem da central.}
 \begin{figure}[!htbp]
 \centering
 \caption{Interior da central: placas, cabos e conexões da montagem}\label{fig:central_interna_2026}
@@ -190,9 +189,3 @@ Esses registros vinculam a descrição aos componentes montados, sem substituir 
 \includegraphics[width=0.58\linewidth,height=0.32\textheight,keepaspectratio,trim={261bp 26bp 262bp 26bp},clip]{Figuras/Validacao20261126/sub_eletronica.jpg}
 \fonte{Elaboração própria.}
 \end{figure}
-
-\FloatBarrier
-\subsection{Limites da evidência disponível}
-Os esquemas representam as ligações funcionais do projeto. Ainda é necessário conferir a continuidade ponto a ponto, a ordem dos contatos pogo e a variante das placas na montagem final.
-
-A lista de aquisição prevê filamento PLA branco em embalagem de 1 kg e fonte chaveada de 5 V e 10 A. A massa da embalagem não corresponde ao consumo na fabricação, e a capacidade nominal da fonte não corresponde à corrente do aparelho. A medição de bancada foi de 5 V DC na alimentação do driver, com o motor parado; não foram registrados corrente nem transientes.

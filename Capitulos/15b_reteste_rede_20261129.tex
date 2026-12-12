@@ -1,13 +1,13 @@
 \subsection{Dispensação, continuidade local e recuperação}\label{sec:reteste-rede-2911}
-Na campanha final de bancada, os nove pedidos com carga foram classificados como corretos. Foram cinco pedidos de uma unidade, dois de duas e dois de três, totalizando 15 unidades solicitadas e conferidas no copo. A conferência foi acumulada por etapa, e não independente por pedido; portanto, o resultado descreve a amostra ensaiada e não estima a confiabilidade do equipamento em uso prolongado.
+Na versão 0.9.8, os nove pedidos com carga foram classificados como corretos. Foram cinco pedidos de uma unidade, dois de duas e dois de três, totalizando 15 unidades solicitadas e conferidas no copo. A contagem física foi feita por etapa.
 
 Três desses pedidos ocorreram sem rede, com envio posterior dos registros. O resultado demonstra a continuidade da agenda local durante a desconexão, nas condições de horário confiável e prontidão do mecanismo. Execução local, quantidade coletada e sincronização são eventos relacionados, mas distintos.
 
 No ensaio de parada durante uma dispensação, o motor foi interrompido sem liberação de unidades. O tempo entre a chegada do comando e a parada não foi medido. Após cerca de 1,5 min sem alimentação, a central restabeleceu a comunicação em 33 s, registrou inicialização em 37 s e sincronizou a hora pela rede em aproximadamente 40 s. As placas retornaram à prontidão e não se identificou perda de registros; a posição do disco exigiu nova calibração. A recuperação observada não equivale à partida autônoma sem internet.
 
-As rodadas de desenvolvimento orientaram ajustes na leitura da cavidade e na continuidade do controle. A Figura~\ref{fig:evolucao-dispensacao} sintetiza esse percurso sem retomar individualmente cada ocorrência. Os pontos representam campanhas de tamanhos distintos, com contagem física agregada por etapa; não constituem um experimento controlado nem uma estimativa de confiabilidade em uso prolongado.
+A Figura~\ref{fig:evolucao-dispensacao} reúne os percentuais de pedidos classificados como corretos nas versões 0.9.6, 0.9.7 e 0.9.8, com sete, seis e nove pedidos, respectivamente. As rodadas tiveram contagem física agregada por etapa. A comparação é descritiva e caracteriza o desempenho observado na bancada.
 \begin{figure}[H]\centering
-\caption{Evolução dos pedidos classificados como corretos nas rodadas de dispensação}\label{fig:evolucao-dispensacao}
+\caption{Evolução dos pedidos classificados como corretos por versão do programa da central}\label{fig:evolucao-dispensacao}
 \includegraphics[width=0.95\linewidth,keepaspectratio]{Figuras/RevisaoMonografia/evolucao_dispensacao.pdf}
-\fonte{Elaboração própria, com base nos ensaios de bancada de 28 e 29 de novembro de 2026.}
+\fonte{Elaboração própria, com base nos ensaios de bancada do DoseCerta.}
 \end{figure}

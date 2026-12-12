@@ -67,7 +67,7 @@ Em contrapartida, os resultados precisam indicar em qual ambiente foram obtidos,
 \subsubsection{Privacidade e alcance dos controles}
 A implementação utiliza HTTPS, tokens de sessão, credenciais próprias para a central, pareamento com token de uso único armazenado como resumo criptográfico, desafio de autenticação no Bluetooth e verificação de integridade e assinatura das releases da Raspberry.
 A descrição dos controles não equivale a uma auditoria independente.
-Para as ESP32 permanece a distinção da Seção~\ref{cap:embarcados}: SHA-256 não é assinatura criptográfica.
+Nas ESP32, o SHA-256 verifica a integridade da imagem; a autenticidade é uma propriedade distinta.
 A existência de políticas RLS, chaves estrangeiras e restrições não garante sozinha autorização por pessoa.
 A avaliação textual do agente e o contexto associado à chave MCP são distintos da seleção de paciente na interface; os resultados não validam isolamento por usuário nem generalizam para múltiplos pacientes.
 A configuração acadêmica utiliza conta operadora compartilhada, privilégios da API que podem contornar RLS e credenciais estáticas do MCP, separadas por perfil.

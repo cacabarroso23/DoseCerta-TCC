@@ -41,7 +41,7 @@ As interfaces com o aparelho e com o assistente permanecem separadas da apresent
 \end{figure}
 A implementação descrita associa às operações de escrita uma chave de idempotência gerada no navegador.
 Se a resposta se perde e a solicitação é reenviada, o servidor reconhece a chave e devolve o resultado original, em vez de criar 1 segundo registro.
-O mesmo princípio, descrito na Seção~\ref{cap:backend}, busca impedir duplicação quando o reenvio mantém a mesma identidade; não prova por si que duas solicitações independentes não produzam dois comandos.
+O reenvio com o mesmo identificador permite ao servidor reconhecer a solicitação original. Pedidos independentes mantêm identidades distintas.
 A conversa com o assistente utiliza um canal WebSocket com a API, que atua como intermediária entre o aplicativo e o serviço de voz; o aplicativo nunca recebe as credenciais do serviço de IA.
 O aplicativo é responsivo.
 No celular, a navegação fica em abas no topo e o assistente em um botão flutuante; em telas largas, as mesmas funções se reorganizam em uma barra horizontal, como na Figura~\ref{fig:app_desktop}.
@@ -87,18 +87,18 @@ As telas não apresentam o código HTTP nem avaliam acesso cruzado entre pacient
 \begin{figure}[H]\centering
 \caption{Mensagem de validação do campo de e-mail na entrada do Care}\label{fig:app-validacao-email}
 \includegraphics[width=0.74\textwidth,height=0.29\textheight,keepaspectratio]{Figuras/complementos20261130/acesso_negado_email.png}
-\fonte{Elaboração própria, captura de tela de 30/11/2026.}
+\fonte{Elaboração própria, captura da interface do Care.}
 \end{figure}
 \begin{figure}[H]\centering
 \caption{Mensagem de falha de autenticação na tentativa de entrada do Care}\label{fig:app-falha-login}
 \includegraphics[width=0.74\textwidth,height=0.29\textheight,keepaspectratio]{Figuras/complementos20261130/acesso_negado_login.png}
-\fonte{Elaboração própria, captura de tela de 30/11/2026.}
+\fonte{Elaboração própria, captura da interface do Care.}
 \end{figure}
 \FloatBarrier
 \subsection{Organização dos dados de cuidado}
 O modelo preserva o vínculo entre paciente, medicamento, horário e evento.
 Atividades do dia a dia e observações possuem registros próprios, e o inventário associa cada medicamento a um compartimento do aparelho.
-Esse recorte conceitual é representado na Figura~\ref{fig:app_dados}; a estrutura completa do banco é descrita na Seção~\ref{sec:dados_rastreabilidade}.
+Esse recorte conceitual é representado na Figura~\ref{fig:app_dados}.
 \begin{figure}[H]
 \centering
 \caption{Organização conceitual dos dados de cuidado}\label{fig:app_dados}
@@ -142,7 +142,7 @@ As notificações reúnem registros e avisos recentes; limpar a lista afeta apen
 \end{figure}
 \subsubsection{Aparelho e estoque}
 A janela do aparelho informa o último retorno recebido da central, permite verificar a conexão e lista os medicamentos por posição com a quantidade em estoque (Figura~\ref{fig:app_aparelho}).
-A reposição é registrada pelo usuário; a baixa automática ocorre apenas quando a saída de uma unidade é confirmada, como descrito na Seção~\ref{sec:app_dispensacao}.
+A reposição é registrada pelo usuário; a baixa automática ocorre apenas quando a saída de uma unidade é confirmada.
 \begin{figure}[H]
 \centering
 \caption{Janela do aparelho e controle de estoque por posição}\label{fig:app_aparelho}
@@ -182,7 +182,7 @@ O anexo aceita foto da câmera, imagem da galeria ou arquivo PDF.
 Antes de sair do aparelho, toda imagem é reduzida para no máximo 1600 pixels no lado maior; um PDF tem suas primeiras páginas (até quatro) desenhadas como imagens no próprio navegador.
 Dessa forma, receitas digitais e fotografadas são lidas da mesma maneira, e o tamanho transmitido fica limitado.
 A API repassa as imagens ao agente, que as interpreta junto com o contexto do paciente.
-A leitura da receita produz uma resposta em texto; qualquer alteração no cadastro continua sujeita às regras descritas na Seção~\ref{cap:agente}.
+A leitura da receita produz uma resposta em texto; qualquer alteração no cadastro continua sujeita à confirmação da operação e às regras de acesso do sistema.
 \begin{figure}[H]
 \centering
 \caption{Assistente: consulta à rotina, menu de anexo e leitura de uma receita fictícia}\label{fig:app_assistente}

@@ -36,7 +36,6 @@ Essa organização distingue a aprovação de uma alteração em ambiente de tes
 A modelagem e a impressão 3D foram utilizadas na construção mecânica.
 O controle dos módulos emprega ESP32, enquanto a central executa serviços Python em Linux na Raspberry Pi Zero 2 W.
 A API utiliza FastAPI, o Care utiliza React e TypeScript, e a persistência combina PostgreSQL no servidor com SQLite na central.
-A interface web integrada utiliza React e TypeScript. O agente opera por ferramentas autorizadas; a avaliação textual não é apresentada como validação da cadeia de voz.
 \FloatBarrier
 \subsection{Instrumentos e procedimentos efetivamente utilizados}\label{sec:instrumentos-bancada}
 A bancada utilizou um notebook e um multímetro.
@@ -51,7 +50,6 @@ Nos ensaios físicos de dispensação, as unidades que chegaram ao copo foram co
 A análise considera a contagem independente quando disponível, sem equipará-la ao retorno do aparelho.
 A fabricação das peças V75 utilizou impressão 3D.
 A lista de aquisição identifica filamento PLA branco; ela não comprova, isoladamente, o polímero ou o lote de cada peça fabricada.
-A distinção entre material previsto e montagem efetiva é conservada na Seção~\ref{cap:mecanica}.
 \FloatBarrier
 \subsection{Uso de inteligência artificial}
 Durante a elaboração deste trabalho, foram consultados e utilizados diferentes recursos computacionais, incluindo ferramentas baseadas em inteligência artificial, como ChatGPT, OpenAI Codex, Claude Code, Google Gemini, Google AI Studio, GitHub Copilot e Glean.
@@ -65,7 +63,6 @@ Essa divisão permite escolher evidências adequadas a cada requisito.
 Um teste automatizado verifica o comportamento modelado no software; a separação de um comprimido exige observação da execução física.
 Para cada caso, o registro reúne configuração, condição inicial, entrada, comportamento esperado, comportamento observado e evidência.
 Versões de firmware, aplicativo e componentes devem acompanhar o resultado, de forma que uma alteração posterior não seja confundida com a configuração ensaiada.
-Os critérios quantitativos e a matriz de correspondência são apresentados junto aos requisitos e ao plano de testes.
 \FloatBarrier
 \subsection{Unidade de estudo, delimitação e aspectos éticos}\label{sec:unidade_estudo}
 A avaliação do DoseCerta foi delimitada ao ambiente de bancada, tendo como objeto de estudo o protótipo físico e seus respectivos módulos de hardware e software.
@@ -78,7 +75,9 @@ Dados referentes à saúde, quando vinculados a uma pessoa natural, são dados p
 Finalidade, controle de acesso e retenção precisam ser definidos antes de qualquer uso com informações pessoais \cite{LGPD}.
 \FloatBarrier
 \subsection{Registro e análise dos ensaios}
-Cada tentativa foi identificada por operação, condição inicial, versões, entrada, resposta do sistema e observação humana, quando disponível.
+Cada ensaio foi identificado pela versão, pela configuração, pela condição inicial, pela operação solicitada e pela resposta observada. Na dispensação, o registro separou o pedido, os ciclos do mecanismo e a quantidade coletada, com indicação da condição de rede. A contagem física da versão final foi agregada por etapa.
+
+Nos registros digitais, a origem identifica eventos do aparelho, confirmações manuais e classificações da visão. Uma observação inconclusiva ou falha da câmera mantém o evento para revisão, sem iniciar outra dispensação. Nos testes de escrita do agente, a confirmação anterior à execução integrou o critério de verificação.
 Registros de software, observação física e resultados de testes automatizados foram analisados separadamente.
 A confirmação de um comando não foi utilizada como referência da quantidade coletada.
 Para a análise da integração, foram relacionados pedido, comando, retorno do mecanismo, confirmação e persistência.

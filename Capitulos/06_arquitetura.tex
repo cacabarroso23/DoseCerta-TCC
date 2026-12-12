@@ -2,7 +2,6 @@
 \section{Arquitetura geral do DoseCerta}\label{cap:arquitetura}
 A arquitetura foi organizada para separar a execução física das tarefas de rede e de interação.
 A central coordena o sistema; os módulos executam funções locais; o servidor mantém o registro compartilhado; e o aplicativo permite configurar e acompanhar a rotina.
-Essa divisão estabelece os pontos de integração detalhados nos itens seguintes.
 \FloatBarrier
 \subsection{Organização física}
 O dispositivo é composto por unidade central, intermediário e submódulos dosadores.
@@ -22,7 +21,7 @@ Essa divisão funcional é representada na Figura~\ref{fig:blocos_fisicos}.
 \FloatBarrier
 \subsection{Conexão entre os módulos}
 A interface modular utiliza quatro vias: +5 V, GND, SDA e SCL.
-A alimentação e o barramento atravessam o intermediário e chegam aos encaixes, sem criação de 1 segundo barramento para cada submódulo.
+A alimentação e o barramento atravessam o intermediário e chegam aos encaixes, sem um barramento separado para cada submódulo.
 A Raspberry Pi atua como único controlador I²C; intermediário e submódulos respondem diretamente a seus endereços.
 O intermediário, portanto, não roteia os comandos.
 Sua função elétrica de passagem das quatro vias é distinta de sua função lógica de controlar os LEDs.
@@ -69,7 +68,6 @@ A agenda somente deve produzir atuação quando houver referência temporal, con
 Um resultado de motor ainda desconhecido impede a repetição automática até a reconciliação.
 A manutenção também requer exclusão das operações incompatíveis, especialmente durante atualização de firmware.
 A arquitetura conecta, assim, requisitos de rastreabilidade e recuperação às decisões de implementação.
-A Seção~\ref{cap:mecanica} apresenta o mecanismo; a Seção~\ref{cap:eletrica}, sua interface elétrica; e a Seção~\ref{cap:embarcados}, o protocolo e o controle que executam essa sequência.
 \FloatBarrier
 \subsection{Configuração de referência e ambientes de operação}
 Na configuração integrada, o sistema distingue três ambientes.
@@ -89,4 +87,4 @@ O controlador escreve um comando DC1 e consulta o resultado enquanto a ESP32 ger
 Assim, não mantém o barramento reservado durante todo o giro.
 O programa da central aciona um dosador por vez.
 Assim, dois motores não são acionados simultaneamente e cada giro pode ser associado ao pedido que o originou.
-A expansão para vários submódulos permanece sem aceite físico.
+A configuração de bancada utilizou um submódulo; a expansão segue a topologia compartilhada do projeto.
