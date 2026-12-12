@@ -1,6 +1,6 @@
 \subsection{Dispensação, continuidade local e recuperação}\label{sec:reteste-rede-2911}
-Na versão 0.9.8, os nove pedidos com carga foram classificados como corretos. Foram cinco pedidos de uma unidade, dois de duas e dois de três, totalizando 15 unidades solicitadas e conferidas no copo. A contagem física foi feita por etapa.
+Na versão 0.9.8, os nove pedidos com carga foram classificados como corretos: cinco de uma unidade, dois de duas e dois de três. As 15 unidades solicitadas foram conferidas no copo coletor. A contagem foi feita por etapa, e não pedido a pedido.
 
-Três desses pedidos ocorreram sem rede, com envio posterior dos registros. O resultado demonstra a continuidade da agenda local durante a desconexão, nas condições de horário confiável e prontidão do mecanismo. Execução local, quantidade coletada e sincronização são eventos relacionados, mas distintos.
+A central executou três dos nove pedidos sem rede e enviou os registros após a reconexão. Antes da queda de rede, o mecanismo estava pronto e a central já dispunha de uma referência de horário válida.
 
 No ensaio de parada durante uma dispensação, o motor foi interrompido sem liberação de unidades. O tempo entre a chegada do comando e a parada não foi medido. Após cerca de 1,5 min sem alimentação, a central restabeleceu a comunicação em 33 s, registrou inicialização em 37 s e sincronizou a hora pela rede em aproximadamente 40 s. As placas retornaram à prontidão e não se identificou perda de registros; a posição do disco exigiu nova calibração. A recuperação observada não equivale à partida autônoma sem internet.

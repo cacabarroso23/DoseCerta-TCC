@@ -1,5 +1,5 @@
 \subsection{Aplicativo Care: interface final e verificação funcional}\label{sec:result-app}
-A versão final do Care reúne, na mesma interface, o planejamento e o acompanhamento das doses. Na Figura~\ref{fig:care-interface-final}, o painel destaca a próxima dose; a tela de rotinas distingue uma dose programada de uma tomada registrada; e a central de notificações permite abrir o registro correspondente. As capturas usam dados do perfil de demonstração e ilustram a interface entregue.
+A Figura~\ref{fig:care-interface-final} mostra como o Care apresenta a rotina: o painel destaca a próxima dose, a aba de rotinas distingue doses programadas de tomadas registradas e a central de notificações dá acesso ao registro correspondente. As capturas usam dados fictícios.
 \begin{figure}[H]
 \centering
 \caption{Interface final do Care: painel, rotina de medicamentos e aviso com acesso ao registro da dose}\label{fig:care-interface-final}
@@ -17,7 +17,7 @@ A versão final do Care reúne, na mesma interface, o planejamento e o acompanha
 
 Na avaliação funcional final, os 27 cenários do roteiro foram aprovados. O conjunto abrangeu acesso, navegação, cadastros, estados da dose, aparelho, visões de cuidado, notificações, manual, assistente, responsividade e robustez. A interface distinguiu horário previsto, dose não tomada e resultado inconclusivo, e apresentou estoque esgotado como zero.
 
-A suíte de unidade e componentes registrou 341 aprovações, 14 falhas e quatro casos ignorados entre 359 casos, correspondendo a 95,0\% de aprovação sobre o total. Das falhas, 12 envolveram expectativas divergentes da interface atual e duas dependeram da simulação de diálogos no ambiente de testes. A verificação de tipos da configuração Care não apontou erros. A aprovação do roteiro funcional não elimina a necessidade de revisar esses testes.
+Dos 359 testes unitários e de componentes, 341 passaram (95,0\% do total), 14 falharam e quatro foram ignorados. Das falhas, 12 envolveram expectativas divergentes da interface atual e duas dependeram da simulação de diálogos no ambiente de testes. A verificação de tipos da configuração Care não apontou erros. A aprovação do roteiro funcional não elimina a necessidade de revisar esses testes.
 
 A análise automática de acessibilidade encontrou contraste insuficiente e divergências entre nomes acessíveis e textos de botões. Foram observadas razões de contraste de 2,93:1 no destaque laranja e de 2,5:1 a 2,6:1 em textos cinza, abaixo de 4,5:1 para texto pequeno. A revisão desses elementos é necessária para adequação às diretrizes adotadas. A avaliação ocorreu com dados de teste, sem estudo de usabilidade com idosos e cuidadores.
 

@@ -13,12 +13,9 @@ Soluções baseadas em visão computacional acrescentam a observação do proces
 A integração com aplicativos permite disponibilizar os registros a quem acompanha o tratamento.
 
 O DoseCerta integra dispensação unitária modular, controle embarcado, servidor, aplicativo Care e agente de inteligência artificial.
-Seu diferencial é associar a liberação do medicamento à verificação visual do processo de ingestão por uma câmera integrada ao dispositivo.
-O módulo de visão combina landmarks fornecidos pelos modelos pré-treinados do MediaPipe com análise geométrica e regras temporais determinísticas para classificar uma sequência visual compatível com provável ingestão. Não foi treinado classificador próprio para essa finalidade. A saída é complementar: não comprova deglutição nem efeito terapêutico.
+Uma câmera integrada observa os movimentos da pessoa após a dispensação. O algoritmo combina pontos anatômicos estimados pelos modelos pré-treinados do MediaPipe com regras geométricas e temporais para identificar gestos compatíveis com a tomada. Não foi treinado um classificador próprio de ingestão, e o resultado não comprova deglutição.
 
-O problema de engenharia consiste em coordenar a dispensação e essa verificação, relacionando a dose solicitada, o movimento do mecanismo e a observação visual à mesma rotina.
-A verificação corresponde ao reconhecimento do processo visível de tomada: não examina a deglutição no interior do organismo nem o efeito terapêutico.
-O desempenho técnico dessa abordagem é avaliado separadamente dos desfechos clínicos do tratamento.
+O desafio de engenharia foi vincular à mesma rotina a dose solicitada, a atuação do mecanismo e o resultado da observação pela câmera.
 \section{Objetivo geral}
 Desenvolver um protótipo modular de dispensação e verificação medicamentosa que integre mecanismo dosador, controle embarcado, servidor, aplicativo, câmera para reconhecimento visual da tomada e agente de inteligência artificial.
 \section{Objetivos específicos}
@@ -34,20 +31,17 @@ Desenvolver um protótipo modular de dispensação e verificação medicamentosa
 \item Definir requisitos de armazenamento e uma proposta de proteção dos medicamentos no reservatório, com plano de validação da estabilidade.
 \end{itemize}
 \section{Justificativa e delimitação}
-A proposta reúne a organização do tratamento, a liberação das unidades e a observação do processo de tomada em um mesmo fluxo.
-A modularidade permite associar um reservatório a cada medicamento e adequar o conjunto à rotina.
-O controle local reduz a dependência da conexão externa, o aplicativo apresenta as informações do cuidado e a visão computacional acrescenta o acompanhamento de uma etapa posterior à dispensação.
+A configuração por reservatórios permite adaptar o aparelho ao número de medicamentos da rotina. O controle local reduz a dependência da rede para executar a agenda, enquanto o Care reúne os registros para quem acompanha o tratamento.
 O protótipo destina-se a medicamentos sólidos compatíveis com o mecanismo de cavidades e com as condições de armazenamento do reservatório.
 A seleção de medicamentos considera a sensibilidade à umidade e à luz e as restrições de retirada da embalagem original.
-A arquitetura abrange mecânica, elétrica, firmware, execução local, comunicação, servidor, aplicativo, visão computacional e agente de IA.
 \section{Delimitação da avaliação}\label{sec:delimitacao}
 A avaliação está delimitada a testes computacionais e ensaios de bancada em condições controladas, com unidades físicas de teste e cenários simulados apresentados separadamente.
 
-A avaliação da visão utilizou 20 vídeos processados em computador: dez com ingestão simulada e dez sem ingestão. Os resultados caracterizam a classificação nessa amostra; uma avaliação independente e a medição do desempenho embarcado requerem protocolos próprios.
+A avaliação da visão utilizou 20 vídeos regravados e processados em computador: dez com ingestão simulada e dez sem ingestão. A separação limitada entre vídeos de ajuste e de avaliação impede tratar o resultado como validação independente. O desempenho embarcado não foi medido nesse ensaio.
 
 A validação com idosos ou cuidadores, a estabilidade dos medicamentos no silo e a investigação de adesão ou eficácia terapêutica são desdobramentos futuros, sujeitos às autorizações institucionais e éticas pertinentes.
 \section{Organização do trabalho}
-O Capítulo~\ref{cap:base_teorica} apresenta a problemática, as soluções existentes, o armazenamento e os fundamentos das frentes técnicas.
-O Capítulo~\ref{cap:metodo_integrado} descreve requisitos, arquitetura, desenvolvimento e procedimentos de integração e testes.
+O Capítulo~\ref{cap:fundamentacao} apresenta a problemática, as soluções existentes, o armazenamento e os fundamentos das frentes técnicas.
+O Capítulo~\ref{cap:metodologia} descreve requisitos, arquitetura, desenvolvimento e procedimentos de integração e testes.
 O Capítulo~\ref{cap:resultados_discussao} reúne resultados e discussão, e o Capítulo~\ref{cap:conclusao} sintetiza contribuições, limitações e trabalhos futuros.
 Os apêndices reúnem documentação do projeto; o anexo organiza a documentação externa de fabricantes necessária à sua interpretação.

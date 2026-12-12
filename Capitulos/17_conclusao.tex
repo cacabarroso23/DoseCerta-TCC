@@ -1,6 +1,15 @@
 \chapter{Conclusão}\label{cap:conclusao}
-O DoseCerta foi desenvolvido como um protótipo modular de apoio à rotina medicamentosa de pessoas idosas em polifarmácia. O trabalho reuniu mecanismo de separação unitária, controle distribuído, persistência local e acompanhamento pelo Care, complementados pelo reconhecimento visual do gesto e pela interação em linguagem natural. A contribuição está na articulação entre essas funções e na rastreabilidade entre solicitação, atuação e registro, sem confundir a liberação da dose com a observação da tomada.
 
-A avaliação final de bancada registrou nove pedidos classificados como corretos e 15 unidades conferidas no coletor, incluindo execução durante perda de rede e sincronização posterior. O Care atendeu aos 27 cenários funcionais, enquanto o algoritmo de visão alcançou 18 classificações corretas em 20 vídeos, com 90\% de acurácia. A avaliação textual do agente aprovou 98 dos 100 testes e verificou 25 operações de gravação realizadas após confirmação. Esses resultados caracterizam o funcionamento do protótipo nas condições ensaiadas.
+\begingroup
+\OnehalfSpacing
 
-A amostra física reduzida, a contagem agregada no coletor, as condições de aquisição das imagens e os cenários conversacionais delimitam a generalização dos resultados. A verificação técnica não substitui avaliação de usabilidade, estabilidade dos medicamentos ou benefício clínico. Como continuidade, propõem-se a ampliação dos ensaios com contagem individualizada, a verificação de recuperação e desempenho embarcado, os ajustes de acessibilidade e a avaliação integrada com idosos e cuidadores. A conservação no reservatório requer estudos por apresentação, com acompanhamento farmacêutico. Assim, o projeto estabelece uma base para evoluir o apoio à organização e ao acompanhamento do cuidado, orientada pelas necessidades do público-alvo e pelas evidências produzidas em cada etapa.
+O DoseCerta integrou um dispensador modular ao aplicativo Care para organizar e acompanhar a rotina de medicamentos de pessoas idosas em polifarmácia. O protótipo distingue três eventos: a solicitação de uma dose, a liberação das unidades no coletor e a observação de um gesto compatível com a tomada. Essa distinção permite acompanhar o que ocorreu em cada etapa, sem tratar a liberação do medicamento como confirmação de ingestão.
+
+No ensaio final de bancada, a central executou três pedidos sem conexão com a rede e sincronizou os registros após o restabelecimento da conexão. A quantidade coletada foi conferida por etapa, e não a cada pedido. Por isso, o próximo ensaio deve conferir a quantidade liberada pedido a pedido e avaliar separadamente a retomada após uma interrupção de energia.
+
+O Care passou pelos 27 cenários do roteiro funcional, mas essa avaliação não mediu a facilidade de uso por idosos e cuidadores. A visão computacional classificou corretamente 18 dos 20 vídeos avaliados, sem comprovar a deglutição. O agente foi aprovado em 98 dos 100 testes textuais, resultado que não se estende à interação por voz.
+
+Os ensaios mostram que o protótipo pode organizar e registrar a dispensação nas condições testadas. Antes de avaliar seu uso no domicílio, é necessário ampliar os ensaios do dispensador, corrigir os problemas de acessibilidade do Care e verificar a conservação dos medicamentos no reservatório. O trabalho não avaliou se o uso do sistema melhora a adesão ao tratamento.
+
+\par
+\endgroup

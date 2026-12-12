@@ -4,7 +4,7 @@ Na borda, a central guarda em SQLite o que precisa para operar sem rede: configu
 No servidor, o PostgreSQL concentra o histórico compartilhado, os cadastros e as regras de acesso.
 Os dois níveis se comunicam apenas pela API; o aparelho não acessa o banco central.
 A escolha de manter dois bancos decorre do requisito de operação local (RNF01) e do requisito de não repetir movimento (RNF02).
-O banco local é projetado para conservar o registro de uma operação em andamento diante de quedas de energia; a eficácia dessa recuperação depende de ensaio controlado; o banco central precisa reunir os eventos de várias fontes e preservar sua origem para consulta no aplicativo.
+O banco local foi projetado para conservar o registro de uma operação em andamento diante de quedas de energia, embora a eficácia dessa recuperação dependa de ensaios controlados. Já o banco central reúne eventos de várias fontes e preserva sua origem para consulta no aplicativo.
 \subsubsection{Banco local da central}
 O banco local foi configurado para operar em modo WAL (\emph{write-ahead logging}) com sincronização completa a cada transação (\texttt{synchronous = FULL}), chaves estrangeiras ativas e verificação de integridade na inicialização.
 O Quadro~\ref{qua:dados-local} resume suas tabelas.
