@@ -1,4 +1,20 @@
-\subsection{Verificação do aplicativo Care}\label{sec:result-app}
+\subsection{Aplicativo Care: interface final e verificação funcional}\label{sec:result-app}
+A versão final do Care reúne, na mesma interface, o planejamento e o acompanhamento das doses. Na Figura~\ref{fig:care-interface-final}, o painel destaca a próxima dose; a tela de rotinas distingue uma dose programada de uma tomada registrada; e a central de notificações permite abrir o registro correspondente. As capturas usam dados do perfil de demonstração e ilustram a interface entregue.
+\begin{figure}[H]
+\centering
+\caption{Interface final do Care: painel, rotina de medicamentos e aviso com acesso ao registro da dose}\label{fig:care-interface-final}
+\begin{minipage}[t]{0.30\linewidth}\vspace{0pt}\centering
+\includegraphics[width=\linewidth,height=0.44\textheight,keepaspectratio]{Figuras/App/02_painel.jpg}\par\small (a) Painel
+\end{minipage}\hfill%
+\begin{minipage}[t]{0.30\linewidth}\vspace{0pt}\centering
+\includegraphics[width=\linewidth,height=0.44\textheight,keepaspectratio]{Figuras/App/03_rotinas_medicamentos.jpg}\par\small (b) Rotina de medicamentos
+\end{minipage}\hfill%
+\begin{minipage}[t]{0.30\linewidth}\vspace{0pt}\centering
+\includegraphics[width=\linewidth,height=0.44\textheight,keepaspectratio]{Figuras/App/09_notificacoes.jpg}\par\small (c) Notificações
+\end{minipage}
+\fonte{Elaboração própria, com dados fictícios de demonstração.}
+\end{figure}
+
 Na avaliação funcional final, os 27 cenários do roteiro foram aprovados. O conjunto abrangeu acesso, navegação, cadastros, estados da dose, aparelho, visões de cuidado, notificações, manual, assistente, responsividade e robustez. A interface distinguiu horário previsto, dose não tomada e resultado inconclusivo, e apresentou estoque esgotado como zero.
 
 A suíte de unidade e componentes registrou 341 aprovações, 14 falhas e quatro casos ignorados entre 359 casos, correspondendo a 95,0\% de aprovação sobre o total. Das falhas, 12 envolveram expectativas divergentes da interface atual e duas dependeram da simulação de diálogos no ambiente de testes. A verificação de tipos da configuração Care não apontou erros. A aprovação do roteiro funcional não elimina a necessidade de revisar esses testes.

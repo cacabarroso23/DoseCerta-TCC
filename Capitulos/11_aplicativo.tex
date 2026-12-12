@@ -47,7 +47,7 @@ O aplicativo é responsivo.
 No celular, a navegação fica em abas no topo e o assistente em um botão flutuante; em telas largas, as mesmas funções se reorganizam em uma barra horizontal, como na Figura~\ref{fig:app_desktop}.
 \FloatBarrier
 \subsection{Autenticação, visões e pacientes}
-O acesso exige login com e-mail e senha (Figura~\ref{fig:app_login_painel}).
+O acesso exige login com e-mail e senha (Figura~\ref{fig:app_login}).
 O endereço de acesso ao aplicativo Care é \url{https://app.tcc.stacklab.dev/}.
 As credenciais para avaliação serão disponibilizadas à banca examinadora por comunicação reservada.
 O serviço de identidade emite um token de sessão, enviado em cada solicitação à API; a API valida o token e verifica o contexto de cuidado.
@@ -56,13 +56,8 @@ A sessão identifica a conta autenticada, não necessariamente a pessoa física 
 A avaliação de autenticação considera sessão válida, expiração e recusa de credenciais inválidas dentro desse escopo.
 \begin{figure}[H]
 \centering
-\caption{Tela de entrada do perfil oficial e painel inicial do cuidador}\label{fig:app_login_painel}
-\begin{minipage}[t]{0.33\textwidth}\vspace{0pt}\centering
-\includegraphics[width=\textwidth,height=0.34\textheight,keepaspectratio]{Figuras/App/00_login.jpg}\par\small (a) Login
-\end{minipage}\hspace{0.04\textwidth}%
-\begin{minipage}[t]{0.33\textwidth}\vspace{0pt}\centering
-\includegraphics[width=\textwidth,height=0.34\textheight,keepaspectratio]{Figuras/App/02_painel.jpg}\par\small (b) Painel
-\end{minipage}
+\caption{Tela de entrada do perfil oficial do Care}\label{fig:app_login}
+\includegraphics[width=0.33\linewidth,height=0.34\textheight,keepaspectratio]{Figuras/App/00_login.jpg}
 \fonte{Elaboração própria.}
 \end{figure}
 A interface oferece três visões: cuidador, familiar e paciente (Figura~\ref{fig:app_visoes}).
@@ -111,35 +106,13 @@ O mesmo princípio orienta a apresentação do histórico e das notificações.
 \FloatBarrier
 \subsection{Funções principais}
 \subsubsection{Painel e rotinas}
-O painel (Figura~\ref{fig:app_login_painel}b) prioriza a próxima dose, com tempo restante, o resumo das tomadas do dia, o último registro, a próxima atividade e a última observação.
-A aba Rotinas separa os medicamentos das atividades do dia a dia, navegáveis por data (Figura~\ref{fig:app_rotinas}).
+O painel prioriza a próxima dose, com tempo restante, o resumo das tomadas do dia, o último registro, a próxima atividade e a última observação.
+A aba Rotinas separa os medicamentos das atividades do dia a dia, navegáveis por data.
 Cada horário mostra um de oito estados: programada, tomada registrada, não tomada, não administrada, horário perdido, verificação inconclusiva, sem atualização e resultado a conferir.
 Um horário vencido nunca é convertido em tomada; a ausência de informação aparece como tal.
-\begin{figure}[H]
-\centering
-\caption{Rotinas: horários de medicamentos e atividades do dia a dia}\label{fig:app_rotinas}
-\begin{minipage}[t]{0.40\textwidth}\vspace{0pt}\centering
-\includegraphics[width=\textwidth,height=0.46\textheight,keepaspectratio]{Figuras/App/03_rotinas_medicamentos.jpg}\par\small (a) Medicamentos
-\end{minipage}\hspace{0.04\textwidth}%
-\begin{minipage}[t]{0.40\textwidth}\vspace{0pt}\centering
-\includegraphics[width=\textwidth,height=0.46\textheight,keepaspectratio]{Figuras/App/04_rotinas_dia_a_dia.jpg}\par\small (b) Dia a dia
-\end{minipage}
-\fonte{Elaboração própria.}
-\end{figure}
 \subsubsection{Observações e notificações}
 As observações registram relatos do cuidado, com autor, horário e visibilidade (compartilhada ou reservada).
-As notificações reúnem registros e avisos recentes; limpar a lista afeta apenas a visualização de quem limpou e não apaga os registros (Figura~\ref{fig:app_notas}).
-\begin{figure}[H]
-\centering
-\caption{Observações do cuidado e central de notificações}\label{fig:app_notas}
-\begin{minipage}[t]{0.40\textwidth}\vspace{0pt}\centering
-\includegraphics[width=\textwidth,height=0.46\textheight,keepaspectratio]{Figuras/App/05_observacoes.jpg}\par\small (a) Observações
-\end{minipage}\hspace{0.04\textwidth}%
-\begin{minipage}[t]{0.40\textwidth}\vspace{0pt}\centering
-\includegraphics[width=\textwidth,height=0.46\textheight,keepaspectratio]{Figuras/App/09_notificacoes.jpg}\par\small (b) Notificações
-\end{minipage}
-\fonte{Elaboração própria.}
-\end{figure}
+As notificações reúnem registros e avisos recentes; limpar a lista afeta apenas a visualização de quem limpou e não apaga os registros.
 \subsubsection{Aparelho e estoque}
 A janela do aparelho informa o último retorno recebido da central, permite verificar a conexão e lista os medicamentos por posição com a quantidade em estoque (Figura~\ref{fig:app_aparelho}).
 A reposição é registrada pelo usuário; a baixa automática ocorre apenas quando a saída de uma unidade é confirmada.

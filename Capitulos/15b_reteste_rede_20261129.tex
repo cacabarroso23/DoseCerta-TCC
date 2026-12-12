@@ -4,10 +4,3 @@ Na versão 0.9.8, os nove pedidos com carga foram classificados como corretos. F
 Três desses pedidos ocorreram sem rede, com envio posterior dos registros. O resultado demonstra a continuidade da agenda local durante a desconexão, nas condições de horário confiável e prontidão do mecanismo. Execução local, quantidade coletada e sincronização são eventos relacionados, mas distintos.
 
 No ensaio de parada durante uma dispensação, o motor foi interrompido sem liberação de unidades. O tempo entre a chegada do comando e a parada não foi medido. Após cerca de 1,5 min sem alimentação, a central restabeleceu a comunicação em 33 s, registrou inicialização em 37 s e sincronizou a hora pela rede em aproximadamente 40 s. As placas retornaram à prontidão e não se identificou perda de registros; a posição do disco exigiu nova calibração. A recuperação observada não equivale à partida autônoma sem internet.
-
-A Figura~\ref{fig:evolucao-dispensacao} reúne os percentuais de pedidos classificados como corretos nas versões 0.9.6, 0.9.7 e 0.9.8, com sete, seis e nove pedidos, respectivamente. As rodadas tiveram contagem física agregada por etapa. A comparação é descritiva e caracteriza o desempenho observado na bancada.
-\begin{figure}[H]\centering
-\caption{Evolução dos pedidos classificados como corretos por versão do programa da central}\label{fig:evolucao-dispensacao}
-\includegraphics[width=0.95\linewidth,keepaspectratio]{Figuras/RevisaoMonografia/evolucao_dispensacao.pdf}
-\fonte{Elaboração própria, com base nos ensaios de bancada do DoseCerta.}
-\end{figure}
