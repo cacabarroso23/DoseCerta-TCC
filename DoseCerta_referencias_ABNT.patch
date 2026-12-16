@@ -1,0 +1,24 @@
+--- a/FEI-bib/dosecerta-referencias.bib
++++ b/FEI-bib/dosecerta-referencias.bib
+@@ -160,3 +160,3 @@
+   title={Lei n.º 13.709, de 14 de agosto de 2018},
+-  subtitle={Lei Geral de Proteção de Dados Pessoais (LGPD)},
++  subtitle={{Lei Geral de Proteção de Dados Pessoais} (LGPD)},
+   address={Brasília, DF},
+@@ -339,3 +339,3 @@
+   urlaccessdate={29 nov. 2026},
+-  note={Versão 5.3; distinguir circuito integrado, módulo e placa.}
++  edition={{Versão} 5.3}
+ }
+@@ -792,3 +792,3 @@
+ @misc{MEDACUBE_IMAGEM,
+-  author = {{MedaCube}},
++  author = {{MEDACUBE}},
+   title = {MedaCube Automatic Pill Dispenser},
+--- a/FEI-bib/dosecerta_complemento_20261130.bib
++++ b/FEI-bib/dosecerta_complemento_20261130.bib
+@@ -33,3 +33,3 @@
+ @misc{STCHRISTOPHERS_ABOUT,
+-  author = {{St Christopher's Hospice}},
++  author = {{ST CHRISTOPHER'S HOSPICE}},
+   organization = {St Christopher's Hospice},
