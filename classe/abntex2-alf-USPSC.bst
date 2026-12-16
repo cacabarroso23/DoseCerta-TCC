@@ -264,14 +264,14 @@ if$}
 FUNCTION {bbl.master}  { "Mestrado" }
 FUNCTION {bbl.missing.year}
 {abnt.missing.year
-  {"[\textit{s.d.}]"} %#1
+  {"[\textit{s. d.}]"} %#1
   {""}       %#0
  if$}
 FUNCTION {bbl.monography} { "Monografia" }
 FUNCTION {bbl.mthesis} { "Disserta\c{c}\~{a}o" }
-FUNCTION {bbl.no.address} {"[\textit{S.l.}]"}
-FUNCTION {bbl.no.address.no.publisher} {"[\textit{S.l.: s.n.}]"}
-FUNCTION {bbl.no.publisher} {"[\textit{s.n.}]"}
+FUNCTION {bbl.no.address} {"[\textit{S. l.}]"}
+FUNCTION {bbl.no.address.no.publisher} {"[\textit{S. l.: s. n.}]"}
+FUNCTION {bbl.no.publisher} {"[\textit{s. n.}]"}
 FUNCTION {bbl.number} { iso.abbreviation {"no."} {"n."} if$ }
 FUNCTION {bbl.nr} { "n." }
 FUNCTION {bbl.of} { "de" }
@@ -1097,7 +1097,7 @@ FUNCTION {format.type}
 FUNCTION {format.year}
 {year empty$
    { "campo year vazio ou faltando em " cite$ *
-    abnt.missing.year {" (vou colocar [\textit{s.d.}])" *} 'skip$ if$ warning$
+    abnt.missing.year {" (vou colocar [\textit{s. d.}])" *} 'skip$ if$ warning$
     abnt.missing.year {", " } {""} if$ bbl.missing.year *}
     {year n.dashify "year" bibinfo.check}
 if$
@@ -1116,12 +1116,12 @@ FUNCTION {format.field.address}
     {bbl.no.address.no.publisher}
     {address empty$
       %if an url is present we don't give a missing address "[\textit{s.l.}]" notice
-      {url empty$  {bbl.no.address.no.publisher ": "} {"" ""} if$}
+      {url empty$ {bbl.no.address ": "} {"" ""} if$}
       {address ": "}
     if$
     t empty$
       {%if an organization is present then it is OK not to have a publisher
-       organization empty$ {* bbl.no.address.no.publisher * } 'pop$ if$}
+       organization empty$ {* bbl.no.publisher * } 'pop$ if$}
       {* t * }
      if$}
   if$
@@ -2055,7 +2055,7 @@ FUNCTION {set.default.abnt.variables}
   #0 'abnt.full.initials :=
   #0 'abnt.last.names :=      %#0 abnt-style, #1 bibtex-style
   #1 'abnt.ldots.type :=      %#0 use nothing, #1 use \ldots, #2 use $\ldots$, 3# use {...}
-  #0 'abnt.missing.year :=    %#0 "void"; #1 "[\textit{s.d.}]"
+  #0 'abnt.missing.year :=    %#0 "void"; #1 "[\textit{s. d.}]"
   #0 'repeated.author :=
   #0 'abnt.repeated.author.omit :=
   #0 'abnt.repeated.title.omit :=
@@ -2126,6 +2126,20 @@ FUNCTION {reverse.pass}
 }
 ITERATE {forward.pass}
 REVERSE {reverse.pass}
+
+% Lista alfabetica: sobrenome ou entidade, titulo, ano e chave de desempate.
+% A ordenacao por autor e ano acima continua reservada aos rotulos a/b.
+FUNCTION {sort.for.bibliography}
+{ abnt.alf
+    { any.sort "    " * title field.or.null sort.format.title *
+      "    " * year field.or.null sortify * "    " * cite$ *
+      #1 entry.max$ substring$ 'sort.key$ := }
+    'skip$
+  if$
+}
+ITERATE {sort.for.bibliography}
+SORT
+
 FUNCTION {begin.bib}
 {
   abnt.alf
